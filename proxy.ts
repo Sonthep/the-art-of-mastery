@@ -32,7 +32,8 @@ function loginPage(next: string, status: number, error?: string) {
       "content-security-policy": LOGIN_PAGE_CSP,
       "x-frame-options": "DENY",
       "x-content-type-options": "nosniff",
-      "referrer-policy": "no-referrer",
+      // Not "no-referrer": with it, browsers send `Origin: null` on the form POST and the CSRF check rejects sign-in.
+      "referrer-policy": "same-origin",
     },
   });
 }

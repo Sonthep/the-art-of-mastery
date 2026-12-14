@@ -120,5 +120,9 @@ describe("helpers", () => {
     expect(isSameOriginMutation("POST", u, new Headers({ "sec-fetch-site": "same-origin" }))).toBe(true);
     expect(isSameOriginMutation("POST", u, new Headers({ "sec-fetch-site": "cross-site" }))).toBe(false);
     expect(isSameOriginMutation("POST", u, new Headers())).toBe(false);
+    // Origin "null" (privacy contexts) falls back to Sec-Fetch-Site.
+    expect(isSameOriginMutation("POST", u, new Headers({ origin: "null", "sec-fetch-site": "same-origin" }))).toBe(true);
+    expect(isSameOriginMutation("POST", u, new Headers({ origin: "null", "sec-fetch-site": "cross-site" }))).toBe(false);
+    expect(isSameOriginMutation("POST", u, new Headers({ origin: "null" }))).toBe(false);
   });
 });

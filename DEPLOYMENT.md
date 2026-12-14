@@ -75,6 +75,28 @@ npm run build && npm run deploy
 npm run db:migrate:remote   # only when a new migration was added
 ```
 
+### Automatic deploy on push (Workers Builds)
+
+Workers Builds is included in the Free plan. Once connected, every push to `main`
+builds and deploys the Worker.
+
+1. Cloudflare dashboard → **Workers & Pages** → `the-art-of-mastery` → **Settings** →
+   **Builds** → **Connect**.
+2. Choose **GitHub**, authorize the Cloudflare app for the repository, and pick the
+   repository and branch `main`.
+3. Build settings:
+   - Build command: `npm run build`
+   - Deploy command: `npm run deploy`
+   - Root directory: `/`
+4. Save. Pushes to `main` now deploy automatically; the build log is under
+   **Deployments**.
+
+Workers Builds runs the build and deploy only. It does **not** apply D1 migrations:
+when a commit adds a file under `migrations/`, run `npm run db:migrate:remote`
+yourself **before** pushing, so the new code never runs against an old schema.
+Secrets (`APP_PASSWORD_HASH`, `SESSION_SECRET`) are stored on the Worker and are
+kept across builds.
+
 ## Free Plan notes
 
 - D1 free limits apply (storage, reads/writes per day). A single user is far below them.

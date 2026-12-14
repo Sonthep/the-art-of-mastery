@@ -152,7 +152,9 @@ export function isSameOriginMutation(method: string, url: URL, headers: Headers)
   const m = method.toUpperCase();
   if (m === "GET" || m === "HEAD" || m === "OPTIONS") return true;
   const origin = headers.get("origin");
-  if (origin) {
+  // Browsers send the literal "null" for privacy-sensitive contexts (e.g. a page with
+  // Referrer-Policy: no-referrer). Fall back to Sec-Fetch-Site in that case.
+  if (origin && origin !== "null") {
     try {
       return new URL(origin).host === url.host;
     } catch {

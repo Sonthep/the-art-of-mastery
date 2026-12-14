@@ -70,7 +70,10 @@ loopback. `wrangler.jsonc` ships `ENVIRONMENT=production` and
 
 - **CSRF:** non-GET requests must be same-origin (`Origin` match or
   `Sec-Fetch-Site: same-origin`), else 403. Server Actions additionally use
-  Next's action-id mechanism.
+  Next's action-id mechanism. A literal `Origin: null` is not treated as a match;
+  the check then falls back to `Sec-Fetch-Site`. The login page uses
+  `Referrer-Policy: same-origin`, because with `no-referrer` browsers send
+  `Origin: null` on the form POST.
 - **Headers:** `Cache-Control: private, no-store`, `X-Content-Type-Options: nosniff`,
   `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`,
   `Permissions-Policy`.

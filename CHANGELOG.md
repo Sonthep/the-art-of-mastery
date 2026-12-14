@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.3.1 — 2026-12-14
+
+### Fixed
+- Signing in from a browser failed with "Cross-site request rejected". The login page sent
+  `Referrer-Policy: no-referrer`, so browsers sent `Origin: null` on the form POST and the
+  same-origin check rejected it. The page now uses `same-origin`, and an `Origin: null`
+  request falls back to the `Sec-Fetch-Site` check.
+
+### Added
+- Browser test for password sign-in (`npm run test:e2e:auth`): redirect, wrong password,
+  sign-in, HttpOnly cookie, sign-out. It fails without the fix above.
+- Instructions for automatic deploy on push with Workers Builds (DEPLOYMENT.md).
+
 ## 0.3.0 — 2026-12-14
 
 ### Added
