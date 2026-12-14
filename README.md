@@ -41,7 +41,7 @@ production it is ignored (see [SECURITY.md](SECURITY.md)).
 | `npm run content:validate` | Validate content without writing |
 | `npm run db:generate` | Generate a migration from `lib/db/schema.ts` |
 | `npm run db:migrate:local` / `db:migrate:remote` | Apply migrations |
-| `npm run deploy` | Deploy the built worker (manual; never run automatically) |
+| `npm run deploy` | Deploy the built worker (Workers Builds also runs it on every push to `main`) |
 | `npm run auth:set-password` | Set/change the owner password (password mode) |
 
 ## Status
@@ -53,7 +53,7 @@ production it is ignored (see [SECURITY.md](SECURITY.md)).
 | Published lessons | **22** complete 22-section lessons; 413 planned (see [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md)) |
 | References | 54 entries, **none yet marked verified** — 20 flagged `requires_verification` |
 | Tests | 55 unit tests, 14 Playwright tests, all passing |
-| Deployment | Deployed to Cloudflare Workers (`the-art-of-mastery.the-art-of-mastery.workers.dev`), password mode — see [DEPLOYMENT.md](DEPLOYMENT.md) |
+| Deployment | Deployed to Cloudflare Workers (`the-art-of-mastery.the-art-of-mastery.workers.dev`), password mode, auto-deployed on push to `main` (Workers Builds) — see [DEPLOYMENT.md](DEPLOYMENT.md) |
 
 ## Documentation
 
