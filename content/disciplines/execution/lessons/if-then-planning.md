@@ -233,4 +233,4 @@ versionHistory:
 ## 22. แหล่งศึกษาต่อยอด · Further Reading
 
 - Oettingen, G. (2014). *Rethinking Positive Thinking: Inside the New Science of Motivation.*
-- บทเรียนถัดไป: *การเปรียบเทียบในใจและ WOOP* (วางแผนไว้)
+- บทเรียนถัดไป: *การเปรียบเทียบในใจและ WOOP*

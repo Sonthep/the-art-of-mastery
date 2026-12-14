@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0 — 2026-12-14
+
+### Added
+- 4 lessons, each the second lesson of its discipline: การเปรียบเทียบในใจและ WOOP (execution),
+  การตั้งคำถามที่ดีขึ้น (understanding people), เร่งด่วนกับสำคัญ (strategy),
+  ขั้นการพัฒนาของทีม (leadership). 26 lessons published.
+- 12 references (Oettingen ×3, Huang et al., Loftus & Palmer, Schein, Eisenhower, Covey,
+  Zhu/Yang/Hsee, Tuckman, Tuckman & Jensen, Gersick); 6 marked `requires_verification`,
+  none marked verified.
+
 ## 0.3.1 — 2026-12-14
 
 ### Fixed

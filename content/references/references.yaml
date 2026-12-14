@@ -414,3 +414,95 @@
   sourceType: book
   verificationStatus: unverified
   note: Yale University Press. Introduces "choice architecture".
+
+# --- Added 0.4.0: execution (WOOP) ---
+- id: oettingen-pak-schnetter-2001-self-regulation-goal-setting
+  title: "Self-regulation of goal setting: Turning free fantasies about the future into binding goals"
+  author: Gabriele Oettingen, Hyeon-ju Pak & Karoline Schnetter
+  year: 2001
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Journal of Personality and Social Psychology, 80(5). Verify volume, pages and experimental conditions.
+- id: oettingen-mayer-2002-expectations-vs-fantasies
+  title: "The motivating function of thinking about the future: Expectations versus fantasies"
+  author: Gabriele Oettingen & Doris Mayer
+  year: 2002
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Journal of Personality and Social Psychology, 83(5). Verify volume, pages and the samples studied.
+- id: oettingen-2012-future-thought-behaviour-change
+  title: "Future thought and behaviour change"
+  author: Gabriele Oettingen
+  year: 2012
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: European Review of Social Psychology, 23(1). Review article; verify publication details.
+
+# --- Added 0.4.0: understanding people (questions) ---
+- id: huang-2017-it-doesnt-hurt-to-ask
+  title: "It doesn't hurt to ask: Question-asking increases liking"
+  author: Karen Huang, Michael Yeomans, Alison Wood Brooks, Julia Minson & Francesca Gino
+  year: 2017
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Journal of Personality and Social Psychology, 113(3). Verify publication details. Other papers co-authored by Gino were retracted over data problems; check this paper's current status before relying on it.
+- id: loftus-palmer-1974-reconstruction-of-automobile-destruction
+  title: "Reconstruction of automobile destruction: An example of the interaction between language and memory"
+  author: Elizabeth F. Loftus & John C. Palmer
+  year: 1974
+  sourceType: paper
+  verificationStatus: unverified
+  note: Journal of Verbal Learning and Verbal Behavior, 13(5).
+- id: schein-2013-humble-inquiry
+  title: "Humble Inquiry: The Gentle Art of Asking Instead of Telling"
+  author: Edgar H. Schein
+  year: 2013
+  sourceType: book
+  verificationStatus: unverified
+  note: Berrett-Koehler. Practitioner framework, not empirical research.
+
+# --- Added 0.4.0: strategy (urgent vs important) ---
+- id: eisenhower-1954-world-council-of-churches-address
+  title: Address at the Second Assembly of the World Council of Churches, Evanston, Illinois
+  author: Dwight D. Eisenhower
+  year: 1954
+  sourceType: primary_source
+  verificationStatus: requires_verification
+  note: Source of the often-quoted "urgent vs important" remark, which Eisenhower attributed to a former college president. Verify exact wording and date against the official transcript.
+- id: covey-1989-seven-habits
+  title: "The 7 Habits of Highly Effective People"
+  author: Stephen R. Covey
+  year: 1989
+  sourceType: book
+  verificationStatus: unverified
+  note: Free Press. Habit 3, "Put First Things First", presents the time-management matrix and Quadrant II. Practitioner framework.
+- id: zhu-yang-hsee-2018-mere-urgency-effect
+  title: "The Mere Urgency Effect"
+  author: Meng Zhu, Yang Yang & Christopher K. Hsee
+  year: 2018
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Journal of Consumer Research, 45(3). Verify publication details and experimental conditions.
+
+# --- Added 0.4.0: leadership (team development) ---
+- id: tuckman-1965-developmental-sequence
+  title: "Developmental sequence in small groups"
+  author: Bruce W. Tuckman
+  year: 1965
+  sourceType: paper
+  verificationStatus: unverified
+  note: Psychological Bulletin, 63(6). Literature review of mostly therapy, training and laboratory groups.
+- id: tuckman-jensen-1977-stages-revisited
+  title: "Stages of small-group development revisited"
+  author: Bruce W. Tuckman & Mary Ann C. Jensen
+  year: 1977
+  sourceType: paper
+  verificationStatus: unverified
+  note: Group & Organization Studies, 2(4). Adds the "adjourning" stage.
+- id: gersick-1988-time-and-transition
+  title: "Time and transition in work teams: Toward a new model of group development"
+  author: Connie J. G. Gersick
+  year: 1988
+  sourceType: paper
+  verificationStatus: unverified
+  note: Academy of Management Journal, 31(1). Punctuated-equilibrium model of project teams.

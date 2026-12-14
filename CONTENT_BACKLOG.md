@@ -1,19 +1,19 @@
 # Content Backlog
 
-413 lessons are outlined but not written. Priorities below favour lessons that
+409 lessons are outlined but not written. Priorities below favour lessons that
 unlock prerequisites and complete the two learning paths.
 
 ## 1. Verify references (before anything else)
 
-- [ ] Check the 20 references marked `requires_verification` in `content/references/references.yaml`
-- [ ] Check the 34 `unverified` references; promote to `verified` only after checking the source
-- [ ] Re-read the 22 published lessons for any claim that depends on an unverified detail
+- [ ] Check the 26 references marked `requires_verification` in `content/references/references.yaml`
+- [ ] Check the 40 `unverified` references; promote to `verified` only after checking the source
+- [ ] Re-read the 26 published lessons for any claim that depends on an unverified detail
 
 ## 2. Complete learning paths
 
 - [x] `voice-and-rhetoric`: all 7 steps published
 - [x] `foundations-of-mastery`: all 13 steps published
-- [ ] Write the second lesson of each discipline (done: thinking, learning, problem-solving, self-mastery, expression; next: wisdom, creativity, adaptation, strategy, execution, understanding-people, leadership, intelligence-augmentation)
+- [ ] Write the second lesson of each discipline (done: thinking, learning, problem-solving, self-mastery, expression, execution, understanding-people, strategy, leadership; next: wisdom, creativity, adaptation, intelligence-augmentation)
 
 ## 3. Per discipline (next lessons)
 
@@ -28,11 +28,11 @@ Write the next Level 1 lessons in each discipline's first module, in outline ord
 | creativity | 1 | 25 |
 | self-mastery | 2 | 30 |
 | adaptation | 1 | 20 |
-| strategy | 1 | 27 |
-| execution | 1 | 22 |
-| understanding-people | 1 | 28 |
+| strategy | 2 | 26 |
+| execution | 2 | 21 |
+| understanding-people | 2 | 27 |
 | expression | 6 | 68 |
-| leadership | 1 | 22 |
+| leadership | 2 | 21 |
 | intelligence-augmentation | 1 | 27 |
 
 The Curriculum Explorer (filter "Planned") lists every outlined lesson.
