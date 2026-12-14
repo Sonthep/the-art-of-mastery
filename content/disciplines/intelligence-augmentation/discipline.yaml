@@ -1,0 +1,137 @@
+id: intelligence-augmentation
+number: 13
+title: Art of Intelligence Augmentation
+titleTh: ศาสตร์แห่งการเสริมศักยภาพทางปัญญาด้วย AI
+tagline: Use machines to think better — not to stop thinking.
+icon: Cpu
+description: >-
+  ความรู้เท่าทัน AI และการใช้ AI เป็นเครื่องมือเสริมความคิด การเรียนรู้ และการสร้างสรรค์
+  อย่างมีวิจารณญาณ — ตั้งคำถามให้ดี แยกย่อยงาน ตรวจสอบผลลัพธ์ และใช้อย่างมีจริยธรรมและปลอดภัย
+  (หมายเหตุ: ศาสตร์นี้เป็นเนื้อหาการเรียนรู้เท่านั้น แอปพลิเคชันนี้ไม่มีฟังก์ชัน AI ในตัว)
+modules:
+  - id: intelligence-augmentation.literacy
+    title: AI Literacy
+    titleTh: ความรู้เท่าทัน AI
+    topics:
+      - id: intelligence-augmentation.ai-literacy
+        title: AI Literacy
+        titleTh: ความรู้เท่าทัน AI
+        lessons:
+          - [1, "What AI Literacy Means", "ความรู้เท่าทัน AI หมายถึงอะไร"]
+      - id: intelligence-augmentation.ai-fundamentals
+        title: Artificial Intelligence Fundamentals
+        titleTh: พื้นฐานปัญญาประดิษฐ์
+        lessons:
+          - [1, "A Short History of AI", "ประวัติย่อของปัญญาประดิษฐ์"]
+          - [2, "Machine Learning in Plain Language", "การเรียนรู้ของเครื่องด้วยภาษาง่าย ๆ"]
+          - [2, "How Language Models Generate Text", "โมเดลภาษาสร้างข้อความอย่างไร"]
+      - id: intelligence-augmentation.capabilities-and-limitations
+        title: AI Capabilities and Limitations
+        titleTh: ความสามารถและข้อจำกัดของ AI
+        lessons:
+          - [2, "What AI Does Well and Poorly", "สิ่งที่ AI ทำได้ดีและทำได้ไม่ดี"]
+          - [3, "Hallucination and Confident Errors", "การสร้างข้อมูลเท็จและความผิดพลาดอย่างมั่นใจ"]
+  - id: intelligence-augmentation.questions
+    title: Questions, Prompts and Context
+    titleTh: คำถาม คำสั่ง และบริบท
+    topics:
+      - id: intelligence-augmentation.question-engineering
+        title: Question Engineering
+        titleTh: วิศวกรรมการตั้งคำถาม
+        lessons:
+          - [1, "Asking Better Questions of Any Source", "ตั้งคำถามที่ดีกว่ากับทุกแหล่งความรู้"]
+      - id: intelligence-augmentation.prompt-engineering
+        title: Prompt Engineering
+        titleTh: วิศวกรรมพรอมต์
+        lessons:
+          - [2, "Clear Instructions, Examples and Constraints", "คำสั่งที่ชัด ตัวอย่าง และข้อจำกัด"]
+          - [3, "Iterative Prompt Refinement", "การปรับพรอมต์ซ้ำอย่างเป็นระบบ"]
+      - id: intelligence-augmentation.context-engineering
+        title: Context Engineering
+        titleTh: วิศวกรรมบริบท
+        lessons:
+          - [3, "Providing the Right Context", "ให้บริบทที่ถูกต้อง"]
+      - ref: problem-solving.problem-formulation
+        note: การตั้งโจทย์ปัญหา — บทเรียนหลักอยู่ในศาสตร์แห่งการแก้ปัญหา
+      - id: intelligence-augmentation.task-decomposition
+        title: Task Decomposition
+        titleTh: การแยกย่อยงาน
+        lessons:
+          - [2, "Decomposing Work for Human-AI Collaboration", "แยกย่อยงานเพื่อการทำงานร่วมระหว่างคนกับ AI"]
+  - id: intelligence-augmentation.collaboration
+    title: Human-AI Collaboration
+    titleTh: การทำงานร่วมระหว่างมนุษย์กับ AI
+    topics:
+      - id: intelligence-augmentation.human-ai-collaboration
+        title: Human-AI Collaboration
+        titleTh: การทำงานร่วมระหว่างมนุษย์กับ AI
+        lessons:
+          - [2, "Roles in Human-AI Collaboration", "บทบาทในการทำงานร่วมระหว่างคนกับ AI"]
+          - [4, "Automation Bias and Over-reliance", "อคติต่อระบบอัตโนมัติและการพึ่งพามากเกินไป"]
+      - id: intelligence-augmentation.ai-assisted-learning
+        title: AI-Assisted Learning
+        titleTh: การเรียนรู้โดยมี AI ช่วย
+        lessons:
+          - [2, "Using AI as a Tutor Without Outsourcing Thinking", "ใช้ AI เป็นผู้สอนโดยไม่โยนความคิดให้"]
+      - id: intelligence-augmentation.ai-assisted-reasoning
+        title: AI-Assisted Reasoning
+        titleTh: การใช้เหตุผลโดยมี AI ช่วย
+        lessons:
+          - [3, "AI as a Sparring Partner for Arguments", "ใช้ AI เป็นคู่ซ้อมการโต้แย้ง"]
+      - id: intelligence-augmentation.ai-assisted-creativity
+        title: AI-Assisted Creativity
+        titleTh: ความคิดสร้างสรรค์โดยมี AI ช่วย
+        lessons:
+          - [3, "Keeping Your Voice When Creating with AI", "รักษาเสียงของตนเมื่อสร้างสรรค์ร่วมกับ AI"]
+      - id: intelligence-augmentation.ai-assisted-research
+        title: AI-Assisted Research
+        titleTh: การค้นคว้าโดยมี AI ช่วย
+        lessons:
+          - [3, "Research Workflows with Citation Checking", "ขั้นตอนการค้นคว้าพร้อมตรวจสอบการอ้างอิง"]
+  - id: intelligence-augmentation.workflows
+    title: Workflows, Automation and Agents
+    titleTh: ขั้นตอนงาน ระบบอัตโนมัติ และเอเจนต์
+    topics:
+      - id: intelligence-augmentation.ai-workflow-design
+        title: AI Workflow Design
+        titleTh: การออกแบบขั้นตอนงานด้วย AI
+        lessons:
+          - [3, "Designing Reliable AI-assisted Workflows", "ออกแบบขั้นตอนงานที่มี AI ช่วยอย่างน่าเชื่อถือ"]
+      - ref: execution.automation
+        note: ระบบอัตโนมัติ — บทเรียนหลักอยู่ในศาสตร์แห่งการลงมือทำ
+      - id: intelligence-augmentation.ai-agents
+        title: AI Agents
+        titleTh: เอเจนต์ AI
+        lessons:
+          - [3, "What AI Agents Are", "เอเจนต์ AI คืออะไร"]
+          - [4, "Supervising Autonomous Systems", "การกำกับดูแลระบบที่ทำงานเอง"]
+      - id: intelligence-augmentation.output-verification
+        title: Output Verification
+        titleTh: การตรวจสอบผลลัพธ์
+        lessons:
+          - [1, "Verifying AI Outputs", "การตรวจสอบผลลัพธ์จาก AI"]
+          - [3, "Verification Strategies by Task Type", "กลยุทธ์การตรวจสอบตามประเภทงาน"]
+      - ref: learning.knowledge-management
+        note: การจัดการความรู้ — บทเรียนหลักอยู่ในศาสตร์แห่งการเรียนรู้
+  - id: intelligence-augmentation.responsibility
+    title: Ethics, Privacy and Augmentation
+    titleTh: จริยธรรม ความเป็นส่วนตัว และการเสริมศักยภาพ
+    topics:
+      - id: intelligence-augmentation.ai-ethics
+        title: AI Ethics
+        titleTh: จริยธรรม AI
+        lessons:
+          - [2, "Bias, Fairness and Accountability in AI", "อคติ ความเป็นธรรม และความรับผิดชอบใน AI"]
+          - [3, "Authorship, Attribution and Honesty", "ความเป็นผู้ประพันธ์ การระบุที่มา และความซื่อตรง"]
+      - id: intelligence-augmentation.privacy-and-security
+        title: Privacy and Security
+        titleTh: ความเป็นส่วนตัวและความปลอดภัย
+        lessons:
+          - [2, "What Not to Share with AI Tools", "สิ่งที่ไม่ควรแชร์กับเครื่องมือ AI"]
+          - [3, "Prompt Injection and Other Risks", "การแทรกคำสั่งและความเสี่ยงอื่น ๆ"]
+      - id: intelligence-augmentation.intelligence-augmentation
+        title: Intelligence Augmentation
+        titleTh: การเสริมศักยภาพทางปัญญา
+        lessons:
+          - [4, "Augmentation vs Automation", "การเสริมศักยภาพกับการแทนที่ด้วยระบบอัตโนมัติ"]
+          - [6, "Your Personal Augmented Thinking System", "ระบบการคิดเสริมศักยภาพส่วนตัว"]

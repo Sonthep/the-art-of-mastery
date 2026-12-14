@@ -1,0 +1,30 @@
+# Changelog
+
+## 0.2.0 — 2026-12-14
+
+### Added
+- 6 lessons: การวิเคราะห์วาทศิลป์ของสุนทรพจน์ประวัติศาสตร์, เขียนเพื่อการฟัง (completes the
+  voice-and-rhetoric path), การเขียนคำถามทบทวนที่ดี, อาการกับตัวปัญหา, การประเมินข้ออ้างและหลักฐาน,
+  การผูกนิสัยและการออกแบบสภาพแวดล้อม.
+- 9 references (Lincoln, Bitzer, Wills, Ong, Cowan, Woźniak, Fogg, Clear, Thaler & Sunstein), none marked verified.
+
+### Fixed
+- Callouts were not rendered in lessons saved with Windows (CRLF) line endings. The content
+  compiler now normalises line endings, and the callout parser accepts CRLF (regression test added).
+
+## 0.1.0 — 2026-12-14
+
+First complete build. Not yet deployed.
+
+### Added
+- App: dashboard, curriculum explorer, lesson reader, training ground, daily planner,
+  spaced repetition, mastery tracker, knowledge library, knowledge map, journal,
+  portfolio, references, progress analytics, notes, search, settings.
+- Cloudflare Access authentication verified inside the Worker; loopback-only dev bypass.
+- D1 schema (22 tables) and initial migration.
+- JSON / Markdown export; validated, chunked backup restore.
+- Content: 13 disciplines, 61 modules, 250 topics, 435 outlined lessons;
+  16 published lessons; 45 references; ~40 library entries; 2 learning paths.
+- Tests: 42 Vitest unit tests, 14 Playwright e2e tests.
+- Docs: README, ARCHITECTURE, DATABASE, SECURITY, DEPLOYMENT, CURRICULUM,
+  CONTENT_GUIDELINES, CONTENT_BACKLOG, ROADMAP.

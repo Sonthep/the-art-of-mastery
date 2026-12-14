@@ -1,0 +1,142 @@
+id: thinking
+number: 2
+title: Art of Thinking
+titleTh: ศาสตร์แห่งความคิด
+tagline: Think about how you think.
+icon: Brain
+description: >-
+  ฝึกการคิดอย่างมีวิจารณญาณ มีตรรกะ เป็นระบบ และรู้เท่าทันความคิดของตนเอง
+  ตั้งแต่โครงสร้างของเหตุผล อคติทางความคิด ไปจนถึงการคิดเชิงความน่าจะเป็นและเชิงระบบ
+modules:
+  - id: thinking.critical
+    title: Critical and Logical Thinking
+    titleTh: การคิดเชิงวิพากษ์และเชิงตรรกะ
+    topics:
+      - id: thinking.critical-thinking
+        title: Critical Thinking
+        titleTh: การคิดเชิงวิพากษ์
+        lessons:
+          - [1, "What Is Critical Thinking?", "การคิดเชิงวิพากษ์คืออะไร"]
+          - [2, "Evaluating Claims and Evidence", "การประเมินข้ออ้างและหลักฐาน"]
+          - [3, "Critical Thinking in Everyday Information", "การคิดเชิงวิพากษ์กับข้อมูลในชีวิตประจำวัน"]
+      - id: thinking.logical-thinking
+        title: Logical Thinking
+        titleTh: การคิดเชิงตรรกะ
+        lessons:
+          - [1, "Arguments: Premises and Conclusions", "ข้อโต้แย้ง: ข้ออ้างและข้อสรุป"]
+          - [2, "Deduction, Induction and Abduction", "นิรนัย อุปนัย และการอนุมานสู่คำอธิบายที่ดีที่สุด"]
+          - [3, "Validity, Soundness and Strength", "ความสมเหตุสมผล ความถูกต้อง และน้ำหนักของเหตุผล"]
+      - id: thinking.logical-fallacies
+        title: Logical Fallacies
+        titleTh: ตรรกะวิบัติ
+        lessons:
+          - [1, "Common Informal Fallacies", "ตรรกะวิบัติที่พบบ่อย"]
+          - [3, "Spotting Fallacies Without Becoming Cynical", "จับตรรกะวิบัติโดยไม่กลายเป็นคนเย้ยหยัน"]
+      - id: thinking.analytical-thinking
+        title: Analytical Thinking
+        titleTh: การคิดเชิงวิเคราะห์
+        lessons:
+          - [1, "Breaking Things Down: The Analytical Habit", "การแยกส่วน: นิสัยแห่งการวิเคราะห์"]
+          - [3, "Structured Analysis Frameworks", "กรอบการวิเคราะห์อย่างมีโครงสร้าง"]
+  - id: thinking.metacognition
+    title: Metacognition and Reflective Thinking
+    titleTh: อภิปัญญาและการคิดไตร่ตรอง
+    topics:
+      - id: thinking.metacognition
+        title: Metacognition
+        titleTh: อภิปัญญา
+        lessons:
+          - [1, "Thinking About Thinking", "การคิดเกี่ยวกับความคิด"]
+          - [2, "Calibration: Knowing How Well You Know", "การปรับเทียบ: รู้ว่าตนรู้ดีแค่ไหน"]
+          - [4, "Metacognitive Strategies for Complex Work", "กลยุทธ์อภิปัญญาสำหรับงานซับซ้อน"]
+      - id: thinking.reflective-thinking
+        title: Reflective Thinking
+        titleTh: การคิดไตร่ตรอง
+        lessons:
+          - [1, "Reflection as a Discipline", "การสะท้อนคิดในฐานะวินัย"]
+          - [3, "Structured Reflection Models", "แบบจำลองการสะท้อนคิดอย่างมีโครงสร้าง"]
+      - id: thinking.cognitive-biases
+        title: Cognitive Biases
+        titleTh: อคติทางความคิด
+        lessons:
+          - [1, "System 1 and System 2", "ระบบคิดเร็วและระบบคิดช้า"]
+          - [2, "Confirmation Bias", "อคติยืนยันความเชื่อ"]
+          - [2, "Anchoring, Availability and Representativeness", "การยึดหลัก ความพร้อมใช้ และความเป็นตัวแทน"]
+          - [4, "Debiasing: What Works and What Does Not", "การลดอคติ: อะไรได้ผล อะไรไม่ได้ผล"]
+  - id: thinking.models
+    title: First Principles and Mental Models
+    titleTh: หลักการพื้นฐานแรกและโมเดลความคิด
+    topics:
+      - id: thinking.first-principles
+        title: First Principles Thinking
+        titleTh: การคิดจากหลักการพื้นฐานแรก
+        lessons:
+          - [2, "Reasoning from First Principles", "การใช้เหตุผลจากหลักการพื้นฐานแรก"]
+          - [3, "Separating Assumptions from Facts", "แยกสมมติฐานออกจากข้อเท็จจริง"]
+      - id: thinking.mental-models
+        title: Mental Models
+        titleTh: โมเดลความคิด
+        lessons:
+          - [1, "What Are Mental Models?", "โมเดลความคิดคืออะไร"]
+          - [3, "Building a Latticework of Models", "สร้างโครงข่ายโมเดลความคิด"]
+      - id: thinking.second-order-thinking
+        title: Second-order Thinking
+        titleTh: การคิดลำดับที่สอง
+        lessons:
+          - [2, "And Then What? Thinking in Consequences", "แล้วจากนั้นล่ะ? การคิดถึงผลที่ตามมา"]
+      - id: thinking.abstract-thinking
+        title: Abstract Thinking
+        titleTh: การคิดเชิงนามธรรม
+        lessons:
+          - [2, "Abstraction and Concrete Examples", "นามธรรมกับตัวอย่างรูปธรรม"]
+      - id: thinking.dialectical-thinking
+        title: Dialectical Thinking
+        titleTh: การคิดเชิงวิภาษ
+        lessons:
+          - [3, "Thesis, Antithesis and Integration", "ข้อเสนอ ข้อแย้ง และการบูรณาการ"]
+          - [4, "Holding Opposing Ideas Productively", "การถือความคิดที่ขัดแย้งกันอย่างสร้างสรรค์"]
+  - id: thinking.systems
+    title: Systems and Causal Thinking
+    titleTh: การคิดเชิงระบบและเชิงสาเหตุ
+    topics:
+      - id: thinking.systems-thinking
+        title: Systems Thinking
+        titleTh: การคิดเชิงระบบ
+        lessons:
+          - [1, "Stocks, Flows and Feedback Loops", "สต็อก การไหล และวงจรป้อนกลับ"]
+          - [3, "Leverage Points in Systems", "จุดคานงัดในระบบ"]
+          - [4, "Causal Loop Diagrams", "แผนภาพวงจรเชิงสาเหตุ"]
+      - id: thinking.causal-reasoning
+        title: Causal Reasoning
+        titleTh: การใช้เหตุผลเชิงสาเหตุ
+        lessons:
+          - [2, "Correlation Is Not Causation", "สหสัมพันธ์ไม่ใช่ความเป็นเหตุเป็นผล"]
+          - [4, "Counterfactuals and Causal Inference", "สถานการณ์สมมติแย้งและการอนุมานเชิงสาเหตุ"]
+  - id: thinking.evidence
+    title: Probabilistic, Statistical and Scientific Thinking
+    titleTh: การคิดเชิงความน่าจะเป็น สถิติ และวิทยาศาสตร์
+    topics:
+      - id: thinking.probabilistic-thinking
+        title: Probabilistic Thinking
+        titleTh: การคิดเชิงความน่าจะเป็น
+        lessons:
+          - [2, "Thinking in Probabilities, Not Certainties", "คิดเป็นความน่าจะเป็น ไม่ใช่ความแน่นอน"]
+          - [3, "Base Rates and Bayesian Updating", "อัตราฐานและการปรับความเชื่อแบบเบย์"]
+      - id: thinking.statistical-reasoning
+        title: Statistical Reasoning
+        titleTh: การใช้เหตุผลเชิงสถิติ
+        lessons:
+          - [2, "Averages, Variation and Distributions", "ค่าเฉลี่ย ความแปรปรวน และการแจกแจง"]
+          - [3, "Sampling, Significance and Effect Size", "การสุ่มตัวอย่าง นัยสำคัญ และขนาดอิทธิพล"]
+      - id: thinking.scientific-thinking
+        title: Scientific Thinking
+        titleTh: การคิดเชิงวิทยาศาสตร์
+        lessons:
+          - [1, "How Science Builds Reliable Knowledge", "วิทยาศาสตร์สร้างความรู้ที่เชื่อถือได้อย่างไร"]
+          - [3, "Reading a Research Study Critically", "อ่านงานวิจัยอย่างมีวิจารณญาณ"]
+      - id: thinking.information-literacy
+        title: Information Literacy
+        titleTh: การรู้เท่าทันสารสนเทศ
+        lessons:
+          - [1, "Lateral Reading and Source Evaluation", "การอ่านแนวข้างและการประเมินแหล่งข้อมูล"]
+          - [3, "Misinformation and How It Spreads", "ข้อมูลเท็จและการแพร่กระจาย"]

@@ -1,0 +1,130 @@
+id: self-mastery
+number: 6
+title: Art of Self-Mastery
+titleTh: ศาสตร์แห่งการกำกับตนเอง
+tagline: Govern the self before governing anything else.
+icon: Mountain
+description: >-
+  การรู้จักตนเอง การกำกับอารมณ์และความสนใจ การสร้างนิสัยและวินัย ความยืดหยุ่นทางใจ
+  และการฝึกจิตตามแนวพุทธ — แยกแยะหลักฐานวิทยาศาสตร์ออกจากคำสอนทางศาสนาอย่างชัดเจน
+modules:
+  - id: self-mastery.awareness
+    title: Self-awareness and Mindfulness
+    titleTh: การรู้จักตนเองและสติ
+    topics:
+      - id: self-mastery.self-awareness
+        title: Self-awareness
+        titleTh: การรู้จักตนเอง
+        lessons:
+          - [1, "Internal and External Self-awareness", "การรู้จักตนเองจากภายในและภายนอก"]
+          - [3, "Asking 'What' Instead of 'Why'", "ถาม 'อะไร' แทน 'ทำไม'"]
+      - id: self-mastery.mindfulness
+        title: Mindfulness
+        titleTh: สติ
+        lessons:
+          - [1, "What Mindfulness Is", "สติคืออะไร"]
+          - [2, "Mindfulness Research: Evidence and Limits", "งานวิจัยเรื่องสติ: หลักฐานและข้อจำกัด"]
+      - id: self-mastery.meditation
+        title: Meditation
+        titleTh: การทำสมาธิ
+        lessons:
+          - [1, "Basic Breath Meditation", "สมาธิกับลมหายใจขั้นพื้นฐาน"]
+          - [3, "Samatha and Vipassana", "สมถะและวิปัสสนา"]
+      - id: self-mastery.buddhist-mental-training
+        title: Buddhist Mental Training
+        titleTh: การฝึกจิตตามแนวพุทธ
+        lessons:
+          - [2, "The Four Foundations of Mindfulness", "สติปัฏฐาน 4"]
+          - [3, "Sila, Samadhi, Panna as a Training System", "ศีล สมาธิ ปัญญา ในฐานะระบบการฝึก"]
+      - id: self-mastery.self-reflection
+        title: Self-Reflection
+        titleTh: การสะท้อนตนเอง
+        lessons:
+          - [1, "Daily Self-reflection Practices", "การสะท้อนตนเองประจำวัน"]
+  - id: self-mastery.regulation
+    title: Emotional and Attentional Regulation
+    titleTh: การกำกับอารมณ์และความสนใจ
+    topics:
+      - id: self-mastery.emotional-regulation
+        title: Emotional Regulation
+        titleTh: การกำกับอารมณ์
+        lessons:
+          - [1, "Understanding Emotions", "ทำความเข้าใจอารมณ์"]
+          - [2, "Cognitive Reappraisal", "การประเมินสถานการณ์ใหม่"]
+          - [3, "The Process Model of Emotion Regulation", "แบบจำลองกระบวนการกำกับอารมณ์"]
+      - id: self-mastery.attention-management
+        title: Attention Management
+        titleTh: การจัดการความสนใจ
+        lessons:
+          - [1, "Attention as a Scarce Resource", "ความสนใจเป็นทรัพยากรที่มีจำกัด"]
+          - [2, "Designing a Low-distraction Environment", "ออกแบบสภาพแวดล้อมที่รบกวนน้อย"]
+      - id: self-mastery.stress-management
+        title: Stress Management
+        titleTh: การจัดการความเครียด
+        lessons:
+          - [1, "How Stress Works", "ความเครียดทำงานอย่างไร"]
+          - [3, "Recovery, Sleep and Stress", "การฟื้นตัว การนอน และความเครียด"]
+      - id: self-mastery.impulse-control
+        title: Impulse Control
+        titleTh: การควบคุมแรงกระตุ้น
+        lessons:
+          - [2, "The Pause Between Stimulus and Response", "ช่องว่างระหว่างสิ่งเร้ากับการตอบสนอง"]
+  - id: self-mastery.discipline
+    title: Discipline, Habits and Motivation
+    titleTh: วินัย นิสัย และแรงจูงใจ
+    topics:
+      - id: self-mastery.habit-formation
+        title: Habit Formation
+        titleTh: การสร้างนิสัย
+        lessons:
+          - [1, "How Habits Form", "นิสัยก่อตัวอย่างไร"]
+          - [2, "Habit Stacking and Environment Design", "การผูกนิสัยและการออกแบบสภาพแวดล้อม"]
+          - [3, "Breaking Unwanted Habits", "การเลิกนิสัยที่ไม่ต้องการ"]
+      - id: self-mastery.self-control
+        title: Self-Control
+        titleTh: การควบคุมตนเอง
+        lessons:
+          - [2, "Self-control: What the Evidence Shows", "การควบคุมตนเอง: หลักฐานบอกอะไร"]
+          - [3, "Precommitment Strategies", "กลยุทธ์การผูกมัดล่วงหน้า"]
+      - id: self-mastery.discipline
+        title: Discipline
+        titleTh: วินัย
+        lessons:
+          - [1, "Discipline as Systems, Not Willpower", "วินัยคือระบบ ไม่ใช่กำลังใจ"]
+      - id: self-mastery.motivation
+        title: Motivation
+        titleTh: แรงจูงใจ
+        lessons:
+          - [1, "Intrinsic and Extrinsic Motivation", "แรงจูงใจภายในและภายนอก"]
+          - [2, "Self-determination Theory", "ทฤษฎีการกำหนดตนเอง"]
+      - id: self-mastery.consistency
+        title: Consistency
+        titleTh: ความสม่ำเสมอ
+        lessons:
+          - [2, "Minimum Viable Practice", "การฝึกขั้นต่ำที่ยังนับว่าได้ฝึก"]
+      - id: self-mastery.patience
+        title: Patience
+        titleTh: ความอดทน
+        lessons:
+          - [2, "Patience and Delayed Gratification", "ความอดทนและการรอคอยผลตอบแทน"]
+  - id: self-mastery.resilience-identity
+    title: Resilience, Identity and Responsibility
+    titleTh: ความยืดหยุ่น ตัวตน และความรับผิดชอบ
+    topics:
+      - id: self-mastery.mental-resilience
+        title: Mental Resilience
+        titleTh: ความยืดหยุ่นทางใจ
+        lessons:
+          - [2, "Resilience as a Process", "ความยืดหยุ่นทางใจในฐานะกระบวนการ"]
+          - [3, "Explanatory Style and Optimism", "รูปแบบการอธิบายเหตุการณ์และการมองโลกในแง่ดี"]
+      - id: self-mastery.identity-development
+        title: Identity Development
+        titleTh: การพัฒนาตัวตน
+        lessons:
+          - [3, "Identity-based Change", "การเปลี่ยนแปลงจากตัวตน"]
+          - [5, "Becoming Who You Intend to Be", "กลายเป็นคนที่ตั้งใจจะเป็น"]
+      - id: self-mastery.personal-responsibility
+        title: Personal Responsibility
+        titleTh: ความรับผิดชอบส่วนบุคคล
+        lessons:
+          - [2, "Locus of Control and Ownership", "ศูนย์ควบคุมและความเป็นเจ้าของ"]

@@ -1,0 +1,146 @@
+id: wisdom
+number: 1
+title: Art of Wisdom
+titleTh: ศาสตร์แห่งปัญญาและวิจารณญาณ
+tagline: Seeing clearly, judging well, living rightly.
+icon: Lamp
+description: >-
+  ศึกษาธรรมชาติของความรู้ ความจริง คุณค่า และการตัดสินใจอย่างมีปัญญา ผ่านปรัชญาตะวันตก
+  พุทธปรัชญา และสโตอิก เพื่อพัฒนาวิจารณญาณที่ใช้ได้จริงในชีวิต — แยกให้ออกว่าอะไรคือความรู้
+  อะไรคือความเชื่อ และอะไรคือปัญญาที่นำไปสู่การกระทำที่ดี
+modules:
+  - id: wisdom.foundations
+    title: Foundations of Wisdom
+    titleTh: รากฐานแห่งปัญญา
+    description: ความหมายของปรัชญา ความรู้ และปัญญา — แผนที่ก่อนการเดินทาง
+    topics:
+      - id: wisdom.philosophy
+        title: Philosophy
+        titleTh: ปรัชญา
+        lessons:
+          - [1, "What Is Philosophy?", "ปรัชญาคืออะไร"]
+          - [1, "The Main Branches of Philosophy", "สาขาหลักของปรัชญา"]
+          - [2, "Doing Philosophy: Questions, Arguments and Thought Experiments", "การทำปรัชญา: คำถาม การให้เหตุผล และการทดลองทางความคิด"]
+      - id: wisdom.knowledge-and-wisdom
+        title: Knowledge and Wisdom
+        titleTh: ความรู้และปัญญา
+        lessons:
+          - [1, "Data, Information, Knowledge, Wisdom", "ข้อมูล สารสนเทศ ความรู้ และปัญญา"]
+          - [2, "Theoretical Wisdom and Practical Wisdom", "ปัญญาเชิงทฤษฎีและปัญญาเชิงปฏิบัติ"]
+          - [4, "Psychological Research on Wisdom", "งานวิจัยทางจิตวิทยาว่าด้วยปัญญา"]
+      - id: wisdom.epistemology
+        title: Epistemology
+        titleTh: ญาณวิทยา
+        lessons:
+          - [1, "What Does It Mean to Know?", "การ 'รู้' หมายความว่าอะไร"]
+          - [2, "Justification, Evidence and Belief", "การให้เหตุผลรองรับ หลักฐาน และความเชื่อ"]
+          - [3, "Sources of Knowledge: Perception, Reason, Testimony", "แหล่งที่มาของความรู้: ประสาทสัมผัส เหตุผล และคำบอกเล่า"]
+          - [4, "Skepticism and Its Limits", "ความสงสัยเชิงปรัชญาและขอบเขตของมัน"]
+      - id: wisdom.intellectual-humility
+        title: Intellectual Humility
+        titleTh: ความถ่อมตนทางปัญญา
+        lessons:
+          - [1, "Knowing the Limits of Your Knowledge", "รู้ขอบเขตความรู้ของตน"]
+          - [3, "Practicing Intellectual Humility in Disagreement", "ฝึกความถ่อมตนทางปัญญาเมื่อเห็นต่าง"]
+  - id: wisdom.buddhist-philosophy
+    title: Buddhist Philosophy and Wise Attention
+    titleTh: พุทธปรัชญาและการพิจารณาโดยแยบคาย
+    description: แนวคิดหลักของพุทธปรัชญาในฐานะระบบความคิด — แยกคำสอนทางศาสนาออกจากหลักฐานเชิงประจักษ์อย่างชัดเจน
+    topics:
+      - id: wisdom.buddhist-philosophy
+        title: Buddhist Philosophy
+        titleTh: พุทธปรัชญา
+        lessons:
+          - [1, "The Four Noble Truths as a Problem-Solving Structure", "อริยสัจ 4 ในฐานะโครงสร้างการแก้ปัญหา"]
+          - [2, "The Three Characteristics: Impermanence, Suffering, Non-self", "ไตรลักษณ์: อนิจจัง ทุกขัง อนัตตา"]
+          - [3, "The Middle Way in Practical Life", "มัชฌิมาปฏิปทาในชีวิตจริง"]
+      - id: wisdom.yoniso-manasikara
+        title: Yoniso Manasikara
+        titleTh: โยนิโสมนสิการ
+        lessons:
+          - [1, "Yoniso Manasikara: Wise Attention", "โยนิโสมนสิการ: การพิจารณาโดยแยบคาย"]
+          - [2, "Ten Methods of Wise Reflection", "วิธีคิดแบบโยนิโสมนสิการ 10 วิธี"]
+          - [3, "Applying Wise Attention to Daily Decisions", "ประยุกต์โยนิโสมนสิการกับการตัดสินใจประจำวัน"]
+      - id: wisdom.conditionality-and-causality
+        title: Conditionality and Causality
+        titleTh: หลักอิทัปปัจจยตาและเหตุปัจจัย
+        lessons:
+          - [2, "Idappaccayata: Things Arise from Conditions", "อิทัปปัจจยตา: สิ่งทั้งหลายเกิดจากเหตุปัจจัย"]
+          - [3, "Dependent Origination as a Model of Experience", "ปฏิจจสมุปบาทในฐานะแบบจำลองของประสบการณ์"]
+          - [4, "Conditionality and Modern Systems Thinking", "อิทัปปัจจยตากับการคิดเชิงระบบสมัยใหม่"]
+      - id: wisdom.human-suffering
+        title: Human Suffering
+        titleTh: ความทุกข์ของมนุษย์
+        lessons:
+          - [2, "Pain and Suffering: An Important Distinction", "ความเจ็บปวดกับความทุกข์: ความต่างที่สำคัญ"]
+          - [3, "Perspectives on Suffering Across Traditions", "มุมมองต่อความทุกข์จากหลายสำนักคิด"]
+  - id: wisdom.stoicism
+    title: Stoic Philosophy
+    titleTh: ปรัชญาสโตอิก
+    topics:
+      - id: wisdom.stoicism
+        title: Stoicism
+        titleTh: สโตอิกนิยม
+        lessons:
+          - [1, "The Dichotomy of Control", "สิ่งที่ควบคุมได้และควบคุมไม่ได้"]
+          - [2, "The Four Stoic Virtues", "คุณธรรมสี่ประการของสโตอิก"]
+          - [3, "Stoic Practices: Premeditation, View from Above, Evening Review", "แบบฝึกสโตอิก: การคาดการณ์ล่วงหน้า มุมมองจากเบื้องบน และการทบทวนยามค่ำ"]
+          - [4, "Stoicism and Cognitive Behavioral Therapy", "สโตอิกกับการบำบัดความคิดและพฤติกรรม (CBT)"]
+  - id: wisdom.ethics
+    title: Ethics and Moral Reasoning
+    titleTh: จริยศาสตร์และการใช้เหตุผลเชิงศีลธรรม
+    topics:
+      - id: wisdom.ethics
+        title: Ethics
+        titleTh: จริยศาสตร์
+        lessons:
+          - [1, "Why Ethics Matters", "ทำไมจริยศาสตร์จึงสำคัญ"]
+          - [2, "Consequentialism, Deontology and Virtue Ethics", "ผลนิยม หน้าที่นิยม และจริยศาสตร์คุณธรรม"]
+          - [3, "Applied Ethics: Working Through Real Cases", "จริยศาสตร์ประยุกต์: วิเคราะห์กรณีจริง"]
+      - id: wisdom.moral-reasoning
+        title: Moral Reasoning
+        titleTh: การใช้เหตุผลเชิงศีลธรรม
+        lessons:
+          - [2, "Moral Intuitions and Moral Arguments", "สัญชาตญาณทางศีลธรรมกับการให้เหตุผลทางศีลธรรม"]
+          - [3, "Resolving Moral Dilemmas", "การคลี่คลายทางสองแพร่งทางศีลธรรม"]
+      - id: wisdom.decision-ethics
+        title: Decision Ethics
+        titleTh: จริยธรรมในการตัดสินใจ
+        lessons:
+          - [3, "Ethical Checks Before Important Decisions", "การตรวจสอบเชิงจริยธรรมก่อนการตัดสินใจสำคัญ"]
+          - [4, "Ethics Under Uncertainty and Conflicting Duties", "จริยธรรมภายใต้ความไม่แน่นอนและหน้าที่ที่ขัดกัน"]
+      - id: wisdom.values-and-principles
+        title: Values and Principles
+        titleTh: คุณค่าและหลักการ
+        lessons:
+          - [1, "Discovering Your Core Values", "ค้นหาคุณค่าหลักของตนเอง"]
+          - [3, "Turning Values into Operating Principles", "แปลงคุณค่าเป็นหลักการในการดำเนินชีวิต"]
+  - id: wisdom.practical-wisdom
+    title: Practical Wisdom and Judgment
+    titleTh: ปัญญาเชิงปฏิบัติและการตัดสิน
+    topics:
+      - id: wisdom.practical-wisdom
+        title: Practical Wisdom
+        titleTh: ปัญญาเชิงปฏิบัติ
+        lessons:
+          - [2, "Phronesis: Aristotle's Practical Wisdom", "โฟรเนซิส: ปัญญาเชิงปฏิบัติของอริสโตเติล"]
+          - [3, "Rules, Context and Good Judgment", "กฎ บริบท และการตัดสินที่ดี"]
+      - id: wisdom.judgment
+        title: Judgment
+        titleTh: วิจารณญาณ
+        lessons:
+          - [2, "Anatomy of a Good Judgment", "องค์ประกอบของการตัดสินที่ดี"]
+          - [4, "Judgment Under Noise and Bias", "การตัดสินท่ามกลางความแปรปรวนและอคติ"]
+      - ref: thinking.cognitive-biases
+        note: อคติทางความคิดเป็นอุปสรรคหลักของวิจารณญาณ
+  - id: wisdom.meaning
+    title: Meaning and the Examined Life
+    titleTh: ความหมายและชีวิตที่ผ่านการพิจารณา
+    topics:
+      - id: wisdom.meaning-of-life
+        title: Meaning of Life
+        titleTh: ความหมายของชีวิต
+        lessons:
+          - [2, "Philosophical Approaches to Meaning", "แนวทางทางปรัชญาต่อความหมายของชีวิต"]
+          - [4, "Meaning, Purpose and Well-being: What Research Suggests", "ความหมาย เป้าหมาย และสุขภาวะ: งานวิจัยบอกอะไร"]
+          - [6, "Writing Your Personal Philosophy", "เขียนปรัชญาชีวิตของตนเอง"]

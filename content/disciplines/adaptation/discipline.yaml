@@ -1,0 +1,99 @@
+id: adaptation
+number: 7
+title: Art of Adaptation
+titleTh: ศาสตร์แห่งการปรับตัว
+tagline: Bend without breaking; learn without stopping.
+icon: Waves
+description: >-
+  ความยืดหยุ่นทางความคิด การรับมือความไม่แน่นอน การเรียนรู้จากความล้มเหลว การลืมสิ่งที่ล้าสมัย
+  และการปรับความเชื่อตามหลักฐาน เพื่อเติบโตท่ามกลางโลกที่เปลี่ยนแปลงตลอดเวลา
+modules:
+  - id: adaptation.flexibility
+    title: Cognitive Flexibility
+    titleTh: ความยืดหยุ่นทางความคิด
+    topics:
+      - id: adaptation.cognitive-flexibility
+        title: Cognitive Flexibility
+        titleTh: ความยืดหยุ่นทางความคิด
+        lessons:
+          - [1, "What Is Cognitive Flexibility?", "ความยืดหยุ่นทางความคิดคืออะไร"]
+          - [3, "Switching Perspectives Deliberately", "สลับมุมมองอย่างตั้งใจ"]
+      - id: adaptation.adaptive-thinking
+        title: Adaptive Thinking
+        titleTh: การคิดเชิงปรับตัว
+        lessons:
+          - [2, "Adaptive vs Routine Expertise", "ความเชี่ยวชาญเชิงปรับตัวกับเชิงกิจวัตร"]
+      - id: adaptation.updating-beliefs
+        title: Updating Beliefs
+        titleTh: การปรับความเชื่อ
+        lessons:
+          - [1, "Updating Beliefs with Evidence", "การปรับความเชื่อตามหลักฐาน"]
+          - [3, "Strong Opinions, Weakly Held?", "ความเห็นที่หนักแน่นแต่พร้อมเปลี่ยน?"]
+      - id: adaptation.unlearning
+        title: Unlearning
+        titleTh: การลืมสิ่งที่เคยเรียน
+        lessons:
+          - [2, "Unlearning Outdated Knowledge and Habits", "การละทิ้งความรู้และนิสัยที่ล้าสมัย"]
+  - id: adaptation.uncertainty
+    title: Uncertainty and Change
+    titleTh: ความไม่แน่นอนและการเปลี่ยนแปลง
+    topics:
+      - id: adaptation.uncertainty-management
+        title: Uncertainty Management
+        titleTh: การจัดการความไม่แน่นอน
+        lessons:
+          - [1, "Risk, Uncertainty and Ambiguity", "ความเสี่ยง ความไม่แน่นอน และความกำกวม"]
+          - [3, "Tolerating Ambiguity", "การอดทนต่อความกำกวม"]
+      - id: adaptation.change-management
+        title: Change Management
+        titleTh: การจัดการการเปลี่ยนแปลง
+        lessons:
+          - [2, "The Psychology of Personal Change", "จิตวิทยาของการเปลี่ยนแปลงส่วนบุคคล"]
+          - [3, "Transitions: Endings, Neutral Zone, Beginnings", "ช่วงเปลี่ยนผ่าน: จุดจบ ช่วงกลาง และจุดเริ่ม"]
+      - id: adaptation.environmental-awareness
+        title: Environmental Awareness
+        titleTh: การตระหนักรู้สภาพแวดล้อม
+        lessons:
+          - [2, "Reading Weak Signals", "การอ่านสัญญาณอ่อน"]
+      - id: adaptation.scenario-planning
+        title: Scenario Planning
+        titleTh: การวางแผนฉากทัศน์
+        lessons:
+          - [3, "Building Personal Scenarios", "สร้างฉากทัศน์ส่วนตัว"]
+      - id: adaptation.adaptive-decision-making
+        title: Adaptive Decision Making
+        titleTh: การตัดสินใจเชิงปรับตัว
+        lessons:
+          - [3, "Reversible and Irreversible Decisions", "การตัดสินใจที่ย้อนกลับได้และไม่ได้"]
+          - [4, "The OODA Loop", "วงจร OODA"]
+  - id: adaptation.resilience
+    title: Resilience and Learning from Failure
+    titleTh: ความยืดหยุ่นและการเรียนรู้จากความล้มเหลว
+    topics:
+      - id: adaptation.resilience
+        title: Resilience
+        titleTh: ความยืดหยุ่นฟื้นตัว
+        lessons:
+          - [2, "Bouncing Back and Bouncing Forward", "ฟื้นกลับและก้าวไปข้างหน้า"]
+      - id: adaptation.learning-from-failure
+        title: Learning from Failure
+        titleTh: การเรียนรู้จากความล้มเหลว
+        lessons:
+          - [1, "Types of Failure", "ประเภทของความล้มเหลว"]
+          - [2, "After-action Reviews", "การทบทวนหลังปฏิบัติการ"]
+      - id: adaptation.crisis-management
+        title: Crisis Management
+        titleTh: การจัดการภาวะวิกฤต
+        lessons:
+          - [3, "Personal Crisis Playbooks", "คู่มือรับมือวิกฤตส่วนตัว"]
+      - id: adaptation.risk-adaptation
+        title: Risk Adaptation
+        titleTh: การปรับตัวต่อความเสี่ยง
+        lessons:
+          - [3, "Redundancy, Margins of Safety and Optionality", "ความซ้ำซ้อนสำรอง ส่วนเผื่อความปลอดภัย และทางเลือกเปิด"]
+      - id: adaptation.continuous-improvement
+        title: Continuous Improvement
+        titleTh: การพัฒนาอย่างต่อเนื่อง
+        lessons:
+          - [1, "Kaizen: Small Continuous Improvements", "ไคเซ็น: การปรับปรุงเล็ก ๆ อย่างต่อเนื่อง"]
+          - [3, "PDCA Cycles for Personal Growth", "วงจร PDCA เพื่อการเติบโตส่วนบุคคล"]

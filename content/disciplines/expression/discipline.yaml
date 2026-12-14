@@ -1,0 +1,327 @@
+id: expression
+number: 11
+title: Art of Expression
+titleTh: ศาสตร์แห่งการประพันธ์และการถ่ายทอด
+tagline: Say what you mean — so it moves the reader.
+icon: Feather
+description: >-
+  ศาสตร์ของการประพันธ์และการถ่ายทอดความคิด ตั้งแต่การสังเกต การเลือกถ้อยคำ ภาพพจน์ เสียงและจังหวะ
+  โครงสร้างอารมณ์ การเล่าเรื่อง วาทศิลป์ ไปจนถึงกวีนิพนธ์ การแต่งเพลง และการพูดในที่สาธารณะ
+  — ศาสตร์ที่เชื่อมความคิด ความรู้สึก และศิลปะเข้าด้วยกัน
+modules:
+  - id: expression.raw-material
+    title: Raw Material — Observation and Ideas
+    titleTh: วัตถุดิบ — การสังเกตและความคิด
+    topics:
+      - id: expression.observation
+        title: Observation
+        titleTh: การสังเกต
+        lessons:
+          - [1, "The Writer's Eye: Concrete Observation", "ตานักเขียน: การสังเกตอย่างเป็นรูปธรรม"]
+          - [2, "Observation Journals", "สมุดบันทึกการสังเกต"]
+      - ref: understanding-people.human-nature
+        note: ความเข้าใจธรรมชาติมนุษย์เป็นวัตถุดิบหลักของงานประพันธ์
+      - ref: creativity.imagination
+        note: จินตนาการ — บทเรียนหลักอยู่ในศาสตร์แห่งความคิดสร้างสรรค์
+      - ref: creativity.concept-development
+        note: การพัฒนาแนวคิด — บทเรียนหลักอยู่ในศาสตร์แห่งความคิดสร้างสรรค์
+      - id: expression.theme
+        title: Theme
+        titleTh: แก่นเรื่อง
+        lessons:
+          - [1, "What a Theme Is", "แก่นเรื่องคืออะไร"]
+          - [3, "Embodying Theme Without Preaching", "สื่อแก่นเรื่องโดยไม่เทศนา"]
+      - id: expression.perspective
+        title: Perspective
+        titleTh: มุมมอง
+        lessons:
+          - [2, "Finding a Fresh Angle", "หามุมมองที่สดใหม่"]
+      - id: expression.philosophical-depth
+        title: Philosophical Depth
+        titleTh: ความลึกซึ้งเชิงปรัชญา
+        lessons:
+          - [4, "Writing with Philosophical Depth", "เขียนอย่างมีความลึกซึ้งเชิงปรัชญา"]
+  - id: expression.language
+    title: Language and Diction
+    titleTh: ภาษาและการเลือกใช้คำ
+    topics:
+      - id: expression.diction
+        title: Diction
+        titleTh: การเลือกใช้คำ
+        lessons:
+          - [1, "Word Choice: Precision and Connotation", "การเลือกคำ: ความแม่นยำและความหมายแฝง"]
+          - [2, "Concrete vs Abstract Language", "ภาษารูปธรรมกับนามธรรม"]
+          - [3, "Register, Tone and Voice", "ระดับภาษา น้ำเสียง และเสียงของผู้เขียน"]
+      - id: expression.contrast
+        title: Contrast
+        titleTh: การเปรียบต่าง
+        lessons:
+          - [2, "Contrast and Antithesis", "การเปรียบต่างและการใช้ความตรงข้าม"]
+      - id: expression.paradox
+        title: Paradox
+        titleTh: ปฏิทรรศน์
+        lessons:
+          - [3, "Paradox and Oxymoron", "ปฏิทรรศน์และปฏิพจน์"]
+      - id: expression.subtext
+        title: Subtext
+        titleTh: ความหมายแฝง
+        lessons:
+          - [3, "Writing What Is Not Said", "เขียนสิ่งที่ไม่ได้พูด"]
+      - id: expression.ambiguity
+        title: Ambiguity
+        titleTh: ความกำกวม
+        lessons:
+          - [4, "Productive Ambiguity vs Confusion", "ความกำกวมที่มีพลังกับความสับสน"]
+  - id: expression.figurative
+    title: Figurative Language and Imagery
+    titleTh: ภาพพจน์และจินตภาพ
+    topics:
+      - id: expression.metaphor
+        title: Metaphor
+        titleTh: อุปลักษณ์
+        lessons:
+          - [1, "How Metaphor Works", "อุปลักษณ์ทำงานอย่างไร"]
+          - [3, "Extended and Conceptual Metaphor", "อุปลักษณ์ขยายและอุปลักษณ์เชิงมโนทัศน์"]
+          - [4, "Avoiding Dead and Mixed Metaphors", "หลีกเลี่ยงอุปลักษณ์ที่ตายแล้วและอุปลักษณ์ปนกัน"]
+      - id: expression.simile
+        title: Simile
+        titleTh: อุปมา
+        lessons:
+          - [1, "Simile: Comparison Made Visible", "อุปมา: การเปรียบที่มองเห็นได้"]
+      - id: expression.symbolism
+        title: Symbolism
+        titleTh: สัญลักษณ์
+        lessons:
+          - [2, "Symbols and Motifs", "สัญลักษณ์และบันไดภาพซ้ำ"]
+      - id: expression.imagery
+        title: Imagery
+        titleTh: จินตภาพ
+        lessons:
+          - [1, "Sensory Imagery", "จินตภาพผ่านประสาทสัมผัส"]
+          - [3, "Image Systems Across a Work", "ระบบภาพตลอดทั้งงาน"]
+      - id: expression.personification
+        title: Personification
+        titleTh: บุคคลวัต
+        lessons:
+          - [1, "Personification", "บุคคลวัต: ให้สิ่งไม่มีชีวิตมีชีวิต"]
+  - id: expression.sound
+    title: Sound, Rhythm and Repetition
+    titleTh: เสียง จังหวะ และการซ้ำ
+    topics:
+      - id: expression.rhyme
+        title: Rhyme
+        titleTh: สัมผัส
+        lessons:
+          - [1, "Types of Rhyme: Perfect, Family, Assonance, Consonance", "ประเภทของสัมผัส: สัมผัสสมบูรณ์ สัมผัสใกล้ สัมผัสสระ สัมผัสพยัญชนะ"]
+          - [2, "Thai Rhyme: Outer and Inner Rhyme", "สัมผัสในภาษาไทย: สัมผัสนอกและสัมผัสใน"]
+      - id: expression.internal-rhyme
+        title: Internal Rhyme
+        titleTh: สัมผัสใน
+        lessons:
+          - [2, "Internal Rhyme and Musicality", "สัมผัสในและความไพเราะ"]
+      - id: expression.assonance
+        title: Assonance
+        titleTh: การซ้ำเสียงสระ
+        lessons:
+          - [2, "Assonance and Vowel Color", "การซ้ำเสียงสระและสีสันของสระ"]
+      - id: expression.alliteration
+        title: Alliteration
+        titleTh: การซ้ำเสียงพยัญชนะ
+        lessons:
+          - [2, "Alliteration and Consonance", "การซ้ำเสียงพยัญชนะต้นและท้าย"]
+      - id: expression.meter
+        title: Meter
+        titleTh: ฉันทลักษณ์และจังหวะ
+        lessons:
+          - [2, "Stress, Syllables and Meter", "การเน้นเสียง พยางค์ และจังหวะ"]
+          - [3, "Thai Prosody: Klon, Kap, Chan, Khlong, Rai", "ฉันทลักษณ์ไทย: กลอน กาพย์ ฉันท์ โคลง ร่าย"]
+      - id: expression.cadence
+        title: Cadence
+        titleTh: ลีลาจังหวะ
+        lessons:
+          - [2, "Sentence Rhythm and Cadence", "จังหวะของประโยคและลีลา"]
+      - id: expression.repetition
+        title: Repetition
+        titleTh: การซ้ำ
+        lessons:
+          - [1, "Repetition as a Rhetorical Device", "การซ้ำในฐานะกลวิธีทางวาทศิลป์"]
+      - id: expression.anaphora
+        title: Anaphora
+        titleTh: การซ้ำคำขึ้นต้น
+        lessons:
+          - [2, "Anaphora and Parallelism in Great Speeches", "การซ้ำคำขึ้นต้นและโครงสร้างคู่ขนานในสุนทรพจน์สำคัญ"]
+      - id: expression.parallelism
+        title: Parallelism
+        titleTh: โครงสร้างคู่ขนาน
+        lessons:
+          - [2, "Parallel Structure and the Rule of Three", "โครงสร้างคู่ขนานและกฎแห่งสาม"]
+  - id: expression.emotion-story
+    title: Emotional Architecture and Storytelling
+    titleTh: สถาปัตยกรรมทางอารมณ์และการเล่าเรื่อง
+    topics:
+      - id: expression.emotional-architecture
+        title: Emotional Architecture
+        titleTh: สถาปัตยกรรมทางอารมณ์
+        lessons:
+          - [3, "Designing the Reader's Emotional Journey", "ออกแบบการเดินทางทางอารมณ์ของผู้อ่าน"]
+      - id: expression.emotional-arc
+        title: Emotional Arc
+        titleTh: เส้นโค้งอารมณ์
+        lessons:
+          - [2, "Emotional Arcs in Stories and Songs", "เส้นโค้งอารมณ์ในเรื่องเล่าและเพลง"]
+      - id: expression.tension-and-release
+        title: Tension and Release
+        titleTh: การสร้างและคลายความตึงเครียด
+        lessons:
+          - [2, "Tension and Release", "การสร้างและคลายความตึงเครียด"]
+      - id: expression.storytelling
+        title: Storytelling
+        titleTh: การเล่าเรื่อง
+        lessons:
+          - [1, "The Elements of a Story", "องค์ประกอบของเรื่องเล่า"]
+          - [2, "Stories in Everyday Communication", "การเล่าเรื่องในการสื่อสารประจำวัน"]
+      - id: expression.narrative-structure
+        title: Narrative Structure
+        titleTh: โครงสร้างการเล่าเรื่อง
+        lessons:
+          - [2, "Three-act Structure", "โครงสร้างสามองก์"]
+          - [3, "Alternative Structures: Kishōtenketsu and Nonlinear Narratives", "โครงสร้างทางเลือก: คิโชเท็นเค็ตสึและการเล่าแบบไม่เป็นเส้นตรง"]
+      - id: expression.character-development
+        title: Character Development
+        titleTh: การพัฒนาตัวละคร
+        lessons:
+          - [2, "Want, Need and Flaw", "สิ่งที่อยาก สิ่งที่ต้องการจริง และจุดบกพร่อง"]
+      - id: expression.conflict
+        title: Conflict
+        titleTh: ความขัดแย้งในเรื่อง
+        lessons:
+          - [2, "Conflict Drives Story", "ความขัดแย้งขับเคลื่อนเรื่องเล่า"]
+      - id: expression.point-of-view
+        title: Point of View
+        titleTh: มุมมองการเล่า
+        lessons:
+          - [2, "First, Second and Third Person", "บุรุษที่หนึ่ง สอง และสาม"]
+      - id: expression.show-dont-tell
+        title: Show, Don't Tell
+        titleTh: แสดงให้เห็น อย่าบอกเล่า
+        lessons:
+          - [1, "Show, Don't Tell", "แสดงให้เห็น อย่าบอกเล่า"]
+      - id: expression.foreshadowing
+        title: Foreshadowing
+        titleTh: การปูเรื่อง
+        lessons:
+          - [3, "Foreshadowing and Payoff", "การปูเรื่องและการเฉลย"]
+      - id: expression.pacing
+        title: Pacing
+        titleTh: จังหวะการเล่า
+        lessons:
+          - [3, "Controlling Pace", "การควบคุมจังหวะการเล่า"]
+  - id: expression.rhetoric
+    title: Rhetoric and Persuasion
+    titleTh: วาทศิลป์และการโน้มน้าว
+    topics:
+      - id: expression.rhetoric
+        title: Rhetoric
+        titleTh: วาทศิลป์
+        lessons:
+          - [1, "What Rhetoric Is", "วาทศิลป์คืออะไร"]
+          - [2, "Rhetorical Analysis of a Historic Speech", "การวิเคราะห์วาทศิลป์ของสุนทรพจน์ประวัติศาสตร์"]
+      - id: expression.rhetorical-appeals
+        title: Ethos, Pathos, Logos, Kairos
+        titleTh: เอโทส พาทอส โลโกส ไคโรส
+        lessons:
+          - [1, "Ethos, Pathos, Logos and Kairos", "เอโทส พาทอส โลโกส และไคโรส"]
+      - id: expression.ethos
+        title: Ethos
+        titleTh: เอโทส — ความน่าเชื่อถือ
+        lessons:
+          - [2, "Building Credibility", "สร้างความน่าเชื่อถือ"]
+      - id: expression.pathos
+        title: Pathos
+        titleTh: พาทอส — อารมณ์
+        lessons:
+          - [2, "Ethical Use of Emotional Appeal", "การใช้อารมณ์โน้มน้าวอย่างมีจริยธรรม"]
+      - id: expression.logos
+        title: Logos
+        titleTh: โลโกส — เหตุผล
+        lessons:
+          - [2, "Reasoning That Persuades", "เหตุผลที่โน้มน้าว"]
+      - id: expression.kairos
+        title: Kairos
+        titleTh: ไคโรส — จังหวะเวลา
+        lessons:
+          - [3, "Timing and the Rhetorical Moment", "จังหวะเวลาและช่วงเวลาทางวาทศิลป์"]
+      - id: expression.argumentation
+        title: Argumentation
+        titleTh: การโต้แย้ง
+        lessons:
+          - [2, "The Toulmin Model of Argument", "แบบจำลองการโต้แย้งของทูลมิน"]
+      - id: expression.persuasion
+        title: Persuasion
+        titleTh: การโน้มน้าวใจ
+        lessons:
+          - [3, "Persuasion Without Manipulation", "การโน้มน้าวโดยไม่บงการ"]
+  - id: expression.forms
+    title: Forms — Speech, Poetry, Song and Screen
+    titleTh: รูปแบบงาน — สุนทรพจน์ กวี เพลง และบทภาพยนตร์
+    topics:
+      - id: expression.speechwriting
+        title: Speechwriting
+        titleTh: การเขียนสุนทรพจน์
+        lessons:
+          - [2, "Writing for the Ear", "เขียนเพื่อการฟัง"]
+          - [3, "Structuring a Memorable Speech", "โครงสร้างสุนทรพจน์ที่น่าจดจำ"]
+      - id: expression.public-speaking
+        title: Public Speaking
+        titleTh: การพูดในที่สาธารณะ
+        lessons:
+          - [1, "Managing Speaking Anxiety", "การจัดการความประหม่าเมื่อพูด"]
+          - [2, "Voice, Pause and Delivery", "น้ำเสียง การเว้นจังหวะ และการนำเสนอ"]
+      - id: expression.poetry
+        title: Poetry
+        titleTh: กวีนิพนธ์
+        lessons:
+          - [1, "Reading Poetry Closely", "การอ่านบทกวีอย่างพินิจ"]
+          - [2, "The Line and the Line Break", "บรรทัดและการตัดบรรทัด"]
+          - [3, "Writing Thai Klon Paet", "การแต่งกลอนแปด"]
+      - id: expression.songwriting
+        title: Songwriting
+        titleTh: การแต่งเพลง
+        lessons:
+          - [1, "Song Structure: Verse, Chorus and Bridge", "โครงสร้างเพลง: ท่อน verse ท่อนฮุก และท่อน bridge"]
+          - [2, "Writing a Hook", "การเขียนท่อนฮุก"]
+          - [2, "Prosody: Matching Words and Music", "ฉันทลักษณ์ในเพลง: ทำให้คำกับดนตรีไปด้วยกัน"]
+          - [3, "Lyric Imagery and Point of View in Songs", "จินตภาพและมุมมองในเนื้อเพลง"]
+          - [4, "Thai Tonal Language and Melody", "ภาษาไทยที่มีวรรณยุกต์กับทำนองเพลง"]
+      - id: expression.creative-writing
+        title: Creative Writing
+        titleTh: การเขียนเชิงสร้างสรรค์
+        lessons:
+          - [1, "Starting a Writing Practice", "เริ่มต้นการฝึกเขียน"]
+          - [3, "Flash Fiction", "เรื่องสั้นขนาดสั้นมาก"]
+      - id: expression.screenwriting
+        title: Screenwriting
+        titleTh: การเขียนบทภาพยนตร์
+        lessons:
+          - [3, "Scenes, Beats and Visual Storytelling", "ฉาก จังหวะเรื่อง และการเล่าด้วยภาพ"]
+  - id: expression.craft
+    title: Voice, Revision and Integration
+    titleTh: เสียง การขัดเกลา และการบูรณาการ
+    topics:
+      - id: expression.artistic-voice
+        title: Artistic Voice
+        titleTh: เสียงทางศิลปะ
+        lessons:
+          - [4, "Developing an Artistic Voice", "พัฒนาเสียงทางศิลปะของตนเอง"]
+      - id: expression.editing-and-refinement
+        title: Editing and Refinement
+        titleTh: การตรวจแก้และขัดเกลา
+        lessons:
+          - [2, "Revision Passes: Structure, Line, Word", "รอบการแก้: โครงสร้าง บรรทัด และถ้อยคำ"]
+          - [3, "Cutting: The Art of Omission", "การตัด: ศิลปะแห่งการละเว้น"]
+      - id: expression.cross-disciplinary-composition
+        title: Cross-disciplinary Composition
+        titleTh: การประพันธ์ข้ามศาสตร์
+        lessons:
+          - [5, "Composing with Philosophy, Psychology and Strategy", "ประพันธ์ด้วยปรัชญา จิตวิทยา และกลยุทธ์"]
+          - [6, "Capstone: A Work That Integrates Every Discipline", "งานปิดหลักสูตร: ผลงานที่บูรณาการทุกศาสตร์"]

@@ -1,0 +1,13 @@
+node_modules
+.env*
+.next
+next-env.d.ts
+/dist/
+.vinext/
+.wrangler/
+.dev.vars
+/generated/
+/test-results/
+/playwright-report/
+worker-configuration.d.ts
+*.tsbuildinfo

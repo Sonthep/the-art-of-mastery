@@ -1,0 +1,130 @@
+id: understanding-people
+number: 10
+title: Art of Understanding People
+titleTh: ศาสตร์แห่งการเข้าใจมนุษย์
+tagline: Seek first to understand.
+icon: Users
+description: >-
+  จิตวิทยาของมนุษย์จากหลักฐานวิทยาศาสตร์ — แรงจูงใจ บุคลิกภาพ ความฉลาดทางอารมณ์ ความเห็นอกเห็นใจ
+  การฟังอย่างลึกซึ้ง และพลวัตทางสังคม โดยหลีกเลี่ยงการนำเสนอทฤษฎีบุคลิกภาพที่ไม่มีหลักฐาน
+  การตีความภาษากายแบบเหมารวม หรือการเดาเจตนาที่ซ่อนอยู่ว่าเป็นข้อเท็จจริง
+modules:
+  - id: understanding-people.psychology
+    title: Foundations of Psychology
+    titleTh: รากฐานจิตวิทยา
+    topics:
+      - id: understanding-people.general-psychology
+        title: General Psychology
+        titleTh: จิตวิทยาทั่วไป
+        lessons:
+          - [1, "Psychology as a Science", "จิตวิทยาในฐานะศาสตร์เชิงประจักษ์"]
+          - [2, "The Replication Crisis and What It Teaches", "วิกฤตการทำซ้ำและบทเรียนที่ได้"]
+      - ref: learning.cognitive-psychology
+        note: จิตวิทยาการรู้คิดเป็นบทเรียนหลักในศาสตร์แห่งการเรียนรู้
+      - id: understanding-people.social-psychology
+        title: Social Psychology
+        titleTh: จิตวิทยาสังคม
+        lessons:
+          - [1, "The Power of the Situation", "อิทธิพลของสถานการณ์"]
+          - [2, "Conformity, Obedience and Social Influence", "การคล้อยตาม การเชื่อฟัง และอิทธิพลทางสังคม"]
+      - id: understanding-people.behavioral-psychology
+        title: Behavioral Psychology
+        titleTh: จิตวิทยาพฤติกรรม
+        lessons:
+          - [1, "Conditioning and Reinforcement", "การวางเงื่อนไขและการเสริมแรง"]
+      - id: understanding-people.human-nature
+        title: Human Nature
+        titleTh: ธรรมชาติของมนุษย์
+        lessons:
+          - [2, "Nature, Nurture and Their Interaction", "พันธุกรรม การเลี้ยงดู และปฏิสัมพันธ์ของทั้งสอง"]
+          - [4, "Perspectives on Human Nature Across Traditions", "มุมมองต่อธรรมชาติมนุษย์จากหลายสำนักคิด"]
+  - id: understanding-people.motivation-personality
+    title: Motivation, Personality and Emotion
+    titleTh: แรงจูงใจ บุคลิกภาพ และอารมณ์
+    topics:
+      - id: understanding-people.human-motivation
+        title: Human Motivation
+        titleTh: แรงจูงใจของมนุษย์
+        lessons:
+          - [1, "Needs, Goals and Values", "ความต้องการ เป้าหมาย และคุณค่า"]
+      - id: understanding-people.personality
+        title: Personality
+        titleTh: บุคลิกภาพ
+        lessons:
+          - [2, "The Big Five Model", "แบบจำลองบุคลิกภาพห้าองค์ประกอบ (Big Five)"]
+          - [3, "Why Popular Personality Typologies Need Caution", "ทำไมแบบทดสอบบุคลิกภาพยอดนิยมจึงต้องใช้อย่างระวัง"]
+      - id: understanding-people.emotional-intelligence
+        title: Emotional Intelligence
+        titleTh: ความฉลาดทางอารมณ์
+        lessons:
+          - [1, "Models of Emotional Intelligence", "แบบจำลองความฉลาดทางอารมณ์"]
+          - [3, "Emotional Intelligence: Evidence and Critiques", "ความฉลาดทางอารมณ์: หลักฐานและข้อวิพากษ์"]
+      - id: understanding-people.behavioral-decision-making
+        title: Behavioral Decision Making
+        titleTh: การตัดสินใจเชิงพฤติกรรม
+        lessons:
+          - [2, "Heuristics in Human Judgment", "ฮิวริสติกในการตัดสินของมนุษย์"]
+          - [3, "Prospect Theory and Loss Aversion", "ทฤษฎีความคาดหวังและการกลัวการสูญเสีย"]
+  - id: understanding-people.empathy
+    title: Empathy and Perspective
+    titleTh: ความเห็นอกเห็นใจและการมองจากมุมผู้อื่น
+    topics:
+      - id: understanding-people.empathy
+        title: Empathy
+        titleTh: ความเห็นอกเห็นใจ
+        lessons:
+          - [1, "Cognitive, Emotional and Compassionate Empathy", "ความเข้าใจ ความรู้สึกร่วม และความกรุณา"]
+          - [3, "Limits and Biases of Empathy", "ข้อจำกัดและอคติของความเห็นอกเห็นใจ"]
+      - id: understanding-people.perspective-taking
+        title: Perspective Taking
+        titleTh: การมองจากมุมผู้อื่น
+        lessons:
+          - [2, "Perspective Taking vs Perspective Getting", "การคาดเดามุมมองกับการถามเพื่อรู้มุมมองจริง"]
+      - id: understanding-people.social-perception
+        title: Social Perception
+        titleTh: การรับรู้ทางสังคม
+        lessons:
+          - [2, "First Impressions and Their Errors", "ความประทับใจแรกและความคลาดเคลื่อน"]
+          - [3, "Fundamental Attribution Error", "ความคลาดเคลื่อนในการอนุมานสาเหตุพื้นฐาน"]
+  - id: understanding-people.relationships
+    title: Communication and Relationships
+    titleTh: การสื่อสารและความสัมพันธ์
+    topics:
+      - id: understanding-people.active-listening
+        title: Active Listening
+        titleTh: การฟังอย่างตั้งใจ
+        lessons:
+          - [1, "Foundations of Active Listening", "รากฐานของการฟังอย่างตั้งใจ"]
+          - [2, "Asking Better Questions", "การตั้งคำถามที่ดีขึ้น"]
+      - id: understanding-people.interpersonal-communication
+        title: Interpersonal Communication
+        titleTh: การสื่อสารระหว่างบุคคล
+        lessons:
+          - [1, "Models of Communication", "แบบจำลองการสื่อสาร"]
+          - [3, "Nonviolent Communication", "การสื่อสารอย่างสันติ"]
+      - id: understanding-people.trust
+        title: Trust
+        titleTh: ความไว้วางใจ
+        lessons:
+          - [2, "Ability, Benevolence, Integrity", "ความสามารถ ความปรารถนาดี และความซื่อตรง"]
+      - id: understanding-people.attachment-theory
+        title: Attachment Theory
+        titleTh: ทฤษฎีความผูกพัน
+        lessons:
+          - [3, "Attachment Theory: Origins and Evidence", "ทฤษฎีความผูกพัน: ที่มาและหลักฐาน"]
+      - id: understanding-people.human-relationships
+        title: Human Relationships
+        titleTh: ความสัมพันธ์ของมนุษย์
+        lessons:
+          - [2, "What Sustains Close Relationships", "อะไรทำให้ความสัมพันธ์ใกล้ชิดยั่งยืน"]
+      - id: understanding-people.social-dynamics
+        title: Social Dynamics
+        titleTh: พลวัตทางสังคม
+        lessons:
+          - [3, "Status, Belonging and Group Behavior", "สถานะ ความเป็นส่วนหนึ่ง และพฤติกรรมกลุ่ม"]
+      - id: understanding-people.conflict-resolution
+        title: Conflict Resolution
+        titleTh: การคลี่คลายความขัดแย้ง
+        lessons:
+          - [2, "Sources of Interpersonal Conflict", "ต้นตอของความขัดแย้งระหว่างบุคคล"]
+          - [3, "Difficult Conversations", "บทสนทนาที่ยาก"]

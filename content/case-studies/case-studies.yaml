@@ -1,0 +1,30 @@
+# Case studies — described from widely documented public accounts. Claims that depend on
+# a specific source must cite it; interpretations are marked as such.
+
+- id: case-andon-cord
+  title: The Andon Cord at Toyota
+  titleTh: เชือกอันดงของโตโยต้า
+  category: case_study
+  epistemicType: historical_interpretation
+  summary: >-
+    ระบบที่ให้พนักงานสายการผลิตหยุดสายพานได้เมื่อพบปัญหา เพื่อแก้ที่ต้นเหตุทันที —
+    ตัวอย่างของการผสานการหาสาเหตุราก ความปลอดภัยทางจิตใจ และการพัฒนาอย่างต่อเนื่อง
+  disciplines: [problem-solving, leadership, adaptation]
+  relatedConcepts: [psychological-safety, model-feedback-loops]
+  references: [ohno-1988-tps]
+  tags: [lean, quality]
+- id: case-march-on-washington-speech
+  title: Rhetorical Structure of "I Have a Dream" (1963)
+  titleTh: โครงสร้างวาทศิลป์ของสุนทรพจน์ "I Have a Dream" (1963)
+  category: case_study
+  epistemicType: author_synthesis
+  summary: >-
+    กรณีศึกษาการใช้การซ้ำคำขึ้นต้น โครงสร้างคู่ขนาน อุปลักษณ์ และไคโรส ในสุนทรพจน์ของ
+    Martin Luther King Jr. — วิเคราะห์โครงสร้างโดยไม่ทำซ้ำตัวบทที่มีลิขสิทธิ์
+  disciplines: [expression, leadership]
+  relatedConcepts: [rhetorical-appeals, conceptual-metaphor]
+  relatedLessons:
+    - expression.anaphora.anaphora-and-parallelism-in-great-speeches
+    - expression.rhetorical-appeals.ethos-pathos-logos-and-kairos
+  references: [king-1963-i-have-a-dream]
+  tags: [rhetoric, speech]

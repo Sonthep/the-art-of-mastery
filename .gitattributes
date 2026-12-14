@@ -1,0 +1,5 @@
+# Keep LF everywhere (CRLF broke Markdown callout parsing once; see CHANGELOG 0.2.0).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.woff2 binary

@@ -1,0 +1,18 @@
+id: voice-and-rhetoric
+title: Voice and Rhetoric
+titleTh: เสียงและวาทศิลป์
+level: 2
+description: >-
+  เส้นทางสำหรับการประพันธ์และการถ่ายทอด — จากภาพพจน์ สู่โครงสร้างการโน้มน้าว การซ้ำและคู่ขนาน
+  และการแต่งเพลง โดยใช้การฟังอย่างตั้งใจเป็นรากฐานของการสื่อสาร
+steps:
+  - lessonId: understanding-people.active-listening.foundations-of-active-listening
+    note: ผู้ถ่ายทอดที่ดีเริ่มจากการเป็นผู้ฟังที่ดี
+  - lessonId: expression.metaphor.how-metaphor-works
+  - lessonId: expression.rhetorical-appeals.ethos-pathos-logos-and-kairos
+  - lessonId: expression.anaphora.anaphora-and-parallelism-in-great-speeches
+  - lessonId: expression.songwriting.song-structure-verse-chorus-and-bridge
+  - lessonId: expression.rhetoric.rhetorical-analysis-of-a-historic-speech
+    note: รวมเครื่องมือทั้งหมดเข้าด้วยกันผ่านการอ่านสุนทรพจน์ทั้งฉบับ
+  - lessonId: expression.speechwriting.writing-for-the-ear
+    note: จากการวิเคราะห์สู่การเขียนบทพูดของตัวเอง

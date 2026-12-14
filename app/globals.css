@@ -1,0 +1,332 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens — dark luxury academic.
+ * Dark is the default; `.light` on <html> switches the palette.
+ */
+:root {
+  --bg: #0b0d10;
+  --surface: #13161b;
+  --elevated: #1b1f26;
+  --border: #292e37;
+  --accent: #c5a572;
+  --accent-strong: #d6bb8c;
+  --accent-ink: #0b0d10;
+  --text: #eaeaea;
+  --muted: #939aa5;
+  --success: #7fa88a;
+  --warning: #c9a35b;
+  --danger: #c27a72;
+  --info: #7f9bb8;
+  --ring: rgb(197 165 114 / 0.45);
+  color-scheme: dark;
+}
+
+:root.light {
+  --bg: #f6f3ee;
+  --surface: #fffdf9;
+  --elevated: #efebe4;
+  --border: #ddd6ca;
+  --accent: #8a6a36;
+  --accent-strong: #6f5329;
+  --accent-ink: #fffdf9;
+  --text: #1c1d20;
+  --muted: #62666d;
+  --success: #3f7650;
+  --warning: #8a6420;
+  --danger: #9b4a40;
+  --info: #3f6488;
+  --ring: rgb(138 106 54 / 0.4);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-elevated: var(--elevated);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-ink: var(--accent-ink);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+  --font-sans: "Inter Variable", "Noto Sans Thai Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif Thai Variable", "Iowan Old Style", Georgia, serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SFMono-Regular", monospace;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgb(197 165 114 / 0.35);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* ---------- Lesson prose ---------- */
+
+.lesson-prose {
+  --reader-size: 18px;
+  font-size: var(--reader-size);
+  line-height: 1.85;
+  color: var(--text);
+}
+
+.lesson-prose > * + * {
+  margin-top: 1em;
+}
+
+.lesson-prose h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5em;
+  line-height: 1.35;
+  font-weight: 600;
+  margin-top: 2.4em;
+  padding-top: 0.6em;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 5rem;
+}
+
+.lesson-prose h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2em;
+  font-weight: 600;
+  margin-top: 1.8em;
+  scroll-margin-top: 5rem;
+}
+
+.lesson-prose h2:first-child {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 0;
+}
+
+.lesson-prose a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lesson-prose strong {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.lesson-prose ul,
+.lesson-prose ol {
+  padding-left: 1.4em;
+}
+
+.lesson-prose ul {
+  list-style: disc;
+}
+
+.lesson-prose ol {
+  list-style: decimal;
+}
+
+.lesson-prose li + li {
+  margin-top: 0.35em;
+}
+
+.lesson-prose li::marker {
+  color: var(--muted);
+}
+
+.lesson-prose blockquote {
+  border-left: 2px solid var(--accent);
+  padding: 0.2em 0 0.2em 1.1em;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.lesson-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--elevated);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+.lesson-prose pre {
+  background: var(--elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1em;
+  overflow-x: auto;
+}
+
+.lesson-prose pre code {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.lesson-prose hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 2em 0;
+}
+
+.lesson-prose .md-table,
+.lesson-prose table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88em;
+  line-height: 1.6;
+}
+
+.lesson-prose th,
+.lesson-prose td {
+  border: 1px solid var(--border);
+  padding: 0.55em 0.8em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.lesson-prose th {
+  background: var(--elevated);
+  font-weight: 600;
+}
+
+.lesson-prose mark,
+mark.user-highlight {
+  background: rgb(197 165 114 / 0.28);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.lesson-prose .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5em 0;
+}
+
+/* ---------- Callouts (incl. epistemic callouts) ---------- */
+
+.callout {
+  border: 1px solid var(--border);
+  border-left-width: 3px;
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 0.9em 1.1em;
+  font-size: 0.94em;
+}
+
+.callout > * + * {
+  margin-top: 0.6em;
+}
+
+.callout .callout-title {
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-family: var(--font-sans);
+}
+
+.callout-note { border-left-color: var(--info); }
+.callout-note .callout-title { color: var(--info); }
+.callout-tip { border-left-color: var(--success); }
+.callout-tip .callout-title { color: var(--success); }
+.callout-important { border-left-color: var(--accent); }
+.callout-important .callout-title { color: var(--accent); }
+.callout-warning,
+.callout-caution { border-left-color: var(--danger); }
+.callout-warning .callout-title,
+.callout-caution .callout-title { color: var(--danger); }
+
+.callout-evidence { border-left-color: var(--success); }
+.callout-evidence .callout-title { color: var(--success); }
+.callout-theory { border-left-color: var(--info); }
+.callout-theory .callout-title { color: var(--info); }
+.callout-philosophy { border-left-color: #9d8cc0; }
+.callout-philosophy .callout-title { color: #9d8cc0; }
+.callout-teaching { border-left-color: #c49a6c; }
+.callout-teaching .callout-title { color: #c49a6c; }
+.callout-history { border-left-color: #a0927c; }
+.callout-history .callout-title { color: #a0927c; }
+.callout-framework { border-left-color: var(--accent); }
+.callout-framework .callout-title { color: var(--accent); }
+.callout-synthesis { border-left-color: var(--muted); }
+.callout-synthesis .callout-title { color: var(--muted); }
+
+/* ---------- User-authored markdown (journal, notes, portfolio) ---------- */
+
+.user-prose {
+  line-height: 1.75;
+}
+
+.user-prose > * + * {
+  margin-top: 0.8em;
+}
+
+.user-prose h1,
+.user-prose h2,
+.user-prose h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+}
+
+.user-prose h1 { font-size: 1.4em; }
+.user-prose h2 { font-size: 1.25em; }
+.user-prose h3 { font-size: 1.1em; }
+.user-prose ul { list-style: disc; padding-left: 1.3em; }
+.user-prose ol { list-style: decimal; padding-left: 1.3em; }
+.user-prose a { color: var(--accent); text-decoration: underline; }
+.user-prose blockquote { border-left: 2px solid var(--accent); padding-left: 1em; color: var(--muted); }
+.user-prose code { font-family: var(--font-mono); font-size: 0.85em; background: var(--elevated); padding: 0.1em 0.3em; border-radius: 4px; }
+.user-prose pre { background: var(--elevated); padding: 0.8em; border-radius: 6px; overflow-x: auto; }
+.user-prose table { border-collapse: collapse; }
+.user-prose th, .user-prose td { border: 1px solid var(--border); padding: 0.4em 0.6em; }
+
+/* ---------- React Flow theming ---------- */
+
+.react-flow {
+  --xy-background-color: var(--bg);
+  --xy-node-background-color: var(--surface);
+  --xy-node-border: 1px solid var(--border);
+  --xy-node-color: var(--text);
+  --xy-edge-stroke: var(--border);
+  --xy-minimap-background-color: var(--surface);
+  --xy-controls-button-background-color: var(--elevated);
+  --xy-controls-button-color: var(--text);
+  --xy-controls-button-border-color: var(--border);
+  --xy-controls-button-background-color-hover: var(--border);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

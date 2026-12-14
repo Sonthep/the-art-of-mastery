@@ -1,0 +1,111 @@
+id: execution
+number: 9
+title: Art of Execution
+titleTh: ศาสตร์แห่งการลงมือทำ
+tagline: Ideas are cheap; execution compounds.
+icon: Target
+description: >-
+  การเปลี่ยนเป้าหมายเป็นการกระทำ — การตั้งเป้าหมาย การวางแผนปฏิบัติ การจัดการเวลา พลังงาน และสมาธิ
+  การทำงานเชิงลึก และการสร้างระบบปฏิบัติการส่วนตัวที่ปรับปรุงได้อย่างต่อเนื่อง
+modules:
+  - id: execution.goals
+    title: Goals and Plans
+    titleTh: เป้าหมายและแผน
+    topics:
+      - id: execution.goal-setting
+        title: Goal Setting
+        titleTh: การตั้งเป้าหมาย
+        lessons:
+          - [1, "Goal-setting Theory", "ทฤษฎีการตั้งเป้าหมาย"]
+          - [2, "Outcome, Performance and Process Goals", "เป้าหมายผลลัพธ์ ผลงาน และกระบวนการ"]
+      - id: execution.action-planning
+        title: Action Planning
+        titleTh: การวางแผนปฏิบัติ
+        lessons:
+          - [1, "From Goals to Next Actions", "จากเป้าหมายสู่การกระทำถัดไป"]
+      - id: execution.implementation-intentions
+        title: Implementation Intentions
+        titleTh: เจตนาการลงมือทำ
+        lessons:
+          - [1, "If-Then Planning", "การวางแผนแบบ ถ้า–แล้ว"]
+          - [3, "Mental Contrasting and WOOP", "การเปรียบเทียบในใจและ WOOP"]
+      - id: execution.project-management
+        title: Project Management
+        titleTh: การบริหารโครงการ
+        lessons:
+          - [2, "Personal Project Management Basics", "พื้นฐานการบริหารโครงการส่วนตัว"]
+          - [3, "Estimating and the Planning Fallacy", "การประมาณการและความผิดพลาดในการวางแผน"]
+  - id: execution.time-energy-focus
+    title: Time, Energy and Focus
+    titleTh: เวลา พลังงาน และสมาธิ
+    topics:
+      - id: execution.time-management
+        title: Time Management
+        titleTh: การจัดการเวลา
+        lessons:
+          - [1, "Time Blocking", "การจองเวลาเป็นช่วง"]
+          - [2, "Weekly Planning and Review", "การวางแผนและทบทวนรายสัปดาห์"]
+      - id: execution.energy-management
+        title: Energy Management
+        titleTh: การจัดการพลังงาน
+        lessons:
+          - [2, "Managing Energy, Not Just Time", "จัดการพลังงาน ไม่ใช่แค่เวลา"]
+      - id: execution.focus-management
+        title: Focus Management
+        titleTh: การจัดการสมาธิ
+        lessons:
+          - [2, "Single-tasking and Attention Residue", "การทำทีละอย่างและความสนใจที่ค้างอยู่"]
+      - id: execution.deep-work
+        title: Deep Work
+        titleTh: การทำงานเชิงลึก
+        lessons:
+          - [2, "Deep Work and Shallow Work", "งานเชิงลึกกับงานผิวเผิน"]
+          - [3, "Designing Deep Work Rituals", "ออกแบบพิธีกรรมการทำงานเชิงลึก"]
+  - id: execution.systems
+    title: Systems and Behavioral Design
+    titleTh: ระบบและการออกแบบพฤติกรรม
+    topics:
+      - id: execution.productivity-systems
+        title: Productivity Systems
+        titleTh: ระบบเพิ่มผลิตภาพ
+        lessons:
+          - [2, "Capture, Clarify, Organize, Review", "เก็บ ชี้แจง จัดระเบียบ และทบทวน"]
+      - id: execution.behavioral-design
+        title: Behavioral Design
+        titleTh: การออกแบบพฤติกรรม
+        lessons:
+          - [2, "Motivation, Ability and Prompts", "แรงจูงใจ ความสามารถ และสิ่งกระตุ้น"]
+          - [3, "Friction: Adding and Removing It", "แรงเสียดทาน: เพิ่มและลด"]
+      - id: execution.automation
+        title: Automation
+        titleTh: ระบบอัตโนมัติ
+        lessons:
+          - [3, "Automating Recurring Personal Work", "ทำงานซ้ำ ๆ ส่วนตัวให้เป็นอัตโนมัติ"]
+      - id: execution.personal-operating-systems
+        title: Personal Operating Systems
+        titleTh: ระบบปฏิบัติการส่วนตัว
+        lessons:
+          - [4, "Designing Your Personal Operating System", "ออกแบบระบบปฏิบัติการส่วนตัว"]
+          - [6, "Integrating Learning, Training and Execution", "บูรณาการการเรียนรู้ การฝึก และการลงมือทำ"]
+  - id: execution.measurement
+    title: Measurement and Improvement
+    titleTh: การวัดผลและการปรับปรุง
+    topics:
+      - id: execution.progress-measurement
+        title: Progress Measurement
+        titleTh: การวัดความก้าวหน้า
+        lessons:
+          - [2, "Leading and Lagging Indicators", "ตัวชี้วัดนำและตัวชี้วัดตาม"]
+          - [3, "Goodhart's Law and Measuring Well", "กฎของกู๊ดฮาร์ตและการวัดที่ดี"]
+      - id: execution.feedback-systems
+        title: Feedback Systems
+        titleTh: ระบบผลป้อนกลับ
+        lessons:
+          - [2, "Building Personal Feedback Systems", "สร้างระบบผลป้อนกลับส่วนตัว"]
+      - id: execution.process-optimization
+        title: Process Optimization
+        titleTh: การปรับปรุงกระบวนการ
+        lessons:
+          - [3, "Mapping and Improving Personal Workflows", "แผนผังและปรับปรุงขั้นตอนงานส่วนตัว"]
+      - ref: adaptation.continuous-improvement
+        note: การพัฒนาอย่างต่อเนื่องเป็นบทเรียนหลักในศาสตร์แห่งการปรับตัว

@@ -1,0 +1,309 @@
+# Knowledge Library — curated concepts, principles, philosophies, theories, frameworks and techniques.
+# epistemicType keeps evidence, theory, philosophy, religious teaching and synthesis distinct.
+
+- id: yoniso-manasikara
+  title: Yoniso Manasikara (Wise Attention)
+  titleTh: โยนิโสมนสิการ
+  category: philosophy
+  epistemicType: religious_teaching
+  summary: >-
+    การใส่ใจพิจารณาโดยแยบคาย — คิดอย่างถูกวิธี ถึงต้นเหตุ เป็นระเบียบ และเกื้อกูลต่อกุศล
+    เป็นหลักคำสอนในพุทธศาสนาที่มีความเชื่อมโยง (แต่ไม่เท่ากัน) กับการคิดเชิงวิพากษ์และอภิปัญญา
+  disciplines: [wisdom, thinking, self-mastery]
+  relatedConcepts: [critical-thinking, metacognition, idappaccayata, causal-reasoning, practical-wisdom]
+  relatedLessons: [wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention]
+  references: [pali-sabbasava-sutta, payutto-buddhadhamma]
+  tags: [buddhism, attention, reflection]
+- id: idappaccayata
+  title: Idappaccayata (Specific Conditionality)
+  titleTh: อิทัปปัจจยตา
+  category: philosophy
+  epistemicType: religious_teaching
+  summary: >-
+    หลักว่าสิ่งทั้งหลายเกิดขึ้นเพราะเหตุปัจจัย "เมื่อสิ่งนี้มี สิ่งนี้จึงมี" — มุมมองเชิงเหตุปัจจัยที่เทียบเคียงได้กับการคิดเชิงระบบ
+  disciplines: [wisdom]
+  relatedConcepts: [systems-thinking, causal-reasoning, yoniso-manasikara]
+  references: [payutto-buddhadhamma]
+  tags: [buddhism, causality]
+- id: practical-wisdom
+  title: Practical Wisdom (Phronesis)
+  titleTh: ปัญญาเชิงปฏิบัติ
+  category: philosophy
+  epistemicType: philosophical_concept
+  summary: ความสามารถในการรู้ว่าควรทำอะไร อย่างไร ในสถานการณ์เฉพาะ เพื่อสิ่งที่ดี — แนวคิดของอริสโตเติล
+  disciplines: [wisdom, leadership]
+  relatedConcepts: [yoniso-manasikara, judgment]
+  references: [aristotle-nicomachean-ethics]
+  tags: [aristotle, ethics]
+- id: judgment
+  title: Judgment
+  titleTh: วิจารณญาณ
+  category: concept
+  epistemicType: author_synthesis
+  summary: ความสามารถในการชั่งน้ำหนักหลักฐาน คุณค่า และบริบท เพื่อสรุปหรือตัดสินใจอย่างสมเหตุสมผล
+  disciplines: [wisdom, thinking]
+  relatedConcepts: [practical-wisdom, cognitive-bias, critical-thinking]
+  tags: [decision]
+- id: dichotomy-of-control
+  title: Dichotomy of Control
+  titleTh: สิ่งที่ควบคุมได้และควบคุมไม่ได้
+  category: principle
+  epistemicType: philosophical_concept
+  summary: หลักสโตอิกที่แยกสิ่งที่อยู่ในอำนาจเรา (การตัดสิน เจตนา การกระทำ) ออกจากสิ่งที่ไม่อยู่ในอำนาจ
+  disciplines: [wisdom, self-mastery]
+  relatedConcepts: [practical-wisdom]
+  references: [epictetus-enchiridion]
+  tags: [stoicism]
+- id: critical-thinking
+  title: Critical Thinking
+  titleTh: การคิดเชิงวิพากษ์
+  category: concept
+  epistemicType: academic_theory
+  summary: การคิดอย่างมีเหตุผลและไตร่ตรองเพื่อตัดสินว่าจะเชื่ออะไรหรือทำอะไร ประกอบด้วยทักษะและนิสัยทางความคิด
+  disciplines: [thinking]
+  relatedConcepts: [metacognition, cognitive-bias, yoniso-manasikara, evidence-hierarchy]
+  relatedLessons: [thinking.critical-thinking.what-is-critical-thinking]
+  references: [facione-1990-delphi, ennis-critical-thinking]
+  tags: [reasoning]
+- id: metacognition
+  title: Metacognition
+  titleTh: อภิปัญญา
+  category: concept
+  epistemicType: academic_theory
+  summary: การรู้และกำกับกระบวนการคิดของตนเอง — วางแผน ติดตาม และประเมินการคิดและการเรียนรู้
+  disciplines: [thinking, learning]
+  relatedConcepts: [critical-thinking, calibration]
+  tags: [reflection]
+- id: calibration
+  title: Calibration
+  titleTh: การปรับเทียบความมั่นใจ
+  category: concept
+  epistemicType: scientific_evidence
+  summary: ความสอดคล้องระหว่างความมั่นใจกับความถูกต้องจริง เช่น สิ่งที่มั่นใจ 70% ควรถูกประมาณ 70% ของครั้ง
+  disciplines: [thinking, adaptation]
+  relatedConcepts: [bayesian-updating, metacognition]
+  references: [tetlock-gardner-2015-superforecasting]
+  tags: [forecasting]
+- id: cognitive-bias
+  title: Cognitive Bias
+  titleTh: อคติทางความคิด
+  category: concept
+  epistemicType: scientific_evidence
+  summary: ความเบี่ยงเบนอย่างเป็นระบบของการตัดสินจากมาตรฐานเชิงเหตุผล มักมาจากการใช้ทางลัดทางความคิด
+  disciplines: [thinking, understanding-people]
+  relatedConcepts: [critical-thinking, confirmation-bias]
+  references: [kahneman-2011-thinking-fast-slow]
+  tags: [psychology, heuristics]
+- id: confirmation-bias
+  title: Confirmation Bias
+  titleTh: อคติยืนยันความเชื่อ
+  category: concept
+  epistemicType: scientific_evidence
+  summary: แนวโน้มที่จะค้นหา ตีความ และจดจำข้อมูลที่ยืนยันความเชื่อเดิม
+  disciplines: [thinking, adaptation]
+  relatedConcepts: [cognitive-bias, motivated-reasoning]
+  tags: [bias]
+- id: motivated-reasoning
+  title: Motivated Reasoning
+  titleTh: การใช้เหตุผลแบบมีแรงจูงใจ
+  category: theory
+  epistemicType: scientific_evidence
+  summary: การใช้เหตุผลที่ถูกขับเคลื่อนด้วยข้อสรุปที่อยากได้ มากกว่าความแม่นยำ
+  disciplines: [thinking, adaptation]
+  relatedConcepts: [confirmation-bias, bayesian-updating]
+  references: [kunda-1990-motivated-reasoning]
+  tags: [bias]
+- id: bayesian-updating
+  title: Bayesian Updating
+  titleTh: การปรับความเชื่อแบบเบย์
+  category: mental_model
+  epistemicType: academic_theory
+  summary: ปรับระดับความเชื่อตามหลักฐานใหม่ตามสัดส่วนของน้ำหนักหลักฐาน โดยเริ่มจากความเชื่อก่อนหน้า (prior)
+  disciplines: [thinking, adaptation]
+  relatedConcepts: [calibration, motivated-reasoning]
+  relatedLessons: [adaptation.updating-beliefs.updating-beliefs-with-evidence]
+  tags: [probability]
+- id: evidence-hierarchy
+  title: Hierarchy of Evidence
+  titleTh: ลำดับชั้นของหลักฐาน
+  category: framework
+  epistemicType: practical_framework
+  summary: กรอบจัดลำดับความน่าเชื่อถือของหลักฐาน เช่น การทบทวนอย่างเป็นระบบ > การทดลองแบบสุ่ม > การศึกษาเชิงสังเกต > ความเห็นผู้เชี่ยวชาญ — ใช้เป็นแนวทาง ไม่ใช่กฎตายตัว
+  disciplines: [thinking, learning]
+  relatedConcepts: [critical-thinking]
+  tags: [evidence, research]
+- id: systems-thinking
+  title: Systems Thinking
+  titleTh: การคิดเชิงระบบ
+  category: mental_model
+  epistemicType: academic_theory
+  summary: มองปรากฏการณ์เป็นระบบของส่วนประกอบที่เชื่อมโยงกันผ่านสต็อก การไหล และวงจรป้อนกลับ
+  disciplines: [thinking, problem-solving, strategy]
+  relatedConcepts: [idappaccayata, causal-reasoning, second-order-thinking]
+  tags: [systems]
+- id: causal-reasoning
+  title: Causal Reasoning
+  titleTh: การใช้เหตุผลเชิงสาเหตุ
+  category: concept
+  epistemicType: academic_theory
+  summary: การอนุมานว่าอะไรเป็นเหตุของอะไร แยกสหสัมพันธ์ออกจากความเป็นเหตุผล และพิจารณาสถานการณ์สมมติแย้ง
+  disciplines: [thinking, problem-solving]
+  relatedConcepts: [systems-thinking, idappaccayata]
+  tags: [causality]
+- id: testing-effect
+  title: Testing Effect (Retrieval Practice)
+  titleTh: ผลของการทดสอบ
+  category: theory
+  epistemicType: scientific_evidence
+  summary: การดึงข้อมูลออกจากความจำ (เช่นทำแบบทดสอบ) ช่วยให้จำได้ระยะยาวดีกว่าการอ่านซ้ำ
+  disciplines: [learning]
+  relatedConcepts: [spacing-effect, desirable-difficulties]
+  relatedLessons: [learning.active-recall.active-recall-and-the-testing-effect]
+  references: [roediger-karpicke-2006, dunlosky-2013-effective-techniques]
+  tags: [memory]
+- id: spacing-effect
+  title: Spacing Effect
+  titleTh: ผลของการเว้นระยะ
+  category: theory
+  epistemicType: scientific_evidence
+  summary: การกระจายการเรียนเป็นหลายช่วงเวลาให้ผลการจำระยะยาวดีกว่าการเรียนรวดเดียวในเวลาเท่ากัน
+  disciplines: [learning]
+  relatedConcepts: [testing-effect]
+  references: [dunlosky-2013-effective-techniques]
+  tags: [memory]
+- id: desirable-difficulties
+  title: Desirable Difficulties
+  titleTh: ความยากที่พึงประสงค์
+  category: principle
+  epistemicType: scientific_evidence
+  summary: ความยากบางประเภทระหว่างเรียน (การดึงความจำ การเว้นระยะ การสลับ) ทำให้เรียนช้าลงแต่จำและถ่ายโอนได้ดีขึ้น
+  disciplines: [learning]
+  relatedConcepts: [testing-effect, spacing-effect]
+  references: [brown-roediger-mcdaniel-2014-make-it-stick]
+  tags: [learning]
+- id: divergent-thinking
+  title: Divergent Thinking
+  titleTh: การคิดแบบอเนกนัย
+  category: concept
+  epistemicType: academic_theory
+  summary: การคิดหาคำตอบที่เป็นไปได้หลากหลายจากโจทย์เดียว — แนวคิดที่ Guilford นำเสนอ คู่กับการคิดแบบเอกนัย
+  disciplines: [creativity]
+  relatedConcepts: [convergent-thinking]
+  relatedLessons: [creativity.divergent-thinking.divergent-and-convergent-thinking]
+  references: [guilford-1967-nature-intelligence]
+  tags: [creativity]
+- id: convergent-thinking
+  title: Convergent Thinking
+  titleTh: การคิดแบบเอกนัย
+  category: concept
+  epistemicType: academic_theory
+  summary: การคิดเพื่อหาคำตอบที่ดีที่สุดหรือถูกต้องที่สุด ประเมิน คัดเลือก และขัดเกลา
+  disciplines: [creativity, problem-solving]
+  relatedConcepts: [divergent-thinking]
+  references: [cropley-2006-convergent]
+  tags: [creativity]
+- id: habit-loop
+  title: Habit (Context–Response Association)
+  titleTh: นิสัย (การเชื่อมโยงบริบทกับการตอบสนอง)
+  category: theory
+  epistemicType: scientific_evidence
+  summary: นิสัยคือการตอบสนองอัตโนมัติที่ถูกกระตุ้นโดยบริบท ก่อตัวผ่านการทำซ้ำในบริบทที่คงที่
+  disciplines: [self-mastery, execution]
+  relatedConcepts: [implementation-intentions]
+  relatedLessons: [self-mastery.habit-formation.how-habits-form]
+  references: [wood-neal-2007-habits, lally-2010-habit-formation]
+  tags: [habits]
+- id: implementation-intentions
+  title: Implementation Intentions
+  titleTh: เจตนาการลงมือทำ
+  category: technique
+  epistemicType: scientific_evidence
+  summary: แผนแบบ "ถ้า [สถานการณ์] แล้วฉันจะ [การกระทำ]" ที่ช่วยเชื่อมเจตนากับการกระทำ
+  disciplines: [execution, self-mastery]
+  relatedConcepts: [habit-loop]
+  relatedLessons: [execution.implementation-intentions.if-then-planning]
+  references: [gollwitzer-1999-implementation-intentions, gollwitzer-sheeran-2006-meta-analysis]
+  tags: [planning]
+- id: opportunity-cost
+  title: Opportunity Cost
+  titleTh: ต้นทุนค่าเสียโอกาส
+  category: mental_model
+  epistemicType: academic_theory
+  summary: มูลค่าของทางเลือกที่ดีที่สุดที่ต้องสละไปเมื่อเลือกสิ่งหนึ่ง
+  disciplines: [strategy]
+  relatedConcepts: [second-order-thinking]
+  relatedLessons: [strategy.opportunity-cost.opportunity-cost-and-trade-offs]
+  references: [frederick-2009-opportunity-cost-neglect]
+  tags: [economics, decision]
+- id: active-listening
+  title: Active Listening
+  titleTh: การฟังอย่างตั้งใจ
+  category: technique
+  epistemicType: practical_framework
+  summary: การฟังเพื่อเข้าใจความหมายและความรู้สึกทั้งหมดของผู้พูด สะท้อนกลับ และยืนยันความเข้าใจ
+  disciplines: [understanding-people, leadership]
+  relatedConcepts: [psychological-safety]
+  relatedLessons: [understanding-people.active-listening.foundations-of-active-listening]
+  references: [rogers-farson-1957-active-listening]
+  tags: [communication]
+- id: conceptual-metaphor
+  title: Conceptual Metaphor
+  titleTh: อุปลักษณ์เชิงมโนทัศน์
+  category: theory
+  epistemicType: academic_theory
+  summary: ทฤษฎีว่ามนุษย์เข้าใจสิ่งนามธรรมผ่านโครงสร้างของสิ่งรูปธรรม เช่น "การโต้เถียงคือสงคราม"
+  disciplines: [expression, thinking]
+  relatedLessons: [expression.metaphor.how-metaphor-works]
+  references: [lakoff-johnson-1980-metaphors]
+  tags: [language]
+- id: rhetorical-appeals
+  title: Rhetorical Appeals
+  titleTh: กลวิธีโน้มน้าวทางวาทศิลป์
+  category: framework
+  epistemicType: philosophical_concept
+  summary: เอโทส (ความน่าเชื่อถือ) พาทอส (อารมณ์) โลโกส (เหตุผล) จากอริสโตเติล และไคโรส (จังหวะเวลา)
+  disciplines: [expression, leadership]
+  relatedLessons: [expression.rhetorical-appeals.ethos-pathos-logos-and-kairos]
+  references: [aristotle-rhetoric]
+  tags: [rhetoric]
+- id: psychological-safety
+  title: Psychological Safety
+  titleTh: ความปลอดภัยทางจิตใจ
+  category: theory
+  epistemicType: scientific_evidence
+  summary: ความเชื่อร่วมกันในทีมว่าปลอดภัยที่จะเสี่ยงระหว่างบุคคล เช่น ถาม ยอมรับผิด หรือเสนอความเห็นต่าง
+  disciplines: [leadership, understanding-people]
+  relatedConcepts: [active-listening]
+  relatedLessons: [leadership.team-dynamics.psychological-safety-in-teams]
+  references: [edmondson-1999-psychological-safety]
+  tags: [teams]
+- id: automation-bias
+  title: Automation Bias
+  titleTh: อคติต่อระบบอัตโนมัติ
+  category: concept
+  epistemicType: scientific_evidence
+  summary: แนวโน้มที่จะเชื่อคำแนะนำจากระบบอัตโนมัติมากเกินไป และละเลยข้อมูลที่ขัดแย้ง
+  disciplines: [intelligence-augmentation]
+  relatedConcepts: [cognitive-bias, lateral-reading]
+  relatedLessons: [intelligence-augmentation.output-verification.verifying-ai-outputs]
+  references: [parasuraman-manzey-2010-automation-bias]
+  tags: [ai]
+- id: lateral-reading
+  title: Lateral Reading
+  titleTh: การอ่านแนวข้าง
+  category: technique
+  epistemicType: practical_framework
+  summary: ตรวจสอบแหล่งข้อมูลโดยออกไปอ่านว่าแหล่งอื่นพูดถึงแหล่งนั้นอย่างไร แทนการอ่านลึกในหน้าเดียว
+  disciplines: [thinking, intelligence-augmentation]
+  relatedConcepts: [critical-thinking, automation-bias]
+  references: [caulfield-wineburg-2023-verified]
+  tags: [information-literacy]
+- id: second-order-thinking
+  title: Second-order Thinking
+  titleTh: การคิดลำดับที่สอง
+  category: mental_model
+  epistemicType: practical_framework
+  summary: คิดต่อจากผลลัพธ์แรกว่า "แล้วจากนั้นจะเกิดอะไรขึ้น" เพื่อเห็นผลกระทบระยะยาวและผลข้างเคียง
+  disciplines: [thinking, strategy]
+  relatedConcepts: [systems-thinking, opportunity-cost]
+  tags: [decision]

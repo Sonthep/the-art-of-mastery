@@ -1,0 +1,122 @@
+id: strategy
+number: 8
+title: Art of Strategy
+titleTh: ศาสตร์แห่งกลยุทธ์
+tagline: Choose what not to do.
+icon: Compass
+description: >-
+  การคิดเชิงกลยุทธ์จากตำราคลาสสิกถึงทฤษฎีเกม — ต้นทุนค่าเสียโอกาส คานงัด การจัดลำดับความสำคัญ
+  การบริหารความเสี่ยง และการวางแผนระยะยาว ทั้งในชีวิตส่วนตัว อาชีพ และองค์กร
+modules:
+  - id: strategy.foundations
+    title: Foundations of Strategy
+    titleTh: รากฐานของกลยุทธ์
+    topics:
+      - id: strategy.strategic-thinking
+        title: Strategic Thinking
+        titleTh: การคิดเชิงกลยุทธ์
+        lessons:
+          - [1, "What Strategy Is (and Is Not)", "กลยุทธ์คืออะไร และไม่ใช่อะไร"]
+          - [2, "Diagnosis, Guiding Policy, Coherent Action", "การวินิจฉัย นโยบายนำทาง และการกระทำที่สอดประสาน"]
+      - id: strategy.opportunity-cost
+        title: Opportunity Cost
+        titleTh: ต้นทุนค่าเสียโอกาส
+        lessons:
+          - [1, "Opportunity Cost and Trade-offs", "ต้นทุนค่าเสียโอกาสและการได้อย่างเสียอย่าง"]
+      - id: strategy.prioritization
+        title: Prioritization
+        titleTh: การจัดลำดับความสำคัญ
+        lessons:
+          - [1, "Urgent vs Important", "เร่งด่วนกับสำคัญ"]
+          - [2, "The Power of Saying No", "พลังของการปฏิเสธ"]
+      - id: strategy.leverage
+        title: Leverage
+        titleTh: คานงัด
+        lessons:
+          - [2, "Forms of Leverage", "รูปแบบของคานงัด"]
+          - [3, "Asymmetric Bets", "การเดิมพันแบบอสมมาตร"]
+  - id: strategy.classics
+    title: Classical Strategy Texts
+    titleTh: ตำรากลยุทธ์คลาสสิก
+    topics:
+      - id: strategy.sun-tzu
+        title: Sun Tzu and The Art of War
+        titleTh: ซุนวูและตำราพิชัยสงคราม
+        lessons:
+          - [2, "Know Yourself, Know the Situation", "รู้เขารู้เรา: การประเมินสถานการณ์"]
+          - [3, "Winning Without Fighting", "ชนะโดยไม่ต้องรบ"]
+          - [4, "Reading Sun Tzu Responsibly: Context and Interpretation", "อ่านซุนวูอย่างรับผิดชอบ: บริบทและการตีความ"]
+      - id: strategy.musashi
+        title: Miyamoto Musashi and The Book of Five Rings
+        titleTh: มิยาโมโตะ มุซาชิ และคัมภีร์ห้าห่วง
+        lessons:
+          - [2, "The Five Rings as a Framework for Mastery", "ห้าห่วงในฐานะกรอบแห่งความเชี่ยวชาญ"]
+          - [4, "Musashi's Principles for Practice", "หลักการฝึกของมุซาชิ"]
+  - id: strategy.decisions
+    title: Decision Theory, Games and Risk
+    titleTh: ทฤษฎีการตัดสินใจ เกม และความเสี่ยง
+    topics:
+      - id: strategy.decision-theory
+        title: Decision Theory
+        titleTh: ทฤษฎีการตัดสินใจ
+        lessons:
+          - [2, "Expected Value and Expected Utility", "ค่าคาดหมายและอรรถประโยชน์คาดหมาย"]
+          - [4, "Decisions Under Deep Uncertainty", "การตัดสินใจภายใต้ความไม่แน่นอนลึก"]
+      - id: strategy.game-theory
+        title: Game Theory
+        titleTh: ทฤษฎีเกม
+        lessons:
+          - [2, "Introduction to Game Theory", "ทฤษฎีเกมเบื้องต้น"]
+          - [3, "The Prisoner's Dilemma and Cooperation", "ทางสองแพร่งของนักโทษและความร่วมมือ"]
+          - [4, "Repeated Games and Reputation", "เกมซ้ำและชื่อเสียง"]
+      - id: strategy.risk-management
+        title: Risk Management
+        titleTh: การบริหารความเสี่ยง
+        lessons:
+          - [2, "Identifying and Assessing Risk", "การระบุและประเมินความเสี่ยง"]
+          - [4, "Tail Risk and Ruin", "ความเสี่ยงหางและการล่มสลาย"]
+      - id: strategy.inversion
+        title: Inversion
+        titleTh: การคิดย้อนกลับ
+        lessons:
+          - [2, "Inversion: Avoiding Stupidity", "การคิดย้อนกลับ: หลีกเลี่ยงความผิดพลาดโง่ ๆ"]
+      - id: strategy.scenario-analysis
+        title: Scenario Analysis
+        titleTh: การวิเคราะห์ฉากทัศน์
+        lessons:
+          - [3, "Scenario Analysis for Strategic Choices", "การวิเคราะห์ฉากทัศน์เพื่อการเลือกเชิงกลยุทธ์"]
+  - id: strategy.planning
+    title: Planning, Positioning and Negotiation
+    titleTh: การวางแผน การวางตำแหน่ง และการเจรจา
+    topics:
+      - id: strategy.strategic-planning
+        title: Strategic Planning
+        titleTh: การวางแผนกลยุทธ์
+        lessons:
+          - [2, "From Vision to Strategic Plan", "จากวิสัยทัศน์สู่แผนกลยุทธ์"]
+      - id: strategy.long-term-planning
+        title: Long-term Planning
+        titleTh: การวางแผนระยะยาว
+        lessons:
+          - [3, "Compounding and Long Time Horizons", "พลังทบต้นและขอบฟ้าเวลาที่ยาวไกล"]
+      - id: strategy.resource-allocation
+        title: Resource Allocation
+        titleTh: การจัดสรรทรัพยากร
+        lessons:
+          - [3, "Allocating Time, Money and Attention", "จัดสรรเวลา เงิน และความสนใจ"]
+      - id: strategy.competitive-strategy
+        title: Competitive Strategy
+        titleTh: กลยุทธ์การแข่งขัน
+        lessons:
+          - [3, "Competitive Advantage", "ความได้เปรียบเชิงการแข่งขัน"]
+      - id: strategy.strategic-positioning
+        title: Strategic Positioning
+        titleTh: การวางตำแหน่งเชิงกลยุทธ์
+        lessons:
+          - [4, "Personal Positioning and Unique Value", "การวางตำแหน่งตนเองและคุณค่าเฉพาะตัว"]
+      - id: strategy.negotiation-strategy
+        title: Negotiation Strategy
+        titleTh: กลยุทธ์การเจรจา
+        lessons:
+          - [2, "Interests, Positions and BATNA", "ผลประโยชน์ จุดยืน และทางเลือกที่ดีที่สุดหากตกลงไม่ได้"]
+          - [4, "Creating and Claiming Value", "การสร้างและแบ่งปันคุณค่า"]

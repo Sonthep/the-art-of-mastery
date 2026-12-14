@@ -1,0 +1,416 @@
+# Curated reference library.
+#
+# verificationStatus:
+#   verified              — checked by a human against the actual source (title, author, year, identifiers).
+#   unverified            — widely known work; bibliographic details written from the author's knowledge
+#                           and not yet checked against the source in this repository.
+#   requires_verification — a specific detail (DOI, edition, page, URL) is uncertain and MUST be checked
+#                           before relying on it.
+#
+# Never add a reference you cannot trace to a real source. Never invent DOIs or URLs.
+# See CONTENT_GUIDELINES.md → "References".
+
+# --- Wisdom ---
+- id: pali-sabbasava-sutta
+  title: "Sabbāsava Sutta (All the Taints), Majjhima Nikāya 2"
+  author: Pali Canon (attributed to the Buddha)
+  sourceType: primary_source
+  verificationStatus: unverified
+  note: พระสูตรที่กล่าวถึงโยนิโสมนสิการโดยตรง (มัชฌิมนิกาย มูลปัณณาสก์ สัพพาสวสูตร)
+- id: payutto-buddhadhamma
+  title: "Buddhadhamma (พุทธธรรม)"
+  author: P. A. Payutto (สมเด็จพระพุทธโฆษาจารย์ ป. อ. ปยุตฺโต)
+  sourceType: philosophical_text
+  verificationStatus: unverified
+  note: งานอธิบายพุทธธรรมเชิงระบบ มีบทว่าด้วยโยนิโสมนสิการโดยละเอียด
+- id: aristotle-nicomachean-ethics
+  title: Nicomachean Ethics
+  author: Aristotle
+  sourceType: philosophical_text
+  verificationStatus: unverified
+  note: Book VI discusses phronesis (practical wisdom).
+- id: epictetus-enchiridion
+  title: Enchiridion (Handbook)
+  author: Epictetus (compiled by Arrian)
+  sourceType: philosophical_text
+  verificationStatus: unverified
+
+# --- Thinking ---
+- id: facione-1990-delphi
+  title: "Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction (The Delphi Report)"
+  author: Peter A. Facione
+  year: 1990
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Published by The California Academic Press; ERIC identifier believed to be ED315423 — verify.
+- id: kahneman-2011-thinking-fast-slow
+  title: Thinking, Fast and Slow
+  author: Daniel Kahneman
+  year: 2011
+  sourceType: book
+  verificationStatus: unverified
+- id: ennis-critical-thinking
+  title: "A Taxonomy of Critical Thinking Dispositions and Abilities"
+  author: Robert H. Ennis
+  year: 1987
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Chapter in Baron & Sternberg (Eds.), Teaching Thinking Skills — verify publication details.
+- id: tetlock-gardner-2015-superforecasting
+  title: "Superforecasting: The Art and Science of Prediction"
+  author: Philip E. Tetlock & Dan Gardner
+  year: 2015
+  sourceType: book
+  verificationStatus: unverified
+
+# --- Learning ---
+- id: roediger-karpicke-2006
+  title: "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention"
+  author: Henry L. Roediger III & Jeffrey D. Karpicke
+  year: 2006
+  sourceType: paper
+  doi: 10.1111/j.1467-9280.2006.01693.x
+  verificationStatus: unverified
+  note: Psychological Science, 17(3).
+- id: dunlosky-2013-effective-techniques
+  title: "Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology"
+  author: John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan & Daniel T. Willingham
+  year: 2013
+  sourceType: paper
+  doi: 10.1177/1529100612453266
+  verificationStatus: unverified
+  note: Psychological Science in the Public Interest, 14(1).
+- id: brown-roediger-mcdaniel-2014-make-it-stick
+  title: "Make It Stick: The Science of Successful Learning"
+  author: Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel
+  year: 2014
+  sourceType: book
+  verificationStatus: unverified
+- id: karpicke-blunt-2011
+  title: "Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping"
+  author: Jeffrey D. Karpicke & Janell R. Blunt
+  year: 2011
+  sourceType: paper
+  doi: 10.1126/science.1199327
+  verificationStatus: requires_verification
+  note: Science, 331(6018) — verify volume/issue and DOI.
+
+# --- Problem solving ---
+- id: polya-1945-how-to-solve-it
+  title: "How to Solve It: A New Aspect of Mathematical Method"
+  author: George Pólya
+  year: 1945
+  sourceType: book
+  verificationStatus: unverified
+- id: ohno-1988-tps
+  title: "Toyota Production System: Beyond Large-Scale Production"
+  author: Taiichi Ohno
+  year: 1988
+  sourceType: book
+  verificationStatus: unverified
+  note: English edition by Productivity Press; Japanese original 1978.
+- id: dewey-1910-how-we-think
+  title: How We Think
+  author: John Dewey
+  year: 1910
+  sourceType: book
+  verificationStatus: unverified
+
+# --- Creativity ---
+- id: guilford-1950-creativity
+  title: Creativity
+  author: J. P. Guilford
+  year: 1950
+  sourceType: paper
+  doi: 10.1037/h0063487
+  verificationStatus: requires_verification
+  note: American Psychologist, 5(9) — APA Presidential address; verify DOI.
+- id: guilford-1967-nature-intelligence
+  title: The Nature of Human Intelligence
+  author: J. P. Guilford
+  year: 1967
+  sourceType: book
+  verificationStatus: unverified
+- id: cropley-2006-convergent
+  title: "In Praise of Convergent Thinking"
+  author: Arthur Cropley
+  year: 2006
+  sourceType: paper
+  doi: 10.1207/s15326934crj1803_13
+  verificationStatus: requires_verification
+  note: Creativity Research Journal, 18(3) — verify DOI.
+
+# --- Self-mastery ---
+- id: lally-2010-habit-formation
+  title: "How Are Habits Formed: Modelling Habit Formation in the Real World"
+  author: Phillippa Lally, Cornelia H. M. van Jaarsveld, Henry W. W. Potts & Jane Wardle
+  year: 2010
+  sourceType: paper
+  doi: 10.1002/ejsp.674
+  verificationStatus: unverified
+  note: European Journal of Social Psychology, 40(6).
+- id: wood-neal-2007-habits
+  title: "A New Look at Habits and the Habit–Goal Interface"
+  author: Wendy Wood & David T. Neal
+  year: 2007
+  sourceType: paper
+  doi: 10.1037/0033-295X.114.4.843
+  verificationStatus: unverified
+  note: Psychological Review, 114(4).
+- id: wood-2019-good-habits
+  title: "Good Habits, Bad Habits: The Science of Making Positive Changes That Stick"
+  author: Wendy Wood
+  year: 2019
+  sourceType: book
+  verificationStatus: unverified
+
+# --- Adaptation ---
+- id: tetlock-2005-expert-political-judgment
+  title: "Expert Political Judgment: How Good Is It? How Can We Know?"
+  author: Philip E. Tetlock
+  year: 2005
+  sourceType: book
+  verificationStatus: unverified
+- id: kunda-1990-motivated-reasoning
+  title: The Case for Motivated Reasoning
+  author: Ziva Kunda
+  year: 1990
+  sourceType: paper
+  doi: 10.1037/0033-2909.108.3.480
+  verificationStatus: requires_verification
+  note: Psychological Bulletin, 108(3) — verify DOI.
+
+# --- Strategy ---
+- id: frederick-2009-opportunity-cost-neglect
+  title: Opportunity Cost Neglect
+  author: Shane Frederick, Nathan Novemsky, Jing Wang, Ravi Dhar & Stephen Nowlis
+  year: 2009
+  sourceType: paper
+  doi: 10.1086/599764
+  verificationStatus: requires_verification
+  note: Journal of Consumer Research, 36(4) — verify DOI.
+- id: rumelt-2011-good-strategy
+  title: "Good Strategy/Bad Strategy: The Difference and Why It Matters"
+  author: Richard P. Rumelt
+  year: 2011
+  sourceType: book
+  verificationStatus: unverified
+- id: sun-tzu-art-of-war
+  title: The Art of War (孫子兵法)
+  author: Sun Tzu (attributed)
+  sourceType: primary_source
+  verificationStatus: unverified
+  note: Dating and authorship are debated by historians; use a scholarly translation.
+
+# --- Execution ---
+- id: gollwitzer-1999-implementation-intentions
+  title: "Implementation Intentions: Strong Effects of Simple Plans"
+  author: Peter M. Gollwitzer
+  year: 1999
+  sourceType: paper
+  doi: 10.1037/0003-066X.54.7.493
+  verificationStatus: unverified
+  note: American Psychologist, 54(7).
+- id: gollwitzer-sheeran-2006-meta-analysis
+  title: "Implementation Intentions and Goal Achievement: A Meta-analysis of Effects and Processes"
+  author: Peter M. Gollwitzer & Paschal Sheeran
+  year: 2006
+  sourceType: paper
+  doi: 10.1016/S0065-2601(06)38002-1
+  verificationStatus: requires_verification
+  note: Advances in Experimental Social Psychology, 38 — verify DOI.
+- id: oettingen-2014-rethinking-positive-thinking
+  title: "Rethinking Positive Thinking: Inside the New Science of Motivation"
+  author: Gabriele Oettingen
+  year: 2014
+  sourceType: book
+  verificationStatus: unverified
+
+# --- Understanding people ---
+- id: rogers-farson-1957-active-listening
+  title: Active Listening
+  author: Carl R. Rogers & Richard E. Farson
+  year: 1957
+  sourceType: article
+  verificationStatus: requires_verification
+  note: Originally published by the Industrial Relations Center, University of Chicago — verify publication details.
+- id: itzchakov-kluger-2018-listening
+  title: "The Power of Listening in Helping People Change"
+  author: Guy Itzchakov & Avraham N. Kluger
+  year: 2018
+  sourceType: article
+  verificationStatus: requires_verification
+  note: Harvard Business Review article — verify title and date.
+
+# --- Expression ---
+- id: aristotle-rhetoric
+  title: Rhetoric
+  author: Aristotle
+  sourceType: philosophical_text
+  verificationStatus: unverified
+  note: Book I introduces the three modes of persuasion (ethos, pathos, logos).
+- id: lakoff-johnson-1980-metaphors
+  title: Metaphors We Live By
+  author: George Lakoff & Mark Johnson
+  year: 1980
+  sourceType: book
+  verificationStatus: unverified
+  note: University of Chicago Press.
+- id: king-1963-i-have-a-dream
+  title: "\"I Have a Dream\" speech (March on Washington for Jobs and Freedom, 28 August 1963)"
+  author: Martin Luther King Jr.
+  year: 1963
+  sourceType: primary_source
+  verificationStatus: unverified
+  note: >-
+    The text and recording are protected by copyright held by the King estate. Lessons analyze its
+    structure and techniques and quote at most a few words; listen to or read an authorized source.
+- id: pattison-writing-better-lyrics
+  title: Writing Better Lyrics
+  author: Pat Pattison
+  sourceType: book
+  verificationStatus: requires_verification
+  note: Writer's Digest Books; first edition 1995, second edition 2009 — verify editions.
+- id: kinneavy-kairos
+  title: "Kairos: A Neglected Concept in Classical Rhetoric"
+  author: James L. Kinneavy
+  year: 1986
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Chapter in Moss (Ed.), Rhetoric and Praxis — verify publication details.
+- id: corbett-connors-classical-rhetoric
+  title: Classical Rhetoric for the Modern Student
+  author: Edward P. J. Corbett & Robert J. Connors
+  sourceType: book
+  verificationStatus: requires_verification
+  note: Oxford University Press; multiple editions (4th ed. 1999) — verify edition.
+- id: lincoln-1863-gettysburg-address
+  title: "Gettysburg Address (dedication of the Soldiers' National Cemetery, 19 November 1863)"
+  author: Abraham Lincoln
+  year: 1863
+  sourceType: primary_source
+  verificationStatus: unverified
+  note: >-
+    Public domain. Five manuscript copies survive (Nicolay, Hay, Everett, Bancroft, Bliss) with small
+    wording differences; lessons quote the Bliss copy, the version most often reproduced. Check any
+    quotation against a facsimile of the copy cited.
+- id: bitzer-1968-rhetorical-situation
+  title: The Rhetorical Situation
+  author: Lloyd F. Bitzer
+  year: 1968
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Philosophy & Rhetoric, vol. 1 — verify issue and page numbers.
+- id: wills-1992-lincoln-at-gettysburg
+  title: "Lincoln at Gettysburg: The Words That Remade America"
+  author: Garry Wills
+  year: 1992
+  sourceType: book
+  verificationStatus: unverified
+  note: Simon & Schuster. Interprets the Address in the context of 19th-century oratory and the classical funeral oration.
+- id: ong-1982-orality-literacy
+  title: "Orality and Literacy: The Technologizing of the Word"
+  author: Walter J. Ong
+  year: 1982
+  sourceType: book
+  verificationStatus: unverified
+  note: Methuen. Chapter 3 lists characteristics of orally based thought and expression (additive, aggregative, redundant…).
+- id: cowan-2001-magical-number-4
+  title: "The Magical Number 4 in Short-Term Memory: A Reconsideration of Mental Storage Capacity"
+  author: Nelson Cowan
+  year: 2001
+  sourceType: paper
+  verificationStatus: requires_verification
+  note: Behavioral and Brain Sciences, vol. 24 — verify issue and page numbers.
+- id: phraya-uppakit-thai-prosody
+  title: "หลักภาษาไทย (Thai Grammar) — ภาคฉันทลักษณ์"
+  author: พระยาอุปกิตศิลปสาร (Phraya Uppakit Silapasan)
+  sourceType: book
+  verificationStatus: requires_verification
+  note: ตำราหลักภาษาไทยคลาสสิกที่มีส่วนฉันทลักษณ์ — ตรวจสอบฉบับพิมพ์
+
+# --- Leadership ---
+- id: edmondson-1999-psychological-safety
+  title: "Psychological Safety and Learning Behavior in Work Teams"
+  author: Amy C. Edmondson
+  year: 1999
+  sourceType: paper
+  doi: 10.2307/2666999
+  verificationStatus: unverified
+  note: Administrative Science Quarterly, 44(2).
+- id: edmondson-2018-fearless-organization
+  title: "The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth"
+  author: Amy C. Edmondson
+  year: 2018
+  sourceType: book
+  verificationStatus: unverified
+- id: mayer-davis-schoorman-1995-trust
+  title: An Integrative Model of Organizational Trust
+  author: Roger C. Mayer, James H. Davis & F. David Schoorman
+  year: 1995
+  sourceType: paper
+  doi: 10.5465/amr.1995.9508080335
+  verificationStatus: requires_verification
+  note: Academy of Management Review, 20(3) — verify DOI.
+
+# --- Intelligence augmentation ---
+- id: nist-ai-rmf-2023
+  title: Artificial Intelligence Risk Management Framework (AI RMF 1.0)
+  author: National Institute of Standards and Technology (NIST)
+  year: 2023
+  sourceType: documentation
+  doi: 10.6028/NIST.AI.100-1
+  verificationStatus: unverified
+  note: NIST AI 100-1.
+- id: ji-2023-hallucination-survey
+  title: Survey of Hallucination in Natural Language Generation
+  author: Ziwei Ji et al.
+  year: 2023
+  sourceType: paper
+  doi: 10.1145/3571730
+  verificationStatus: requires_verification
+  note: ACM Computing Surveys, 55(12) — verify DOI.
+- id: parasuraman-manzey-2010-automation-bias
+  title: "Complacency and Bias in Human Use of Automation: An Attentional Integration"
+  author: Raja Parasuraman & Dietrich H. Manzey
+  year: 2010
+  sourceType: paper
+  doi: 10.1177/0018720810376055
+  verificationStatus: requires_verification
+  note: Human Factors, 52(3) — verify DOI.
+- id: caulfield-wineburg-2023-verified
+  title: "Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online"
+  author: Mike Caulfield & Sam Wineburg
+  year: 2023
+  sourceType: book
+  verificationStatus: unverified
+
+# --- Added with second-wave lessons ---
+- id: wozniak-1999-twenty-rules
+  title: "Effective learning: Twenty rules of formulating knowledge"
+  author: Piotr Woźniak
+  year: 1999
+  sourceType: article
+  verificationStatus: requires_verification
+  note: Published on the SuperMemo website; source of the "minimum information principle". Verify date and current URL before linking.
+- id: fogg-2019-tiny-habits
+  title: "Tiny Habits: The Small Changes That Change Everything"
+  author: BJ Fogg
+  year: 2019
+  sourceType: book
+  verificationStatus: unverified
+  note: Houghton Mifflin Harcourt. Popular book; describes anchoring new behaviours to existing routines.
+- id: clear-2018-atomic-habits
+  title: "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones"
+  author: James Clear
+  year: 2018
+  sourceType: book
+  verificationStatus: unverified
+  note: Avery. Popular book; popularised the term "habit stacking". Not a primary research source.
+- id: thaler-sunstein-2008-nudge
+  title: "Nudge: Improving Decisions About Health, Wealth, and Happiness"
+  author: Richard H. Thaler & Cass R. Sunstein
+  year: 2008
+  sourceType: book
+  verificationStatus: unverified
+  note: Yale University Press. Introduces "choice architecture".

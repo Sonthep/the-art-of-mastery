@@ -1,0 +1,112 @@
+id: creativity
+number: 5
+title: Art of Creativity
+titleTh: ศาสตร์แห่งความคิดสร้างสรรค์
+tagline: Creativity is a skill, not a gift.
+icon: Sparkles
+description: >-
+  ความคิดสร้างสรรค์ในฐานะกระบวนการที่ฝึกได้ — การคิดแบบขยายและบีบรวม การเชื่อมโยงความคิด
+  การใช้ข้อจำกัดเป็นแรงขับ และการพัฒนาเสียงและตัวตนทางศิลปะของตนเอง
+modules:
+  - id: creativity.foundations
+    title: Foundations of Creative Thinking
+    titleTh: รากฐานความคิดสร้างสรรค์
+    topics:
+      - id: creativity.imagination
+        title: Imagination
+        titleTh: จินตนาการ
+        lessons:
+          - [1, "Imagination as a Trainable Capacity", "จินตนาการในฐานะความสามารถที่ฝึกได้"]
+          - [3, "Mental Simulation and Possibility Thinking", "การจำลองในใจและการคิดถึงความเป็นไปได้"]
+      - id: creativity.creative-cognition
+        title: Creative Cognition
+        titleTh: การรู้คิดเชิงสร้างสรรค์
+        lessons:
+          - [2, "What Research Says About Creativity", "งานวิจัยบอกอะไรเกี่ยวกับความคิดสร้างสรรค์"]
+          - [4, "Incubation and Insight", "การบ่มความคิดและการปิ๊งแวบ"]
+      - id: creativity.originality
+        title: Originality
+        titleTh: ความเป็นต้นฉบับ
+        lessons:
+          - [2, "Originality, Influence and Combination", "ความเป็นต้นฉบับ อิทธิพล และการผสมผสาน"]
+  - id: creativity.thinking-modes
+    title: Modes of Creative Thinking
+    titleTh: รูปแบบการคิดสร้างสรรค์
+    topics:
+      - id: creativity.divergent-thinking
+        title: Divergent Thinking
+        titleTh: การคิดแบบอเนกนัย
+        lessons:
+          - [1, "Divergent and Convergent Thinking", "การคิดแบบอเนกนัยและเอกนัย"]
+          - [2, "Fluency, Flexibility, Originality, Elaboration", "ความคล่อง ความยืดหยุ่น ความริเริ่ม และความละเอียดลออ"]
+      - id: creativity.convergent-thinking
+        title: Convergent Thinking
+        titleTh: การคิดแบบเอกนัย
+        lessons:
+          - [2, "Selecting and Refining Ideas", "การคัดเลือกและขัดเกลาไอเดีย"]
+      - id: creativity.lateral-thinking
+        title: Lateral Thinking
+        titleTh: การคิดนอกกรอบแนวข้าง
+        lessons:
+          - [2, "Provocation and Random Entry", "การยั่วยุทางความคิดและการสุ่มคำ"]
+          - [3, "Challenging Dominant Assumptions", "การท้าทายสมมติฐานหลัก"]
+      - id: creativity.associative-thinking
+        title: Associative Thinking
+        titleTh: การคิดเชิงเชื่อมโยง
+        lessons:
+          - [2, "Remote Associations and Analogies", "การเชื่อมโยงระยะไกลและการเปรียบเทียบ"]
+  - id: creativity.generation
+    title: Generating and Developing Ideas
+    titleTh: การสร้างและพัฒนาไอเดีย
+    topics:
+      - id: creativity.idea-generation
+        title: Idea Generation
+        titleTh: การสร้างไอเดีย
+        lessons:
+          - [1, "Brainstorming That Works", "การระดมความคิดที่ได้ผล"]
+          - [2, "SCAMPER", "เทคนิค SCAMPER"]
+          - [3, "Idea Quotas and Volume", "โควตาไอเดียและปริมาณ"]
+      - id: creativity.concept-development
+        title: Concept Development
+        titleTh: การพัฒนาแนวคิด
+        lessons:
+          - [2, "From Idea to Concept", "จากไอเดียสู่แนวคิด"]
+          - [3, "Testing and Iterating Concepts", "ทดสอบและปรับแนวคิดซ้ำ"]
+      - id: creativity.creative-constraints
+        title: Creative Constraints
+        titleTh: ข้อจำกัดเชิงสร้างสรรค์
+        lessons:
+          - [2, "Why Constraints Fuel Creativity", "ทำไมข้อจำกัดจึงจุดประกายความคิดสร้างสรรค์"]
+      - id: creativity.creative-problem-solving
+        title: Creative Problem Solving
+        titleTh: การแก้ปัญหาเชิงสร้างสรรค์
+        lessons:
+          - [3, "The Osborn-Parnes CPS Process", "กระบวนการ CPS ของ Osborn-Parnes"]
+  - id: creativity.practice
+    title: Creative Practice and Innovation
+    titleTh: การฝึกสร้างสรรค์และนวัตกรรม
+    topics:
+      - id: creativity.creative-process
+        title: Creative Process
+        titleTh: กระบวนการสร้างสรรค์
+        lessons:
+          - [1, "Stages of the Creative Process", "ขั้นตอนของกระบวนการสร้างสรรค์"]
+          - [3, "Building a Daily Creative Practice", "สร้างการฝึกสร้างสรรค์ประจำวัน"]
+      - id: creativity.innovation
+        title: Innovation
+        titleTh: นวัตกรรม
+        lessons:
+          - [3, "From Creativity to Innovation", "จากความคิดสร้างสรรค์สู่นวัตกรรม"]
+          - [4, "Diffusion of Innovations", "การแพร่กระจายของนวัตกรรม"]
+      - id: creativity.cross-disciplinary-creativity
+        title: Cross-disciplinary Creativity
+        titleTh: ความคิดสร้างสรรค์ข้ามศาสตร์
+        lessons:
+          - [4, "Borrowing Across Fields", "หยิบยืมข้ามสาขา"]
+          - [6, "Building a Personal Creative Synthesis", "สร้างการสังเคราะห์เชิงสร้างสรรค์ของตนเอง"]
+      - id: creativity.artistic-identity
+        title: Artistic Identity
+        titleTh: ตัวตนทางศิลปะ
+        lessons:
+          - [3, "Finding Your Taste and Voice", "ค้นหารสนิยมและเสียงของตนเอง"]
+          - [5, "Sustaining a Creative Life", "ดำรงชีวิตสร้างสรรค์อย่างยั่งยืน"]

@@ -1,0 +1,121 @@
+id: leadership
+number: 12
+title: Art of Leadership
+titleTh: ศาสตร์แห่งการนำ
+tagline: Lead yourself, then help others grow.
+icon: Crown
+description: >-
+  การนำจากภายในสู่ภายนอก — วิสัยทัศน์ ความไว้วางใจ การตัดสินใจ พลวัตของทีม การโค้ช การมอบหมายงาน
+  การเจรจา และภาวะผู้นำเชิงจริยธรรม โดยอาศัยงานวิจัยด้านจิตวิทยาองค์กรเป็นฐาน
+modules:
+  - id: leadership.foundations
+    title: Foundations of Leadership
+    titleTh: รากฐานของภาวะผู้นำ
+    topics:
+      - id: leadership.leadership-principles
+        title: Leadership Principles
+        titleTh: หลักการของภาวะผู้นำ
+        lessons:
+          - [1, "What Leadership Is", "ภาวะผู้นำคืออะไร"]
+          - [2, "Leadership Theories: A Critical Overview", "ทฤษฎีภาวะผู้นำ: ภาพรวมเชิงวิพากษ์"]
+      - id: leadership.vision
+        title: Vision
+        titleTh: วิสัยทัศน์
+        lessons:
+          - [2, "Crafting a Compelling Vision", "สร้างวิสัยทัศน์ที่จับใจ"]
+      - id: leadership.ethical-leadership
+        title: Ethical Leadership
+        titleTh: ภาวะผู้นำเชิงจริยธรรม
+        lessons:
+          - [2, "Integrity and Ethical Leadership", "ความซื่อตรงและภาวะผู้นำเชิงจริยธรรม"]
+      - id: leadership.accountability
+        title: Accountability
+        titleTh: ความรับผิดชอบต่อผลลัพธ์
+        lessons:
+          - [2, "Accountability Without Blame", "ความรับผิดชอบโดยไม่กล่าวโทษ"]
+  - id: leadership.teams
+    title: Teams and Trust
+    titleTh: ทีมและความไว้วางใจ
+    topics:
+      - id: leadership.trust-building
+        title: Trust Building
+        titleTh: การสร้างความไว้วางใจ
+        lessons:
+          - [2, "How Leaders Build Trust", "ผู้นำสร้างความไว้วางใจอย่างไร"]
+      - ref: understanding-people.trust
+        note: องค์ประกอบของความไว้วางใจ (ความสามารถ ความปรารถนาดี ความซื่อตรง)
+      - id: leadership.team-dynamics
+        title: Team Dynamics
+        titleTh: พลวัตของทีม
+        lessons:
+          - [1, "Psychological Safety in Teams", "ความปลอดภัยทางจิตใจในทีม"]
+          - [3, "Stages of Team Development", "ขั้นการพัฒนาของทีม"]
+      - id: leadership.collaboration
+        title: Collaboration
+        titleTh: การทำงานร่วมกัน
+        lessons:
+          - [2, "Designing Effective Collaboration", "ออกแบบการทำงานร่วมกันที่ได้ผล"]
+      - id: leadership.organizational-psychology
+        title: Organizational Psychology
+        titleTh: จิตวิทยาองค์กร
+        lessons:
+          - [3, "Motivation at Work", "แรงจูงใจในการทำงาน"]
+          - [4, "Organizational Culture", "วัฒนธรรมองค์กร"]
+  - id: leadership.influence
+    title: Decision, Influence and Communication
+    titleTh: การตัดสินใจ อิทธิพล และการสื่อสาร
+    topics:
+      - id: leadership.decision-making
+        title: Decision Making
+        titleTh: การตัดสินใจ
+        lessons:
+          - [2, "Decision Rights and Decision Processes", "สิทธิ์ในการตัดสินใจและกระบวนการตัดสินใจ"]
+          - [4, "Group Decision Making and Its Pitfalls", "การตัดสินใจแบบกลุ่มและกับดัก"]
+      - id: leadership.influence
+        title: Influence
+        titleTh: อิทธิพล
+        lessons:
+          - [2, "Principles of Influence", "หลักการของอิทธิพล"]
+      - id: leadership.negotiation
+        title: Negotiation
+        titleTh: การเจรจา
+        lessons:
+          - [3, "Negotiating as a Leader", "การเจรจาในฐานะผู้นำ"]
+      - ref: strategy.negotiation-strategy
+        note: กรอบผลประโยชน์ จุดยืน และ BATNA
+      - id: leadership.strategic-communication
+        title: Strategic Communication
+        titleTh: การสื่อสารเชิงกลยุทธ์
+        lessons:
+          - [2, "Communicating Decisions and Direction", "สื่อสารการตัดสินใจและทิศทาง"]
+      - id: leadership.conflict-management
+        title: Conflict Management
+        titleTh: การจัดการความขัดแย้ง
+        lessons:
+          - [3, "Task Conflict vs Relationship Conflict", "ความขัดแย้งด้านงานกับด้านความสัมพันธ์"]
+  - id: leadership.developing-others
+    title: Developing Others and Leading Change
+    titleTh: การพัฒนาผู้อื่นและการนำการเปลี่ยนแปลง
+    topics:
+      - id: leadership.delegation
+        title: Delegation
+        titleTh: การมอบหมายงาน
+        lessons:
+          - [2, "Levels of Delegation", "ระดับของการมอบหมายงาน"]
+      - id: leadership.coaching
+        title: Coaching
+        titleTh: การโค้ช
+        lessons:
+          - [2, "The GROW Model", "แบบจำลอง GROW"]
+          - [3, "Coaching Questions", "คำถามสำหรับการโค้ช"]
+      - id: leadership.mentorship
+        title: Mentorship
+        titleTh: การเป็นพี่เลี้ยง
+        lessons:
+          - [2, "Being a Mentor and Finding Mentors", "การเป็นพี่เลี้ยงและการหาพี่เลี้ยง"]
+      - id: leadership.change-leadership
+        title: Change Leadership
+        titleTh: การนำการเปลี่ยนแปลง
+        lessons:
+          - [3, "Leading Change", "การนำการเปลี่ยนแปลง"]
+          - [5, "Leading in Complexity", "การนำท่ามกลางความซับซ้อน"]

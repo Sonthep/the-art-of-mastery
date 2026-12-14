@@ -1,0 +1,122 @@
+id: problem-solving
+number: 4
+title: Art of Problem Solving
+titleTh: ศาสตร์แห่งการแก้ปัญหา
+tagline: A problem well stated is half solved.
+icon: Puzzle
+description: >-
+  กระบวนการแก้ปัญหาอย่างเป็นระบบ ตั้งแต่การนิยามปัญหาให้ถูก การหาสาเหตุราก การแยกย่อย
+  การตั้งและทดสอบสมมติฐาน ไปจนถึงการประเมินทางออกและการรับมือกับปัญหาซับซ้อน
+modules:
+  - id: problem-solving.defining
+    title: Defining the Problem
+    titleTh: การนิยามปัญหา
+    topics:
+      - id: problem-solving.problem-identification
+        title: Problem Identification
+        titleTh: การระบุปัญหา
+        lessons:
+          - [1, "What Is a Problem?", "ปัญหาคืออะไร"]
+          - [2, "Symptoms vs Problems", "อาการกับตัวปัญหา"]
+      - id: problem-solving.problem-formulation
+        title: Problem Formulation
+        titleTh: การตั้งโจทย์ปัญหา
+        lessons:
+          - [2, "Framing and Reframing Problems", "การวางกรอบและการวางกรอบใหม่ให้ปัญหา"]
+          - [3, "Writing a Clear Problem Statement", "การเขียนข้อความปัญหาที่ชัดเจน"]
+      - id: problem-solving.constraint-analysis
+        title: Constraint Analysis
+        titleTh: การวิเคราะห์ข้อจำกัด
+        lessons:
+          - [2, "Real vs Assumed Constraints", "ข้อจำกัดจริงกับข้อจำกัดที่คิดไปเอง"]
+          - [3, "Theory of Constraints: Finding the Bottleneck", "ทฤษฎีข้อจำกัด: หาคอขวด"]
+  - id: problem-solving.analysis
+    title: Analysis and Root Causes
+    titleTh: การวิเคราะห์และสาเหตุราก
+    topics:
+      - id: problem-solving.root-cause-analysis
+        title: Root Cause Analysis
+        titleTh: การวิเคราะห์สาเหตุราก
+        lessons:
+          - [1, "The Five Whys", "ถามทำไมห้าครั้ง"]
+          - [2, "Fishbone (Ishikawa) Diagrams", "แผนภาพก้างปลา"]
+          - [4, "Limits of Root Cause Thinking in Complex Systems", "ข้อจำกัดของการหาสาเหตุรากในระบบซับซ้อน"]
+      - id: problem-solving.problem-decomposition
+        title: Problem Decomposition
+        titleTh: การแยกย่อยปัญหา
+        lessons:
+          - [1, "Divide and Conquer", "แบ่งแยกแล้วพิชิต"]
+          - [2, "Issue Trees and MECE Thinking", "แผนผังประเด็นและหลักไม่ซ้อนไม่ตกหล่น (MECE)"]
+      - id: problem-solving.decision-trees
+        title: Decision Trees
+        titleTh: แผนผังการตัดสินใจ
+        lessons:
+          - [2, "Mapping Choices with Decision Trees", "วาดทางเลือกด้วยแผนผังการตัดสินใจ"]
+          - [4, "Expected Value in Decision Trees", "ค่าคาดหมายในแผนผังการตัดสินใจ"]
+  - id: problem-solving.method
+    title: Scientific and Experimental Methods
+    titleTh: วิธีการเชิงวิทยาศาสตร์และการทดลอง
+    topics:
+      - id: problem-solving.scientific-method
+        title: Scientific Method
+        titleTh: วิธีการทางวิทยาศาสตร์
+        lessons:
+          - [1, "The Scientific Method for Everyday Problems", "วิธีการทางวิทยาศาสตร์กับปัญหาประจำวัน"]
+      - id: problem-solving.hypothesis-testing
+        title: Hypothesis Testing
+        titleTh: การทดสอบสมมติฐาน
+        lessons:
+          - [2, "Forming Testable Hypotheses", "ตั้งสมมติฐานที่ทดสอบได้"]
+          - [3, "Falsification and Disconfirming Evidence", "การพิสูจน์เท็จและหลักฐานที่หักล้าง"]
+      - id: problem-solving.experimentation
+        title: Experimentation
+        titleTh: การทดลอง
+        lessons:
+          - [2, "Small, Cheap, Fast Experiments", "การทดลองเล็ก ถูก และเร็ว"]
+          - [3, "Personal Experiments: Designing N-of-1 Trials", "การทดลองกับตนเอง: ออกแบบการทดลองแบบหนึ่งคน"]
+  - id: problem-solving.methods
+    title: Problem-solving Methodologies
+    titleTh: ระเบียบวิธีการแก้ปัญหา
+    topics:
+      - id: problem-solving.design-thinking
+        title: Design Thinking
+        titleTh: การคิดเชิงออกแบบ
+        lessons:
+          - [1, "The Design Thinking Process", "กระบวนการคิดเชิงออกแบบ"]
+          - [3, "Empathy Research and Prototyping", "การวิจัยเชิงเข้าใจผู้ใช้และการทำต้นแบบ"]
+      - id: problem-solving.computational-thinking
+        title: Computational Thinking
+        titleTh: การคิดเชิงคำนวณ
+        lessons:
+          - [1, "Decomposition, Patterns, Abstraction, Algorithms", "การแยกย่อย รูปแบบ นามธรรม และอัลกอริทึม"]
+      - id: problem-solving.algorithmic-thinking
+        title: Algorithmic Thinking
+        titleTh: การคิดเชิงอัลกอริทึม
+        lessons:
+          - [2, "Thinking in Step-by-step Procedures", "คิดเป็นขั้นตอนที่ชัดเจน"]
+          - [3, "Heuristics vs Algorithms", "ฮิวริสติกกับอัลกอริทึม"]
+      - id: problem-solving.triz
+        title: TRIZ
+        titleTh: ทริซ (TRIZ)
+        lessons:
+          - [3, "TRIZ: Resolving Contradictions", "ทริซ: การคลี่คลายความขัดแย้งเชิงเทคนิค"]
+          - [4, "Selected Inventive Principles", "หลักการประดิษฐ์ที่คัดสรร"]
+  - id: problem-solving.evaluation
+    title: Evaluating Solutions and Complexity
+    titleTh: การประเมินทางออกและความซับซ้อน
+    topics:
+      - id: problem-solving.solution-evaluation
+        title: Solution Evaluation
+        titleTh: การประเมินทางออก
+        lessons:
+          - [2, "Criteria and Weighted Decision Matrices", "เกณฑ์และตารางตัดสินใจถ่วงน้ำหนัก"]
+          - [3, "Pre-mortems and Failure Mode Analysis", "การชันสูตรล่วงหน้าและการวิเคราะห์รูปแบบความล้มเหลว"]
+      - id: problem-solving.complex-problem-solving
+        title: Complex Problem Solving
+        titleTh: การแก้ปัญหาซับซ้อน
+        lessons:
+          - [4, "Wicked Problems", "ปัญหาที่ยุ่งเหยิง (Wicked Problems)"]
+          - [5, "The Cynefin Framework", "กรอบ Cynefin"]
+          - [6, "Integrating Methods for Complex Problems", "บูรณาการวิธีการสำหรับปัญหาซับซ้อน"]
+      - ref: thinking.systems-thinking
+        note: ปัญหาซับซ้อนต้องมองเป็นระบบ

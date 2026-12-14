@@ -1,0 +1,22 @@
+id: foundations-of-mastery
+title: Foundations of Mastery
+titleTh: รากฐานแห่งความเชี่ยวชาญ
+level: 1
+description: >-
+  เส้นทางเริ่มต้นที่แนะนำ — บทเรียนพื้นฐานหนึ่งบทจากแต่ละศาสตร์ เรียงให้ทักษะแต่ละขั้นเป็นฐานให้ขั้นถัดไป:
+  เรียนรู้วิธีเรียน → คิดให้ชัด → มองปัญหาให้ถูก → ลงมือทำ → เข้าใจตนเองและผู้อื่น → ถ่ายทอด
+steps:
+  - lessonId: learning.active-recall.active-recall-and-the-testing-effect
+    note: เริ่มจากวิธีเรียน เพื่อให้ทุกบทถัดไปได้ผลมากขึ้น
+  - lessonId: thinking.critical-thinking.what-is-critical-thinking
+  - lessonId: wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention
+  - lessonId: adaptation.updating-beliefs.updating-beliefs-with-evidence
+  - lessonId: problem-solving.problem-identification.what-is-a-problem
+  - lessonId: strategy.opportunity-cost.opportunity-cost-and-trade-offs
+  - lessonId: execution.implementation-intentions.if-then-planning
+  - lessonId: self-mastery.habit-formation.how-habits-form
+  - lessonId: creativity.divergent-thinking.divergent-and-convergent-thinking
+  - lessonId: understanding-people.active-listening.foundations-of-active-listening
+  - lessonId: leadership.team-dynamics.psychological-safety-in-teams
+  - lessonId: expression.metaphor.how-metaphor-works
+  - lessonId: intelligence-augmentation.output-verification.verifying-ai-outputs

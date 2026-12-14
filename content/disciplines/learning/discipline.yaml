@@ -1,0 +1,140 @@
+id: learning
+number: 3
+title: Art of Learning
+titleTh: ศาสตร์แห่งการเรียนรู้
+tagline: Learn how to learn — then learn anything.
+icon: GraduationCap
+description: >-
+  วิทยาศาสตร์การเรียนรู้ที่มีหลักฐานรองรับ — ความจำ การดึงความรู้กลับมาใช้ การทบทวนแบบเว้นระยะ
+  การฝึกอย่างตั้งใจ และการออกแบบหลักสูตรของตนเอง เพื่อให้การเรียนรู้ตลอดชีวิตมีประสิทธิภาพและยั่งยืน
+modules:
+  - id: learning.science
+    title: The Science of Learning
+    titleTh: วิทยาศาสตร์การเรียนรู้
+    topics:
+      - id: learning.learning-science
+        title: Learning Science
+        titleTh: วิทยาศาสตร์การเรียนรู้
+        lessons:
+          - [1, "What Learning Science Tells Us", "วิทยาศาสตร์การเรียนรู้บอกอะไรเรา"]
+          - [2, "Learning Myths: Learning Styles and Other Misconceptions", "ความเชื่อผิดเรื่องการเรียนรู้: สไตล์การเรียนรู้และอื่น ๆ"]
+          - [3, "Desirable Difficulties", "ความยากที่พึงประสงค์"]
+      - id: learning.cognitive-psychology
+        title: Cognitive Psychology
+        titleTh: จิตวิทยาการรู้คิด
+        lessons:
+          - [1, "Attention, Perception and Working Memory", "ความใส่ใจ การรับรู้ และความจำใช้งาน"]
+          - [2, "Schemas and Mental Representations", "สคีมาและภาพแทนในใจ"]
+      - id: learning.memory-systems
+        title: Memory Systems
+        titleTh: ระบบความจำ
+        lessons:
+          - [1, "How Memory Works: Encoding, Storage, Retrieval", "ความจำทำงานอย่างไร: การเข้ารหัส การเก็บ และการดึงคืน"]
+          - [2, "Forgetting and the Forgetting Curve", "การลืมและเส้นโค้งการลืม"]
+          - [3, "Elaboration and Meaningful Encoding", "การขยายความและการเข้ารหัสอย่างมีความหมาย"]
+      - id: learning.cognitive-load
+        title: Cognitive Load
+        titleTh: ภาระทางปัญญา
+        lessons:
+          - [2, "Cognitive Load Theory", "ทฤษฎีภาระทางปัญญา"]
+          - [3, "Worked Examples and Fading", "ตัวอย่างที่ทำให้ดูและการค่อย ๆ ถอนการช่วยเหลือ"]
+  - id: learning.techniques
+    title: Evidence-based Learning Techniques
+    titleTh: เทคนิคการเรียนรู้ที่มีหลักฐานรองรับ
+    topics:
+      - id: learning.active-recall
+        title: Active Recall
+        titleTh: การระลึกเชิงรุก
+        lessons:
+          - [1, "Active Recall and the Testing Effect", "การระลึกเชิงรุกและผลของการทดสอบ"]
+          - [2, "Writing Good Recall Questions", "การเขียนคำถามทบทวนที่ดี"]
+      - id: learning.retrieval-practice
+        title: Retrieval Practice
+        titleTh: การฝึกดึงความรู้
+        lessons:
+          - [2, "Designing Retrieval Practice Sessions", "การออกแบบช่วงฝึกดึงความรู้"]
+          - [3, "Retrieval Practice for Complex Skills", "การฝึกดึงความรู้สำหรับทักษะซับซ้อน"]
+      - id: learning.spaced-repetition
+        title: Spaced Repetition
+        titleTh: การทบทวนแบบเว้นระยะ
+        lessons:
+          - [1, "The Spacing Effect", "ผลของการเว้นระยะ"]
+          - [2, "Building a Spaced Repetition Habit", "สร้างนิสัยทบทวนแบบเว้นระยะ"]
+      - id: learning.interleaving
+        title: Interleaving
+        titleTh: การเรียนแบบสลับ
+        lessons:
+          - [2, "Interleaving vs Blocked Practice", "การฝึกแบบสลับกับแบบเป็นก้อน"]
+      - id: learning.deliberate-practice
+        title: Deliberate Practice
+        titleTh: การฝึกอย่างตั้งใจ
+        lessons:
+          - [1, "What Deliberate Practice Is (and Is Not)", "การฝึกอย่างตั้งใจคืออะไร และไม่ใช่อะไร"]
+          - [3, "Designing Your Own Deliberate Practice", "ออกแบบการฝึกอย่างตั้งใจของตนเอง"]
+          - [4, "The 10,000-Hour Debate", "ข้อถกเถียงเรื่อง 10,000 ชั่วโมง"]
+      - id: learning.feedback-loops
+        title: Feedback Loops
+        titleTh: วงจรผลป้อนกลับ
+        lessons:
+          - [2, "Fast, Specific, Actionable Feedback", "ผลป้อนกลับที่เร็ว เจาะจง และนำไปใช้ได้"]
+          - [3, "Giving Yourself Feedback", "การให้ผลป้อนกลับแก่ตนเอง"]
+  - id: learning.skills
+    title: Skill Acquisition and Transfer
+    titleTh: การได้มาซึ่งทักษะและการถ่ายโอนความรู้
+    topics:
+      - id: learning.skill-acquisition
+        title: Skill Acquisition
+        titleTh: การพัฒนาทักษะ
+        lessons:
+          - [1, "Stages of Skill Acquisition", "ขั้นของการพัฒนาทักษะ"]
+          - [3, "Plateaus and How to Break Them", "ภาวะคงที่และวิธีก้าวข้าม"]
+      - id: learning.knowledge-transfer
+        title: Knowledge Transfer
+        titleTh: การถ่ายโอนความรู้
+        lessons:
+          - [2, "Near and Far Transfer", "การถ่ายโอนใกล้และไกล"]
+          - [4, "Learning for Transfer Across Domains", "เรียนรู้เพื่อถ่ายโอนข้ามสาขา"]
+  - id: learning.reading-research
+    title: Reading and Research
+    titleTh: การอ่านและการค้นคว้า
+    topics:
+      - id: learning.reading-comprehension
+        title: Reading Comprehension
+        titleTh: การอ่านเพื่อความเข้าใจ
+        lessons:
+          - [1, "Active Reading Strategies", "กลยุทธ์การอ่านเชิงรุก"]
+          - [2, "Levels of Reading: Inspectional to Syntopical", "ระดับของการอ่าน: จากสำรวจถึงสังเคราะห์ข้ามเล่ม"]
+      - id: learning.research-skills
+        title: Research Skills
+        titleTh: ทักษะการค้นคว้า
+        lessons:
+          - [2, "Finding and Evaluating Sources", "การค้นหาและประเมินแหล่งข้อมูล"]
+          - [3, "Literature Review for Self-learners", "การทบทวนวรรณกรรมสำหรับผู้เรียนรู้ด้วยตนเอง"]
+      - id: learning.knowledge-management
+        title: Knowledge Management
+        titleTh: การจัดการความรู้
+        lessons:
+          - [1, "Personal Knowledge Management Basics", "พื้นฐานการจัดการความรู้ส่วนบุคคล"]
+          - [3, "Linking Notes into a Knowledge Network", "เชื่อมโน้ตเป็นเครือข่ายความรู้"]
+  - id: learning.self-directed
+    title: Self-directed Learning and Curriculum Design
+    titleTh: การเรียนรู้ด้วยตนเองและการออกแบบหลักสูตร
+    topics:
+      - id: learning.self-directed-learning
+        title: Self-directed Learning
+        titleTh: การเรียนรู้ด้วยตนเอง
+        lessons:
+          - [1, "The Self-directed Learner", "ผู้เรียนรู้ด้วยตนเอง"]
+          - [3, "Motivation and Persistence in Lifelong Learning", "แรงจูงใจและความเพียรในการเรียนรู้ตลอดชีวิต"]
+      - id: learning.curriculum-design
+        title: Curriculum Design
+        titleTh: การออกแบบหลักสูตร
+        lessons:
+          - [3, "Backward Design for Personal Curricula", "การออกแบบย้อนกลับสำหรับหลักสูตรส่วนตัว"]
+          - [4, "Sequencing, Prerequisites and Spiral Curricula", "การเรียงลำดับ พื้นฐานก่อน และหลักสูตรแบบเกลียว"]
+      - id: learning.learning-assessment
+        title: Learning Assessment
+        titleTh: การประเมินการเรียนรู้
+        lessons:
+          - [2, "Formative and Summative Self-assessment", "การประเมินตนเองระหว่างทางและปลายทาง"]
+          - [3, "Rubrics for Self-evaluation", "เกณฑ์การประเมินตนเอง"]

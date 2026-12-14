@@ -1,0 +1,36 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "the-art-of-mastery",
+  "compatibility_date": "2026-12-14",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "vinext/server/fetch-handler",
+  "assets": {
+    "directory": "dist/client",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": ["/*", "!/_next/static/*", "!/*/_next/static/*"]
+  },
+  // Cloudflare D1 (SQLite). Create the remote database with:
+  //   npx wrangler d1 create the-art-of-mastery
+  // then replace database_id below. Local development uses a local D1
+  // database stored in .wrangler/state and does not need a real id.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "the-art-of-mastery",
+      "database_id": "e08dfd2d-c2fe-44f1-807f-1362d5a18957",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Non-secret configuration. Production authentication is enforced by
+  // Cloudflare Access; see DEPLOYMENT.md and SECURITY.md.
+  // Override locally in .dev.vars (never committed).
+  "vars": {
+    "ENVIRONMENT": "production",
+    "CF_ACCESS_TEAM_DOMAIN": "",
+    "CF_ACCESS_AUD": "",
+    "AUTH_DEV_BYPASS": "false"
+  },
+  "observability": { "enabled": true }
+}

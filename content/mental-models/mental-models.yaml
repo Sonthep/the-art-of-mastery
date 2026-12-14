@@ -1,0 +1,74 @@
+# Mental models — general-purpose thinking tools. All are practical frameworks unless stated.
+
+- id: model-inversion
+  title: Inversion
+  titleTh: การคิดย้อนกลับ
+  category: mental_model
+  epistemicType: practical_framework
+  summary: แทนที่จะถามว่า "ทำอย่างไรให้สำเร็จ" ให้ถามว่า "อะไรจะทำให้ล้มเหลวแน่นอน" แล้วหลีกเลี่ยงสิ่งนั้น
+  disciplines: [strategy, problem-solving]
+  relatedConcepts: [second-order-thinking, model-pre-mortem]
+  tags: [decision]
+- id: model-pre-mortem
+  title: Pre-mortem
+  titleTh: การชันสูตรล่วงหน้า
+  category: technique
+  epistemicType: practical_framework
+  summary: สมมติว่าโครงการล้มเหลวไปแล้ว แล้วเขียนเหตุผลว่าทำไม — ช่วยให้เห็นความเสี่ยงที่มองข้าม
+  disciplines: [problem-solving, strategy, execution]
+  relatedConcepts: [model-inversion]
+  tags: [risk]
+- id: model-circle-of-competence
+  title: Circle of Competence
+  titleTh: วงความสามารถ
+  category: mental_model
+  epistemicType: practical_framework
+  summary: รู้ขอบเขตของสิ่งที่ตนเข้าใจจริง ทำงานภายในขอบเขตนั้น และรู้เมื่อกำลังก้าวออกนอกวง
+  disciplines: [wisdom, strategy]
+  relatedConcepts: [calibration]
+  tags: [humility]
+- id: model-map-territory
+  title: The Map Is Not the Territory
+  titleTh: แผนที่ไม่ใช่ดินแดนจริง
+  category: mental_model
+  epistemicType: philosophical_concept
+  summary: แบบจำลองทุกแบบคือการลดทอนความจริง มีประโยชน์แต่ไม่สมบูรณ์ ต้องตรวจสอบกับความจริงเสมอ
+  disciplines: [thinking, wisdom]
+  relatedConcepts: [systems-thinking]
+  tags: [models]
+- id: model-compounding
+  title: Compounding
+  titleTh: พลังทบต้น
+  category: mental_model
+  epistemicType: academic_theory
+  summary: ผลลัพธ์ที่ต่อยอดจากผลลัพธ์เดิม ทำให้การพัฒนาเล็ก ๆ สม่ำเสมอเติบโตแบบทวีคูณในระยะยาว
+  disciplines: [strategy, learning, execution]
+  relatedConcepts: [habit-loop]
+  tags: [growth]
+- id: model-feedback-loops
+  title: Feedback Loops
+  titleTh: วงจรป้อนกลับ
+  category: mental_model
+  epistemicType: academic_theory
+  summary: วงจรเสริมกำลัง (reinforcing) ขยายการเปลี่ยนแปลง ส่วนวงจรสร้างสมดุล (balancing) ดึงระบบกลับสู่เป้า
+  disciplines: [thinking, learning, execution]
+  relatedConcepts: [systems-thinking]
+  tags: [systems]
+- id: model-pareto
+  title: Pareto Principle
+  titleTh: หลักการพาเรโต
+  category: mental_model
+  epistemicType: practical_framework
+  summary: ผลลัพธ์จำนวนมากมักมาจากสาเหตุส่วนน้อย (มักอ้างเป็น 80/20) — เป็นข้อสังเกตเชิงประจักษ์ ไม่ใช่กฎตายตัว
+  disciplines: [strategy, execution]
+  relatedConcepts: [opportunity-cost]
+  tags: [prioritization]
+- id: model-occams-razor
+  title: Occam's Razor
+  titleTh: มีดโกนของอ็อกแคม
+  category: principle
+  epistemicType: philosophical_concept
+  summary: เมื่อคำอธิบายหลายแบบอธิบายได้เท่ากัน ให้เลือกแบบที่ใช้สมมติฐานน้อยที่สุด — เป็นหลักฮิวริสติก ไม่ใช่ข้อพิสูจน์
+  disciplines: [thinking, problem-solving]
+  relatedConcepts: [critical-thinking]
+  tags: [reasoning]

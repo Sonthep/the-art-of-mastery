@@ -1,0 +1,8 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+# The dev bypass only works when ENVIRONMENT is not "production"
+# AND the request host is localhost / 127.0.0.1.
+ENVIRONMENT=development
+AUTH_DEV_BYPASS=true
+DEV_USER_EMAIL=owner@localhost
+CF_ACCESS_TEAM_DOMAIN=
+CF_ACCESS_AUD=
