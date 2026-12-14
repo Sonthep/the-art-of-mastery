@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Added 405 Thai practice drafts with examples, discussion questions, exercises, rubrics and recall cards. All 435 curriculum entries are now readable. Publication review remains open.
+- Paginated curriculum results and separated draft and published filters. Progress totals, planner, journal, training and knowledge links now include readable drafts.
+
+- Added four introductory lessons on philosophy, imagination, cognitive flexibility and AI literacy. All 13 disciplines now have at least two published lessons.
+- Recorded Crossref metadata for all 16 DOI entries in [REFERENCE_REVIEW.md](REFERENCE_REVIEW.md).
+
 ## 0.4.0 — 2026-12-14
 
 ### Added

@@ -52,7 +52,7 @@ export default async function DisciplinePage({ params }: { params: Promise<{ dis
 
       <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Stat label="โมดูล" value={discipline.moduleIds.length} />
-        <Stat label="บทเรียนทั้งหมด" value={stats.total} hint={`พร้อมเรียน ${stats.published}`} />
+        <Stat label="บทเรียนทั้งหมด" value={stats.total} hint={`เผยแพร่ ${stats.published} · ฉบับร่าง ${stats.drafts}`} />
         <Stat label="เรียนจบ" value={done} />
         <Stat label="ระดับที่ประเมิน" value={level} hint={masteryLabel(level)} />
       </div>
@@ -119,7 +119,7 @@ export default async function DisciplinePage({ params }: { params: Promise<{ dis
         })}
       </div>
       <div className="mt-8">
-        <ProgressBar value={stats.published ? (done / stats.published) * 100 : 0} />
+        <ProgressBar value={stats.readable ? (done / stats.readable) * 100 : 0} />
         <p className="mt-2 text-[11px] text-muted">
           ความคืบหน้าการเรียน (Progress) แยกจากระดับความเชี่ยวชาญ (Mastery) — การเรียนจบไม่ได้เพิ่มระดับความเชี่ยวชาญโดยอัตโนมัติ
         </p>

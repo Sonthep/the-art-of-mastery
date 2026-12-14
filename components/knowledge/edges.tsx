@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { and, eq, or } from "drizzle-orm";
-import { getConcept, getDiscipline, getLesson, getDisciplines, publishedLessons, registry } from "@/lib/content/registry";
+import { getConcept, getDiscipline, getLesson, getDisciplines, readableLessons, registry } from "@/lib/content/registry";
 import { RELATION_TYPES } from "@/lib/domain/constants";
 import { createEdge, deleteEdge } from "@/lib/actions/knowledge";
 import { getDb, schema } from "@/lib/server/db";
@@ -88,7 +88,7 @@ export async function EdgesPanel({ userId, nodeRef, returnTo }: { userId: string
             ))}
           </optgroup>
           <optgroup label="บทเรียน">
-            {publishedLessons().map((l) => (
+            {readableLessons().map((l) => (
               <option key={l.id} value={`lesson:${l.id}`}>{l.titleTh}</option>
             ))}
           </optgroup>

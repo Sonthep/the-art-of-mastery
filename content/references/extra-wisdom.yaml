@@ -1,0 +1,130 @@
+- id: wisdom-reader-phil
+  title: 1.4 An Overview of Contemporary Philosophy - Introduction to Philosophy | OpenStax
+  sourceType: article
+  url: https://openstax.org/books/introduction-philosophy/pages/1-4-an-overview-of-contemporary-philosophy
+  verificationStatus: unverified
+- id: wisdom-reader-ep
+  title: Epistemology · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/epistemology/
+  verificationStatus: unverified
+- id: wisdom-reader-thought
+  title: Thought Experiments · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/thought-experiment/
+  verificationStatus: unverified
+- id: wisdom-reader-dikw
+  title: "The wisdom hierarchy: representations of the DIKW hierarchy"
+  author: Rowley
+  year: 2007
+  sourceType: paper
+  url: https://doi.org/10.1177/0165551506070706
+  doi: 10.1177/0165551506070706
+  verificationStatus: unverified
+- id: wisdom-reader-ip
+  title: Wisdom in Context
+  author: Grossmann
+  year: 2017
+  sourceType: paper
+  url: https://doi.org/10.1177/1745691616672066
+  doi: 10.1177/1745691616672066
+  verificationStatus: unverified
+- id: wisdom-reader-know
+  title: The Analysis of Knowledge · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/knowledge-analysis/
+  verificationStatus: unverified
+- id: wisdom-reader-skept
+  title: Skepticism · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/skepticism/
+  verificationStatus: unverified
+- id: wisdom-reader-hum
+  title: Predictors and consequences of intellectual humility.
+  sourceType: paper
+  url: https://pubmed.ncbi.nlm.nih.gov/35789951/
+  verificationStatus: unverified
+- id: wisdom-reader-four
+  title: "Dhammacakkappavattana Sutta: Setting the Wheel of Dhamma in Motion"
+  author: Pali Canon, translated by Thanissaro Bhikkhu
+  sourceType: primary_source
+  url: https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html
+  verificationStatus: unverified
+- id: wisdom-reader-buddha
+  title: Buddha · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/buddha/
+  verificationStatus: unverified
+- id: wisdom-reader-yoni
+  title: โยนิโสมนสิการ วิธีคิดตามหลักพุทธธรรม
+  author: ป. อ. ปยุตฺโต
+  sourceType: book
+  url: https://book.watnyanaves.net/book_file.php?filename=yonisomanasikara_thinking_in_ways_of_buddhadhamma.pdf#page=29
+  verificationStatus: unverified
+- id: wisdom-reader-dep
+  title: "Paticca-samuppada-vibhanga Sutta: Analysis of Dependent Co-arising"
+  author: Pali Canon, translated by Thanissaro Bhikkhu
+  sourceType: primary_source
+  url: https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html
+  verificationStatus: unverified
+- id: wisdom-reader-systems
+  title: Dancing With Systems - The Donella Meadows Project
+  sourceType: article
+  url: https://donellameadows.org/archives/dancing-with-systems/
+  verificationStatus: unverified
+- id: wisdom-reader-arrow
+  title: "Sallatha Sutta: The Arrow"
+  author: Pali Canon, translated by Thanissaro Bhikkhu
+  sourceType: primary_source
+  url: https://www.accesstoinsight.org/tipitaka/sn/sn36/sn36.006.than.html
+  verificationStatus: unverified
+- id: wisdom-reader-sto
+  title: Stoicism · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/stoicism/
+  verificationStatus: unverified
+- id: wisdom-reader-cbt
+  title: Cognitive behavioural therapy (CBT) - NHS
+  sourceType: article
+  url: https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/
+  verificationStatus: unverified
+- id: wisdom-reader-reason
+  title: Moral Reasoning · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/reasoning-moral/
+  verificationStatus: unverified
+- id: wisdom-reader-eth
+  title: Virtue Ethics · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/ethics-virtue/
+  verificationStatus: unverified
+- id: wisdom-reader-eth2
+  title: Reflective Equilibrium · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/reflective-equilibrium/
+  verificationStatus: unverified
+- id: wisdom-reader-dilemma
+  title: Moral Dilemmas · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/moral-dilemmas/
+  verificationStatus: unverified
+- id: wisdom-reader-value
+  title: Value Theory · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/value-theory/
+  verificationStatus: unverified
+- id: wisdom-reader-noise
+  title: "Noise: A Flaw in Human Judgment"
+  sourceType: book
+  url: https://www.hachettebookgroup.com/titles/daniel-kahneman/noise/9780316451390/
+  verificationStatus: unverified
+- id: wisdom-reader-life
+  title: The Meaning of Life · Stanford Encyclopedia of Philosophy
+  sourceType: article
+  url: https://plato.stanford.edu/entries/life-meaning/
+  verificationStatus: unverified
+- id: wisdom-reader-well
+  title: The Science of Meaning in Life.
+  sourceType: paper
+  url: https://pubmed.ncbi.nlm.nih.gov/32898466/
+  verificationStatus: unverified

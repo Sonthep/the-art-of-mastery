@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowDown, ArrowUp, CheckCircle2, ChevronLeft, ChevronRight, Circle, Play } from "lucide-react";
-import { publishedLessons, registry } from "@/lib/content/registry";
+import { readableLessons, registry } from "@/lib/content/registry";
 import { TRAINING_TYPES, trainingTypeLabel } from "@/lib/domain/constants";
 import { planTotals } from "@/lib/domain/planner";
 import { getContext } from "@/lib/server/user-settings";
@@ -49,7 +49,7 @@ export default async function PlannerPage({ searchParams }: { searchParams: SP }
   const suggestion = suggestedTemplate(templates, date);
   const restConfigured = isConfiguredRestDay(settings, date);
   const totals = plan ? planTotals(plan.items) : null;
-  const lessons = publishedLessons();
+  const lessons = readableLessons();
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:py-10">

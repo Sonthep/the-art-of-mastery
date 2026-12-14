@@ -131,7 +131,7 @@ async function DisciplineMastery({ userId, disciplineId, timezone }: { userId: s
         <CardBody>
           <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-muted">ข้อมูลเชิงวัตถุ (Objective) — ใช้ประกอบการประเมิน</p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <Stat label="บทเรียนที่จบ" value={`${completed[0]?.n ?? 0}/${stats.published}`} />
+            <Stat label="บทเรียนที่จบ" value={`${completed[0]?.n ?? 0}/${stats.readable}`} />
             <Stat label="เซสชันฝึก" value={Number(sessions[0]?.n ?? 0)} />
             <Stat label="เวลาฝึก" value={formatMinutes(Number(sessions[0]?.s ?? 0) / 60)} />
             <Stat label="งานที่ส่ง" value={Number(submissions[0]?.n ?? 0)} />

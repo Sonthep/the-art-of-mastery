@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getDisciplines, disciplineStats, lessonsOf, registry } from "@/lib/content/registry";
+import { getDisciplines, disciplineStats, isReadable, lessonsOf, registry } from "@/lib/content/registry";
 import { normalize } from "@/lib/content/search";
 import { LEVELS } from "@/lib/domain/constants";
 import { getBookmarkSet, getProgressMap } from "@/lib/server/data";
@@ -33,7 +33,8 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
     ? lessonsOf((l) => {
         if (discipline && l.disciplineId !== discipline) return false;
         if (level && String(l.level) !== level) return false;
-        if (status === "available" && l.publicationStatus !== "published") return false;
+        if (status === "available" && !isReadable(l)) return false;
+        if ((status === "draft" || status === "published") && l.publicationStatus !== status) return false;
         if (status === "planned" && l.publicationStatus !== "planned") return false;
         const p = progress.get(l.id);
         if (mine === "bookmarked" && !bookmarks.has(l.id)) return false;
@@ -48,6 +49,13 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
         return true;
       })
     : [];
+  const pageSize = 50;
+  const pages = Math.ceil(results.length / pageSize);
+  const page = Math.max(1, Math.min(pages, Math.floor(Number(one(sp.page))) || 1));
+  const pageHref = (n: number) => {
+    const params = new URLSearchParams({ q, discipline, level, status, mine, page: String(n) });
+    return `/curriculum?${params}`;
+  };
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:py-10">
@@ -77,7 +85,9 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
         </Select>
         <Select name="status" defaultValue={status} aria-label="สถานะเนื้อหา">
           <option value="">ทุกสถานะ</option>
-          <option value="available">พร้อมเรียน</option>
+          <option value="available">เปิดอ่านได้ทั้งหมด</option>
+          <option value="published">เผยแพร่แล้ว</option>
+          <option value="draft">ฉบับร่าง</option>
           <option value="planned">วางแผน</option>
         </Select>
         <Select name="mine" defaultValue={mine} aria-label="ความก้าวหน้าของฉัน">
@@ -106,7 +116,7 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
             <EmptyState title="ไม่พบบทเรียนตามเงื่อนไข" description="ลองเปลี่ยนตัวกรองหรือคำค้นหา" />
           ) : (
             <Card className="divide-y divide-border p-2">
-              {results.slice(0, 200).map((l) => (
+              {results.slice((page - 1) * pageSize, page * pageSize).map((l) => (
                 <LessonRow
                   key={l.id}
                   lesson={l}
@@ -116,6 +126,16 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
                 />
               ))}
             </Card>
+          )}
+          {pages > 1 && (
+            <nav aria-label="หน้าผลการค้นหา" className="mt-4 flex flex-wrap justify-center gap-2">
+              {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
+                <Link key={n} href={pageHref(n)} aria-current={n === page ? "page" : undefined}
+                  className={buttonVariants({ variant: n === page ? "primary" : "ghost", size: "sm" })}>
+                  {n}
+                </Link>
+              ))}
+            </nav>
           )}
         </section>
       ) : (
@@ -142,10 +162,10 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
                       {d.moduleIds.length} โมดูล · {stats.total} บท
                     </span>
                     <span>
-                      พร้อม {stats.published} · จบ {done}
+                      เผยแพร่ {stats.published} · ร่าง {stats.drafts} · จบ {done}
                     </span>
                   </div>
-                  <ProgressBar value={stats.published ? (done / stats.published) * 100 : 0} />
+                  <ProgressBar value={stats.readable ? (done / stats.readable) * 100 : 0} />
                 </div>
               </Link>
             );

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { and, desc, eq, gte, isNotNull, sql } from "drizzle-orm";
-import { getDisciplines, publishedLessons } from "@/lib/content/registry";
+import { getDisciplines, readableLessons } from "@/lib/content/registry";
 import { TRAINING_TYPES, masteryLabel } from "@/lib/domain/constants";
 import { getDb, schema } from "@/lib/server/db";
 import { getLatestMastery, getProgressMap, getStreak, getTrainingMinutesByDay } from "@/lib/server/data";
@@ -71,7 +71,7 @@ export default async function ProgressPage() {
   const minutes30 = [...minutes.values()].reduce((s, m) => s + m, 0);
   const activeDays30 = days.filter((d) => (minutes.get(d) ?? 0) > 0 || (reviewsByDay.get(d) ?? 0) > 0).length;
   const completedIds = new Set([...progress.values()].filter((p) => p.status === "completed").map((p) => p.lessonId));
-  const published = publishedLessons();
+  const readable = readableLessons();
   const selfRatingByDay = new Map(selfRatings.map((r) => [r.d, Math.round(Number(r.avg) * 10) / 10]));
 
   return (
@@ -91,7 +91,7 @@ export default async function ProgressPage() {
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Stat label="เวลาฝึก 30 วัน" value={formatMinutes(minutes30)} hint={`รวมทั้งหมด ${formatMinutes(Number(totals[0]?.s ?? 0) / 60)}`} />
         <Stat label="วันที่ฝึก (30 วัน)" value={`${activeDays30} วัน`} hint={`ต่อเนื่อง ${streak.current} · สูงสุด ${streak.longest}`} />
-        <Stat label="บทเรียนที่จบ" value={`${completedIds.size}/${published.length}`} hint="จากบทที่พร้อมเรียน" />
+        <Stat label="บทเรียนที่จบ" value={`${completedIds.size}/${readable.length}`} hint="จากบทที่เปิดอ่านได้" />
         <Stat
           label="อัตราจำได้ (30 วัน)"
           value={retention === null ? "—" : `${retention}%`}

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { and, desc, eq } from "drizzle-orm";
 import { ArrowRight } from "lucide-react";
-import { allExercises, getDisciplines, publishedLessons, registry } from "@/lib/content/registry";
+import { allExercises, getDisciplines, readableLessons, registry } from "@/lib/content/registry";
 import { TRAINING_TYPES, trainingTypeLabel } from "@/lib/domain/constants";
 import { getDb, schema } from "@/lib/server/db";
 import { getContext } from "@/lib/server/user-settings";
@@ -103,7 +103,7 @@ export default async function TrainingPage({ searchParams }: { searchParams: SP 
               <Field label="บทเรียนที่เกี่ยวข้อง" htmlFor="lessonId">
                 <Select id="lessonId" name="lessonId" defaultValue={one(sp.lesson)}>
                   <option value="">— ไม่ระบุ —</option>
-                  {publishedLessons().map((l) => (
+                  {readableLessons().map((l) => (
                     <option key={l.id} value={l.id}>
                       {l.titleTh}
                     </option>

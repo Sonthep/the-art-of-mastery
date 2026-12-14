@@ -99,7 +99,11 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
         </div>
         <h1 className="font-serif text-3xl font-semibold leading-tight text-text sm:text-4xl">{lesson.titleTh}</h1>
         <p className="mt-1 text-sm text-muted">{lesson.title}</p>
-        <p className="mt-4 text-sm leading-relaxed text-muted">{lesson.description}</p>
+        <p className="mt-4 text-sm leading-relaxed text-muted">
+          {lesson.publicationStatus === "draft"
+            ? "ฉบับร่างสำหรับฝึกปฏิบัติ เนื้อหาและแหล่งอ้างอิงยังอยู่ระหว่างตรวจสอบ"
+            : lesson.description}
+        </p>
         {lesson.epistemicTypes.length > 0 ? (
           <div className="mt-4 flex flex-wrap gap-1.5">
             {lesson.epistemicTypes.map((k) => (

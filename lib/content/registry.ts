@@ -35,6 +35,10 @@ export function lessonsOf(predicate: (l: RegistryLesson) => boolean): RegistryLe
   return registry.lessonOrder.map((id) => registry.lessons[id]!).filter(predicate);
 }
 
+export function readableLessons(): RegistryLesson[] {
+  return lessonsOf(isReadable);
+}
+
 export function publishedLessons(): RegistryLesson[] {
   return lessonsOf((l) => l.publicationStatus === "published");
 }
@@ -100,6 +104,8 @@ export function disciplineStats(disciplineId: string) {
   const lessons = disciplineLessons(disciplineId);
   return {
     total: lessons.length,
+    readable: lessons.filter(isReadable).length,
+    drafts: lessons.filter((l) => l.publicationStatus === "draft").length,
     published: lessons.filter((l) => l.publicationStatus === "published").length,
     planned: lessons.filter((l) => l.publicationStatus === "planned").length,
   };

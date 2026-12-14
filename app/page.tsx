@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { and, desc, eq, gte } from "drizzle-orm";
 import { ArrowRight, CheckCircle2, Circle, Play } from "lucide-react";
-import { getDisciplines, publishedLessons, registry } from "@/lib/content/registry";
+import { getDisciplines, readableLessons, registry } from "@/lib/content/registry";
 import { MASTERY_LEVELS, trainingTypeLabel } from "@/lib/domain/constants";
 import { planTotals } from "@/lib/domain/planner";
 import { getDb, schema } from "@/lib/server/db";
@@ -60,7 +60,7 @@ export default async function DashboardPage() {
 
   const todayMinutes = minutesByDay.get(today) ?? 0;
   const weekMinutes = [...minutesByDay.values()].reduce((s, m) => s + m, 0);
-  const published = publishedLessons();
+  const readable = readableLessons();
   const completedCount = [...progress.values()].filter((p) => p.status === "completed" && registry.lessons[p.lessonId]).length;
   const recommended = recommendNext(progress, 3);
   const totals = plan ? planTotals(plan.items) : null;
@@ -107,7 +107,7 @@ export default async function DashboardPage() {
         />
         <Stat label="ฝึกต่อเนื่อง" value={`${streak.current} วัน`} hint={`สูงสุด ${streak.longest} วัน`} />
         <Stat label="การ์ดถึงกำหนด" value={dueCount} hint="ทบทวนแบบเว้นระยะ" />
-        <Stat label="บทเรียนที่จบ" value={`${completedCount}`} hint={`จาก ${published.length} บทที่พร้อมเรียน`} />
+        <Stat label="บทเรียนที่จบ" value={`${completedCount}`} hint={`จาก ${readable.length} บทที่เปิดอ่านได้`} />
       </div>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-3">

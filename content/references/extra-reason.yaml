@@ -1,0 +1,204 @@
+- id: reason-media
+  title: Intro to Lateral Reading
+  author: Digital Inquiry Group
+  url: https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/
+  sourceType: course
+  verificationStatus: unverified
+- id: reason-logic
+  title: Introduction to Philosophy, Chapter 5 Summary
+  author: OpenStax
+  url: https://openstax.org/books/introduction-philosophy/pages/5-summary
+  sourceType: book
+  verificationStatus: unverified
+- id: reason-meta
+  title: Metacognition and self-regulation
+  author: Education Endowment Foundation
+  url: https://educationendowmentfoundation.org.uk/16-19/developing-independent-learners/metacognition-and-self-regulation
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-bias
+  title: Daniel Kahneman – Nobel Lecture
+  author: Daniel Kahneman
+  url: https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-system
+  title: "Leverage Points: Places to Intervene in a System"
+  author: Donella Meadows
+  url: https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-systems2
+  title: Guidelines for Drawing Causal Loop Diagrams
+  author: The Systems Thinker
+  url: https://thesystemsthinker.com/wp-content/uploads/2016/01/PG03E-Guidelines-for-Drawing-Causal-Loop-Diagrams.pdf
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-stats2
+  title: Introductory Statistics 2e
+  author: OpenStax
+  url: https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf
+  sourceType: book
+  verificationStatus: unverified
+- id: reason-bayes
+  title: STAT 414, Lesson 6 – Bayes’ Theorem
+  author: Penn State
+  url: https://online.stat.psu.edu/stat414/Lesson06
+  sourceType: course
+  verificationStatus: unverified
+- id: reason-science
+  title: Psychology 2e, 2.2 Approaches to Research
+  author: OpenStax
+  url: https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research
+  sourceType: book
+  verificationStatus: unverified
+- id: reason-counter
+  title: "Causal Inference: What If"
+  author: Miguel A. Hernán and James M. Robins
+  url: https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/01/hernanrobins_WhatIf_2jan24.pdf
+  sourceType: book
+  verificationStatus: unverified
+- id: reason-style
+  title: "Learning Styles: Concepts and Evidence"
+  author: Harold Pashler et al.
+  url: https://pubmed.ncbi.nlm.nih.gov/26162104/
+  sourceType: paper
+  verificationStatus: unverified
+- id: reason-memory
+  title: Psychology 2e, 8.1 How Memory Functions
+  author: OpenStax
+  url: https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions
+  sourceType: book
+  verificationStatus: unverified
+- id: reason-load
+  title: Cognitive load theory in practice – Examples for the classroom
+  author: NSW Centre for Education Statistics and Evaluation
+  url: https://education.nsw.gov.au/content/dam/main-education/about-us/educational-data/cese/2017-cognitive-load-theory-practice-guide.pdf
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-transfer
+  title: "How People Learn: Brain, Mind, Experience, and School, Chapter 3"
+  author: National Research Council
+  url: https://www.nationalacademies.org/read/9853/chapter/6
+  sourceType: book
+  verificationStatus: unverified
+- id: reason-skill
+  title: "Deliberate practice and acquisition of expert performance: a general overview"
+  author: K. Anders Ericsson
+  url: https://pubmed.ncbi.nlm.nih.gov/18778378/
+  sourceType: paper
+  verificationStatus: unverified
+- id: reason-feedback
+  title: Feedback
+  author: Education Endowment Foundation
+  url: https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-design
+  title: Principles and Frameworks
+  author: Vanderbilt University
+  url: https://www.vanderbilt.edu/cdr/module-3/principles-and-frameworks/
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-rubric
+  title: Creating and Using Rubrics
+  author: Carnegie Mellon University, Eberly Center
+  url: https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-literature
+  title: Writing a Literature Review
+  author: Purdue OWL
+  url: https://owl.purdue.edu/owl/research_and_citation/conducting_research/writing_a_literature_review.html
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-dschool
+  title: Design Thinking Bootleg
+  author: Stanford d.school
+  url: https://dschool.stanford.edu/tools/design-thinking-bootleg
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-bottle
+  title: Theory of Constraints (TOC)
+  author: Lean Production
+  url: https://www.leanproduction.com/theory-of-constraints/
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-cause
+  title: Start Your Journey with Root Cause Analysis
+  author: ASQ
+  url: https://asq.org/-/media/public/wqm/ASQ-WQM25_RCA.pdf
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-tree
+  title: Decision trees and dealing with uncertainty
+  author: The Open University
+  url: https://www.open.edu/openlearn/mod/oucontent/view.php?id=106421
+  sourceType: course
+  verificationStatus: unverified
+- id: reason-compute
+  title: Computational Thinking in Early Years
+  author: Barefoot Computing
+  url: https://www.barefootcomputing.org/my-barefoot/research-zone/early-years
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-triz
+  title: TRIZ Inventive Principles (Salamatov’s Textbook)
+  author: Osaka Gakuin University, TRIZ Home Page in Japan
+  url: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/electures/eTRIZSol0209/eInvPrinciplesSal0303.html
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-matrix
+  title: What is a Decision Matrix?
+  author: ASQ
+  url: https://asq.org/quality-resources/decision-matrix
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-fmea
+  title: DFMEA Made Simple
+  author: ASQ
+  url: https://asq.org/quality-progress/articles/dfmea-made-simple?id=f25acb0d9c354326ac374e589022f257
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-wicked
+  title: Dilemmas in a General Theory of Planning
+  author: Horst W. J. Rittel and Melvin M. Webber
+  url: https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/9/89256/files/2018/06/Rittel-and-Webber-1973-1bt313r.pdf
+  sourceType: paper
+  verificationStatus: unverified
+- id: reason-cynefin
+  title: Cynefin Domains
+  author: Cynefin.io
+  url: https://cynefin.io/wiki/Cynefin_Domains
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-cal
+  title: Forecast User Guide, Section 12.B Statistical Concepts – Probabilistic Data
+  author: ECMWF
+  url: https://confluence.ecmwf.int/spaces/FUG/pages/673551875/Section%2B12.B%2BStatistical%2BConcepts%2B-%2BProbabilistic%2BData
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-stage
+  title: Fitts & Posner Stages of Motor Skill Learning
+  author: PSIA-RM
+  url: https://www.psia-rm.org/download/resources/fall_training/PSIA-RM%20%26%20Fitts%20%26%20Posner%20Stages.pdf
+  sourceType: article
+  verificationStatus: unverified
+- id: reason-reading
+  title: How to Read a Book, Revised and Updated Edition
+  author: Mortimer J. Adler and Charles Van Doren
+  url: https://db.barbanon.org/source/00016006
+  sourceType: book
+  verificationStatus: unverified
+- id: reason-n1b
+  title: CONSORT extension for reporting N-of-1 trials (CENT) 2015 Statement
+  author: CENT Group
+  url: https://www.bmj.com/content/bmj/350/bmj.h1738.full.pdf
+  sourceType: paper
+  verificationStatus: unverified
+- id: reason-problem
+  title: What is Problem Solving?
+  author: ASQ
+  url: https://asq.org/quality-resources/problem-solving
+  sourceType: article
+  verificationStatus: unverified

@@ -1,4 +1,4 @@
-import { getDisciplines, publishedLessons, registry } from "@/lib/content/registry";
+import { getDisciplines, readableLessons, registry } from "@/lib/content/registry";
 import { JOURNAL_TYPES } from "@/lib/domain/constants";
 import { parseJsonArray } from "@/lib/server/forms";
 import { Field, Input, Select, Textarea } from "@/components/ui/form";
@@ -76,7 +76,7 @@ export function JournalForm({
         <Field label="บทเรียน" htmlFor="lessonId">
           <Select id="lessonId" name="lessonId" defaultValue={entry?.lessonId ?? ""}>
             <option value="">—</option>
-            {publishedLessons().map((l) => (
+            {readableLessons().map((l) => (
               <option key={l.id} value={l.id}>{l.titleTh}</option>
             ))}
           </Select>
