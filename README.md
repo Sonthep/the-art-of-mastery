@@ -4,8 +4,8 @@ A private, single-user web app for long-term personal development: a structured
 curriculum of 13 disciplines, a lesson reader, a training ground, a daily planner,
 spaced repetition, mastery tracking, a journal, a portfolio, and a knowledge map.
 
-It runs on **Cloudflare Workers + D1** (Free Plan compatible), is protected by
-**Cloudflare Access**, and uses **no AI APIs**. All scoring is deterministic or
+It runs on **Cloudflare Workers + D1** (Free Plan compatible), is protected by a
+built-in owner password (or **Cloudflare Access**, switchable), and uses **no AI APIs**. All scoring is deterministic or
 self-assessed.
 
 ## Quick start (local)
@@ -42,6 +42,7 @@ production it is ignored (see [SECURITY.md](SECURITY.md)).
 | `npm run db:generate` | Generate a migration from `lib/db/schema.ts` |
 | `npm run db:migrate:local` / `db:migrate:remote` | Apply migrations |
 | `npm run deploy` | Deploy the built worker (manual; never run automatically) |
+| `npm run auth:set-password` | Set/change the owner password (password mode) |
 
 ## Status
 
@@ -51,8 +52,8 @@ production it is ignored (see [SECURITY.md](SECURITY.md)).
 | Curriculum structure | 13 disciplines · 61 modules · 250 topics · 435 lessons outlined |
 | Published lessons | **22** complete 22-section lessons; 413 planned (see [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md)) |
 | References | 54 entries, **none yet marked verified** — 20 flagged `requires_verification` |
-| Tests | 43 unit tests, 14 Playwright tests, all passing |
-| Deployment | Configured, **not deployed** (see [DEPLOYMENT.md](DEPLOYMENT.md)) |
+| Tests | 55 unit tests, 14 Playwright tests, all passing |
+| Deployment | Deployed to Cloudflare Workers (`the-art-of-mastery.the-art-of-mastery.workers.dev`), password mode — see [DEPLOYMENT.md](DEPLOYMENT.md) |
 
 ## Documentation
 

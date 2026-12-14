@@ -1,10 +1,41 @@
 # Security
 
 Single-user app holding private reflections. The model is: **nobody reaches the
-app without a verified Cloudflare Access identity, and every row is scoped to
-that identity.**
+app without a verified identity (owner password session or Cloudflare Access),
+and every row is scoped to that identity.**
 
 ## Authentication
+
+Two modes, chosen by the `AUTH_MODE` var in `wrangler.jsonc`:
+
+| Mode | When | How |
+|---|---|---|
+| `password` (**current**) | No Cloudflare Zero Trust organisation (it asks for a card) | Built-in owner password, see below |
+| `access` | Zero Trust is set up | Cloudflare Access at the edge + JWT re-verified in the Worker, see below |
+
+### Password mode
+
+- Only a PBKDF2-SHA256 hash of the password is stored, in the `APP_PASSWORD_HASH`
+  Worker **secret**; it is set with `npm run auth:set-password`, which reads the
+  password with hidden input and pipes only the hash to `wrangler secret put`.
+  The password is never in the repo, logs, or chat. Minimum 12 characters.
+- 30 000 PBKDF2 iterations (about 4–5 ms) to stay inside the Workers Free CPU limit;
+  acceptable because the hash is a server-side secret and online guessing is rate-limited.
+- Sign-in sets an `HttpOnly; Secure; SameSite=Lax` cookie with an HMAC-SHA256
+  signed payload (`SESSION_SECRET` secret, ≥ 32 chars), valid 30 days. The payload
+  includes a fingerprint of the password hash, so **changing the password signs out
+  every session**. Rotating `SESSION_SECRET` does the same.
+- Lockout (`login_attempts` table): 5 wrong passwords from one IP within 15 min lock
+  that IP for 15 min; 50 failures from anywhere within 1 h lock sign-in for 30 min.
+  The global lock can be triggered by an attacker to keep the owner out temporarily;
+  it cannot be used to keep guessing.
+- `/login` and `/logout` are served by `proxy.ts` (no React), with a strict CSP;
+  `next` redirects are limited to local paths. Missing or malformed secrets fail closed (500).
+- Verified against the built worker: signed-out page views redirect to `/login`,
+  API calls get 401, wrong password 401, cross-site POST 403, 6th wrong attempt 429,
+  `next=//evil.com` → `/`, logout clears the session.
+
+### Access mode
 
 1. **Edge:** a Cloudflare Access self-hosted application protects the hostname.
 2. **Worker:** `proxy.ts` and `requireUser()` both call `authenticate()`
@@ -29,7 +60,7 @@ including a forged `alg: none` token and a spoofed email header.
 
 ### Local development bypass
 
-Allowed only when **all** hold: `AUTH_DEV_BYPASS="true"`,
+Applies to both modes. Allowed only when **all** hold: `AUTH_DEV_BYPASS="true"`,
 `ENVIRONMENT` is set and is not `production`, and the request hostname is
 loopback. `wrangler.jsonc` ships `ENVIRONMENT=production` and
 `AUTH_DEV_BYPASS=false`; `.dev.vars` is git-ignored and is never uploaded by

@@ -57,6 +57,7 @@
   "scripts": {
     "content:build": "tsx scripts/build-content.ts",
     "content:validate": "tsx scripts/build-content.ts --check",
+    "auth:set-password": "tsx scripts/set-password.ts",
     "predev": "npm run content:build",
     "dev": "vite dev",
     "prebuild": "npm run content:build",

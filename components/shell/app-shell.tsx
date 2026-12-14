@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
-import { Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from "lucide-react";
+import { LogOut, Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from "lucide-react";
 import { setTheme } from "@/lib/actions/preferences";
 import { cn } from "@/lib/utils/cn";
 import { CommandPalette } from "./command-palette";
@@ -31,10 +31,13 @@ export function AppShell({
   children,
   initialTheme,
   userEmail,
+  canSignOut = false,
 }: {
   children: ReactNode;
   initialTheme: "dark" | "light";
   userEmail: string;
+  /** Password mode only: show a sign-out button (Cloudflare Access sessions are ended at the edge). */
+  canSignOut?: boolean;
 }) {
   const pathname = usePathname();
   const [collapsed, setCollapsed] = useState(false);
@@ -162,6 +165,7 @@ export function AppShell({
           <div className={cn("flex items-center gap-1 border-t border-border p-3", collapsed ? "flex-col" : "justify-between")}>
             {!collapsed ? <span className="truncate text-[11px] text-muted" title={userEmail}>{userEmail}</span> : null}
             <div className={cn("flex gap-1", collapsed && "flex-col")}>
+              {canSignOut ? <SignOutButton /> : null}
               <button
                 type="button"
                 onClick={toggleTheme}
@@ -208,6 +212,7 @@ export function AppShell({
               {nav(false)}
               <div className="flex items-center justify-between border-t border-border p-3">
                 <span className="truncate text-[11px] text-muted">{userEmail}</span>
+                {canSignOut ? <SignOutButton /> : null}
                 <button
                   type="button"
                   onClick={toggleTheme}
@@ -283,5 +288,20 @@ export function AppShell({
 
       <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
     </ShellContext.Provider>
+  );
+}
+
+function SignOutButton() {
+  return (
+    <form method="post" action="/logout">
+      <button
+        type="submit"
+        className="rounded-md p-2 text-muted hover:bg-elevated hover:text-text"
+        aria-label="Sign out"
+        title="ออกจากระบบ"
+      >
+        <LogOut className="size-4" />
+      </button>
+    </form>
   );
 }

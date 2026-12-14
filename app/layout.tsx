@@ -7,7 +7,7 @@ import "katex/dist/katex.min.css";
 import "./globals.css";
 import { AppShell } from "@/components/shell/app-shell";
 import { getUserSettings } from "@/lib/server/user-settings";
-import { requireUser } from "@/lib/server/session";
+import { getIdentity, requireUser } from "@/lib/server/session";
 
 // Every page is personal data behind Cloudflare Access: never prerender or cache.
 export const dynamic = "force-dynamic";
@@ -22,10 +22,11 @@ export const metadata: Metadata = {
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const user = await requireUser();
   const settings = await getUserSettings();
+  const identity = await getIdentity();
   return (
     <html lang={settings.language} className={settings.theme === "light" ? "light" : "dark"}>
       <body>
-        <AppShell initialTheme={settings.theme} userEmail={user.email}>
+        <AppShell initialTheme={settings.theme} userEmail={user.email} canSignOut={identity.method === "password"}>
           {children}
         </AppShell>
       </body>

@@ -26,7 +26,21 @@ npm run deploy
 Until step 3 is done, every request returns
 `500 Server authentication is not configured` — that is intended (fail closed).
 
-## 3. Protect it with Cloudflare Access
+## 3a. Password mode (current — no Zero Trust, no card)
+
+`wrangler.jsonc` sets `"AUTH_MODE": "password"`. After the first deploy:
+
+```bash
+npm run db:migrate:remote      # includes the login_attempts table
+npm run auth:set-password      # hidden prompt; uploads APP_PASSWORD_HASH (+ SESSION_SECRET if missing)
+```
+
+Then open the site → `/login`. Run `npm run auth:set-password` again any time to
+change the password (signs out all sessions).
+
+## 3b. Cloudflare Access mode (alternative)
+
+Set `"AUTH_MODE": "access"` in `wrangler.jsonc`, then:
 
 1. Cloudflare dashboard → **Zero Trust** → Access → Applications → **Add an application → Self-hosted**.
 2. Application domain: your Worker hostname (custom domain or `the-art-of-mastery.<subdomain>.workers.dev`).

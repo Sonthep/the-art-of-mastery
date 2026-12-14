@@ -9,6 +9,7 @@
  * This module is runtime-agnostic (no Worker imports) so it can be unit tested.
  */
 import { createRemoteJWKSet, jwtVerify, type JWTPayload } from "jose";
+import { parsePasswordHash, readCookie, SESSION_COOKIE, verifySessionToken } from "./password";
 
 export interface AuthConfig {
   environment: string;
@@ -16,12 +17,31 @@ export interface AuthConfig {
   audience: string;
   devBypass: boolean;
   devUserEmail: string;
+  /** "access" (default): Cloudflare Access JWT. "password": single-owner password + signed session cookie. */
+  mode?: "access" | "password";
+  /** password mode: APP_PASSWORD_HASH secret. */
+  passwordHash?: string;
+  /** password mode: SESSION_SECRET secret (≥ 32 characters). */
+  sessionSecret?: string;
+  /** password mode: identity email for the owner's profile. */
+  ownerEmail?: string;
+}
+
+export const MIN_SESSION_SECRET_LENGTH = 32;
+
+/** True when password mode has everything it needs to run safely. */
+export function isPasswordModeConfigured(config: AuthConfig): boolean {
+  return Boolean(
+    config.passwordHash &&
+      parsePasswordHash(config.passwordHash) &&
+      (config.sessionSecret?.length ?? 0) >= MIN_SESSION_SECRET_LENGTH,
+  );
 }
 
 export interface Identity {
   email: string;
   subject: string;
-  method: "cloudflare-access" | "dev-bypass";
+  method: "cloudflare-access" | "dev-bypass" | "password";
 }
 
 export type AuthResult = { ok: true; identity: Identity } | { ok: false; status: 401 | 403 | 500; reason: string };
@@ -85,10 +105,24 @@ export async function authenticate(
   url: URL,
   headers: Headers,
   verify: JwtVerifier = verifyWithAccess,
+  nowSeconds: number = Math.floor(Date.now() / 1000),
 ): Promise<AuthResult> {
   if (isDevBypassAllowed(config, url)) {
     const email = config.devUserEmail || "owner@localhost";
     return { ok: true, identity: { email, subject: `dev:${email}`, method: "dev-bypass" } };
+  }
+
+  if (config.mode === "password") {
+    if (!isPasswordModeConfigured(config)) {
+      // Fail closed: never run password mode without a valid hash and a strong signing secret.
+      return { ok: false, status: 500, reason: "Authentication is not configured" };
+    }
+    const token = readCookie(headers, SESSION_COOKIE);
+    if (!token) return { ok: false, status: 401, reason: "Not signed in" };
+    const valid = await verifySessionToken(token, config.sessionSecret!, config.passwordHash!, nowSeconds);
+    if (!valid) return { ok: false, status: 401, reason: "Session expired or invalid" };
+    const email = (config.ownerEmail || "owner@local").toLowerCase();
+    return { ok: true, identity: { email, subject: "owner", method: "password" } };
   }
 
   const teamDomain = normalizeTeamDomain(config.teamDomain);

@@ -16,6 +16,10 @@ export function getAuthConfig(): AuthConfig {
     audience: env.CF_ACCESS_AUD ?? "",
     devBypass: env.AUTH_DEV_BYPASS === "true",
     devUserEmail: env.DEV_USER_EMAIL ?? "owner@localhost",
+    mode: env.AUTH_MODE === "password" ? "password" : "access",
+    passwordHash: env.APP_PASSWORD_HASH ?? "",
+    sessionSecret: env.SESSION_SECRET ?? "",
+    ownerEmail: env.OWNER_EMAIL ?? "owner@local",
   };
 }
 

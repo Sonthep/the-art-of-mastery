@@ -462,5 +462,16 @@ export const milestones = sqliteTable(
   ],
 );
 
+/**
+ * Failed sign-in counters for password mode (not user data; excluded from backups).
+ * key = "ip:<address>" or "global". Times are seconds since epoch.
+ */
+export const loginAttempts = sqliteTable("login_attempts", {
+  key: text("key").primaryKey(),
+  failures: integer("failures").notNull().default(0),
+  windowStart: integer("window_start").notNull(),
+  lockedUntil: integer("locked_until").notNull().default(0),
+});
+
 export type Profile = typeof profiles.$inferSelect;
 export type Settings = typeof settings.$inferSelect;

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.0 — 2026-12-14
+
+### Added
+- Password authentication mode (`AUTH_MODE="password"`) for use without Cloudflare Zero Trust:
+  PBKDF2 password hash and HMAC-signed session cookie in Worker secrets, sign-in lockout
+  (`login_attempts` table, migration 0001), `/login` and `/logout`, sign-out button,
+  `npm run auth:set-password`. Cloudflare Access mode is unchanged and still available.
+- 12 unit tests for the password mode.
+
+### Deployed
+- Cloudflare Workers + D1 (remote migrations 0000, 0001 applied).
+
 ## 0.2.0 — 2026-12-14
 
 ### Added

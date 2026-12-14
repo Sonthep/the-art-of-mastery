@@ -28,6 +28,9 @@
   // Override locally in .dev.vars (never committed).
   "vars": {
     "ENVIRONMENT": "production",
+    // "password": built-in owner password (no Cloudflare Zero Trust needed). "access": Cloudflare Access JWT.
+    // Password mode also needs the APP_PASSWORD_HASH and SESSION_SECRET secrets: run `npm run auth:set-password`.
+    "AUTH_MODE": "password",
     "CF_ACCESS_TEAM_DOMAIN": "",
     "CF_ACCESS_AUD": "",
     "AUTH_DEV_BYPASS": "false"
