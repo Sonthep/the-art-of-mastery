@@ -19,6 +19,7 @@ import rehypeKatex from "rehype-katex";
 import rehypeStringify from "rehype-stringify";
 
 export const CALLOUTS: Record<string, { label: string; tone: string }> = {
+  SOLUTION: { label: "แนวเฉลยและเหตุผล", tone: "solution" },
   NOTE: { label: "หมายเหตุ · Note", tone: "note" },
   TIP: { label: "เคล็ดลับ · Tip", tone: "tip" },
   IMPORTANT: { label: "สำคัญ · Important", tone: "important" },
@@ -54,15 +55,16 @@ function remarkCallouts() {
             const m = /^\[!([A-Z]+)\][ \t]*(.*?)(?:\r?\n|$)/.exec(text.value);
             const def = m ? CALLOUTS[m[1]!] : undefined;
             if (m && def) {
+              const solution = m[1] === "SOLUTION";
               const customTitle = m[2]?.trim();
               text.value = text.value.slice(m[0].length);
               child.data = {
-                hName: "aside",
+                hName: solution ? "details" : "aside",
                 hProperties: { className: ["callout", `callout-${def.tone}`], "data-callout": m[1]!.toLowerCase() },
               };
               const title: MdNode = {
                 type: "paragraph",
-                data: { hName: "p", hProperties: { className: ["callout-title"] } },
+                data: { hName: solution ? "summary" : "p", hProperties: { className: ["callout-title"] } },
                 children: [{ type: "text", value: customTitle || def.label }],
               };
               child.children = [title, ...(child.children ?? [])];

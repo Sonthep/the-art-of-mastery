@@ -256,6 +256,16 @@ mark.user-highlight {
 }
 
 .callout-note { border-left-color: var(--info); }
+.callout-solution { border-left-color: var(--accent); }
+.callout-solution > summary.callout-title {
+  display: list-item;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.95em;
+  letter-spacing: normal;
+  padding-block: 0.3rem;
+}
+.callout-solution > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .callout-note .callout-title { color: var(--info); }
 .callout-tip { border-left-color: var(--success); }
 .callout-tip .callout-title { color: var(--success); }

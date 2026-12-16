@@ -1,14 +1,14 @@
 # Content Backlog
 
-All 435 lessons have content. The 405 short practice drafts are readable in the private app. They need expansion, source review and editorial checks before publication.
+All 435 lessons have been expanded and published in the local catalogue. All 217 references await human verification.
 
 ## 1. Verify references
 
 See [DOI review](REFERENCE_REVIEW.md) for the 16 Crossref lookups.
 
 - [ ] Check the 26 references marked `requires_verification` in `content/references/references.yaml`
-- [ ] Check the 40 `unverified` references; promote to `verified` only after checking the source
-- [ ] Re-read the 30 published lessons for any claim that depends on an unverified detail
+- [ ] Check the 191 `unverified` references; promote to `verified` only after checking the source
+- [ ] Re-read the 435 published lessons for any claim that depends on an unverified detail
 
 ## 2. Complete learning paths
 
@@ -16,25 +16,13 @@ See [DOI review](REFERENCE_REVIEW.md) for the 16 Crossref lookups.
 - [x] `foundations-of-mastery`: all 13 steps published
 - [x] Publish at least two lessons in every discipline.
 
-## 3. Expand practice drafts
+## 3. Editorial review
 
-Use the Draft filter in Curriculum Explorer. Start with introductory lessons, verify the sources behind each claim, then expand to the 22-section standard in CONTENT_GUIDELINES.md. Each draft includes a concept, an example, a discussion question, an exercise with a rubric and two recall prompts. Of the 405 drafts, 90 have candidate readings from the catalogue and 315 have no catalogue reference yet.
+- [x] Expand all 405 drafts and check the 22 numbered sections, internal links, references, exercises and recall prompts.
+- [ ] Review the scope of evidence for each claim against its cited source.
+- [ ] Pilot exercises and adjust estimated time, answer keys and scoring criteria based on learner feedback.
 
-| Discipline | Published | Draft |
-|---|---|---|
-| wisdom | 2 | 41 |
-| thinking | 2 | 38 |
-| learning | 2 | 36 |
-| problem-solving | 2 | 28 |
-| creativity | 2 | 24 |
-| self-mastery | 2 | 30 |
-| adaptation | 2 | 19 |
-| strategy | 2 | 26 |
-| execution | 2 | 21 |
-| understanding-people | 2 | 27 |
-| expression | 6 | 68 |
-| leadership | 2 | 21 |
-| intelligence-augmentation | 2 | 26 |
+See the [full lesson index](CURRICULUM.md) for individual files.
 
 ## 4. Knowledge Library
 

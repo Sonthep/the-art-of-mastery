@@ -22,6 +22,8 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
   const discipline = one(sp.discipline);
   const level = one(sp.level);
   const status = one(sp.status);
+  const hasDrafts = Object.values(registry.lessons).some((l) => l.publicationStatus === "draft");
+  const hasPlanned = Object.values(registry.lessons).some((l) => l.publicationStatus === "planned");
   const mine = one(sp.mine);
   const filtering = Boolean(q || discipline || level || status || mine);
 
@@ -87,8 +89,8 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
           <option value="">ทุกสถานะ</option>
           <option value="available">เปิดอ่านได้ทั้งหมด</option>
           <option value="published">เผยแพร่แล้ว</option>
-          <option value="draft">ฉบับร่าง</option>
-          <option value="planned">วางแผน</option>
+          {hasDrafts || status === "draft" ? <option value="draft">ฉบับร่าง</option> : null}
+          {hasPlanned || status === "planned" ? <option value="planned">วางแผน</option> : null}
         </Select>
         <Select name="mine" defaultValue={mine} aria-label="ความก้าวหน้าของฉัน">
           <option value="">ความก้าวหน้าทั้งหมด</option>
@@ -162,7 +164,7 @@ export default async function CurriculumPage({ searchParams }: { searchParams: S
                       {d.moduleIds.length} โมดูล · {stats.total} บท
                     </span>
                     <span>
-                      เผยแพร่ {stats.published} · ร่าง {stats.drafts} · จบ {done}
+                      เผยแพร่ {stats.published}{stats.drafts ? ` · ร่าง ${stats.drafts}` : ""} · จบ {done}
                     </span>
                   </div>
                   <ProgressBar value={stats.readable ? (done / stats.readable) * 100 : 0} />

@@ -52,7 +52,7 @@ export default async function DisciplinePage({ params }: { params: Promise<{ dis
 
       <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Stat label="โมดูล" value={discipline.moduleIds.length} />
-        <Stat label="บทเรียนทั้งหมด" value={stats.total} hint={`เผยแพร่ ${stats.published} · ฉบับร่าง ${stats.drafts}`} />
+        <Stat label="บทเรียนทั้งหมด" value={stats.total} hint={stats.drafts ? `เผยแพร่ ${stats.published} · ฉบับร่าง ${stats.drafts}` : `เผยแพร่ ${stats.published}`} />
         <Stat label="เรียนจบ" value={done} />
         <Stat label="ระดับที่ประเมิน" value={level} hint={masteryLabel(level)} />
       </div>

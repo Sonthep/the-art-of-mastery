@@ -49,10 +49,10 @@ production it is ignored (see [SECURITY.md](SECURITY.md)).
 | Area | State |
 |---|---|
 | App features (all 16 spec sections) | Implemented; core flows covered by e2e tests |
-| Curriculum structure | 13 disciplines · 61 modules · 250 topics · 435 lessons outlined |
-| Published lessons | **30** complete 22-section lessons; 405 readable short practice drafts pending expansion and reference review (see [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md)) |
-| References | 66 entries, **none yet marked verified** — 26 flagged `requires_verification` |
-| Tests | 55 unit tests, Playwright browser tests including draft navigation |
+| Curriculum structure | 13 disciplines · 61 modules · 250 topics · 435 lessons |
+| Published lessons | **435** complete 22-section lessons · 461 exercises · 1,626 recall cards ([curriculum index](CURRICULUM.md)) |
+| References | 217 entries, **none yet marked verified** — 26 flagged `requires_verification` |
+| Tests | Unit tests and Playwright browser tests including pagination and lesson navigation |
 | Deployment | Deployed to Cloudflare Workers (`the-art-of-mastery.the-art-of-mastery.workers.dev`), password mode, auto-deployed on push to `main` (Workers Builds) — see [DEPLOYMENT.md](DEPLOYMENT.md) |
 
 ## Documentation

@@ -42,6 +42,10 @@ Write as a blockquote with a tag; the compiler renders a styled callout.
 
 Frontmatter `epistemicTypes` lists the types the lesson relies on.
 
+Put a worked solution after its question in a separate `> [!SOLUTION]`
+blockquote. It opens on demand in the lesson reader. Keep any scenario
+data needed to solve the problem outside the collapsible block.
+
 ## Lesson file
 
 `content/disciplines/<discipline>/lessons/<slug>.md` with YAML frontmatter.
@@ -94,7 +98,7 @@ Math: `$inline$` and `$$block$$` (KaTeX).
 
 ## References
 
-Entries in `content/references/references.yaml` carry `verificationStatus`:
+Entries in `content/references/*.yaml` carry `verificationStatus`:
 
 | Status | Meaning |
 |---|---|

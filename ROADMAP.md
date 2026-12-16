@@ -28,15 +28,15 @@
 - [x] Global search (Ctrl/Cmd+K), collapsible sidebar (Ctrl/Cmd+B), mobile nav, light/dark — e2e (palette)
 
 ### Content
-- [x] 13 disciplines with 435 readable lessons, including 405 practice drafts
-- [x] 30 published lessons (≥ 2 per discipline; both learning paths fully published)
-- [x] 66 references with honest verification status, ~40 library entries, 2 learning paths
+- [x] 13 disciplines with 435 published lessons
+- [x] 22 sections per lesson, both learning paths fully published
+- [x] 217 references with verification status, ~40 library entries, 2 learning paths
 
 ## Remaining
 
 - [x] Cloudflare deployment confirmed by browser redirect and login page response (2026-12-14).
 - [ ] Verify references (none marked `verified` yet)
-- [ ] Expand and verify the 405 short practice drafts (CONTENT_BACKLOG.md)
+- [ ] Review claims, source attribution and exercise quality in the 405 expanded lessons (CONTENT_BACKLOG.md)
 - [ ] e2e coverage for highlights, exercise submissions, plan templates, personal references/edges
 - [ ] Accessibility audit with a screen reader; keyboard pass on the knowledge map
 - [ ] Review `npm audit` (5 moderate advisories in dev/build dependencies at the time of writing)

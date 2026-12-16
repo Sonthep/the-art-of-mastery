@@ -2,7 +2,7 @@
 
 Automated Crossref lookup for all entries with DOIs. Compare the returned metadata below with the catalogue before human review. Verification flags remain unchanged.
 
-All 16 DOIs returned records. The 50 entries without DOIs remain outside this check.
+All 16 DOIs returned records. This lookup covered the original catalogue of 66 entries only. The 50 other original entries and later additions remain outside this check.
 
 - Lally et al. appeared online in 2009 and in print in 2010. Retain the print year.
 - For AI RMF, Crossref lists Tabassi as author. The catalogue lists NIST, the issuing institution. Review attribution against the [NIST publication record](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10).
