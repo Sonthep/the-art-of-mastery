@@ -557,7 +557,7 @@ versionHistory:
 - Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How Are Habits Formed: Modelling Habit Formation in the Real World. *European Journal of Social Psychology*.
 - Gollwitzer, P. M., & Sheeran, P. (2006). Implementation Intentions and Goal Achievement: A Meta-analysis of Effects and Processes.
 - Duckworth, A. L. และคณะ. Situational Strategies for Self-Control.
-- PSIA-RM. Fitts & Posner Stages of Motor Skill Learning.
+- John F. Kihlstrom · *Learning — Perceptual-Motor Learning* (สรุปสามขั้นของ Fitts & Posner)
 - Kunda, Z. (1990). The Case for Motivated Reasoning. *Psychological Bulletin*.
 - Edmondson, A. C. (1999). Psychological Safety and Learning Behavior in Work Teams.
 - National Research Council. *How People Learn: Brain, Mind, Experience, and School*, Chapter 3.

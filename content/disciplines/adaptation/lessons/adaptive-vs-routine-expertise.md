@@ -473,7 +473,7 @@ versionHistory:
 - E. Pelgrim และคณะ · [Professionals’ adaptive expertise and adaptive performance in educational and workplace settings: an overview of reviews](https://pmc.ncbi.nlm.nih.gov/articles/PMC9859848/)
 - National Research Council · *How People Learn: Brain, Mind, Experience, and School*, Chapter 3 (Learning and Transfer)
 - K. Anders Ericsson · "Deliberate practice and acquisition of expert performance: a general overview"
-- PSIA-RM · *Fitts & Posner Stages of Motor Skill Learning*
+- John F. Kihlstrom · *Learning — Perceptual-Motor Learning* (สรุปสามขั้นของ Fitts & Posner)
 - Cynefin.io · *Cynefin Domains*
 
 ## 22. แหล่งศึกษาต่อยอด · Further Reading
