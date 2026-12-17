@@ -3,6 +3,7 @@ import { env } from "cloudflare:workers";
 
 export interface AppEnv {
   DB: D1Database;
+  ASSETS?: Fetcher;
   ENVIRONMENT?: string;
   CF_ACCESS_TEAM_DOMAIN?: string;
   CF_ACCESS_AUD?: string;

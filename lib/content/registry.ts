@@ -1,19 +1,11 @@
 /**
  * Runtime access to the build-time content registry (no filesystem access).
- * Lesson bodies are code-split: each one is loaded lazily on demand.
+ * Rendered lesson bodies are served from static assets via `lib/server/lesson-body.ts`.
  */
 import registryData from "@/generated/registry.js";
-import type { LessonBody, Registry, RegistryDiscipline, RegistryLesson, RegistryTopic } from "./schema";
+import type { Registry, RegistryDiscipline, RegistryLesson, RegistryTopic } from "./schema";
 
 export const registry: Registry = registryData;
-
-const lessonBodyLoaders = import.meta.glob<{ default: LessonBody }>("/generated/lessons/*.js");
-
-export async function getLessonBody(id: string): Promise<LessonBody | null> {
-  const loader = lessonBodyLoaders[`/generated/lessons/${id}.js`];
-  if (!loader) return null;
-  return (await loader()).default;
-}
 
 export function getDisciplines(): RegistryDiscipline[] {
   return registry.disciplines;

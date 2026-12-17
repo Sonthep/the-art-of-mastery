@@ -8,11 +8,11 @@ import {
   getConcept,
   getDiscipline,
   getLesson,
-  getLessonBody,
   getReference,
   isReadable,
   registry,
 } from "@/lib/content/registry";
+import { getLessonBody } from "@/lib/server/lesson-body";
 import { renderUserMarkdown } from "@/lib/content/user-markdown";
 import { EPISTEMIC_TYPES, LEVELS, trainingTypeLabel } from "@/lib/domain/constants";
 import { getDb, schema } from "@/lib/server/db";

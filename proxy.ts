@@ -95,6 +95,13 @@ export async function proxy(request: NextRequest) {
   if (url.pathname === "/favicon.svg" && request.method === "GET") return NextResponse.next();
   const config = getAuthConfig();
 
+  // Internal compiled lesson JSON assets are fetched server-side via env.ASSETS in production;
+  // allow only in local dev bypass mode where Vite serves public/ over HTTP.
+  if (url.pathname.startsWith("/_content/")) {
+    if (isDevBypassAllowed(config, url) && request.method === "GET") return NextResponse.next();
+    return text("Not found", 404);
+  }
+
   if (config.mode === "password" && !isDevBypassAllowed(config, url)) {
     if (url.pathname === "/login") return handleLogin(request, config, url);
     if (url.pathname === "/logout") return handleLogout(request, url);

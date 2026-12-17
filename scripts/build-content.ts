@@ -22,6 +22,7 @@ const readText = async (f: string) => (await fs.readFile(f, "utf8")).replace(/\r
 const ROOT = path.resolve(import.meta.dirname, "..");
 const CONTENT = path.join(ROOT, "content");
 const OUT = path.join(ROOT, "generated");
+const PUBLIC_LESSONS = path.join(ROOT, "public", "_content", "lessons");
 const checkOnly = process.argv.includes("--check");
 
 async function walk(dir: string, exts: string[]): Promise<string[]> {
@@ -145,6 +146,8 @@ async function main() {
 
   await fs.rm(OUT, { recursive: true, force: true });
   await fs.mkdir(path.join(OUT, "lessons"), { recursive: true });
+  await fs.rm(PUBLIC_LESSONS, { recursive: true, force: true });
+  await fs.mkdir(PUBLIC_LESSONS, { recursive: true });
   // Emit ES modules (JSON.parse of a string literal is the fastest way to load large data)
   // plus .d.ts files so TypeScript never has to infer types from huge JSON.
   const asModule = (data: unknown) => `export default JSON.parse(${JSON.stringify(JSON.stringify(data))});\n`;
@@ -155,8 +158,9 @@ async function main() {
   await fs.writeFile(path.join(OUT, "search-index.d.ts"), `declare const index: ${schemaImport}.SearchDoc[];\nexport default index;\n`);
   for (const body of rendered.values()) {
     await fs.writeFile(path.join(OUT, "lessons", `${body.id}.js`), asModule(body));
+    await fs.writeFile(path.join(PUBLIC_LESSONS, `${body.id}.json`), JSON.stringify(body));
   }
-  console.log(`[content] wrote generated/ (${rendered.size} lesson bodies)`);
+  console.log(`[content] wrote generated/ and public/_content/lessons/ (${rendered.size} lesson bodies)`);
 }
 
 main().catch((err: unknown) => {
