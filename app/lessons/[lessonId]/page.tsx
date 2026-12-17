@@ -27,6 +27,7 @@ import { EmptyState, Notice, Prose } from "@/components/ui/misc";
 import { ConfirmSubmit, SubmitButton } from "@/components/ui/submit";
 import { LessonReader } from "@/components/lesson/lesson-reader";
 import { AddRecallButton, CompleteButton } from "@/components/lesson/lesson-actions";
+import { LessonAfterPanel, LessonBeforePanel } from "@/components/learning/lesson-panels";
 
 export async function generateMetadata({ params }: { params: Promise<{ lessonId: string }> }) {
   const { lessonId } = await params;
@@ -73,7 +74,6 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
 
   const { prev, next } = adjacentLessons(lesson.id);
   const level = LEVELS.find((l) => l.value === lesson.level);
-  const prerequisites = lesson.prerequisites.map((id) => registry.lessons[id]).filter(Boolean);
   const related = crossDisciplinaryLinks(lesson);
   const concepts = lesson.relatedConcepts.map((id) => getConcept(id)).filter(Boolean);
   const references = lesson.references.map((id) => getReference(id)).filter(Boolean);
@@ -127,20 +127,9 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
           เวอร์ชันเนื้อหา {lesson.contentVersion}
           {lesson.lastUpdated ? ` · ปรับปรุง ${formatDate(lesson.lastUpdated)}` : ""}
         </p>
-        {prerequisites.length > 0 ? (
-          <div className="mt-4 rounded-xl border border-accent/25 bg-accent/5 px-4 py-3 text-xs">
-            <span className="font-medium text-accent">ควรเรียนก่อน: </span>
-            {prerequisites.map((p, i) => (
-              <span key={p!.id}>
-                {i > 0 ? " · " : ""}
-                <Link href={`/lessons/${p!.id}`} className="text-text underline decoration-accent/50 underline-offset-4 hover:text-accent">
-                  {p!.titleTh}
-                </Link>
-              </span>
-            ))}
-          </div>
-        ) : null}
       </header>
+
+      <LessonBeforePanel lesson={lesson} userId={user.id} />
 
       {body ? (
         <LessonReader
@@ -209,6 +198,8 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
             </CardBody>
           </Card>
         ) : null}
+
+        {body ? <LessonAfterPanel lesson={lesson} userId={user.id} /> : null}
 
         {references.length > 0 ? (
           <Card>

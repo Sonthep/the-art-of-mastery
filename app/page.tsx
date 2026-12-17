@@ -12,7 +12,6 @@ import {
   getProgressMap,
   getStreak,
   getTrainingMinutesByDay,
-  recommendNext,
 } from "@/lib/server/data";
 import { evaluateMilestones } from "@/lib/server/milestones";
 import { getPlanForDate } from "@/lib/server/planner";
@@ -20,6 +19,7 @@ import { getContext } from "@/lib/server/user-settings";
 import { addDays, formatDate, formatDateTime, formatMinutes } from "@/lib/utils/dates";
 import { buttonVariants } from "@/components/ui/button";
 import { Card, CardBody, CardHeader } from "@/components/ui/card";
+import { RecommendedNextCard } from "@/components/learning/recommended-next-card";
 import { Badge } from "@/components/ui/badge";
 import { EmptyState, ProgressBar, Stat } from "@/components/ui/misc";
 import { DisciplineIcon } from "@/components/discipline-icon";
@@ -139,7 +139,6 @@ export default async function DashboardPage() {
   const targetPct = settings.dailyTargetMinutes > 0 ? Math.min(100, Math.round((todayMinutes / settings.dailyTargetMinutes) * 100)) : 0;
   const readable = readableLessons();
   const completedCount = [...progress.values()].filter((p) => p.status === "completed" && registry.lessons[p.lessonId]).length;
-  const recommended = recommendNext(progress, 3);
   const totals = plan ? planTotals(plan.items) : null;
   const bookmarkedLessons = [...bookmarks].map((id) => registry.lessons[id]).filter(Boolean).slice(0, 5);
   const pathways = registry.paths.slice(0, 2);
@@ -355,46 +354,7 @@ export default async function DashboardPage() {
               </CardBody>
             </Card>
 
-            <Card>
-              <CardHeader
-                title="เรียนต่อ · Recommended Next"
-                description="บทเรียนที่ค้างอยู่ก่อน แล้วจึงบทที่พื้นฐานครบแล้ว"
-                action={
-                  <Link href="/curriculum" className={buttonVariants({ variant: "ghost", size: "sm" })}>
-                    หลักสูตร <ArrowRight />
-                  </Link>
-                }
-              />
-              <CardBody className="flex flex-col gap-3">
-                {recommended.length === 0 ? (
-                  <EmptyState title="คุณเรียนครบทุกบทที่พร้อมแล้ว" description="บทเรียนใหม่จะปรากฏเมื่อเนื้อหาถูกเผยแพร่" />
-                ) : (
-                  recommended.map((l) => {
-                    const p = progress.get(l.id);
-                    const d = registry.disciplines.find((x) => x.id === l.disciplineId);
-                    return (
-                      <Link
-                        key={l.id}
-                        href={`/lessons/${l.id}`}
-                        className="group flex items-center gap-4 rounded-xl border border-border/85 bg-bg/45 px-4 py-3.5 transition-all duration-150 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-elevated/55"
-                      >
-                        <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-accent/25 bg-accent/10 text-accent transition-colors group-hover:border-accent/50 group-hover:bg-accent/15">
-                          <DisciplineIcon name={d?.icon ?? "BookOpen"} className="size-5" />
-                        </span>
-                        <div className="min-w-0 flex-1">
-                          <p className="truncate text-sm font-medium text-text group-hover:text-accent-strong">{l.titleTh}</p>
-                          <p className="mt-0.5 truncate text-xs text-muted">
-                            {d?.titleTh} · {l.title} · {l.estimatedMinutes} นาที
-                          </p>
-                          {p ? <ProgressBar value={p.progressPercent} className="mt-2.5" /> : null}
-                        </div>
-                        <ArrowRight className="size-4 shrink-0 text-muted transition-all group-hover:translate-x-0.5 group-hover:text-accent" />
-                      </Link>
-                    );
-                  })
-                )}
-              </CardBody>
-            </Card>
+            <RecommendedNextCard userId={user.id} today={today} availableMinutes={settings.dailyTargetMinutes > 0 ? Math.max(0, settings.dailyTargetMinutes - todayMinutes) : null} />
 
             <Card>
               <CardHeader title="การฝึกล่าสุด · Recent Training" description={`7 วันที่ผ่านมา ${formatMinutes(weekMinutes)}`} />

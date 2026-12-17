@@ -86,9 +86,14 @@ export default async function MapPage() {
         title="แผนที่ความรู้"
         description="เริ่มจาก 13 ศาสตร์ แล้วขยายทีละชั้น (โหลดแบบค่อยเป็นค่อยไป ไม่แสดงหลายพันโหนดพร้อมกัน) เส้นประทองคือความเชื่อมโยงข้ามศาสตร์ เส้นเขียวคือความเชื่อมโยงที่คุณสร้าง"
         actions={
-          <Link href="/library?tab=mine" className={buttonVariants({ variant: "secondary", size: "sm" })}>
-            เพิ่มความรู้ของฉัน
-          </Link>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/map/knowledge" className={buttonVariants({ variant: "secondary", size: "sm" })}>
+              กราฟองค์ความรู้
+            </Link>
+            <Link href="/library?tab=mine" className={buttonVariants({ variant: "secondary", size: "sm" })}>
+              เพิ่มความรู้ของฉัน
+            </Link>
+          </div>
         }
       />
       <KnowledgeMap data={{ ...buildMapData(), custom, customEdges }} />

@@ -15,6 +15,13 @@
       "when": 1797237629641,
       "tag": "0001_login_attempts",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797528049050,
+      "tag": "0002_learning_architecture",
+      "breakpoints": true
     }
   ]
 }

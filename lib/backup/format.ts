@@ -37,6 +37,9 @@ export const BACKUP_TABLES = {
   customKnowledgeNodes: schema.customKnowledgeNodes,
   customKnowledgeEdges: schema.customKnowledgeEdges,
   milestones: schema.milestones,
+  learningGoals: schema.learningGoals,
+  learningEvidence: schema.learningEvidence,
+  readinessOverrides: schema.readinessOverrides,
 } satisfies Record<string, SQLiteTable>;
 
 export type BackupTableName = keyof typeof BACKUP_TABLES;

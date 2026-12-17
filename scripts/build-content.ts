@@ -15,6 +15,9 @@ import { compileContent, type RawFile, type RawLessonFile } from "../lib/content
 import { estimateReading, renderLessonMarkdown } from "../lib/content/markdown";
 import { validateRegistry, type ValidationIssue } from "../lib/content/validate";
 import type { LessonBody, Registry, SearchDoc } from "../lib/content/schema";
+import { emptyLearning } from "../lib/learning/contract";
+import { importHandoff } from "../lib/learning/import";
+import { currentCommit, DEFAULT_HANDOFF_DIR, loadHandoff } from "../lib/learning/load";
 
 /** Read a text file with line endings normalised to LF (Windows editors may write CRLF, which breaks callout parsing). */
 const readText = async (f: string) => (await fs.readFile(f, "utf8")).replace(/\r\n?/g, "\n");
@@ -124,6 +127,26 @@ async function main() {
   }
 
   const all: ValidationIssue[] = [...issues, ...validateRegistry(registry, { headingsByLesson })];
+
+  // Curriculum handoff (docs/learning-architecture/curriculum). Absent → empty, honest "unavailable" state.
+  // Present but invalid → build fails, so invalid/cyclic/dangling data can never become active.
+  const handoff = await loadHandoff(path.join(ROOT, DEFAULT_HANDOFF_DIR));
+  let learning = emptyLearning();
+  if (handoff) {
+    const result = importHandoff(handoff, {
+      lessons: registry.lessons,
+      disciplineIds: registry.disciplines.map((d) => d.id),
+      currentCommit: currentCommit(ROOT),
+    });
+    for (const i of result.issues)
+      all.push({ level: i.level, code: "invalid-metadata", message: `learning handoff: ${i.message}`, file: i.file });
+    learning = result.learning;
+    console.log(
+      `[learning] handoff ${result.ok ? "imported" : "REJECTED"} (${learning.status}) · ${Object.keys(learning.lessons).length} lesson records · ${learning.relationships.length} relationships · ${learning.assessments.length} assessments · ${learning.paths.length} paths`,
+    );
+  } else {
+    console.log(`[learning] no handoff at ${DEFAULT_HANDOFF_DIR} — learning graph unavailable (content prerequisites still shown as guidance)`);
+  }
   const errors = all.filter((i) => i.level === "error");
   const warnings = all.filter((i) => i.level === "warning");
 
@@ -154,6 +177,8 @@ async function main() {
   const schemaImport = 'import("../lib/content/schema")';
   await fs.writeFile(path.join(OUT, "registry.js"), asModule(registry));
   await fs.writeFile(path.join(OUT, "registry.d.ts"), `declare const registry: ${schemaImport}.Registry;\nexport default registry;\n`);
+  await fs.writeFile(path.join(OUT, "learning.js"), asModule(learning));
+  await fs.writeFile(path.join(OUT, "learning.d.ts"), `declare const learning: import("../lib/learning/contract").CompiledLearning;\nexport default learning;\n`);
   await fs.writeFile(path.join(OUT, "search-index.js"), asModule(buildSearchIndex(registry, bodies)));
   await fs.writeFile(path.join(OUT, "search-index.d.ts"), `declare const index: ${schemaImport}.SearchDoc[];\nexport default index;\n`);
   for (const body of rendered.values()) {

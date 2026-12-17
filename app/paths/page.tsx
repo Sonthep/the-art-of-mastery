@@ -18,6 +18,16 @@ export default async function PathsPage() {
         title="เส้นทางการเรียน"
         description="ลำดับบทเรียนที่คัดเรียงข้ามศาสตร์ — ทุกขั้นชี้ไปยังบทเรียนต้นฉบับ (canonical) ไม่มีเนื้อหาซ้ำ"
       />
+      <Link
+        href="/paths/roadmap"
+        className="mb-6 flex items-center justify-between gap-3 rounded-xl border border-accent/30 bg-accent/5 px-5 py-4 transition-colors hover:border-accent/60"
+      >
+        <span>
+          <span className="block font-serif text-base font-semibold text-text">แผนที่การเรียน · Mastery Roadmap</span>
+          <span className="text-xs text-muted">6 ระยะจากรากฐานสู่การบูรณาการ · Skill Tree · ลำดับที่แนะนำพร้อมเหตุผล · ความสัมพันธ์ของบทเรียน</span>
+        </span>
+        <span className="text-accent" aria-hidden="true">→</span>
+      </Link>
       <div className="grid gap-4 md:grid-cols-2">
         {registry.paths.map((p) => {
           const done = p.steps.filter((s) => progress.get(s.lessonId)?.status === "completed").length;

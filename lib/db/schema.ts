@@ -473,5 +473,67 @@ export const loginAttempts = sqliteTable("login_attempts", {
   lockedUntil: integer("locked_until").notNull().default(0),
 });
 
+/* ---------- Learning architecture (migration 0002, additive) ---------- */
+
+/**
+ * Learner goals that drive the deterministic recommendation engine.
+ * goal_type: lesson (a lesson to reach) | discipline (focus) | interest (preference) | path (active learning path)
+ */
+export const learningGoals = sqliteTable(
+  "learning_goals",
+  {
+    id: id(),
+    userId: userId(),
+    goalType: text("goal_type").notNull(),
+    targetId: text("target_id").notNull(),
+    note: text("note"),
+    createdAt: createdAt(),
+  },
+  (t) => [uniqueIndex("learning_goals_user_target").on(t.userId, t.goalType, t.targetId)],
+);
+
+/**
+ * Lesson-level assessment evidence. evidence_class keeps objective (auto-checked),
+ * linked (self-assessed with an attached artifact) and self_reported apart.
+ * level is 0–6 (lesson mastery framework) or null when the attempt supports no level.
+ */
+export const learningEvidence = sqliteTable(
+  "learning_evidence",
+  {
+    id: id(),
+    userId: userId(),
+    lessonId: text("lesson_id").notNull(),
+    disciplineId: text("discipline_id").notNull(),
+    assessmentKey: text("assessment_key"),
+    kind: text("kind").notNull(),
+    evidenceClass: text("evidence_class").notNull(),
+    level: integer("level"),
+    passed: integer("passed", { mode: "boolean" }),
+    /** JSON object itemKey → answer */
+    responses: text("responses").notNull().default("{}"),
+    explanation: text("explanation"),
+    linkedType: text("linked_type"),
+    linkedId: text("linked_id"),
+    /** Curriculum handoff commit the assessment came from (provenance). */
+    contentRevision: text("content_revision"),
+    createdAt: createdAt(),
+  },
+  (t) => [index("learning_evidence_user_lesson").on(t.userId, t.lessonId, t.createdAt)],
+);
+
+/** Explicit diagnostic bypass / prior experience for a lesson. One per lesson; deleting it restores normal readiness. */
+export const readinessOverrides = sqliteTable(
+  "readiness_overrides",
+  {
+    id: id(),
+    userId: userId(),
+    lessonId: text("lesson_id").notNull(),
+    kind: text("kind").notNull(), // diagnostic_pass | prior_experience
+    note: text("note"),
+    createdAt: createdAt(),
+  },
+  (t) => [uniqueIndex("readiness_overrides_user_lesson").on(t.userId, t.lessonId)],
+);
+
 export type Profile = typeof profiles.$inferSelect;
 export type Settings = typeof settings.$inferSelect;

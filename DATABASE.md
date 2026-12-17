@@ -26,6 +26,11 @@ stored in D1; tables refer to content by its stable string id.
 | `personal_references` | User-added references |
 | `custom_knowledge_nodes` / `custom_knowledge_edges` | User's own map nodes and links |
 | `milestones` | Achieved milestones (computed from real data or added manually) |
+| `learning_goals` | Goal lessons, focus disciplines, interests and the active learning path (drive recommendations) — migration 0002 |
+| `learning_evidence` | Lesson-level assessment attempts (0–6), with evidence class kept separate: objective / linked / self_reported — migration 0002 |
+| `readiness_overrides` | Explicit diagnostic pass or declared prior experience per lesson — migration 0002 |
+
+Curriculum structure for the learning engine (relationships, assessments, paths, knowledge graph) is **not** stored in D1: it is compiled at build time from `docs/learning-architecture/curriculum/` — see `docs/learning-architecture/engineering/INTEGRATION.md`.
 
 Dates are stored as ISO strings: `YYYY-MM-DD` for local calendar dates (in the
 user's timezone) and full ISO timestamps for instants.
