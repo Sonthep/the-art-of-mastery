@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "0bcd307632ec5a8364614b63e61b21944be74c43",
+  "sourceScope": "content/disciplines/*/lessons/*.md (13 disciplines, 61 modules, 250 topics, 435 published lessons); content/library/concepts.yaml (40 concepts); content/references/references.yaml (217 references); content/paths/*.yaml (2 paths); lib/db/schema.ts (read-only schema audit)",
+  "totalDiscovered": 435,
+  "totalAudited": 73,
+  "totalUnavailable": 0,
+  "totalPending": 362,
+  "status": "partial",
+  "batches": [
+    "lessons/batch-01-pilot.json",
+    "lessons/batch-02-wisdom.json",
+    "lessons/batch-03-foundation-extended.json",
+    "relationships/batch-01-pilot.json",
+    "relationships/batch-02-wisdom.json",
+    "relationships/batch-03-foundation-extended.json",
+    "assessments/batch-01-pilot.json",
+    "assessments/batch-02-wisdom.json",
+    "assessments/batch-03-foundation-extended.json",
+    "paths.json",
+    "knowledge-nodes.json",
+    "knowledge-edges.json",
+    "integration-exercises.json",
+    "gaps.json"
+  ]
+}

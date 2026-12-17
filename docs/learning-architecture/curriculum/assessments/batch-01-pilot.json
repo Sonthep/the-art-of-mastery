@@ -1,0 +1,1007 @@
+[
+  {
+    "assessmentKey": "assess.learning-science.diagnostic",
+    "lessonId": "learning.learning-science.what-learning-science-tells-us",
+    "kind": "diagnostic",
+    "instructions": "ตอบคำถาม 2 ข้อโดยไม่อ้างอิงเอกสาร เพื่อประเมินความเข้าใจเรื่องผลงานระหว่างฝึกกับความสามารถที่คงอยู่",
+    "items": [
+      {
+        "itemKey": "ls-diag-1",
+        "prompt": "ผู้เรียนทำโจทย์ตามตัวอย่างในห้องได้ 100% แต่ทำโจทย์ใหม่หลักเดียวกันในสัปดาห์ถัดไปไม่ได้ ข้อใดอธิบายปรากฏการณ์นี้ได้แม่นยำที่สุด: (A) ลืมชั่วคราวทั้งหมด (B) ผลงานระหว่างฝึก (performance) สูงจากคำใบ้ในบริบท แต่ยังไม่เกิดการคงอยู่หรือการถ่ายโอน (learning & transfer) (C) ผู้เรียนไม่ถนัดวิชานี้",
+        "expectedEvidence": "เลือกคำตอบ (B) และระบุความต่างระหว่าง performance กับ retention/transfer",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ls-diag-2",
+        "prompt": "หากผู้เรียนทำโจทย์เดิมได้ในวันถัดไปแต่ทำโจทย์ใหม่ไม่ได้ ควรออกแบบชุดตรวจอย่างไรเพื่อแยกปัญหาความจำออกจากการประยุกต์",
+        "expectedEvidence": "เสนอการเปรียบเทียบผล 3 ระยะ: ทดสอบทันทีโดยไม่ดู → โจทย์เดิมหลังเว้นช่วง → โจทย์ใหม่ที่ใช้หลักเดิม",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ls-r1",
+        "description": "ระบุความต่างระหว่างผลงานระหว่างฝึกกับความสามารถที่คงอยู่ได้",
+        "masteryLevel": 1,
+        "passCondition": "ตอบข้อ ls-diag-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "ls-r2",
+        "description": "ออกแบบการตรวจแยกความจำออกจากการประยุกต์หลังเว้นช่วงได้",
+        "masteryLevel": 2,
+        "passCondition": "คำตอบข้อ ls-diag-2 ระบุทั้งการเว้นช่วงและการเปลี่ยนโจทย์โดยคงหลักการเดิม (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ls-ready-1",
+        "description": "ไม่มีบทเรียนบังคับก่อน (Entry-level Foundation)",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.active-recall.diagnostic",
+    "lessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "kind": "diagnostic",
+    "instructions": "ประเมินความเข้าใจเรื่อง Testing Effect และความสามารถเขียนคำถามดึงความรู้ เพื่อประเมินความพร้อมข้ามหรือเรียนต่อยอด",
+    "items": [
+      {
+        "itemKey": "ar-diag-1",
+        "prompt": "เหตุใดการอ่านซ้ำและไฮไลต์จึงมักสร้าง 'ภาพลวงของความเชี่ยวชาญ' (Illusion of Competence): (A) สมองเก็บข้อมูลไม่ได้เลย (B) ความคุ้นเคยเมื่อเห็นซ้ำ (recognition/fluency) ทำให้สับสนว่าดึงความรู้เองได้ (recall) (C) การไฮไลต์ทำให้เสียเวลามากกว่า",
+        "expectedEvidence": "เลือก (B) แยก recognition fluency ออกจาก active retrieval",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ar-diag-2",
+        "prompt": "เปลี่ยนคำถามจำคำนิยามว่า 'Testing Effect คืออะไร' ให้เป็นคำถามประยุกต์ 1 ข้อที่ตรวจความเข้าใจจริง",
+        "expectedEvidence": "คำถามต้องให้ผู้ตอบตัดสินใจหรืออธิบายกลไกในสถานการณ์ใหม่ ไม่ใช่ท่องนิยาม",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ar-r1",
+        "description": "ระบุกลไก Illusion of Competence และ Testing Effect ได้ถูกต้อง",
+        "masteryLevel": 1,
+        "passCondition": "ตอบ ar-diag-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "ar-r3",
+        "description": "สร้างคำถามทบทวนเชิงเหตุผล/ประยุกต์และใช้ Blank Page Recall กับเนื้อหาจริงได้",
+        "masteryLevel": 3,
+        "passCondition": "มีหลักฐานชุดคำถามประยุกต์อย่างน้อย 3 ข้อใน Review หรือ Exercise Submission (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ar-ready-1",
+        "description": "เข้าใจความต่างระหว่างความคล่องระหว่างอ่านกับความจำระยะยาว",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:learning.learning-science.what-learning-science-tells-us",
+          "diagnostic_pass:assess.active-recall.diagnostic"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.active-recall.recall",
+    "lessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "kind": "recall",
+    "instructions": "ปิดเนื้อหาแล้วตอบคำถามทบทวนความจำจากบทเรียนเพื่อทดสอบการดึงความรู้ (เชื่อมโยงกับระบบ Review เดิมในแอป)",
+    "items": [
+      {
+        "itemKey": "ar-rec-1",
+        "prompt": "วงจรการเรียนแบบระลึกเชิงรุก 5 ขั้นในบทเรียนเรียงลำดับอย่างไร: (A) อ่าน → ไฮไลต์ → สรุป → อ่านซ้ำ → สอบ (B) เรียน → ปิด → ดึง → ตรวจ → เว้นระยะ (C) ปิด → เดาก่อน → อ่าน → จดจำ → หยุด",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ar-rec-2",
+        "prompt": "ในงานวิจัยของ Roediger และ Karpicke (2006) ผลการทดสอบหลังผ่านไปหนึ่งสัปดาห์ของกลุ่มที่ทดสอบตนเองเทียบกับกลุ่มที่อ่านซ้ำเป็นอย่างไร",
+        "expectedEvidence": "ระบุว่าในระยะสั้นกลุ่มอ่านซ้ำอาจได้คะแนนใกล้เคียงหรือสูงกว่าเล็กน้อย แต่หลังผ่านไปหนึ่งสัปดาห์กลุ่มที่ฝึกดึงความจำจำได้ดีกว่าอย่างชัดเจน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ar-rec-r1",
+        "description": "ระลึกขั้นตอนวงจร 5 ขั้นและผลการทดลองหลักได้โดยไม่เปิดดูเนื้อหา",
+        "masteryLevel": 1,
+        "passCondition": "ตอบ ar-rec-1 ถูกต้อง (B) และอธิบายความต่างระยะสั้น–ระยะยาวใน ar-rec-2 ได้ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ar-rec-ready-1",
+        "description": "ศึกษาบทเรียน active-recall-and-the-testing-effect มาแล้วอย่างน้อยหนึ่งรอบ",
+        "required": false,
+        "acceptableEvidence": [
+          "in_progress:learning.active-recall.active-recall-and-the-testing-effect",
+          "completed:learning.active-recall.active-recall-and-the-testing-effect"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.spacing.practice",
+    "lessonId": "learning.spaced-repetition.the-spacing-effect",
+    "kind": "practice",
+    "instructions": "ออกแบบตารางฝึกแบบเว้นระยะที่ควบคุมเวลาเรียนรวมและระยะห่างก่อนวันใช้งานจริง",
+    "items": [
+      {
+        "itemKey": "sp-prac-1",
+        "prompt": "หากกลุ่ม A ฝึก 30 นาทีรวดเดียวเมื่อ 7 วันก่อนสอบ และกลุ่ม B ฝึก 10 นาที 3 วัน โดยรอบสุดท้ายอยู่ก่อนสอบ 10 นาที การเปรียบเทียบผลสอบมีตัวแปรกวนใด: (A) เวลาเรียนรวมต่างกัน (B) ระยะจากรอบสุดท้ายถึงวันวัดผล (retention interval) ไม่เท่ากัน (C) ไม่มีตัวแปรกวน",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "sp-prac-2",
+        "prompt": "วางตารางทบทวนรวม 60 นาทีสำหรับทักษะหรือบทเรียนที่จะใช้จริงในอีก 14 วัน โดยวางย้อนหลังจากวันใช้งานและตรึงวันทบทวนรอบสุดท้าย",
+        "expectedEvidence": "ตารางระบุวัน เวลาต่อรอบ และเหตุผลของช่องว่างระหว่างรอบ",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "sp-r2",
+        "description": "แยกระยะระหว่างรอบฝึกออกจากระยะจากรอบสุดท้ายถึงวันวัดผลได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ sp-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "sp-r3",
+        "description": "วางตารางเว้นระยะที่ปฏิบัติได้จริงและเชื่อมกับระบบ Review",
+        "masteryLevel": 3,
+        "passCondition": "ส่งตารางพร้อมบันทึกการทบทวนจริงครบอย่างน้อย 3 รอบ (self-assessed + review history)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "sp-ready-1",
+        "description": "เข้าใจหลักการดึงความจำเชิงรุก",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:learning.active-recall.active-recall-and-the-testing-effect",
+          "review_history_count>=5"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.deliberate-practice.practice",
+    "lessonId": "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+    "kind": "practice",
+    "instructions": "ระบุจุดอ่อนเฉพาะในทักษะจริง 1 อย่าง และออกแบบหน่วยฝึกพร้อมเกณฑ์วัดผล",
+    "items": [
+      {
+        "itemKey": "dp-prac-1",
+        "prompt": "แยกความแตกต่างระหว่างการฝึกแบบทำซ้ำตามความเคยชิน (naive practice) กับการฝึกอย่างตั้งใจ (deliberate practice) อย่างน้อย 3 ประเด็น",
+        "expectedEvidence": "ระบุเป้าหมายเจาะจุดอ่อนเฉพาะ มาตรฐานเทียบเคียง และการปรับแก้ตามข้อมูลย้อนกลับ",
+        "answerKey": null
+      },
+      {
+        "itemKey": "dp-prac-2",
+        "prompt": "เลือกทักษะที่กำลังฝึก ระบุจุดที่พลาดซ้ำ 1 จุด พร้อมออกแบบหน่วยฝึกช้าที่รวมบริบทก่อนเข้าจุดพลาดและวิธีเชื่อมกลับเข้าสู่งานเต็ม",
+        "expectedEvidence": "แผนฝึกที่ระบุตำแหน่งพลาด สัญญาณนำเข้า และเกณฑ์ผ่านที่สังเกตได้",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "dp-r2",
+        "description": "อธิบายองค์ประกอบของการฝึกอย่างตั้งใจแยกจากการทำซ้ำทั่วไปได้",
+        "masteryLevel": 2,
+        "passCondition": "ครอบคลุมทั้ง 3 องค์ประกอบใน dp-prac-1 (self-assessed)"
+      },
+      {
+        "criterionKey": "dp-r3",
+        "description": "ออกแบบและลงมือฝึกหน่วยย่อยพร้อมบันทึกข้อมูลย้อนกลับใน Training Ground",
+        "masteryLevel": 3,
+        "passCondition": "มีเซสชันฝึกจริงอย่างน้อย 2 ครั้งพร้อมบันทึกจุดที่แก้ได้และจุดที่ยังติด (self-assessed + session log)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "dp-ready-1",
+        "description": "พร้อมเริ่มได้ทันที (แนะนำควบคู่กับ active-recall)",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "self_assessed_with_practice_log",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.self-awareness.reflection",
+    "lessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+    "kind": "reflection",
+    "instructions": "วิเคราะห์เหตุการณ์สื่อสารจริง 1 ครั้งเพื่อแยกเจตนาภายในออกจากผลกระทบภายนอกที่คู่สนทนารับรู้",
+    "items": [
+      {
+        "itemKey": "sa-ref-1",
+        "prompt": "คำถามขอคำสะท้อนข้อใดตรงหลัก Behavior-specific Feedback Inquiry มากที่สุด: (A) 'ฉันเป็นคนไม่รับฟังใช่ไหม' (B) 'ตอนประชุมเมื่อกี้ จังหวะที่ฉันพูดแทรกก่อนเธอสรุป ทำให้เธอรู้สึกหรือทำงานต่อลำบากตรงไหนบ้าง' (C) 'เธอโกรธฉันเรื่องอะไร'",
+        "expectedEvidence": "เลือก (B) เจาะจงพฤติกรรมและเหตุการณ์โดยไม่แปะป้ายตัวตน",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "sa-ref-2",
+        "prompt": "บันทึกเหตุการณ์จริง 1 ครั้ง: (1) เจตนาภายในของคุณ (2) พฤติกรรมที่สังเกตได้ (3) คำสะท้อนจริงที่ได้จากการถามคู่สนทนา (4) พฤติกรรมเฉพาะที่จะปรับครั้งหน้า",
+        "expectedEvidence": "บันทึก Journal หรือ Exercise ที่มีข้อมูลคำสะท้อนจากผู้อื่นจริง ไม่ใช่การเดาใจเอง",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "sa-r2",
+        "description": "แยกความตระหนักรู้ภายในออกจากความตระหนักรู้ภายนอกและตั้งคำถามเจาะจงพฤติกรรมได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ sa-ref-1 ถูกต้อง (B) และแยกข้อ (1)–(2) ใน sa-ref-2 ชัดเจน"
+      },
+      {
+        "criterionKey": "sa-r3",
+        "description": "ขอคำสะท้อนจากผู้อื่นจริงและนำมาปรับพฤติกรรมในบทสนทนาถัดไป",
+        "masteryLevel": 3,
+        "passCondition": "บันทึกคำสะท้อนจริงและผลหลังการปรับพฤติกรรม (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "sa-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.attention.practice",
+    "lessonId": "self-mastery.attention-management.attention-as-a-scarce-resource",
+    "kind": "practice",
+    "instructions": "ทดสอบต้นทุนการสลับบริบทและประยุกต์ Ready-to-Resume Plan กับช่วงเรียนหรือทำงานจริง",
+    "items": [
+      {
+        "itemKey": "att-prac-1",
+        "prompt": "เมื่อปิดหน้าต่างแชตที่ยังตอบไม่เสร็จแล้วกลับเข้าประชุม ทำไมความเข้าใจประชุมจึงยังลดลง: (A) จอภาพสว่างเกินไป (B) เกิดความสนใจที่ค้างอยู่ (attention residue) แย่งพื้นที่ความจำใช้งาน (C) หูรับเสียงช้าลง",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "att-prac-2",
+        "prompt": "ทดลองทำงานเชิงลึก 30 นาทีแบบปิดแจ้งเตือน เทียบกับ 30 นาทีที่เปิดแชต บันทึกจำนวนครั้งที่ถูกดึงความสนใจ สิ่งที่พลาด และเขียน Ready-to-Resume Note 1 บรรทัดเมื่อถูกแทรกจริง",
+        "expectedEvidence": "บันทึกการเปรียบเทียบทั้งสองช่วงพร้อมตัวอย่าง Ready-to-Resume Note",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "att-r2",
+        "description": "อธิบาย attention residue และต้นทุนการสลับบริบทได้ถูกต้อง",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ att-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "att-r3",
+        "description": "ประยุกต์ batching และ ready-to-resume plan ลดการหลุดสาระในการทำงานจริง",
+        "masteryLevel": 3,
+        "passCondition": "ส่งผลบันทึกการทดลองทั้ง 2 ช่วงใน att-prac-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "att-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.emotions.understanding",
+    "lessonId": "self-mastery.emotional-regulation.understanding-emotions",
+    "kind": "understanding",
+    "instructions": "ถอดโครงสร้างอารมณ์ออกเป็น 5 องค์ประกอบจากสถานการณ์คำวิจารณ์และระบุทางเลือกนอกเหนือจากแรงกระตุ้นแรก",
+    "items": [
+      {
+        "itemKey": "emo-und-1",
+        "prompt": "จากประโยคตรวจงาน 'ส่วนวิเคราะห์ยังไม่ชัด ขาดข้อมูลสนับสนุน 2 จุด' ข้อใดคือ 'ข้อเท็จจริงตามตัวอักษร' ไม่ใช่ 'การตีความ': (A) เขาคิดว่าฉันทำงานชุ่ย (B) คอมเมนต์ระบุว่าส่วนวิเคราะห์ขาดข้อมูลสนับสนุน 2 จุด (C) งานนี้พังแล้ว",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "emo-und-2",
+        "prompt": "จากเหตุการณ์จริงในสัปดาห์นี้ แยก (1) เหตุการณ์ตามตัวอักษร (2) อาการทางกาย (3) การตีความ (4) ชื่ออารมณ์จำเพาะ (5) แรงกระตุ้นแรก vs. พฤติกรรมที่เลือกทำ",
+        "expectedEvidence": "บันทึกแยกครบทั้ง 5 ส่วนโดยใช้ชื่ออารมณ์ที่จำเพาะกว่าคำว่า 'เครียด/แย่'",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "emo-r2",
+        "description": "แยกข้อเท็จจริง อาการกาย การตีความ อารมณ์ และแรงกระตุ้นออกจากกันได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ emo-und-1 ถูกต้อง (B) และกรอกครบ 5 ส่วนใน emo-und-2"
+      },
+      {
+        "criterionKey": "emo-r3",
+        "description": "เลือกพฤติกรรมตอบสนองที่แตกต่างจากแรงกระตุ้นอัตโนมัติในเหตุการณ์จริง",
+        "masteryLevel": 3,
+        "passCondition": "มีบันทึก Emotional Reflection ครบ 3 เหตุการณ์พร้อมระบุทางเลือกใหม่ที่ใช้จริง (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "emo-ready-1",
+        "description": "แนะนำให้มีพื้นฐานการสังเกตภายในจาก internal-and-external-self-awareness",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.self-awareness.internal-and-external-self-awareness",
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.habits.practice",
+    "lessonId": "self-mastery.habit-formation.how-habits-form",
+    "kind": "practice",
+    "instructions": "ตรวจสอบความเข้าใจกลไกนิสัยตามงานวิจัยและออกแบบระบบนิสัยการฝึกประจำวัน 1 อย่าง",
+    "items": [
+      {
+        "itemKey": "hab-prac-1",
+        "prompt": "ตามงานวิจัยของ Lally และคณะ (2010) ข้อใดถูกต้องเกี่ยวกับการก่อตัวของนิสัย: (A) ใช้เวลา 21 วันเท่ากันทุกคน (B) พลาดหนึ่งวันต้องเริ่มนับศูนย์ใหม่ (C) ระยะเวลาแปรผันมากตามความซับซ้อนของพฤติกรรม และการพลาดหนึ่งครั้งไม่ทำลายกระบวนการหากกลับมาทำต่อ",
+        "expectedEvidence": "เลือก (C)",
+        "answerKey": "C"
+      },
+      {
+        "itemKey": "hab-prac-2",
+        "prompt": "ออกแบบนิสัยการฝึก 1 อย่าง โดยระบุ (1) บริบทกระตุ้นคงที่ (2) เวอร์ชันเล็กที่ใช้เวลา ≤5 นาที (3) การปรับสภาพแวดล้อมลดแรงเสียดทาน (4) แผนกลับมาทำต่อเมื่อพลาด 1 วัน",
+        "expectedEvidence": "แผนนิสัยครบทั้ง 4 องค์ประกอบที่นำไปผูกกับ Daily Planner ได้ทันที",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "hab-r2",
+        "description": "แยกนิสัยออกจากแรงจูงใจและหักล้างความเชื่อผิดเรื่อง 21 วันได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ hab-prac-1 ถูกต้อง (C)"
+      },
+      {
+        "criterionKey": "hab-r3",
+        "description": "ออกแบบและทดลองใช้นิสัยการฝึกจริงอย่างน้อย 7 วันต่อเนื่องหรือมีบันทึกการกลับมาทำต่อหลังพลาด",
+        "masteryLevel": 3,
+        "passCondition": "ส่งแผนครบ 4 ส่วนและมีประวัติฝึกจริงใน Training/Review Log (self-assessed + activity log)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "hab-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.yoniso.diagnostic",
+    "lessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "kind": "diagnostic",
+    "instructions": "ตรวจความเข้าใจหลักโยนิโสมนสิการ ความต่างจากการคิดเชิงวิพากษ์ และการทำ Reaction Audit",
+    "items": [
+      {
+        "itemKey": "yon-diag-1",
+        "prompt": "จุดต่างสำคัญที่สุดระหว่างโยนิโสมนสิการกับการคิดเชิงวิพากษ์ (Critical Thinking) ตามบทเรียนคือข้อใด: (A) โยนิโสมนสิการไม่ใช้เหตุผล (B) โยนิโสมนสิการรวมมิติเชิงจริยะ (อุปปาทกมนสิการ — คิดให้เกิดกุศลและลดทุกข์) ไม่ใช่เพียงความถูกต้องทางตรรกะ (C) การคิดเชิงวิพากษ์ใช้ได้เฉพาะในห้องเรียน",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "yon-diag-2",
+        "prompt": "เมื่อผลงานถูกปฏิเสธด้วยข้อความว่า 'ไม่เข้ากับธีมฉบับนี้' แล้วความคิดแรกผุดขึ้นว่า 'เขาไม่ชอบฉัน ฉันคงเขียนไม่ได้อีก' จงทำ Reaction Audit แยกข้อเท็จจริง การตีความ เหตุปัจจัยมากกว่าหนึ่งชั้น และทางเลือกที่เกื้อกูล",
+        "expectedEvidence": "แยกข้อความจริงออกจากการต่อเติม ระบุปัจจัยหลายชั้น และเสนอทางเลือกที่เป็นรูปธรรม",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "yon-r2",
+        "description": "อธิบายลักษณะ 4 ประการและเทียบเคียงกับ Critical Thinking อย่างซื่อตรงทางญาณวิทยาได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ yon-diag-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "yon-r4",
+        "description": "ประยุกต์ Reaction Audit วิเคราะห์เหตุปัจจัยหลายชั้นและข้อจำกัดของอคติตนเองได้",
+        "masteryLevel": 4,
+        "passCondition": "คำตอบ yon-diag-2 แยกข้อเท็จจริง–การตีความ–เหตุปัจจัย >1 ชั้น และระบุข้อมูลภายนอก (ปรโตโฆสะ) ที่ควรตรวจเพิ่ม (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "yon-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.intellectual-humility.understanding",
+    "lessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+    "kind": "understanding",
+    "instructions": "แยกสิ่งที่นับได้ ค่าประมาณ และข้อมูลที่ขาดในสถานการณ์ตัดสินใจจริง",
+    "items": [
+      {
+        "itemKey": "ih-und-1",
+        "prompt": "เหตุใดการพูดเพียงว่า 'ฉันไม่แน่ใจ' จึงยังไม่เพียงพอสำหรับความถ่อมตนทางปัญญา: (A) เพราะแสดงความอ่อนแอ (B) เพราะยังไม่ระบุว่าส่วนใดที่รู้ชัด ส่วนใดเป็นค่าประมาณ และข้อมูลใดที่จะเปลี่ยนแผนการตัดสินใจ (C) เพราะควรเดาตัวเลขเดียวให้เด็ดขาด",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ih-und-2",
+        "prompt": "เลือกการตัดสินใจหรือโครงการจริง 1 เรื่อง แบ่งบันทึกเป็น 3 ช่อง: (1) สิ่งที่รู้พร้อมหลักฐาน (2) ค่าประมาณและช่วงความคลาดเคลื่อน (3) ข้อมูลที่ขาด + คำถาม 1 ข้อที่ลดความไม่แน่นอนได้มากที่สุด",
+        "expectedEvidence": "ตาราง 3 ช่องพร้อมคำถามที่มีมูลค่าข้อมูลสูงสุด",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ih-r2",
+        "description": "แยกสิ่งที่นับได้ ค่าประมาณ และข้อมูลที่ขาดได้ชัดเจน",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ ih-und-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "ih-r3",
+        "description": "จัดทำบัญชีความรู้และเลือกคำถามลดความไม่แน่นอนก่อนลงมือทำโครงการจริง",
+        "masteryLevel": 3,
+        "passCondition": "ส่งตาราง 3 ช่องใน ih-und-2 ที่เชื่อมโยงกับงานจริง (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ih-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.arguments.understanding",
+    "lessonId": "thinking.logical-thinking.arguments-premises-and-conclusions",
+    "kind": "understanding",
+    "instructions": "ถอดโครงสร้างข้อโต้แย้ง แยกข้อสรุป ข้ออ้างตั้งต้น และสมมติฐานที่ละไว้",
+    "items": [
+      {
+        "itemKey": "arg-und-1",
+        "prompt": "ข้อความ: 'รถเที่ยวสุดท้ายออกแล้ว ดังนั้นเราต้องเดินกลับบ้าน' ข้อใดคือสมมติฐานที่ละไว้ (hidden premise): (A) รถเที่ยวสุดท้ายออกแล้ว (B) เราต้องเดินกลับบ้าน (C) ไม่มีวิธีการเดินทางอื่น (เช่น แท็กซี่หรือเพื่อนมารับ) ที่ใช้ได้ในขณะนี้",
+        "expectedEvidence": "เลือก (C)",
+        "answerKey": "C"
+      },
+      {
+        "itemKey": "arg-und-2",
+        "prompt": "เลือกข้อเสนอจากข่าวหรือที่ทำงาน 1 ย่อหน้า แล้วแยก (1) ข้อสรุป (2) ข้ออ้างตั้งต้น (3) สมมติฐานที่ละไว้อย่างน้อย 1 ข้อ พร้อมตัวอย่างแย้งที่ทำให้ข้ออ้างจริงแต่ข้อสรุปไม่จำเป็นต้องตาม",
+        "expectedEvidence": "โครงสร้าง 3 ส่วน + กรณีแย้งที่สอดคล้อง",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "arg-r2",
+        "description": "ระบุข้อสรุป ข้ออ้าง และสมมติฐานที่ละไว้ได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ arg-und-1 ถูกต้อง (C)"
+      },
+      {
+        "criterionKey": "arg-r4",
+        "description": "วิเคราะห์ข้อโต้แย้งจริงและสร้าง counterexample ทดสอบความเชื่อมโยงเหตุ–ผลได้",
+        "masteryLevel": 4,
+        "passCondition": "ส่งการวิเคราะห์ครบ 3 ส่วนพร้อมกรณีแย้งที่แม่นยำใน arg-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "arg-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.critical-thinking.diagnostic",
+    "lessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "kind": "diagnostic",
+    "instructions": "แบบประเมินความพร้อมของฐาน Critical Thinking — ใช้เพื่อทดสอบข้ามหรือยืนยันความพร้อมก่อนเข้าสู่บท Evaluating Claims and Evidence และ Verifying AI Outputs",
+    "items": [
+      {
+        "itemKey": "ct-diag-1",
+        "prompt": "การสร้างข้อโต้แย้งแบบ Steelman หมายถึงข้อใด: (A) โจมตีจุดอ่อนที่สุดของอีกฝ่าย (B) เรียบเรียงข้อโต้แย้งของฝ่ายตรงข้ามให้แข็งแรงและยุติธรรมที่สุดก่อนประเมิน (C) ปฏิเสธทุกข้ออ้างจนกว่าจะพิสูจน์ 100%",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ct-diag-2",
+        "prompt": "ตาม Delphi Report การคิดเชิงวิพากษ์ประกอบด้วย 2 ด้านใหญ่ใดที่ต้องมาคู่กัน: (A) ความจำและความเร็ว (B) ทักษะทางความคิด (Cognitive Skills) และนิสัย/ความโน้มเอียง (Dispositions) (C) ตรรกะและความไร้อารมณ์",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ct-diag-3",
+        "prompt": "ผ่าข้ออ้าง 1 ชิ้นที่คุณเห็นในสัปดาห์นี้ด้วยคำถาม 6 ข้อ (ข้ออ้างคืออะไร, หลักฐานคืออะไร, สมมติฐานแฝง, คำอธิบายทางเลือก, ใครได้ประโยชน์, ข้อมูลใดที่จะทำให้คุณเปลี่ยนใจ)",
+        "expectedEvidence": "คำตอบครบ 6 ข้อพร้อมแยกข้ออ้างออกจากตัวผู้พูด",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ct-r2",
+        "description": "เข้าใจนิยาม ทักษะ–นิสัย และหลัก Steelman ของการคิดเชิงวิพากษ์",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ ct-diag-1 (B) และ ct-diag-2 (B) ถูกต้องทั้ง 2 ข้อ (ผ่านเกณฑ์ Diagnostic Readiness สำหรับบทถัดไป)"
+      },
+      {
+        "criterionKey": "ct-r4",
+        "description": "ผ่าข้ออ้างจริงได้อย่างสมมาตรทั้งฝั่งเห็นด้วยและเห็นต่างพร้อมเสนอ Steelman",
+        "masteryLevel": 4,
+        "passCondition": "ส่งงาน Claim Dissection ครบ 6 ข้อใน ct-diag-3 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ct-ready-1",
+        "description": "แนะนำให้เข้าใจโครงสร้างข้ออ้าง–ข้อสรุป",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.logical-thinking.arguments-premises-and-conclusions",
+          "diagnostic_pass:assess.critical-thinking.diagnostic"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.evaluating-claims.diagnostic",
+    "lessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "kind": "diagnostic",
+    "instructions": "ประเมินความพร้อมเข้าเรียนบท Evaluating Claims and Evidence และทักษะการจำแนกข้ออ้าง–ประเมินหลักฐาน (ผู้ที่สอบผ่านเกณฑ์ Diagnostic สามารถเริ่มเรียนได้ทันทีแม้ยังไม่จบ what-is-critical-thinking)",
+    "items": [
+      {
+        "itemKey": "ece-diag-1",
+        "prompt": "ข้อความ 'ยอดขายเดือนนี้ลดลงเพราะเราขึ้นราคา' เป็นข้ออ้างประเภทใด และต้องการหลักฐานแบบใดเป็นหลัก: (A) ข้อเท็จจริง — แค่ดูยอดขาย (B) เหตุและผล (Causal) — การเปรียบเทียบที่ควบคุมคำอธิบายอื่นและกลไก (C) คุณค่า — ความเห็นลูกค้า",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ece-diag-2",
+        "prompt": "เมื่อต้องการตรวจความน่าเชื่อถือของเว็บไซต์ข่าวที่ไม่คุ้นเคย วิธี 'การอ่านแนวข้าง' (Lateral Reading) คือข้อใด: (A) อ่านหน้า 'เกี่ยวกับเรา' ของเว็บนั้นอย่างละเอียด (B) เปิดแท็บใหม่ค้นหาว่าแหล่งอิสระภายนอกพูดถึงเว็บไซต์นั้นอย่างไร (C) ดูความสวยงามของการออกแบบเว็บ",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ece-diag-3",
+        "prompt": "เสนอคำอธิบายทางเลือกอย่างน้อย 3 แบบ สำหรับข้ออ้างว่า 'ทีมที่ประชุมน้อยกว่าส่งงานเร็วกว่า'",
+        "expectedEvidence": "คำอธิบายทางเลือก 3 แบบที่แตกต่างกัน (เช่น ประเภทงานต่างกัน, reverse causation, ตัวแปรกวนด้านขนาดทีม)",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ece-r2",
+        "description": "จำแนกประเภทข้ออ้างและหลักการอ่านแนวข้างได้ถูกต้อง",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ ece-diag-1 (B) และ ece-diag-2 (B) ถูกต้องทั้ง 2 ข้อ"
+      },
+      {
+        "criterionKey": "ece-r4",
+        "description": "วิเคราะห์หลักฐานด้วยคำถาม 5 ข้อและเสนอคำอธิบายทางเลือก 3 แบบสำหรับข้ออ้างเชิงเหตุผล",
+        "masteryLevel": 4,
+        "passCondition": "ส่งคำอธิบายทางเลือกครบ 3 แบบใน ece-diag-3 พร้อมระบุวิธีตรวจแยก (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ece-ready-1",
+        "description": "มีพื้นฐานการคิดเชิงวิพากษ์ (ผ่านบท what-is-critical-thinking หรือผ่านแบบประเมิน Diagnostic ของบทนี้/บทพื้นฐาน)",
+        "required": true,
+        "acceptableEvidence": [
+          "completed:thinking.critical-thinking.what-is-critical-thinking",
+          "diagnostic_pass:assess.critical-thinking.diagnostic",
+          "diagnostic_pass:assess.evaluating-claims.diagnostic"
+        ]
+      },
+      {
+        "criterionKey": "ece-ready-2",
+        "description": "แนะนำให้มีพื้นฐานโครงสร้างข้ออ้าง–ข้อสรุปและ System 1/2",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.logical-thinking.arguments-premises-and-conclusions",
+          "completed:thinking.cognitive-biases.system-1-and-system-2"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.system12.understanding",
+    "lessonId": "thinking.cognitive-biases.system-1-and-system-2",
+    "kind": "understanding",
+    "instructions": "ตรวจความเข้าใจกรอบสองระบบและข้อจำกัดของการคิดช้า",
+    "items": [
+      {
+        "itemKey": "s12-und-1",
+        "prompt": "ข้อใดกล่าวถูกต้องเกี่ยวกับกรอบ System 1 และ System 2: (A) System 1 ผิดเสมอและ System 2 ถูกเสมอ (B) เป็นแบบจำลองการทำงานของความคิดอัตโนมัติกับการตรวจสอบอย่างตั้งใจ ซึ่งแม้คิดช้าก็ยังผิดได้หากตั้งตัวหารหรือสมมติฐานผิด (C) เป็นชื่อโครงสร้างสมองซีกซ้ายและขวา",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "s12-und-2",
+        "prompt": "ยกตัวอย่างการตัดสินใจจริง 1 ครั้งที่คำตอบแรกของ System 1 ด่วนสรุป พร้อมแสดงการตรวจสอบแบบ System 2 (เช่น คำนวณต้นทุนต่อหน่วยที่ใช้ได้จริงเมื่อใช้ไม่หมด)",
+        "expectedEvidence": "บันทึก 3 ช่อง: คำตอบแรก → การคำนวณ/ตรวจข้อมูล → เงื่อนไขที่อาจเปลี่ยนผล",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "s12-r2",
+        "description": "อธิบายบทบาทและข้อจำกัดของทั้ง System 1 และ System 2 ได้ถูกต้อง",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ s12-und-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "s12-r3",
+        "description": "กำหนดจุดชะลอและตรวจสอบคำตอบแรกในการตัดสินใจจริง",
+        "masteryLevel": 3,
+        "passCondition": "ส่งบันทึก 3 ช่องพร้อมเงื่อนไขที่ทำให้ต้องคำนวณใหม่ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "s12-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.systems.practice",
+    "lessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+    "kind": "practice",
+    "instructions": "จำลองสต็อก การไหล และวงจรป้อนกลับบนคิวงานจริงโดยรักษาความสม่ำเสมอของขอบเขตและหน่วยเวลา",
+    "items": [
+      {
+        "itemKey": "sys-prac-1",
+        "prompt": "ทีมมีงานค้างต้นสัปดาห์ 10 ชิ้น รับเพิ่ม 5 ชิ้น ทำเสร็จ 7 ชิ้น แต่มีงานที่ทำเสร็จแล้วถูกตีกลับมาแก้ 2 ชิ้น หากนับงานตีกลับเข้าเป็นกระแสเข้าโดยไม่กระทบยอดขอบเขต จะเกิดผลอย่างไร: (A) ยอดค้างจริงคือ 10 ชิ้น แต่ต้องแยกกระแสงานใหม่กับงานแก้เพื่อให้เห็นปัญหาคุณภาพ (B) ยอดค้างเหลือ 6 ชิ้น (C) วงจรป้อนกลับหายไป",
+        "expectedEvidence": "เลือก (A) คำนวณ 10 + 5 − 7 + 2 = 10 และแยก rework flow",
+        "answerKey": "A"
+      },
+      {
+        "itemKey": "sys-prac-2",
+        "prompt": "เลือกสต็อกจริงในชีวิตหรืองาน 1 อย่าง (เช่น งานค้าง เงินออม การ์ด Review ค้าง) วาดขอบเขตระบบ ระบุกระแสเข้า–ออกต่อสัปดาห์ และวงจรป้อนกลับ 1 วงจรที่เกิดขึ้น",
+        "expectedEvidence": "แผนผังหรือบันทึก 3 รอบที่ระบุหน่วยต่อรอบและขอบเขตคงที่",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "sys-r2",
+        "description": "คำนวณสมดุลสต็อก–กระแสและรักษาขอบเขตระบบได้ถูกต้อง",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ sys-prac-1 ถูกต้อง (A)"
+      },
+      {
+        "criterionKey": "sys-r4",
+        "description": "วิเคราะห์วงจรป้อนกลับและจุดซ่อนปัญหา (เช่น อายุงานค้าง) จากข้อมูลจริงได้",
+        "masteryLevel": 4,
+        "passCondition": "ส่งแบบจำลองสต็อก–กระแสครบ 3 รอบพร้อมระบุข้อมูลที่ยอดรวมซ่อนไว้ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "sys-ready-1",
+        "description": "Entry-level Foundation — ไม่มีบทบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.problem-id.practice",
+    "lessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "kind": "practice",
+    "instructions": "แยกอาการ ปัญหา และทางแก้แฝง แล้วเขียนข้อความปัญหาแบบช่องว่างสำหรับโจทย์จริง",
+    "items": [
+      {
+        "itemKey": "ps-prac-1",
+        "prompt": "ข้อความใดเขียนเป็น 'ข้อความปัญหาแบบช่องว่าง' ที่ไม่ปนทางแก้แฝงได้ดีที่สุด: (A) 'เราต้องซื้อซอฟต์แวร์จัดการงานใหม่' (B) 'เวลาส่งมอบงานเฉลี่ยอยู่ที่ 12 วัน ขณะที่ลูกค้าต้องการภายใน 5 วัน และยังไม่ทราบว่าขั้นใดทำให้คิวค้าง' (C) 'ทีมเราไม่มีวินัย'",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ps-prac-2",
+        "prompt": "เขียนข้อความปัญหาจริงของตน 1 เรื่องแบบระบุ สภาพปัจจุบันที่วัดได้ + สภาพเป้าหมาย + สิ่งที่ยังไม่รู้ โดยไม่มีทางแก้แฝง และเสนอการมองปัญหาเดียวกันจาก 3 มุมมอง",
+        "expectedEvidence": "ข้อความปัญหาแบบช่องว่าง + 3 มุมมองที่เปิดทางแก้ต่างกัน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ps-r2",
+        "description": "แยกข้อความปัญหาออกจากอาการและทางแก้แฝงได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ ps-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "ps-r3",
+        "description": "เขียนข้อความปัญหาแบบช่องว่างและวางกรอบใหม่จากหลายมุมมองได้จริง",
+        "masteryLevel": 3,
+        "passCondition": "ส่งข้อความปัญหาพร้อม 3 มุมมองที่ปราศจากทางแก้แฝงใน ps-prac-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ps-ready-1",
+        "description": "แนะนำให้มีพื้นฐานการแยกข้อเท็จจริงออกจากการตีความ",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.critical-thinking.what-is-critical-thinking",
+          "completed:wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.opportunity-cost.transfer",
+    "lessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+    "kind": "transfer",
+    "instructions": "ประยุกต์ต้นทุนค่าเสียโอกาสและ Sunk Cost กับการจัดสรรเวลาเรียนและงานจริง",
+    "items": [
+      {
+        "itemKey": "oc-tr-1",
+        "prompt": "คุณลงทะเบียนคอร์สออนไลน์ฟรี 5 คอร์สพร้อมกัน แต่เวลาว่างมีเพียงสัปดาห์ละ 4 ชั่วโมง ข้อใดสะท้อนหลัก Opportunity Cost ได้ตรงที่สุด: (A) คอร์สฟรีไม่มีต้นทุนจึงลงไว้ให้หมด (B) ต้นทุนแท้จริงคือเวลาและความสนใจที่ต้องสละจาก 1–2 ทักษะที่ให้ผลสูงสุด (C) ต้องเรียนให้จบทุกคอร์สเพราะสมัครไปแล้ว",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "oc-tr-2",
+        "prompt": "จัดทำ Not-to-do List อย่างน้อย 3 รายการสำหรับเดือนนี้ โดยระบุชัดว่าแต่ละข้อที่ปฏิเสธคืนเวลา/ความสนใจไปให้เป้าหมายใดที่สำคัญกว่า",
+        "expectedEvidence": "รายการ Not-to-do 3 ข้อพร้อมระบุทางเลือกที่ดีที่สุดถัดไป (trade-off) ที่ได้รับคืน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "oc-r2",
+        "description": "แยกต้นทุนค่าเสียโอกาสและต้นทุนจมออกจากต้นทุนทางบัญชีได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ oc-tr-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "oc-r4",
+        "description": "ประยุกต์ trade-off จัดสรรทรัพยากรเวลาและสร้าง Not-to-do List ที่ยึดตามจริง",
+        "masteryLevel": 4,
+        "passCondition": "ส่ง Not-to-do List พร้อมหลักฐานทบทวนหลังใช้งาน 2 สัปดาห์ใน Journal (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "oc-ready-1",
+        "description": "แนะนำให้เข้าใจความจำกัดของความสนใจและการนิยามปัญหา",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.attention-management.attention-as-a-scarce-resource",
+          "completed:problem-solving.problem-identification.what-is-a-problem",
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.if-then.practice",
+    "lessonId": "execution.implementation-intentions.if-then-planning",
+    "kind": "practice",
+    "instructions": "เปลี่ยนเป้าหมายที่คลุมเครือเป็นแผน ถ้า–แล้ว พร้อมแผนรับมืออุปสรรคที่นำไปใช้ใน Daily Planner ได้จริง",
+    "items": [
+      {
+        "itemKey": "it-prac-1",
+        "prompt": "แผนข้อใดเป็น Implementation Intention ที่ดีที่สุด: (A) 'ฉันจะเรียนให้เก่งขึ้นเดือนนี้' (B) 'ถ้าฉันมีเวลาว่าง แล้วฉันจะอ่านหนังสือ' (C) 'ถ้าฉันวางถ้วยกาแฟเช้าลงบนโต๊ะทำงานแล้ว ฉันจะเปิดหน้า Review ในแอปและทบทวน 10 การ์ดทันที'",
+        "expectedEvidence": "เลือก (C) — สัญญาณสังเกตได้ชัดและการกระทำเริ่มได้ทันที",
+        "answerKey": "C"
+      },
+      {
+        "itemKey": "it-prac-2",
+        "prompt": "เขียนแผน ถ้า–แล้ว สำหรับการฝึกของตน 2 ข้อ และแผนรับมืออุปสรรค (Coping Plan) 1 ข้อ แล้วนำไปทดสอบจริง 5 วันพร้อมบันทึกผล",
+        "expectedEvidence": "แผนครบ 3 ข้อที่มีสัญญาณสังเกตได้ + บันทึกผลการใช้งานจริง",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "it-r2",
+        "description": "แยก Implementation Intention ออกจาก Goal Intention ได้ถูกต้อง",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ it-prac-1 ถูกต้อง (C)"
+      },
+      {
+        "criterionKey": "it-r3",
+        "description": "สร้างและทดสอบแผน ถ้า–แล้ว พร้อม Coping Plan ในชีวิตจริง",
+        "masteryLevel": 3,
+        "passCondition": "ส่งแผนครบ 3 ข้อและบันทึกผลทดสอบจริงใน Daily Planner/Journal (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "it-ready-1",
+        "description": "แนะนำให้เรียนคู่กับกลไกการสร้างนิสัย (how-habits-form)",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.habit-formation.how-habits-form",
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.active-listening.practice",
+    "lessonId": "understanding-people.active-listening.foundations-of-active-listening",
+    "kind": "practice",
+    "instructions": "ฝึกการสะท้อนความและสะท้อนความรู้สึกอย่างถ่อมตนพร้อมตรวจสิ่งขัดขวางการฟังของตนเอง",
+    "items": [
+      {
+        "itemKey": "al-prac-1",
+        "prompt": "ประโยคสะท้อนความรู้สึกข้อใดสอดคล้องกับหลัก 'ตั้งข้อสันนิษฐานอย่างถ่อมตน' มากที่สุด: (A) 'คุณกำลังโกรธหัวหน้ามากแน่ ๆ' (B) 'ฟังดูเหมือนคุณรู้สึกอึดอัดและกังวลเรื่องเดดไลน์ที่ขยับเร็วขึ้น ใช่ไหมครับ' (C) 'อย่าไปเครียดเลย เดี๋ยวก็ผ่านไป'",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "al-prac-2",
+        "prompt": "ฝึกทวนความและสะท้อนความรู้สึกในบทสนทนาจริง 3 รอบ โดยรอให้อีกฝ่ายยืนยันหรือแก้ไขความเข้าใจ แล้วบันทึกสิ่งขัดขวางการฟังที่จับได้ในตนเอง",
+        "expectedEvidence": "บันทึกบทสนทนา (ไม่เปิดเผยความลับผู้อื่น) ระบุสิ่งที่ทวน คำยืนยัน/แก้ไขจากผู้พูด และสิ่งขัดขวางการฟังของตน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "al-r2",
+        "description": "แยกการฟังเพื่อเข้าใจ การสะท้อนความ และข้อจำกัดของการฟังออกจากการพยักหน้าหรือการให้คำแนะนำเร็วเกินไป",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ al-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "al-r3",
+        "description": "ประยุกต์การทวนความและตรวจความเข้าใจในบทสนทนาจริงพร้อมรับการยืนยันจากผู้พูด",
+        "masteryLevel": 3,
+        "passCondition": "บันทึกผลฝึก 3 รอบใน al-prac-2 (หมายเหตุ: self-assessed จนกว่าจะมี external peer feedback)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "al-ready-1",
+        "description": "แนะนำให้มีพื้นฐานการรู้จักตนเองและจัดการความสนใจ",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.self-awareness.internal-and-external-self-awareness",
+          "completed:self-mastery.attention-management.attention-as-a-scarce-resource",
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.verifying-ai.transfer",
+    "lessonId": "intelligence-augmentation.output-verification.verifying-ai-outputs",
+    "kind": "transfer",
+    "instructions": "ทดสอบความพร้อมด้านการคิดเชิงวิพากษ์และการประยุกต์ตารางความเสี่ยงตรวจสอบผลลัพธ์จาก AI ด้วยแหล่งอิสระ (ผู้ที่สอบผ่านเกณฑ์ Diagnostic สามารถเริ่มเรียนได้โดยไม่ต้องบังคับเรียนบทพื้นฐานซ้ำ)",
+    "items": [
+      {
+        "itemKey": "vai-tr-1",
+        "prompt": "หาก AI สร้างข้อความพร้อมอ้างอิงชื่อผู้แต่ง ปี และวารสารอย่างสวยงาม วิธีตรวจสอบใดถูกต้อง: (A) ถาม AI ตัวเดิมว่า 'แน่ใจนะว่าไม่ได้แต่งขึ้น' (B) ค้นหาชื่องานวิจัย DOI หรือแหล่งปฐมภูมิจากฐานข้อมูลภายนอกอิสระ (C) ยอมรับได้ทันทีเพราะมีรูปแบบอ้างอิงครบ",
+        "expectedEvidence": "เลือก (B)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "vai-tr-2",
+        "prompt": "จัดทำตารางระดับความเสี่ยง (ต่ำ/กลาง/สูง) สำหรับงาน 3 ประเภทที่คุณใช้หรืออาจใช้ AI ช่วย โดยระบุผลกระทบหากผิด ความยากในการตรวจจับ และขั้นตอนตรวจสอบอิสระที่สอดคล้อง",
+        "expectedEvidence": "ตารางความเสี่ยง 3 งานพร้อมแหล่งตรวจอิสระและกติกาการปกป้องข้อมูลส่วนตัว",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "vai-r2",
+        "description": "เข้าใจ Hallucination, Automation Bias และหลักการตรวจด้วยแหล่งอิสระ",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ vai-tr-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "vai-r5",
+        "description": "บูรณาการ Critical Thinking, Lateral Reading และ Risk Management ตรวจสอบผลลัพธ์ AI ในงานจริงได้สม่ำเสมอ",
+        "masteryLevel": 5,
+        "passCondition": "ส่งตารางความเสี่ยงใน vai-tr-2 พร้อมหลักฐาน Citation Check จริงที่จับความคลาดเคลื่อนหรือยืนยันแหล่งปฐมภูมิได้ (self-assessed / portfolio evidence)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "vai-ready-1",
+        "description": "มีพื้นฐานการคิดเชิงวิพากษ์ (ผ่านบท what-is-critical-thinking หรือผ่าน Diagnostic)",
+        "required": true,
+        "acceptableEvidence": [
+          "completed:thinking.critical-thinking.what-is-critical-thinking",
+          "diagnostic_pass:assess.critical-thinking.diagnostic",
+          "diagnostic_pass:assess.verifying-ai.transfer"
+        ]
+      },
+      {
+        "criterionKey": "vai-ready-2",
+        "description": "แนะนำให้มีทักษะ SIFT และการประเมินหลักฐาน (evaluating-claims-and-evidence)",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.critical-thinking.evaluating-claims-and-evidence"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  }
+]

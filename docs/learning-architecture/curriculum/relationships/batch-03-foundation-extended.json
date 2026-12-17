@@ -1,0 +1,242 @@
+[
+  {
+    "sourceLessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "targetLessonId": "thinking.metacognition.thinking-about-thinking",
+    "type": "recommended_prerequisite",
+    "reason": "ประสบการณ์เห็นภาพลวงของความเชี่ยวชาญผ่านการปิดตำราดึงความรู้เป็นฐานตรงของทักษะอภิปัญญาในการเฝ้าดูความเข้าใจและปรับวิธีเรียน",
+    "evidence": [
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §5, §16: Illusion of Competence เชื่อมตรงถึง metacognition",
+      "content/disciplines/thinking/lessons/thinking-about-thinking.md §1, §11: ความคุ้นตาทำให้ประเมินความเข้าใจสูงเกินไป จึงต้องปิดเล่มทดสอบ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.attention-management.attention-as-a-scarce-resource",
+    "targetLessonId": "learning.cognitive-load.cognitive-load-theory",
+    "type": "recommended_prerequisite",
+    "reason": "การเข้าใจว่าความสนใจมีจำกัดและถูกกินด้วยสิ่งรบกวนปูพื้นสู่สถาปัตยกรรมความจำใช้งานและภาระส่วนเกินใน Cognitive Load Theory",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §2, §5: ความสนใจมีขีดจำกัดและสูญเสียจากบริบทที่สลับไปมา",
+      "content/disciplines/learning/lessons/cognitive-load-theory.md §2, §5: ข้อจำกัดความจำใช้งาน ~4 หน่วยและผลของการแยกความสนใจ (split-attention)"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+    "targetLessonId": "learning.feedback-loops.fast-specific-actionable-feedback",
+    "type": "recommended_prerequisite",
+    "reason": "การฝึกอย่างตั้งใจระบุว่าต้องแก้ซ้ำตามข้อมูลย้อนกลับ บทผลป้อนกลับขยายรายละเอียดวิธีออกแบบข้อมูลย้อนกลับที่เร็ว เจาะจง และนำไปใช้ได้จริง",
+    "evidence": [
+      "content/disciplines/learning/lessons/what-deliberate-practice-is-and-is-not.md §2: การฝึกอย่างจงใจมุ่งจุดอ่อนเฉพาะและแก้ซ้ำตามข้อมูลย้อนกลับ",
+      "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md §2, §16: เชื่อมตรงกับ deliberate-practice"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.learning-science.what-learning-science-tells-us",
+    "targetLessonId": "learning.knowledge-transfer.near-and-far-transfer",
+    "type": "recommended_prerequisite",
+    "reason": "บทวิทยาศาสตร์การเรียนรู้วางกรอบตรวจโจทย์ใหม่หลังเว้นช่วง ส่วนบทการถ่ายโอนใกล้และไกลขยายสู่การแยกลักษณะผิว โครงสร้างลึก และคุณสมบัติที่ย้ายไม่ได้",
+    "evidence": [
+      "content/disciplines/learning/lessons/what-learning-science-tells-us.md §2, §5: แยกความจำออกจากความสามารถนำไปใช้กับสถานการณ์ที่เปลี่ยน",
+      "content/disciplines/learning/lessons/near-and-far-transfer.md §2, §5: ตาราง 5 มิติของระยะถ่ายโอนและ surface vs. deep structure"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.logical-thinking.arguments-premises-and-conclusions",
+    "targetLessonId": "thinking.logical-thinking.deduction-induction-and-abduction",
+    "type": "recommended_prerequisite",
+    "reason": "ต้องแยกข้ออ้างตั้งต้น ข้อสรุป และกฎที่ละไว้ได้ก่อน จึงจะจำแนกได้ว่าความสัมพันธ์ระหว่างกฎกับข้อสังเกตเป็นนิรนัย อุปนัย หรือการอนุมานหาคำอธิบาย",
+    "evidence": [
+      "content/disciplines/thinking/lessons/arguments-premises-and-conclusions.md §2, §5: โครงสร้างข้ออ้างตั้งต้น ข้อสรุป และความเชื่อมโยง",
+      "content/disciplines/thinking/lessons/deduction-induction-and-abduction.md §2, §5: ชนิดการอนุมานดูจากบทบาทของกฎและข้อมูล"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.cognitive-biases.system-1-and-system-2",
+    "targetLessonId": "thinking.cognitive-biases.confirmation-bias",
+    "type": "recommended_prerequisite",
+    "reason": "ความเข้าใจการทำงานอัตโนมัติของ System 1 และต้นทุนของการตรวจสอบใน System 2 ช่วยอธิบายว่าเหตุใดสมองจึงเผลอเลือกค้นและจำข้อมูลที่เข้าข้างความเชื่อเดิม",
+    "evidence": [
+      "content/disciplines/thinking/lessons/system-1-and-system-2.md §2, §5: การตอบเร็วจากแบบแผนคุ้นเคยกับการตรวจช้า",
+      "content/disciplines/thinking/lessons/confirmation-bias.md §2, §5: เลือกค้น ตีความ และจำข้อมูลที่เข้าข้างความเชื่อเดิม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "targetLessonId": "thinking.first-principles.reasoning-from-first-principles",
+    "type": "recommended_prerequisite",
+    "reason": "ทักษะตรวจหาสมมติฐานที่ซ่อนอยู่จากการคิดเชิงวิพากษ์เป็นฐานให้แยกหน้าที่จำเป็นออกจากธรรมเนียมปฏิบัติเดิมในการคิดจากหลักการพื้นฐานแรก",
+    "evidence": [
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §5: การแยกสมมติฐานที่ไม่ได้พูดออกมา",
+      "content/disciplines/thinking/lessons/reasoning-from-first-principles.md §2, §5: ตั้งต้นจากหน้าที่จำเป็นและแยกข้อบังคับออกจากวิธีเดิม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+    "targetLessonId": "thinking.mental-models.what-are-mental-models",
+    "type": "complementary_lesson",
+    "reason": "ทั้งสองบทใช้ภาพจำลองปริมาณสะสม–กระแสไหล (น้ำในถัง/งานค้าง) คู่กัน โดยบทโมเดลความคิดช่วยชี้ขอบเขตและคำถามที่แบบจำลองแต่ละชิ้นตอบไม่ได้",
+    "evidence": [
+      "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md §9: ตัวอย่างน้ำในถังและงานค้าง",
+      "content/disciplines/thinking/lessons/what-are-mental-models.md §1, §16: กรณีงานค้างเป็นน้ำในถัง และเชื่อมไป theory-of-constraints-finding-the-bottleneck เช่นเดียวกัน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.habit-formation.how-habits-form",
+    "targetLessonId": "self-mastery.discipline.discipline-as-systems-not-willpower",
+    "type": "recommended_prerequisite",
+    "reason": "การเข้าใจกลไกบริบท–การตอบสนองของนิสัยปูทางสู่การออกแบบระบบวินัย 3 โหมด (วันปกติ วันยุ่ง ทางกลับ) ด้วยแบบจำลอง B = MAP",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §2, §5: กลไกตัวกระตุ้นและการลดแรงเสียดทาน",
+      "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md §5, references: wood-neal-2007-habits, lally-2010-habit-formation"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+    "targetLessonId": "self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+    "type": "recommended_prerequisite",
+    "reason": "ความตระหนักรู้ภายในเรื่องคุณค่าและเจตนาของตนช่วยให้แยกชั้นแรงจูงใจ (สนุก เห็นคุณค่า หรือถูกกดดัน) ได้แม่นยำไม่หลอกตัวเอง",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/internal-and-external-self-awareness.md §2: ความตระหนักภายในเห็นเจตนา คุณค่า และแรงขับ",
+      "content/disciplines/self-mastery/lessons/intrinsic-and-extrinsic-motivation.md §6, §12: แยกเหตุผลเป็นชั้นและระวังการให้เหตุผลเข้าข้างตัวเอง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.emotional-regulation.understanding-emotions",
+    "targetLessonId": "self-mastery.emotional-regulation.cognitive-reappraisal",
+    "type": "recommended_prerequisite",
+    "reason": "การถอดองค์ประกอบอารมณ์ให้เห็นขั้น 'การตีความ' แยกจากสิ่งเร้าและอาการกายเป็นฐานตรงของการปรับความหมายใน Cognitive Reappraisal",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md §5–§6: แยกเหตุ การตีความ อาการกาย และแรงกระตุ้น",
+      "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md §5, §16: ทำงานที่ขั้นการประเมินความหมาย และเชื่อมตรงถึง understanding-emotions"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+    "targetLessonId": "execution.goal-setting.goal-setting-theory",
+    "type": "cross_disciplinary_connection",
+    "reason": "Goal-setting Theory ระบุว่าความผูกพันต่อเป้า (goal commitment) เป็นตัวแปรกำกับสำคัญ ซึ่งขึ้นตรงกับความสำคัญและการเห็นคุณค่าด้วยตนเองจากบทแรงจูงใจ",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/intrinsic-and-extrinsic-motivation.md §2, §5: แรงจูงใจภายนอกแบบเห็นคุณค่า (identified) และหน้าให้ข้อมูลของเกณฑ์",
+      "content/disciplines/execution/lessons/goal-setting-theory.md §5–§6: ความผูกพันต่อเป้ามาก่อนตัวเลข"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.feedback-loops.fast-specific-actionable-feedback",
+    "targetLessonId": "execution.goal-setting.goal-setting-theory",
+    "type": "cross_disciplinary_connection",
+    "reason": "เป้าหมายที่ไม่มีข้อมูลย้อนกลับเป็นเพียงความหวัง และข้อมูลย้อนกลับจะมีความหมายได้เมื่อมีเป้าหมายเป็นมาตรฐานเทียบ ทั้งสองบทจึงเป็นสองด้านของวงจรเดียวกัน",
+    "evidence": [
+      "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md §5: ข้อมูลย้อนกลับตอบว่าเป้าหมายอยู่ที่ใด ตอนนี้อยู่ตรงไหน และขั้นต่อไปคืออะไร",
+      "content/disciplines/execution/lessons/goal-setting-theory.md §2, §6 #3: เป้าเป็นมาตรฐานของข้อมูลย้อนกลับ และเป้าไม่มีข้อมูลย้อนกลับเป็นแค่ความหวัง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.discipline.discipline-as-systems-not-willpower",
+    "targetLessonId": "execution.implementation-intentions.if-then-planning",
+    "type": "practical_application",
+    "reason": "บทวินัยเชิงระบบอ้างอิงแผน 'ถ้า–แล้ว' (Gollwitzer, 1999) เป็นกลไกหลักในการผูกตัวกระตุ้นเข้ากับการลงมือทำในวันปกติและวันยุ่ง",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md §6 #2, references: gollwitzer-1999-implementation-intentions",
+      "content/disciplines/execution/lessons/if-then-planning.md §2, §5: โครงสร้าง ถ้า [สถานการณ์] แล้ว [พฤติกรรม]"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "execution.goal-setting.goal-setting-theory",
+    "targetLessonId": "execution.implementation-intentions.if-then-planning",
+    "type": "recommended_prerequisite",
+    "reason": "การตั้งเป้าหมายที่เจาะจงและเลือก Learning vs. Performance Goal ให้ชัดก่อน ช่วยให้การแปลงเป้าเป็นแผน ถ้า–แล้ว ทำได้แม่นยำและตรงจุด",
+    "evidence": [
+      "content/disciplines/execution/lessons/goal-setting-theory.md §16, references: gollwitzer-1999-implementation-intentions และลิงก์ไป if-then-planning"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "targetLessonId": "self-mastery.emotional-regulation.cognitive-reappraisal",
+    "type": "cross_disciplinary_connection",
+    "reason": "การแยกข้อเท็จจริงออกจากการตีความในโยนิโสมนสิการและคติเอพิกเตตุสเชื่อมตรงกับการสร้างสองสมมติฐานและแยกเนื้อหาจากน้ำเสียงใน Cognitive Reappraisal",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §6 #3: แยกข้อเท็จจริงออกจากการตีความ",
+      "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md §5–§6, references: epictetus-enchiridion, wisdom-reader-cbt"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+    "targetLessonId": "thinking.metacognition.thinking-about-thinking",
+    "type": "cross_disciplinary_connection",
+    "reason": "การแยกสิ่งที่รู้ ค่าประมาณ และข้อมูลที่ขาดในความถ่อมตนทางปัญญาทำงานคู่กับการเฝ้าดูและทดสอบความเข้าใจตนเองในอภิปัญญา",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/knowing-the-limits-of-your-knowledge.md §2, §5: เฝ้าดูความรู้ของตนและตรวจความมั่นใจกับหลักฐาน",
+      "content/disciplines/thinking/lessons/thinking-about-thinking.md §2, §11: เฝ้าติดตามวิธีคิดและรู้ทันความคุ้นตาหลอก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.cognitive-biases.confirmation-bias",
+    "targetLessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "type": "complementary_lesson",
+    "reason": "การรู้ทันอคติยืนยันความเชื่อช่วยให้ผู้เรียนใช้คำถามตรวจหลักฐาน 5 ข้อและ SIFT กับความเชื่อของตนเองได้เป็นธรรมเท่ากับข้ออ้างของผู้อื่น",
+    "evidence": [
+      "content/disciplines/thinking/lessons/confirmation-bias.md §5: น้ำหนักหลักฐานควรขึ้นกับความสามารถแยกคำอธิบาย ไม่ขึ้นกับว่าตรงใจหรือไม่",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §5–§6: ประเมินคุณภาพหลักฐานและตรวจหาข้อมูลค้าน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.philosophy.what-is-philosophy",
+    "targetLessonId": "thinking.first-principles.reasoning-from-first-principles",
+    "type": "cross_disciplinary_connection",
+    "reason": "การตั้งคำถามกับสมมติฐานพื้นฐานและนิยามในปรัชญาเชื่อมตรงกับการแยกข้อบังคับจำเป็นออกจากธรรมเนียมเดิมใน First Principles",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/what-is-philosophy.md §2, §5: ตั้งคำถามต่อสมมติฐานและนิยามพื้นฐาน",
+      "content/disciplines/thinking/lessons/reasoning-from-first-principles.md §2, §5: แยกความจำเป็นออกจากธรรมเนียมเดิม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.cognitive-load.cognitive-load-theory",
+    "targetLessonId": "learning.knowledge-transfer.near-and-far-transfer",
+    "type": "complementary_lesson",
+    "reason": "การลดภาระส่วนเกินเปิดพื้นที่ความจำใช้งานให้ผู้เรียนสร้างสคีมาโครงสร้างลึก ซึ่งเป็นเงื่อนไขจำเป็นของการถ่ายโอนความรู้ข้ามบริบท",
+    "evidence": [
+      "content/disciplines/learning/lessons/cognitive-load-theory.md §5: การเรียนรู้คือการสร้างสคีมาในความจำระยะยาว",
+      "content/disciplines/learning/lessons/near-and-far-transfer.md §6, §16: เรียนให้เห็นโครงสร้างลึกผ่านหลายตัวอย่างและเชื่อมไป schemas-and-mental-representations"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.metacognition.thinking-about-thinking",
+    "targetLessonId": "learning.feedback-loops.fast-specific-actionable-feedback",
+    "type": "complementary_lesson",
+    "reason": "อภิปัญญาคือกลไกสร้างผลป้อนกลับระดับการกำกับตนเอง (self-regulation feedback) ที่ทำให้ผู้เรียนตรวจงานตนเองได้โดยไม่ต้องรอผู้สอนบอกทุกครั้ง",
+    "evidence": [
+      "content/disciplines/thinking/lessons/thinking-about-thinking.md §5: การเฝ้าดูตนให้ข้อมูล และการกำกับเปลี่ยนการกระทำตามข้อมูลนั้น",
+      "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md §5, §11: ระดับการกำกับตนเอง (วิธีตรวจงานของตัวเอง)"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.discipline.discipline-as-systems-not-willpower",
+    "targetLessonId": "self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+    "type": "complementary_lesson",
+    "reason": "บทวินัยเชิงระบบชี้ชัดใน §12 และ §15 ว่าระบบทำให้ทำซ้ำได้ง่ายแต่ต้องตรวจแรงจูงใจภายในและคุณค่าของกิจกรรมควบคู่กันเพื่อไม่ให้ทำเรื่องที่ไม่คุ้มค่าอย่างสม่ำเสมอ",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md §12, §15: ระบุชัดให้ใช้คู่กับแรงจูงใจภายในและภายนอก"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

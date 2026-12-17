@@ -1,0 +1,201 @@
+[
+  {
+    "gapKey": "gap.prereq-sparsity-curriculum-wide",
+    "description": "420 จาก 435 บทเรียน (96.6%) ยังไม่มี prerequisites ใน frontmatter และทั้งหลักสูตรมี cross-disciplinary prerequisite เพียง 2 เส้น ทำให้ระบบแนะนำลำดับและความพร้อมขาดกราฟความสัมพันธ์จริง",
+    "affectedLessonIds": [
+      "learning.spaced-repetition.the-spacing-effect",
+      "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+      "self-mastery.emotional-regulation.understanding-emotions",
+      "problem-solving.problem-identification.what-is-a-problem",
+      "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+      "execution.implementation-intentions.if-then-planning",
+      "understanding-people.active-listening.foundations-of-active-listening"
+    ],
+    "reason": "ใน Stage 0 Audit พบว่ามีเพียง 15 บทเรียนที่มี prerequisites (รวม 16 เส้น) ขณะที่เนื้อหาจริงใน §1 และ §16 อ้างอิงความสัมพันธ์ข้ามบทเรียนและข้ามศาสตร์จำนวนมาก",
+    "priority": "high",
+    "proposedAction": "ทยอย audit และส่งมอบ typed relationships แบบ batch (เริ่มจาก batch-01-pilot.json 22 เส้น แล้วขยาย batch-02 ถึง batch-15) โดยจำกัด required_prerequisite เฉพาะกรณีจำเป็นจริง",
+    "evidence": [
+      "G0 Registry Audit: existingPrereqEdges=16, missingFrontmatter.prerequisites=420/435, crossDiscPrereqCount=2"
+    ]
+  },
+  {
+    "gapKey": "gap.wisdom-missing-related-lessons",
+    "description": "42 จาก 43 บทเรียนในศาสตร์ wisdom มี frontmatter relatedLessons และ relatedConcepts ว่างเปล่า (มีเฉพาะ yoniso-manasikara-wise-attention บทเดียวที่มีข้อมูลครบ)",
+    "affectedLessonIds": [
+      "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+      "wisdom.philosophy.what-is-philosophy",
+      "wisdom.epistemology.what-does-it-mean-to-know",
+      "wisdom.stoicism.the-dichotomy-of-control",
+      "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+      "wisdom.judgment.judgment-under-noise-and-bias",
+      "wisdom.meaning-of-life.writing-your-personal-philosophy"
+    ],
+    "reason": "ศาสตร์อื่นเกือบทั้งหมดมี relatedLessons เกือบ 100% แต่ wisdom ขาดการเชื่อมโยงใน frontmatter ทำให้กราฟความรู้ของ wisdom โดดเดี่ยวเกินจริง — ขณะนี้ batch-02-wisdom ได้สร้าง overlay 42 relationships และ knowledge nodes/edges ครบแล้ว แต่ไฟล์ frontmatter เดิมยังไม่ถูกแก้ไขตามขอบเขต read-only",
+    "priority": "high",
+    "proposedAction": "นำ relationships/batch-02-wisdom.json และ knowledge-nodes/edges.json เข้าสู่ระบบ overlay ของแอป และให้เจ้าของหลักสูตรพิจารณา sync กลับเข้า frontmatter ตาม enrichment/batch-02-wisdom.md",
+    "evidence": [
+      "G0 Registry Audit: wisdom withRelated=1/43, withConcepts=1/43, withPrereq=0/43",
+      "Batch 02 Audit: 41/41 remaining wisdom lessons confirmed empty frontmatter links; bridged via relationships/batch-02-wisdom.json (42 edges)"
+    ]
+  },
+  {
+    "gapKey": "gap.tier-b-foundation-depth",
+    "description": "หลัง Scope Adjustment (Foundation First) บทเรียน Core Foundation ระดับ Tier B ทั้ง 7 บทได้รับการยกระดับเป็นเนื้อหา Tier A (v1.2) ครบ 14/14 แล้ว แต่ยังเหลือบทเรียน Extended Foundation ระดับ Tier B อีก 8 บท (3 บทใน wisdom และ 5 บทใน thinking) ที่ยังเป็นฉบับกระชับ (3,648–5,443 อักขระ)",
+    "affectedLessonIds": [
+      "wisdom.philosophy.what-is-philosophy",
+      "wisdom.epistemology.justification-evidence-and-belief",
+      "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+      "thinking.metacognition.thinking-about-thinking",
+      "thinking.logical-thinking.deduction-induction-and-abduction",
+      "thinking.cognitive-biases.confirmation-bias",
+      "thinking.first-principles.reasoning-from-first-principles",
+      "thinking.mental-models.what-are-mental-models"
+    ],
+    "reason": "Core Foundation (14/14) พร้อมเรียนระดับ Flagship แล้ว ขณะที่ Extended Foundation 8/16 เป็น Tier A และอีก 8/16 เป็น Tier B ที่รอการยกระดับต่อหากต้องการความลึกเท่ากันทั้ง 30 บท",
+    "priority": "medium",
+    "proposedAction": "ใช้ enrichment/batch-02-wisdom.md และ enrichment/batch-03-foundation-extended.md เป็นแนวทางยกระดับ 8 บท Tier B ของ Extended Foundation ในรอบถัดไป",
+    "evidence": [
+      "Core Foundation v1.2 Upgrade (2026-12-18): 14/14 Core Foundation lessons upgraded to Tier A flagship depth and passed content:validate",
+      "Extended Foundation Audit: 8 Tier A (11,525–17,348 body chars) vs. 8 Tier B (3,648–5,443 body chars)"
+    ]
+  },
+  {
+    "gapKey": "gap.concept-linking-sparsity",
+    "description": "407 จาก 435 บทเรียน (93.6%) ไม่มี relatedConcepts ใน frontmatter และหลายแนวคิดใน content/library/concepts.yaml (40 รายการ) มี relatedLessons=0",
+    "affectedLessonIds": [
+      "learning.learning-science.what-learning-science-tells-us",
+      "learning.spaced-repetition.the-spacing-effect",
+      "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+      "self-mastery.self-awareness.internal-and-external-self-awareness",
+      "self-mastery.attention-management.attention-as-a-scarce-resource",
+      "self-mastery.emotional-regulation.understanding-emotions",
+      "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+      "thinking.logical-thinking.arguments-premises-and-conclusions",
+      "thinking.cognitive-biases.system-1-and-system-2",
+      "thinking.systems-thinking.stocks-flows-and-feedback-loops"
+    ],
+    "reason": "ขาดการเชื่อมโยงระหว่าง 40 Library Concepts กับบทเรียนจริง ทำให้ Knowledge Map แสดงความสัมพันธ์เชิงมโนทัศน์ได้จำกัด",
+    "priority": "high",
+    "proposedAction": "ใช้ knowledge-nodes.json และ knowledge-edges.json เป็นโครงสร้างเชื่อมต่อแนวคิด–ทักษะ–หลักการ–บทเรียน และขยาย mapping ใน batch ถัดไป",
+    "evidence": [
+      "G0 Registry Audit: missingFrontmatter.relatedConcepts=407/435; concepts such as model-feedback-loops, model-compounding, model-pareto, model-occams-razor have relatedLessons=0"
+    ]
+  },
+  {
+    "gapKey": "gap.reference-verification-zero",
+    "description": "แหล่งอ้างอิงทั้งหมด 217 รายการใน content/references/references.yaml มีสถานะ verified = 0 (unverified 191 รายการ, requires_verification 26 รายการ)",
+    "affectedLessonIds": [
+      "learning.active-recall.active-recall-and-the-testing-effect",
+      "self-mastery.habit-formation.how-habits-form",
+      "thinking.critical-thinking.what-is-critical-thinking",
+      "problem-solving.problem-identification.what-is-a-problem"
+    ],
+    "reason": "บทเรียนจำนวนมากใช้คำอธิบายงานวิจัยเชิงประจักษ์แต่แหล่งอ้างอิงยังไม่ได้ผ่านการตรวจยืนยัน ISBN/DOI/หน้าอ้างอิงจริง",
+    "priority": "medium",
+    "proposedAction": "จัดรอบ Human Reference Verification โดยเริ่มจากแหล่งอ้างอิงของบทเรียน Core Foundation ทั้ง 14 บทก่อน แล้วค่อยอัปเดต verificationStatus เฉพาะรายการที่ตรวจต้นฉบับจริงแล้ว",
+    "evidence": [
+      "G0 Registry Audit: references total=217, unverified=191, requires_verification=26, verified=0"
+    ]
+  },
+  {
+    "gapKey": "gap.mastery-scale-0-5-vs-0-6",
+    "description": "ระบบฐานข้อมูลเดิม (lib/db/schema.ts masteryAssessments.level และ lib/domain/constants.ts MASTERY_LEVELS) ใช้สเกล 0–5 ขณะที่ Mastery Assessment Framework ใหม่กำหนดระดับ 0–6 (Unfamiliar ถึง Mastery)",
+    "affectedLessonIds": [],
+    "reason": "ต้องรองรับระดับ 0–6 โดยไม่ทำลายประวัติการประเมินเดิมของผู้ใช้ที่บันทึกไว้ในระดับ 0–5",
+    "priority": "high",
+    "proposedAction": "แจ้ง Opus ใน HANDOFF.md และ MASTERY-ASSESSMENT.md ให้ออกแบบ schema adapter / scale versioning อย่างปลอดภัยโดยรักษาข้อมูลเดิมและแยก Self-assessed ออกจาก Verified Evidence",
+    "evidence": [
+      "lib/db/schema.ts line 250: level: integer('level').notNull() // 0..5",
+      "lib/domain/constants.ts lines 60-67: MASTERY_LEVELS 0..5"
+    ]
+  },
+  {
+    "gapKey": "gap.upper-level-capstone-imbalance",
+    "description": "บทเรียนระดับ Level 5 (Mastery) มีเพียง 5 บทจาก 5 ศาสตร์ และ Level 6 (Integration) มีเพียง 6 บทจาก 6 ศาสตร์ ทำให้ 7–8 ศาสตร์ยังไม่มีบทบูรณาการหรือ capstone ระดับสูง",
+    "affectedLessonIds": [],
+    "reason": "ศาสตร์อย่าง thinking, learning, adaptation, strategy, understanding-people ยังไม่มีบท Level 5 หรือ Level 6 ในโครงสร้างปัจจุบัน",
+    "priority": "medium",
+    "proposedAction": "ยังไม่สร้างบทเรียนใหม่โดยอัตโนมัติ — ใช้ Integration Exercises (integration-exercises.json) เชื่อมช่องว่างการบูรณาการก่อน และเสนอให้เจ้าของหลักสูตรพิจารณาเพิ่มบท capstone ในอนาคต",
+    "evidence": [
+      "G0 Registry Audit: levelDist = {1: 94, 2: 158, 3: 130, 4: 42, 5: 5, 6: 6}"
+    ]
+  },
+  {
+    "gapKey": "gap.spacing-effect-sec16-level-jump",
+    "description": "บทเรียน learning.spaced-repetition.the-spacing-effect (Level 1) ใน §16 เชื่อมตรงไปยัง thinking.causal-reasoning.counterfactuals-and-causal-inference (Level 4) โดยไม่มีบทระดับกลางคั่น",
+    "affectedLessonIds": [
+      "learning.spaced-repetition.the-spacing-effect"
+    ],
+    "reason": "ผู้เรียนเริ่มต้น Level 1 อาจพบช่องว่างความยากสูงเกินไปหากกดตามลิงก์ §16 โดยตรงโดยยังไม่ได้เรียน correlation-is-not-causation หรือ forgetting-and-the-forgetting-curve",
+    "priority": "low",
+    "proposedAction": "เสนอใน enrichment/batch-01-pilot.md ให้เพิ่มลิงก์เชื่อมระดับใกล้เคียง (forgetting-and-the-forgetting-curve, active-recall, if-then-planning) และระบุป้ายระดับ L4 เมื่ออ้างถึง counterfactuals-and-causal-inference",
+    "evidence": [
+      "content/disciplines/learning/lessons/the-spacing-effect.md §16: ลิงก์ไปที่ thinking.causal-reasoning.counterfactuals-and-causal-inference (Level 4)"
+    ]
+  },
+  {
+    "gapKey": "gap.verifying-ai-level-vs-cognitive-demand",
+    "description": "บทเรียน intelligence-augmentation.output-verification.verifying-ai-outputs ถูกติดป้าย level: 1 ใน frontmatter แต่เนื้อหาต้องอาศัยการคิดเชิงวิพากษ์ SIFT และ Risk Assessment (เทียบเท่า intermediate / analyze-evaluate)",
+    "affectedLessonIds": [
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "reason": "การติดป้าย Level 1 อาจทำให้ผู้เรียนใหม่เข้าใจว่าเรียนได้โดยไม่มีพื้น Critical Thinking ทั้งที่บทเรียนเองกำหนด prerequisite เป็น what-is-critical-thinking ไว้แล้ว",
+    "priority": "medium",
+    "proposedAction": "คง lessonId และโครงสร้างเดิม แต่ระบุ difficulty='intermediate' และ cognitiveComplexity='analyze_evaluate' ใน lessons/batch-01-pilot.json พร้อมตั้ง required_prerequisite และ Diagnostic Assessment",
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md frontmatter: level=1, prerequisites=[thinking.critical-thinking.what-is-critical-thinking]"
+    ]
+  },
+  {
+    "gapKey": "gap.readme-stale-counts",
+    "description": "เอกสาร README.md ระบุจำนวนแบบฝึก 461 และการ์ดทบทวน 1,626 ขณะที่จำนวนจริงใน registry คือ 944 แบบฝึก และ 2,569 การ์ดทบทวน",
+    "affectedLessonIds": [],
+    "reason": "ตัวเลขใน README ไม่ได้อัปเดตหลังเพิ่มกรณีฝึกและบัตรทบทวนใน contentVersion 1.1",
+    "priority": "low",
+    "proposedAction": "แจ้งให้เจ้าของโปรเจกต์หรือ Opus อัปเดตตัวเลขใน README.md (อยู่นอก write scope ของ Gemini)",
+    "evidence": [
+      "README.md line 53: '461 exercises · 1,626 recall cards'",
+      "G0 Registry Audit: 944 exercises · 2,569 recall cards across 435 lessons"
+    ]
+  },
+  {
+    "gapKey": "gap.wisdom-uniform-study-time-28m",
+    "description": "บทเรียนระดับ Tier B ทั้ง 41 บทที่เหลือในศาสตร์ wisdom (รวม 7 บทระดับ L4 และ 1 บท Capstone ระดับ L6) กำหนด frontmatter estimatedMinutes: 28 เท่ากันทุกบท",
+    "affectedLessonIds": [
+      "wisdom.knowledge-and-wisdom.psychological-research-on-wisdom",
+      "wisdom.epistemology.skepticism-and-its-limits",
+      "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking",
+      "wisdom.stoicism.stoicism-and-cognitive-behavioral-therapy",
+      "wisdom.decision-ethics.ethics-under-uncertainty-and-conflicting-duties",
+      "wisdom.judgment.judgment-under-noise-and-bias",
+      "wisdom.meaning-of-life.meaning-purpose-and-well-being-what-research-suggests",
+      "wisdom.meaning-of-life.writing-your-personal-philosophy"
+    ],
+    "reason": "บทระดับ L4 ที่วิเคราะห์งานวิจัย/ขอบเขตคลินิก/Decision Hygiene และบท Capstone L6 ที่ต้องร่างเอกสารปรัชญาชีวิต 1 หน้า ใช้ภาระทางปัญญาและเวลาฝึกสูงกว่าบท L1 อย่างมีนัยสำคัญ",
+    "priority": "medium",
+    "proposedAction": "ใช้ค่า estimatedStudyMinutes ที่สอบเทียบแล้วใน lessons/batch-02-wisdom.json (35–45 นาทีสำหรับ L4/L6) เป็น metadata overlay และพิจารณาปรับ frontmatter ตาม enrichment/batch-02-wisdom.md",
+    "evidence": [
+      "Batch 02 Audit: 41/41 remaining wisdom lessons in content/disciplines/wisdom/lessons/*.md have frontmatter estimatedMinutes=28 across levels L1, L2, L3, L4, and L6"
+    ]
+  },
+  {
+    "gapKey": "gap.wisdom-generic-sec16-prompts",
+    "description": "บทเรียนระดับ Tier B ทั้ง 41 บทที่เหลือในศาสตร์ wisdom ใช้คำถามเทมเพลตทั่วไปใน §16 (เชื่อมโยงข้ามศาสตร์) โดยไม่ระบุชื่อบทเรียนหรือศาสตร์ปลายทางจริง",
+    "affectedLessonIds": [
+      "wisdom.philosophy.what-is-philosophy",
+      "wisdom.epistemology.justification-evidence-and-belief",
+      "wisdom.yoniso-manasikara.ten-methods-of-wise-reflection",
+      "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking",
+      "wisdom.stoicism.the-dichotomy-of-control",
+      "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+      "wisdom.judgment.judgment-under-noise-and-bias",
+      "wisdom.meaning-of-life.writing-your-personal-philosophy"
+    ],
+    "reason": "ผู้เรียนไม่สามารถกดตามลิงก์ข้ามศาสตร์จากเนื้อหา §16 ได้โดยตรง และบทเรียนที่ชื่อ '10 วิธี' (ten-methods-of-wise-reflection) ยังไม่มีตารางสรุปครบทั้ง 10 วิธีใน §5",
+    "priority": "medium",
+    "proposedAction": "แสดงการ์ดบทเรียนเชื่อมโยงจาก relationships/batch-02-wisdom.json ใน UI และนำข้อเสนอเสริมใน enrichment/batch-02-wisdom.md เสนอเจ้าของหลักสูตรตรวจอนุมัติ",
+    "evidence": [
+      "Batch 02 Audit: §16 in all 41 remaining wisdom markdown files contains generic transfer prompts without concrete target lesson IDs"
+    ]
+  }
+]

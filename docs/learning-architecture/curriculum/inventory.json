@@ -1,0 +1,3482 @@
+[
+  {
+    "lessonId": "wisdom.philosophy.what-is-philosophy",
+    "disciplineId": "wisdom",
+    "title": "ปรัชญาคืออะไร (What Is Philosophy?)",
+    "sourceRef": "content/disciplines/wisdom/lessons/what-is-philosophy.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.philosophy.the-main-branches-of-philosophy",
+    "disciplineId": "wisdom",
+    "title": "สาขาหลักของปรัชญา (The Main Branches of Philosophy)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-main-branches-of-philosophy.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.philosophy.doing-philosophy-questions-arguments-and-thought-experiments",
+    "disciplineId": "wisdom",
+    "title": "การทำปรัชญา: คำถาม การให้เหตุผล และการทดลองทางความคิด (Doing Philosophy: Questions, Arguments and Thought Experiments)",
+    "sourceRef": "content/disciplines/wisdom/lessons/doing-philosophy-questions-arguments-and-thought-experiments.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.knowledge-and-wisdom.data-information-knowledge-wisdom",
+    "disciplineId": "wisdom",
+    "title": "ข้อมูล สารสนเทศ ความรู้ และปัญญา (Data, Information, Knowledge, Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/data-information-knowledge-wisdom.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.knowledge-and-wisdom.theoretical-wisdom-and-practical-wisdom",
+    "disciplineId": "wisdom",
+    "title": "ปัญญาเชิงทฤษฎีและปัญญาเชิงปฏิบัติ (Theoretical Wisdom and Practical Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/theoretical-wisdom-and-practical-wisdom.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.knowledge-and-wisdom.psychological-research-on-wisdom",
+    "disciplineId": "wisdom",
+    "title": "งานวิจัยทางจิตวิทยาว่าด้วยปัญญา (Psychological Research on Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/psychological-research-on-wisdom.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.epistemology.what-does-it-mean-to-know",
+    "disciplineId": "wisdom",
+    "title": "การ 'รู้' หมายความว่าอะไร (What Does It Mean to Know?)",
+    "sourceRef": "content/disciplines/wisdom/lessons/what-does-it-mean-to-know.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.epistemology.justification-evidence-and-belief",
+    "disciplineId": "wisdom",
+    "title": "การให้เหตุผลรองรับ หลักฐาน และความเชื่อ (Justification, Evidence and Belief)",
+    "sourceRef": "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.epistemology.sources-of-knowledge-perception-reason-testimony",
+    "disciplineId": "wisdom",
+    "title": "แหล่งที่มาของความรู้: ประสาทสัมผัส เหตุผล และคำบอกเล่า (Sources of Knowledge: Perception, Reason, Testimony)",
+    "sourceRef": "content/disciplines/wisdom/lessons/sources-of-knowledge-perception-reason-testimony.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.epistemology.skepticism-and-its-limits",
+    "disciplineId": "wisdom",
+    "title": "ความสงสัยเชิงปรัชญาและขอบเขตของมัน (Skepticism and Its Limits)",
+    "sourceRef": "content/disciplines/wisdom/lessons/skepticism-and-its-limits.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+    "disciplineId": "wisdom",
+    "title": "รู้ขอบเขตความรู้ของตน (Knowing the Limits of Your Knowledge)",
+    "sourceRef": "content/disciplines/wisdom/lessons/knowing-the-limits-of-your-knowledge.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.intellectual-humility.practicing-intellectual-humility-in-disagreement",
+    "disciplineId": "wisdom",
+    "title": "ฝึกความถ่อมตนทางปัญญาเมื่อเห็นต่าง (Practicing Intellectual Humility in Disagreement)",
+    "sourceRef": "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.buddhist-philosophy.the-four-noble-truths-as-a-problem-solving-structure",
+    "disciplineId": "wisdom",
+    "title": "อริยสัจ 4 ในฐานะโครงสร้างการแก้ปัญหา (The Four Noble Truths as a Problem-Solving Structure)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-four-noble-truths-as-a-problem-solving-structure.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.buddhist-philosophy.the-three-characteristics-impermanence-suffering-non-self",
+    "disciplineId": "wisdom",
+    "title": "ไตรลักษณ์: อนิจจัง ทุกขัง อนัตตา (The Three Characteristics: Impermanence, Suffering, Non-self)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-three-characteristics-impermanence-suffering-non-self.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.buddhist-philosophy.the-middle-way-in-practical-life",
+    "disciplineId": "wisdom",
+    "title": "มัชฌิมาปฏิปทาในชีวิตจริง (The Middle Way in Practical Life)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-middle-way-in-practical-life.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "disciplineId": "wisdom",
+    "title": "โยนิโสมนสิการ: การพิจารณาโดยแยบคาย (Yoniso Manasikara: Wise Attention)",
+    "sourceRef": "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.yoniso-manasikara.ten-methods-of-wise-reflection",
+    "disciplineId": "wisdom",
+    "title": "วิธีคิดแบบโยนิโสมนสิการ 10 วิธี (Ten Methods of Wise Reflection)",
+    "sourceRef": "content/disciplines/wisdom/lessons/ten-methods-of-wise-reflection.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.yoniso-manasikara.applying-wise-attention-to-daily-decisions",
+    "disciplineId": "wisdom",
+    "title": "ประยุกต์โยนิโสมนสิการกับการตัดสินใจประจำวัน (Applying Wise Attention to Daily Decisions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/applying-wise-attention-to-daily-decisions.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+    "disciplineId": "wisdom",
+    "title": "อิทัปปัจจยตา: สิ่งทั้งหลายเกิดจากเหตุปัจจัย (Idappaccayata: Things Arise from Conditions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/idappaccayata-things-arise-from-conditions.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.conditionality-and-causality.dependent-origination-as-a-model-of-experience",
+    "disciplineId": "wisdom",
+    "title": "ปฏิจจสมุปบาทในฐานะแบบจำลองของประสบการณ์ (Dependent Origination as a Model of Experience)",
+    "sourceRef": "content/disciplines/wisdom/lessons/dependent-origination-as-a-model-of-experience.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking",
+    "disciplineId": "wisdom",
+    "title": "อิทัปปัจจยตากับการคิดเชิงระบบสมัยใหม่ (Conditionality and Modern Systems Thinking)",
+    "sourceRef": "content/disciplines/wisdom/lessons/conditionality-and-modern-systems-thinking.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.human-suffering.pain-and-suffering-an-important-distinction",
+    "disciplineId": "wisdom",
+    "title": "ความเจ็บปวดกับความทุกข์: ความต่างที่สำคัญ (Pain and Suffering: An Important Distinction)",
+    "sourceRef": "content/disciplines/wisdom/lessons/pain-and-suffering-an-important-distinction.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.human-suffering.perspectives-on-suffering-across-traditions",
+    "disciplineId": "wisdom",
+    "title": "มุมมองต่อความทุกข์จากหลายสำนักคิด (Perspectives on Suffering Across Traditions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/perspectives-on-suffering-across-traditions.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.stoicism.the-dichotomy-of-control",
+    "disciplineId": "wisdom",
+    "title": "สิ่งที่ควบคุมได้และควบคุมไม่ได้ (The Dichotomy of Control)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.stoicism.the-four-stoic-virtues",
+    "disciplineId": "wisdom",
+    "title": "คุณธรรมสี่ประการของสโตอิก (The Four Stoic Virtues)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-four-stoic-virtues.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.stoicism.stoic-practices-premeditation-view-from-above-evening-review",
+    "disciplineId": "wisdom",
+    "title": "แบบฝึกสโตอิก: การคาดการณ์ล่วงหน้า มุมมองจากเบื้องบน และการทบทวนยามค่ำ (Stoic Practices: Premeditation, View from Above, Evening Review)",
+    "sourceRef": "content/disciplines/wisdom/lessons/stoic-practices-premeditation-view-from-above-evening-review.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.stoicism.stoicism-and-cognitive-behavioral-therapy",
+    "disciplineId": "wisdom",
+    "title": "สโตอิกกับการบำบัดความคิดและพฤติกรรม (CBT) (Stoicism and Cognitive Behavioral Therapy)",
+    "sourceRef": "content/disciplines/wisdom/lessons/stoicism-and-cognitive-behavioral-therapy.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.ethics.why-ethics-matters",
+    "disciplineId": "wisdom",
+    "title": "ทำไมจริยศาสตร์จึงสำคัญ (Why Ethics Matters)",
+    "sourceRef": "content/disciplines/wisdom/lessons/why-ethics-matters.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+    "disciplineId": "wisdom",
+    "title": "ผลนิยม หน้าที่นิยม และจริยศาสตร์คุณธรรม (Consequentialism, Deontology and Virtue Ethics)",
+    "sourceRef": "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.ethics.applied-ethics-working-through-real-cases",
+    "disciplineId": "wisdom",
+    "title": "จริยศาสตร์ประยุกต์: วิเคราะห์กรณีจริง (Applied Ethics: Working Through Real Cases)",
+    "sourceRef": "content/disciplines/wisdom/lessons/applied-ethics-working-through-real-cases.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.moral-reasoning.moral-intuitions-and-moral-arguments",
+    "disciplineId": "wisdom",
+    "title": "สัญชาตญาณทางศีลธรรมกับการให้เหตุผลทางศีลธรรม (Moral Intuitions and Moral Arguments)",
+    "sourceRef": "content/disciplines/wisdom/lessons/moral-intuitions-and-moral-arguments.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.moral-reasoning.resolving-moral-dilemmas",
+    "disciplineId": "wisdom",
+    "title": "การคลี่คลายทางสองแพร่งทางศีลธรรม (Resolving Moral Dilemmas)",
+    "sourceRef": "content/disciplines/wisdom/lessons/resolving-moral-dilemmas.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.decision-ethics.ethical-checks-before-important-decisions",
+    "disciplineId": "wisdom",
+    "title": "การตรวจสอบเชิงจริยธรรมก่อนการตัดสินใจสำคัญ (Ethical Checks Before Important Decisions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/ethical-checks-before-important-decisions.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.decision-ethics.ethics-under-uncertainty-and-conflicting-duties",
+    "disciplineId": "wisdom",
+    "title": "จริยธรรมภายใต้ความไม่แน่นอนและหน้าที่ที่ขัดกัน (Ethics Under Uncertainty and Conflicting Duties)",
+    "sourceRef": "content/disciplines/wisdom/lessons/ethics-under-uncertainty-and-conflicting-duties.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.values-and-principles.discovering-your-core-values",
+    "disciplineId": "wisdom",
+    "title": "ค้นหาคุณค่าหลักของตนเอง (Discovering Your Core Values)",
+    "sourceRef": "content/disciplines/wisdom/lessons/discovering-your-core-values.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.values-and-principles.turning-values-into-operating-principles",
+    "disciplineId": "wisdom",
+    "title": "แปลงคุณค่าเป็นหลักการในการดำเนินชีวิต (Turning Values into Operating Principles)",
+    "sourceRef": "content/disciplines/wisdom/lessons/turning-values-into-operating-principles.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.practical-wisdom.phronesis-aristotles-practical-wisdom",
+    "disciplineId": "wisdom",
+    "title": "โฟรเนซิส: ปัญญาเชิงปฏิบัติของอริสโตเติล (Phronesis: Aristotle's Practical Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.practical-wisdom.rules-context-and-good-judgment",
+    "disciplineId": "wisdom",
+    "title": "กฎ บริบท และการตัดสินที่ดี (Rules, Context and Good Judgment)",
+    "sourceRef": "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.judgment.anatomy-of-a-good-judgment",
+    "disciplineId": "wisdom",
+    "title": "องค์ประกอบของการตัดสินที่ดี (Anatomy of a Good Judgment)",
+    "sourceRef": "content/disciplines/wisdom/lessons/anatomy-of-a-good-judgment.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.judgment.judgment-under-noise-and-bias",
+    "disciplineId": "wisdom",
+    "title": "การตัดสินท่ามกลางความแปรปรวนและอคติ (Judgment Under Noise and Bias)",
+    "sourceRef": "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.meaning-of-life.philosophical-approaches-to-meaning",
+    "disciplineId": "wisdom",
+    "title": "แนวทางทางปรัชญาต่อความหมายของชีวิต (Philosophical Approaches to Meaning)",
+    "sourceRef": "content/disciplines/wisdom/lessons/philosophical-approaches-to-meaning.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.meaning-of-life.meaning-purpose-and-well-being-what-research-suggests",
+    "disciplineId": "wisdom",
+    "title": "ความหมาย เป้าหมาย และสุขภาวะ: งานวิจัยบอกอะไร (Meaning, Purpose and Well-being: What Research Suggests)",
+    "sourceRef": "content/disciplines/wisdom/lessons/meaning-purpose-and-well-being-what-research-suggests.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "wisdom.meaning-of-life.writing-your-personal-philosophy",
+    "disciplineId": "wisdom",
+    "title": "เขียนปรัชญาชีวิตของตนเอง (Writing Your Personal Philosophy)",
+    "sourceRef": "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "disciplineId": "thinking",
+    "title": "การคิดเชิงวิพากษ์คืออะไร (What Is Critical Thinking?)",
+    "sourceRef": "content/disciplines/thinking/lessons/what-is-critical-thinking.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "disciplineId": "thinking",
+    "title": "การประเมินข้ออ้างและหลักฐาน (Evaluating Claims and Evidence)",
+    "sourceRef": "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.critical-thinking.critical-thinking-in-everyday-information",
+    "disciplineId": "thinking",
+    "title": "การคิดเชิงวิพากษ์กับข้อมูลในชีวิตประจำวัน (Critical Thinking in Everyday Information)",
+    "sourceRef": "content/disciplines/thinking/lessons/critical-thinking-in-everyday-information.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.logical-thinking.arguments-premises-and-conclusions",
+    "disciplineId": "thinking",
+    "title": "ข้อโต้แย้ง: ข้ออ้างและข้อสรุป (Arguments: Premises and Conclusions)",
+    "sourceRef": "content/disciplines/thinking/lessons/arguments-premises-and-conclusions.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.logical-thinking.deduction-induction-and-abduction",
+    "disciplineId": "thinking",
+    "title": "นิรนัย อุปนัย และการอนุมานสู่คำอธิบายที่ดีที่สุด (Deduction, Induction and Abduction)",
+    "sourceRef": "content/disciplines/thinking/lessons/deduction-induction-and-abduction.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.logical-thinking.validity-soundness-and-strength",
+    "disciplineId": "thinking",
+    "title": "ความสมเหตุสมผล ความถูกต้อง และน้ำหนักของเหตุผล (Validity, Soundness and Strength)",
+    "sourceRef": "content/disciplines/thinking/lessons/validity-soundness-and-strength.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.logical-fallacies.common-informal-fallacies",
+    "disciplineId": "thinking",
+    "title": "ตรรกะวิบัติที่พบบ่อย (Common Informal Fallacies)",
+    "sourceRef": "content/disciplines/thinking/lessons/common-informal-fallacies.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.logical-fallacies.spotting-fallacies-without-becoming-cynical",
+    "disciplineId": "thinking",
+    "title": "จับตรรกะวิบัติโดยไม่กลายเป็นคนเย้ยหยัน (Spotting Fallacies Without Becoming Cynical)",
+    "sourceRef": "content/disciplines/thinking/lessons/spotting-fallacies-without-becoming-cynical.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.analytical-thinking.breaking-things-down-the-analytical-habit",
+    "disciplineId": "thinking",
+    "title": "การแยกส่วน: นิสัยแห่งการวิเคราะห์ (Breaking Things Down: The Analytical Habit)",
+    "sourceRef": "content/disciplines/thinking/lessons/breaking-things-down-the-analytical-habit.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.analytical-thinking.structured-analysis-frameworks",
+    "disciplineId": "thinking",
+    "title": "กรอบการวิเคราะห์อย่างมีโครงสร้าง (Structured Analysis Frameworks)",
+    "sourceRef": "content/disciplines/thinking/lessons/structured-analysis-frameworks.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.metacognition.thinking-about-thinking",
+    "disciplineId": "thinking",
+    "title": "การคิดเกี่ยวกับความคิด (Thinking About Thinking)",
+    "sourceRef": "content/disciplines/thinking/lessons/thinking-about-thinking.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.metacognition.calibration-knowing-how-well-you-know",
+    "disciplineId": "thinking",
+    "title": "การปรับเทียบ: รู้ว่าตนรู้ดีแค่ไหน (Calibration: Knowing How Well You Know)",
+    "sourceRef": "content/disciplines/thinking/lessons/calibration-knowing-how-well-you-know.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.metacognition.metacognitive-strategies-for-complex-work",
+    "disciplineId": "thinking",
+    "title": "กลยุทธ์อภิปัญญาสำหรับงานซับซ้อน (Metacognitive Strategies for Complex Work)",
+    "sourceRef": "content/disciplines/thinking/lessons/metacognitive-strategies-for-complex-work.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.reflective-thinking.reflection-as-a-discipline",
+    "disciplineId": "thinking",
+    "title": "การสะท้อนคิดในฐานะวินัย (Reflection as a Discipline)",
+    "sourceRef": "content/disciplines/thinking/lessons/reflection-as-a-discipline.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.reflective-thinking.structured-reflection-models",
+    "disciplineId": "thinking",
+    "title": "แบบจำลองการสะท้อนคิดอย่างมีโครงสร้าง (Structured Reflection Models)",
+    "sourceRef": "content/disciplines/thinking/lessons/structured-reflection-models.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.cognitive-biases.system-1-and-system-2",
+    "disciplineId": "thinking",
+    "title": "ระบบคิดเร็วและระบบคิดช้า (System 1 and System 2)",
+    "sourceRef": "content/disciplines/thinking/lessons/system-1-and-system-2.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.cognitive-biases.confirmation-bias",
+    "disciplineId": "thinking",
+    "title": "อคติยืนยันความเชื่อ (Confirmation Bias)",
+    "sourceRef": "content/disciplines/thinking/lessons/confirmation-bias.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.cognitive-biases.anchoring-availability-and-representativeness",
+    "disciplineId": "thinking",
+    "title": "การยึดหลัก ความพร้อมใช้ และความเป็นตัวแทน (Anchoring, Availability and Representativeness)",
+    "sourceRef": "content/disciplines/thinking/lessons/anchoring-availability-and-representativeness.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.cognitive-biases.debiasing-what-works-and-what-does-not",
+    "disciplineId": "thinking",
+    "title": "การลดอคติ: อะไรได้ผล อะไรไม่ได้ผล (Debiasing: What Works and What Does Not)",
+    "sourceRef": "content/disciplines/thinking/lessons/debiasing-what-works-and-what-does-not.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.first-principles.reasoning-from-first-principles",
+    "disciplineId": "thinking",
+    "title": "การใช้เหตุผลจากหลักการพื้นฐานแรก (Reasoning from First Principles)",
+    "sourceRef": "content/disciplines/thinking/lessons/reasoning-from-first-principles.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.first-principles.separating-assumptions-from-facts",
+    "disciplineId": "thinking",
+    "title": "แยกสมมติฐานออกจากข้อเท็จจริง (Separating Assumptions from Facts)",
+    "sourceRef": "content/disciplines/thinking/lessons/separating-assumptions-from-facts.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.mental-models.what-are-mental-models",
+    "disciplineId": "thinking",
+    "title": "โมเดลความคิดคืออะไร (What Are Mental Models?)",
+    "sourceRef": "content/disciplines/thinking/lessons/what-are-mental-models.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.mental-models.building-a-latticework-of-models",
+    "disciplineId": "thinking",
+    "title": "สร้างโครงข่ายโมเดลความคิด (Building a Latticework of Models)",
+    "sourceRef": "content/disciplines/thinking/lessons/building-a-latticework-of-models.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.second-order-thinking.and-then-what-thinking-in-consequences",
+    "disciplineId": "thinking",
+    "title": "แล้วจากนั้นล่ะ? การคิดถึงผลที่ตามมา (And Then What? Thinking in Consequences)",
+    "sourceRef": "content/disciplines/thinking/lessons/and-then-what-thinking-in-consequences.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.abstract-thinking.abstraction-and-concrete-examples",
+    "disciplineId": "thinking",
+    "title": "นามธรรมกับตัวอย่างรูปธรรม (Abstraction and Concrete Examples)",
+    "sourceRef": "content/disciplines/thinking/lessons/abstraction-and-concrete-examples.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.dialectical-thinking.thesis-antithesis-and-integration",
+    "disciplineId": "thinking",
+    "title": "ข้อเสนอ ข้อแย้ง และการบูรณาการ (Thesis, Antithesis and Integration)",
+    "sourceRef": "content/disciplines/thinking/lessons/thesis-antithesis-and-integration.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.dialectical-thinking.holding-opposing-ideas-productively",
+    "disciplineId": "thinking",
+    "title": "การถือความคิดที่ขัดแย้งกันอย่างสร้างสรรค์ (Holding Opposing Ideas Productively)",
+    "sourceRef": "content/disciplines/thinking/lessons/holding-opposing-ideas-productively.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+    "disciplineId": "thinking",
+    "title": "สต็อก การไหล และวงจรป้อนกลับ (Stocks, Flows and Feedback Loops)",
+    "sourceRef": "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "thinking.systems-thinking.leverage-points-in-systems",
+    "disciplineId": "thinking",
+    "title": "จุดคานงัดในระบบ (Leverage Points in Systems)",
+    "sourceRef": "content/disciplines/thinking/lessons/leverage-points-in-systems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.systems-thinking.causal-loop-diagrams",
+    "disciplineId": "thinking",
+    "title": "แผนภาพวงจรเชิงสาเหตุ (Causal Loop Diagrams)",
+    "sourceRef": "content/disciplines/thinking/lessons/causal-loop-diagrams.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.causal-reasoning.correlation-is-not-causation",
+    "disciplineId": "thinking",
+    "title": "สหสัมพันธ์ไม่ใช่ความเป็นเหตุเป็นผล (Correlation Is Not Causation)",
+    "sourceRef": "content/disciplines/thinking/lessons/correlation-is-not-causation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.causal-reasoning.counterfactuals-and-causal-inference",
+    "disciplineId": "thinking",
+    "title": "สถานการณ์สมมติแย้งและการอนุมานเชิงสาเหตุ (Counterfactuals and Causal Inference)",
+    "sourceRef": "content/disciplines/thinking/lessons/counterfactuals-and-causal-inference.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.probabilistic-thinking.thinking-in-probabilities-not-certainties",
+    "disciplineId": "thinking",
+    "title": "คิดเป็นความน่าจะเป็น ไม่ใช่ความแน่นอน (Thinking in Probabilities, Not Certainties)",
+    "sourceRef": "content/disciplines/thinking/lessons/thinking-in-probabilities-not-certainties.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.probabilistic-thinking.base-rates-and-bayesian-updating",
+    "disciplineId": "thinking",
+    "title": "อัตราฐานและการปรับความเชื่อแบบเบย์ (Base Rates and Bayesian Updating)",
+    "sourceRef": "content/disciplines/thinking/lessons/base-rates-and-bayesian-updating.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.statistical-reasoning.averages-variation-and-distributions",
+    "disciplineId": "thinking",
+    "title": "ค่าเฉลี่ย ความแปรปรวน และการแจกแจง (Averages, Variation and Distributions)",
+    "sourceRef": "content/disciplines/thinking/lessons/averages-variation-and-distributions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.statistical-reasoning.sampling-significance-and-effect-size",
+    "disciplineId": "thinking",
+    "title": "การสุ่มตัวอย่าง นัยสำคัญ และขนาดอิทธิพล (Sampling, Significance and Effect Size)",
+    "sourceRef": "content/disciplines/thinking/lessons/sampling-significance-and-effect-size.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.scientific-thinking.how-science-builds-reliable-knowledge",
+    "disciplineId": "thinking",
+    "title": "วิทยาศาสตร์สร้างความรู้ที่เชื่อถือได้อย่างไร (How Science Builds Reliable Knowledge)",
+    "sourceRef": "content/disciplines/thinking/lessons/how-science-builds-reliable-knowledge.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.scientific-thinking.reading-a-research-study-critically",
+    "disciplineId": "thinking",
+    "title": "อ่านงานวิจัยอย่างมีวิจารณญาณ (Reading a Research Study Critically)",
+    "sourceRef": "content/disciplines/thinking/lessons/reading-a-research-study-critically.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.information-literacy.lateral-reading-and-source-evaluation",
+    "disciplineId": "thinking",
+    "title": "การอ่านแนวข้างและการประเมินแหล่งข้อมูล (Lateral Reading and Source Evaluation)",
+    "sourceRef": "content/disciplines/thinking/lessons/lateral-reading-and-source-evaluation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "thinking.information-literacy.misinformation-and-how-it-spreads",
+    "disciplineId": "thinking",
+    "title": "ข้อมูลเท็จและการแพร่กระจาย (Misinformation and How It Spreads)",
+    "sourceRef": "content/disciplines/thinking/lessons/misinformation-and-how-it-spreads.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.learning-science.what-learning-science-tells-us",
+    "disciplineId": "learning",
+    "title": "วิทยาศาสตร์การเรียนรู้บอกอะไรเรา (What Learning Science Tells Us)",
+    "sourceRef": "content/disciplines/learning/lessons/what-learning-science-tells-us.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "learning.learning-science.learning-myths-learning-styles-and-other-misconceptions",
+    "disciplineId": "learning",
+    "title": "ความเชื่อผิดเรื่องการเรียนรู้: สไตล์การเรียนรู้และอื่น ๆ (Learning Myths: Learning Styles and Other Misconceptions)",
+    "sourceRef": "content/disciplines/learning/lessons/learning-myths-learning-styles-and-other-misconceptions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.learning-science.desirable-difficulties",
+    "disciplineId": "learning",
+    "title": "ความยากที่พึงประสงค์ (Desirable Difficulties)",
+    "sourceRef": "content/disciplines/learning/lessons/desirable-difficulties.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.cognitive-psychology.attention-perception-and-working-memory",
+    "disciplineId": "learning",
+    "title": "ความใส่ใจ การรับรู้ และความจำใช้งาน (Attention, Perception and Working Memory)",
+    "sourceRef": "content/disciplines/learning/lessons/attention-perception-and-working-memory.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.cognitive-psychology.schemas-and-mental-representations",
+    "disciplineId": "learning",
+    "title": "สคีมาและภาพแทนในใจ (Schemas and Mental Representations)",
+    "sourceRef": "content/disciplines/learning/lessons/schemas-and-mental-representations.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.memory-systems.how-memory-works-encoding-storage-retrieval",
+    "disciplineId": "learning",
+    "title": "ความจำทำงานอย่างไร: การเข้ารหัส การเก็บ และการดึงคืน (How Memory Works: Encoding, Storage, Retrieval)",
+    "sourceRef": "content/disciplines/learning/lessons/how-memory-works-encoding-storage-retrieval.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.memory-systems.forgetting-and-the-forgetting-curve",
+    "disciplineId": "learning",
+    "title": "การลืมและเส้นโค้งการลืม (Forgetting and the Forgetting Curve)",
+    "sourceRef": "content/disciplines/learning/lessons/forgetting-and-the-forgetting-curve.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.memory-systems.elaboration-and-meaningful-encoding",
+    "disciplineId": "learning",
+    "title": "การขยายความและการเข้ารหัสอย่างมีความหมาย (Elaboration and Meaningful Encoding)",
+    "sourceRef": "content/disciplines/learning/lessons/elaboration-and-meaningful-encoding.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.cognitive-load.cognitive-load-theory",
+    "disciplineId": "learning",
+    "title": "ทฤษฎีภาระทางปัญญา (Cognitive Load Theory)",
+    "sourceRef": "content/disciplines/learning/lessons/cognitive-load-theory.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "learning.cognitive-load.worked-examples-and-fading",
+    "disciplineId": "learning",
+    "title": "ตัวอย่างที่ทำให้ดูและการค่อย ๆ ถอนการช่วยเหลือ (Worked Examples and Fading)",
+    "sourceRef": "content/disciplines/learning/lessons/worked-examples-and-fading.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "disciplineId": "learning",
+    "title": "การระลึกเชิงรุกและผลของการทดสอบ (Active Recall and the Testing Effect)",
+    "sourceRef": "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "learning.active-recall.writing-good-recall-questions",
+    "disciplineId": "learning",
+    "title": "การเขียนคำถามทบทวนที่ดี (Writing Good Recall Questions)",
+    "sourceRef": "content/disciplines/learning/lessons/writing-good-recall-questions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.retrieval-practice.designing-retrieval-practice-sessions",
+    "disciplineId": "learning",
+    "title": "การออกแบบช่วงฝึกดึงความรู้ (Designing Retrieval Practice Sessions)",
+    "sourceRef": "content/disciplines/learning/lessons/designing-retrieval-practice-sessions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.retrieval-practice.retrieval-practice-for-complex-skills",
+    "disciplineId": "learning",
+    "title": "การฝึกดึงความรู้สำหรับทักษะซับซ้อน (Retrieval Practice for Complex Skills)",
+    "sourceRef": "content/disciplines/learning/lessons/retrieval-practice-for-complex-skills.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.spaced-repetition.the-spacing-effect",
+    "disciplineId": "learning",
+    "title": "ผลของการเว้นระยะ (The Spacing Effect)",
+    "sourceRef": "content/disciplines/learning/lessons/the-spacing-effect.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "learning.spaced-repetition.building-a-spaced-repetition-habit",
+    "disciplineId": "learning",
+    "title": "สร้างนิสัยทบทวนแบบเว้นระยะ (Building a Spaced Repetition Habit)",
+    "sourceRef": "content/disciplines/learning/lessons/building-a-spaced-repetition-habit.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.interleaving.interleaving-vs-blocked-practice",
+    "disciplineId": "learning",
+    "title": "การฝึกแบบสลับกับแบบเป็นก้อน (Interleaving vs Blocked Practice)",
+    "sourceRef": "content/disciplines/learning/lessons/interleaving-vs-blocked-practice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+    "disciplineId": "learning",
+    "title": "การฝึกอย่างตั้งใจคืออะไร และไม่ใช่อะไร (What Deliberate Practice Is (and Is Not))",
+    "sourceRef": "content/disciplines/learning/lessons/what-deliberate-practice-is-and-is-not.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "learning.deliberate-practice.designing-your-own-deliberate-practice",
+    "disciplineId": "learning",
+    "title": "ออกแบบการฝึกอย่างตั้งใจของตนเอง (Designing Your Own Deliberate Practice)",
+    "sourceRef": "content/disciplines/learning/lessons/designing-your-own-deliberate-practice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.deliberate-practice.the-10-000-hour-debate",
+    "disciplineId": "learning",
+    "title": "ข้อถกเถียงเรื่อง 10,000 ชั่วโมง (The 10,000-Hour Debate)",
+    "sourceRef": "content/disciplines/learning/lessons/the-10-000-hour-debate.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.feedback-loops.fast-specific-actionable-feedback",
+    "disciplineId": "learning",
+    "title": "ผลป้อนกลับที่เร็ว เจาะจง และนำไปใช้ได้ (Fast, Specific, Actionable Feedback)",
+    "sourceRef": "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "learning.feedback-loops.giving-yourself-feedback",
+    "disciplineId": "learning",
+    "title": "การให้ผลป้อนกลับแก่ตนเอง (Giving Yourself Feedback)",
+    "sourceRef": "content/disciplines/learning/lessons/giving-yourself-feedback.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.skill-acquisition.stages-of-skill-acquisition",
+    "disciplineId": "learning",
+    "title": "ขั้นของการพัฒนาทักษะ (Stages of Skill Acquisition)",
+    "sourceRef": "content/disciplines/learning/lessons/stages-of-skill-acquisition.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.skill-acquisition.plateaus-and-how-to-break-them",
+    "disciplineId": "learning",
+    "title": "ภาวะคงที่และวิธีก้าวข้าม (Plateaus and How to Break Them)",
+    "sourceRef": "content/disciplines/learning/lessons/plateaus-and-how-to-break-them.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.knowledge-transfer.near-and-far-transfer",
+    "disciplineId": "learning",
+    "title": "การถ่ายโอนใกล้และไกล (Near and Far Transfer)",
+    "sourceRef": "content/disciplines/learning/lessons/near-and-far-transfer.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "learning.knowledge-transfer.learning-for-transfer-across-domains",
+    "disciplineId": "learning",
+    "title": "เรียนรู้เพื่อถ่ายโอนข้ามสาขา (Learning for Transfer Across Domains)",
+    "sourceRef": "content/disciplines/learning/lessons/learning-for-transfer-across-domains.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.reading-comprehension.active-reading-strategies",
+    "disciplineId": "learning",
+    "title": "กลยุทธ์การอ่านเชิงรุก (Active Reading Strategies)",
+    "sourceRef": "content/disciplines/learning/lessons/active-reading-strategies.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.reading-comprehension.levels-of-reading-inspectional-to-syntopical",
+    "disciplineId": "learning",
+    "title": "ระดับของการอ่าน: จากสำรวจถึงสังเคราะห์ข้ามเล่ม (Levels of Reading: Inspectional to Syntopical)",
+    "sourceRef": "content/disciplines/learning/lessons/levels-of-reading-inspectional-to-syntopical.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.research-skills.finding-and-evaluating-sources",
+    "disciplineId": "learning",
+    "title": "การค้นหาและประเมินแหล่งข้อมูล (Finding and Evaluating Sources)",
+    "sourceRef": "content/disciplines/learning/lessons/finding-and-evaluating-sources.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.research-skills.literature-review-for-self-learners",
+    "disciplineId": "learning",
+    "title": "การทบทวนวรรณกรรมสำหรับผู้เรียนรู้ด้วยตนเอง (Literature Review for Self-learners)",
+    "sourceRef": "content/disciplines/learning/lessons/literature-review-for-self-learners.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.knowledge-management.personal-knowledge-management-basics",
+    "disciplineId": "learning",
+    "title": "พื้นฐานการจัดการความรู้ส่วนบุคคล (Personal Knowledge Management Basics)",
+    "sourceRef": "content/disciplines/learning/lessons/personal-knowledge-management-basics.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.knowledge-management.linking-notes-into-a-knowledge-network",
+    "disciplineId": "learning",
+    "title": "เชื่อมโน้ตเป็นเครือข่ายความรู้ (Linking Notes into a Knowledge Network)",
+    "sourceRef": "content/disciplines/learning/lessons/linking-notes-into-a-knowledge-network.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.self-directed-learning.the-self-directed-learner",
+    "disciplineId": "learning",
+    "title": "ผู้เรียนรู้ด้วยตนเอง (The Self-directed Learner)",
+    "sourceRef": "content/disciplines/learning/lessons/the-self-directed-learner.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.self-directed-learning.motivation-and-persistence-in-lifelong-learning",
+    "disciplineId": "learning",
+    "title": "แรงจูงใจและความเพียรในการเรียนรู้ตลอดชีวิต (Motivation and Persistence in Lifelong Learning)",
+    "sourceRef": "content/disciplines/learning/lessons/motivation-and-persistence-in-lifelong-learning.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.curriculum-design.backward-design-for-personal-curricula",
+    "disciplineId": "learning",
+    "title": "การออกแบบย้อนกลับสำหรับหลักสูตรส่วนตัว (Backward Design for Personal Curricula)",
+    "sourceRef": "content/disciplines/learning/lessons/backward-design-for-personal-curricula.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.curriculum-design.sequencing-prerequisites-and-spiral-curricula",
+    "disciplineId": "learning",
+    "title": "การเรียงลำดับ พื้นฐานก่อน และหลักสูตรแบบเกลียว (Sequencing, Prerequisites and Spiral Curricula)",
+    "sourceRef": "content/disciplines/learning/lessons/sequencing-prerequisites-and-spiral-curricula.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.learning-assessment.formative-and-summative-self-assessment",
+    "disciplineId": "learning",
+    "title": "การประเมินตนเองระหว่างทางและปลายทาง (Formative and Summative Self-assessment)",
+    "sourceRef": "content/disciplines/learning/lessons/formative-and-summative-self-assessment.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "learning.learning-assessment.rubrics-for-self-evaluation",
+    "disciplineId": "learning",
+    "title": "เกณฑ์การประเมินตนเอง (Rubrics for Self-evaluation)",
+    "sourceRef": "content/disciplines/learning/lessons/rubrics-for-self-evaluation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "disciplineId": "problem-solving",
+    "title": "ปัญหาคืออะไร (What Is a Problem?)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/what-is-a-problem.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "problem-solving.problem-identification.symptoms-vs-problems",
+    "disciplineId": "problem-solving",
+    "title": "อาการกับตัวปัญหา (Symptoms vs. Problems)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/symptoms-vs-problems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.problem-formulation.framing-and-reframing-problems",
+    "disciplineId": "problem-solving",
+    "title": "การวางกรอบและการวางกรอบใหม่ให้ปัญหา (Framing and Reframing Problems)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/framing-and-reframing-problems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.problem-formulation.writing-a-clear-problem-statement",
+    "disciplineId": "problem-solving",
+    "title": "การเขียนข้อความปัญหาที่ชัดเจน (Writing a Clear Problem Statement)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/writing-a-clear-problem-statement.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.constraint-analysis.real-vs-assumed-constraints",
+    "disciplineId": "problem-solving",
+    "title": "ข้อจำกัดจริงกับข้อจำกัดที่คิดไปเอง (Real vs Assumed Constraints)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/real-vs-assumed-constraints.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.constraint-analysis.theory-of-constraints-finding-the-bottleneck",
+    "disciplineId": "problem-solving",
+    "title": "ทฤษฎีข้อจำกัด: หาคอขวด (Theory of Constraints: Finding the Bottleneck)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/theory-of-constraints-finding-the-bottleneck.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.root-cause-analysis.the-five-whys",
+    "disciplineId": "problem-solving",
+    "title": "ถามทำไมห้าครั้ง (The Five Whys)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/the-five-whys.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.root-cause-analysis.fishbone-ishikawa-diagrams",
+    "disciplineId": "problem-solving",
+    "title": "แผนภาพก้างปลา (Fishbone (Ishikawa) Diagrams)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/fishbone-ishikawa-diagrams.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.root-cause-analysis.limits-of-root-cause-thinking-in-complex-systems",
+    "disciplineId": "problem-solving",
+    "title": "ข้อจำกัดของการหาสาเหตุรากในระบบซับซ้อน (Limits of Root Cause Thinking in Complex Systems)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/limits-of-root-cause-thinking-in-complex-systems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.problem-decomposition.divide-and-conquer",
+    "disciplineId": "problem-solving",
+    "title": "แบ่งแยกแล้วพิชิต (Divide and Conquer)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/divide-and-conquer.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.problem-decomposition.issue-trees-and-mece-thinking",
+    "disciplineId": "problem-solving",
+    "title": "แผนผังประเด็นและหลักไม่ซ้อนไม่ตกหล่น (MECE) (Issue Trees and MECE Thinking)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/issue-trees-and-mece-thinking.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.decision-trees.mapping-choices-with-decision-trees",
+    "disciplineId": "problem-solving",
+    "title": "วาดทางเลือกด้วยแผนผังการตัดสินใจ (Mapping Choices with Decision Trees)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/mapping-choices-with-decision-trees.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.decision-trees.expected-value-in-decision-trees",
+    "disciplineId": "problem-solving",
+    "title": "ค่าคาดหมายในแผนผังการตัดสินใจ (Expected Value in Decision Trees)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/expected-value-in-decision-trees.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.scientific-method.the-scientific-method-for-everyday-problems",
+    "disciplineId": "problem-solving",
+    "title": "วิธีการทางวิทยาศาสตร์กับปัญหาประจำวัน (The Scientific Method for Everyday Problems)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/the-scientific-method-for-everyday-problems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.hypothesis-testing.forming-testable-hypotheses",
+    "disciplineId": "problem-solving",
+    "title": "ตั้งสมมติฐานที่ทดสอบได้ (Forming Testable Hypotheses)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/forming-testable-hypotheses.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.hypothesis-testing.falsification-and-disconfirming-evidence",
+    "disciplineId": "problem-solving",
+    "title": "การพิสูจน์เท็จและหลักฐานที่หักล้าง (Falsification and Disconfirming Evidence)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/falsification-and-disconfirming-evidence.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.experimentation.small-cheap-fast-experiments",
+    "disciplineId": "problem-solving",
+    "title": "การทดลองเล็ก ถูก และเร็ว (Small, Cheap, Fast Experiments)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/small-cheap-fast-experiments.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.experimentation.personal-experiments-designing-n-of-1-trials",
+    "disciplineId": "problem-solving",
+    "title": "การทดลองกับตนเอง: ออกแบบการทดลองแบบหนึ่งคน (Personal Experiments: Designing N-of-1 Trials)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/personal-experiments-designing-n-of-1-trials.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.design-thinking.the-design-thinking-process",
+    "disciplineId": "problem-solving",
+    "title": "กระบวนการคิดเชิงออกแบบ (The Design Thinking Process)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/the-design-thinking-process.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.design-thinking.empathy-research-and-prototyping",
+    "disciplineId": "problem-solving",
+    "title": "การวิจัยเชิงเข้าใจผู้ใช้และการทำต้นแบบ (Empathy Research and Prototyping)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/empathy-research-and-prototyping.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.computational-thinking.decomposition-patterns-abstraction-algorithms",
+    "disciplineId": "problem-solving",
+    "title": "การแยกย่อย รูปแบบ นามธรรม และอัลกอริทึม (Decomposition, Patterns, Abstraction, Algorithms)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/decomposition-patterns-abstraction-algorithms.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.algorithmic-thinking.thinking-in-step-by-step-procedures",
+    "disciplineId": "problem-solving",
+    "title": "คิดเป็นขั้นตอนที่ชัดเจน (Thinking in Step-by-step Procedures)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/thinking-in-step-by-step-procedures.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.algorithmic-thinking.heuristics-vs-algorithms",
+    "disciplineId": "problem-solving",
+    "title": "ฮิวริสติกกับอัลกอริทึม (Heuristics vs Algorithms)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/heuristics-vs-algorithms.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.triz.triz-resolving-contradictions",
+    "disciplineId": "problem-solving",
+    "title": "ทริซ: การคลี่คลายความขัดแย้งเชิงเทคนิค (TRIZ: Resolving Contradictions)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/triz-resolving-contradictions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.triz.selected-inventive-principles",
+    "disciplineId": "problem-solving",
+    "title": "หลักการประดิษฐ์ที่คัดสรร (Selected Inventive Principles)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/selected-inventive-principles.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.solution-evaluation.criteria-and-weighted-decision-matrices",
+    "disciplineId": "problem-solving",
+    "title": "เกณฑ์และตารางตัดสินใจถ่วงน้ำหนัก (Criteria and Weighted Decision Matrices)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/criteria-and-weighted-decision-matrices.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.solution-evaluation.pre-mortems-and-failure-mode-analysis",
+    "disciplineId": "problem-solving",
+    "title": "การชันสูตรล่วงหน้าและการวิเคราะห์รูปแบบความล้มเหลว (Pre-mortems and Failure Mode Analysis)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/pre-mortems-and-failure-mode-analysis.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.complex-problem-solving.wicked-problems",
+    "disciplineId": "problem-solving",
+    "title": "ปัญหาที่ยุ่งเหยิง (Wicked Problems) (Wicked Problems)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/wicked-problems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.complex-problem-solving.the-cynefin-framework",
+    "disciplineId": "problem-solving",
+    "title": "กรอบ Cynefin (The Cynefin Framework)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/the-cynefin-framework.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "problem-solving.complex-problem-solving.integrating-methods-for-complex-problems",
+    "disciplineId": "problem-solving",
+    "title": "บูรณาการวิธีการสำหรับปัญหาซับซ้อน (Integrating Methods for Complex Problems)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/integrating-methods-for-complex-problems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.imagination.imagination-as-a-trainable-capacity",
+    "disciplineId": "creativity",
+    "title": "จินตนาการในฐานะความสามารถที่ฝึกได้ (Imagination as a Trainable Capacity)",
+    "sourceRef": "content/disciplines/creativity/lessons/imagination-as-a-trainable-capacity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.imagination.mental-simulation-and-possibility-thinking",
+    "disciplineId": "creativity",
+    "title": "การจำลองในใจและการคิดถึงความเป็นไปได้ (Mental Simulation and Possibility Thinking)",
+    "sourceRef": "content/disciplines/creativity/lessons/mental-simulation-and-possibility-thinking.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.creative-cognition.what-research-says-about-creativity",
+    "disciplineId": "creativity",
+    "title": "งานวิจัยบอกอะไรเกี่ยวกับความคิดสร้างสรรค์ (What Research Says About Creativity)",
+    "sourceRef": "content/disciplines/creativity/lessons/what-research-says-about-creativity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.creative-cognition.incubation-and-insight",
+    "disciplineId": "creativity",
+    "title": "การบ่มความคิดและการปิ๊งแวบ (Incubation and Insight)",
+    "sourceRef": "content/disciplines/creativity/lessons/incubation-and-insight.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.originality.originality-influence-and-combination",
+    "disciplineId": "creativity",
+    "title": "ความเป็นต้นฉบับ อิทธิพล และการผสมผสาน (Originality, Influence and Combination)",
+    "sourceRef": "content/disciplines/creativity/lessons/originality-influence-and-combination.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.divergent-thinking.divergent-and-convergent-thinking",
+    "disciplineId": "creativity",
+    "title": "การคิดแบบอเนกนัยและเอกนัย (Divergent and Convergent Thinking)",
+    "sourceRef": "content/disciplines/creativity/lessons/divergent-and-convergent-thinking.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.divergent-thinking.fluency-flexibility-originality-elaboration",
+    "disciplineId": "creativity",
+    "title": "ความคล่อง ความยืดหยุ่น ความริเริ่ม และความละเอียดลออ (Fluency, Flexibility, Originality, Elaboration)",
+    "sourceRef": "content/disciplines/creativity/lessons/fluency-flexibility-originality-elaboration.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.convergent-thinking.selecting-and-refining-ideas",
+    "disciplineId": "creativity",
+    "title": "การคัดเลือกและขัดเกลาไอเดีย (Selecting and Refining Ideas)",
+    "sourceRef": "content/disciplines/creativity/lessons/selecting-and-refining-ideas.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.lateral-thinking.provocation-and-random-entry",
+    "disciplineId": "creativity",
+    "title": "การยั่วยุทางความคิดและการสุ่มคำ (Provocation and Random Entry)",
+    "sourceRef": "content/disciplines/creativity/lessons/provocation-and-random-entry.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.lateral-thinking.challenging-dominant-assumptions",
+    "disciplineId": "creativity",
+    "title": "การท้าทายสมมติฐานหลัก (Challenging Dominant Assumptions)",
+    "sourceRef": "content/disciplines/creativity/lessons/challenging-dominant-assumptions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.associative-thinking.remote-associations-and-analogies",
+    "disciplineId": "creativity",
+    "title": "การเชื่อมโยงระยะไกลและการเปรียบเทียบ (Remote Associations and Analogies)",
+    "sourceRef": "content/disciplines/creativity/lessons/remote-associations-and-analogies.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.idea-generation.brainstorming-that-works",
+    "disciplineId": "creativity",
+    "title": "การระดมความคิดที่ได้ผล (Brainstorming That Works)",
+    "sourceRef": "content/disciplines/creativity/lessons/brainstorming-that-works.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.idea-generation.scamper",
+    "disciplineId": "creativity",
+    "title": "เทคนิค SCAMPER (SCAMPER)",
+    "sourceRef": "content/disciplines/creativity/lessons/scamper.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.idea-generation.idea-quotas-and-volume",
+    "disciplineId": "creativity",
+    "title": "โควตาไอเดียและปริมาณ (Idea Quotas and Volume)",
+    "sourceRef": "content/disciplines/creativity/lessons/idea-quotas-and-volume.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.concept-development.from-idea-to-concept",
+    "disciplineId": "creativity",
+    "title": "จากไอเดียสู่แนวคิด (From Idea to Concept)",
+    "sourceRef": "content/disciplines/creativity/lessons/from-idea-to-concept.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.concept-development.testing-and-iterating-concepts",
+    "disciplineId": "creativity",
+    "title": "ทดสอบและปรับแนวคิดซ้ำ (Testing and Iterating Concepts)",
+    "sourceRef": "content/disciplines/creativity/lessons/testing-and-iterating-concepts.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.creative-constraints.why-constraints-fuel-creativity",
+    "disciplineId": "creativity",
+    "title": "ทำไมข้อจำกัดจึงจุดประกายความคิดสร้างสรรค์ (Why Constraints Fuel Creativity)",
+    "sourceRef": "content/disciplines/creativity/lessons/why-constraints-fuel-creativity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.creative-problem-solving.the-osborn-parnes-cps-process",
+    "disciplineId": "creativity",
+    "title": "กระบวนการ CPS ของ Osborn-Parnes (The Osborn-Parnes CPS Process)",
+    "sourceRef": "content/disciplines/creativity/lessons/the-osborn-parnes-cps-process.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.creative-process.stages-of-the-creative-process",
+    "disciplineId": "creativity",
+    "title": "ขั้นตอนของกระบวนการสร้างสรรค์ (Stages of the Creative Process)",
+    "sourceRef": "content/disciplines/creativity/lessons/stages-of-the-creative-process.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.creative-process.building-a-daily-creative-practice",
+    "disciplineId": "creativity",
+    "title": "สร้างการฝึกสร้างสรรค์ประจำวัน (Building a Daily Creative Practice)",
+    "sourceRef": "content/disciplines/creativity/lessons/building-a-daily-creative-practice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.innovation.from-creativity-to-innovation",
+    "disciplineId": "creativity",
+    "title": "จากความคิดสร้างสรรค์สู่นวัตกรรม (From Creativity to Innovation)",
+    "sourceRef": "content/disciplines/creativity/lessons/from-creativity-to-innovation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.innovation.diffusion-of-innovations",
+    "disciplineId": "creativity",
+    "title": "การแพร่กระจายของนวัตกรรม (Diffusion of Innovations)",
+    "sourceRef": "content/disciplines/creativity/lessons/diffusion-of-innovations.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.cross-disciplinary-creativity.borrowing-across-fields",
+    "disciplineId": "creativity",
+    "title": "หยิบยืมข้ามสาขา (Borrowing Across Fields)",
+    "sourceRef": "content/disciplines/creativity/lessons/borrowing-across-fields.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.cross-disciplinary-creativity.building-a-personal-creative-synthesis",
+    "disciplineId": "creativity",
+    "title": "สร้างการสังเคราะห์เชิงสร้างสรรค์ของตนเอง (Building a Personal Creative Synthesis)",
+    "sourceRef": "content/disciplines/creativity/lessons/building-a-personal-creative-synthesis.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.artistic-identity.finding-your-taste-and-voice",
+    "disciplineId": "creativity",
+    "title": "ค้นหารสนิยมและเสียงของตนเอง (Finding Your Taste and Voice)",
+    "sourceRef": "content/disciplines/creativity/lessons/finding-your-taste-and-voice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "creativity.artistic-identity.sustaining-a-creative-life",
+    "disciplineId": "creativity",
+    "title": "ดำรงชีวิตสร้างสรรค์อย่างยั่งยืน (Sustaining a Creative Life)",
+    "sourceRef": "content/disciplines/creativity/lessons/sustaining-a-creative-life.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+    "disciplineId": "self-mastery",
+    "title": "การรู้จักตนเองจากภายในและภายนอก (Internal and External Self-awareness)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/internal-and-external-self-awareness.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "self-mastery.self-awareness.asking-what-instead-of-why",
+    "disciplineId": "self-mastery",
+    "title": "ถาม 'อะไร' แทน 'ทำไม' (Asking 'What' Instead of 'Why')",
+    "sourceRef": "content/disciplines/self-mastery/lessons/asking-what-instead-of-why.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.mindfulness.what-mindfulness-is",
+    "disciplineId": "self-mastery",
+    "title": "สติคืออะไร (What Mindfulness Is)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/what-mindfulness-is.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.mindfulness.mindfulness-research-evidence-and-limits",
+    "disciplineId": "self-mastery",
+    "title": "งานวิจัยเรื่องสติ: หลักฐานและข้อจำกัด (Mindfulness Research: Evidence and Limits)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/mindfulness-research-evidence-and-limits.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.meditation.basic-breath-meditation",
+    "disciplineId": "self-mastery",
+    "title": "สมาธิกับลมหายใจขั้นพื้นฐาน (Basic Breath Meditation)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/basic-breath-meditation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.meditation.samatha-and-vipassana",
+    "disciplineId": "self-mastery",
+    "title": "สมถะและวิปัสสนา (Samatha and Vipassana)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/samatha-and-vipassana.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.buddhist-mental-training.the-four-foundations-of-mindfulness",
+    "disciplineId": "self-mastery",
+    "title": "สติปัฏฐาน 4 (The Four Foundations of Mindfulness)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/the-four-foundations-of-mindfulness.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.buddhist-mental-training.sila-samadhi-panna-as-a-training-system",
+    "disciplineId": "self-mastery",
+    "title": "ศีล สมาธิ ปัญญา ในฐานะระบบการฝึก (Sila, Samadhi, Panna as a Training System)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/sila-samadhi-panna-as-a-training-system.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.self-reflection.daily-self-reflection-practices",
+    "disciplineId": "self-mastery",
+    "title": "การสะท้อนตนเองประจำวัน (Daily Self-reflection Practices)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/daily-self-reflection-practices.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.emotional-regulation.understanding-emotions",
+    "disciplineId": "self-mastery",
+    "title": "ทำความเข้าใจอารมณ์ (Understanding Emotions)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/understanding-emotions.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "self-mastery.emotional-regulation.cognitive-reappraisal",
+    "disciplineId": "self-mastery",
+    "title": "การประเมินสถานการณ์ใหม่ (Cognitive Reappraisal)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "self-mastery.emotional-regulation.the-process-model-of-emotion-regulation",
+    "disciplineId": "self-mastery",
+    "title": "แบบจำลองกระบวนการกำกับอารมณ์ (The Process Model of Emotion Regulation)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/the-process-model-of-emotion-regulation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.attention-management.attention-as-a-scarce-resource",
+    "disciplineId": "self-mastery",
+    "title": "ความสนใจเป็นทรัพยากรที่มีจำกัด (Attention as a Scarce Resource)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "self-mastery.attention-management.designing-a-low-distraction-environment",
+    "disciplineId": "self-mastery",
+    "title": "ออกแบบสภาพแวดล้อมที่รบกวนน้อย (Designing a Low-distraction Environment)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/designing-a-low-distraction-environment.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.stress-management.how-stress-works",
+    "disciplineId": "self-mastery",
+    "title": "ความเครียดทำงานอย่างไร (How Stress Works)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/how-stress-works.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.stress-management.recovery-sleep-and-stress",
+    "disciplineId": "self-mastery",
+    "title": "การฟื้นตัว การนอน และความเครียด (Recovery, Sleep and Stress)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/recovery-sleep-and-stress.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.impulse-control.the-pause-between-stimulus-and-response",
+    "disciplineId": "self-mastery",
+    "title": "ช่องว่างระหว่างสิ่งเร้ากับการตอบสนอง (The Pause Between Stimulus and Response)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/the-pause-between-stimulus-and-response.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.habit-formation.how-habits-form",
+    "disciplineId": "self-mastery",
+    "title": "นิสัยก่อตัวอย่างไร (How Habits Form)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/how-habits-form.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "self-mastery.habit-formation.habit-stacking-and-environment-design",
+    "disciplineId": "self-mastery",
+    "title": "การผูกนิสัยและการออกแบบสภาพแวดล้อม (Habit Stacking and Environment Design)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/habit-stacking-and-environment-design.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.habit-formation.breaking-unwanted-habits",
+    "disciplineId": "self-mastery",
+    "title": "การเลิกนิสัยที่ไม่ต้องการ (Breaking Unwanted Habits)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/breaking-unwanted-habits.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.self-control.self-control-what-the-evidence-shows",
+    "disciplineId": "self-mastery",
+    "title": "การควบคุมตนเอง: หลักฐานบอกอะไร (Self-control: What the Evidence Shows)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/self-control-what-the-evidence-shows.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.self-control.precommitment-strategies",
+    "disciplineId": "self-mastery",
+    "title": "กลยุทธ์การผูกมัดล่วงหน้า (Precommitment Strategies)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/precommitment-strategies.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.discipline.discipline-as-systems-not-willpower",
+    "disciplineId": "self-mastery",
+    "title": "วินัยคือระบบ ไม่ใช่กำลังใจ (Discipline as Systems, Not Willpower)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+    "disciplineId": "self-mastery",
+    "title": "แรงจูงใจภายในและภายนอก (Intrinsic and Extrinsic Motivation)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/intrinsic-and-extrinsic-motivation.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "self-mastery.motivation.self-determination-theory",
+    "disciplineId": "self-mastery",
+    "title": "ทฤษฎีการกำหนดตนเอง (Self-determination Theory)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/self-determination-theory.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.consistency.minimum-viable-practice",
+    "disciplineId": "self-mastery",
+    "title": "การฝึกขั้นต่ำที่ยังนับว่าได้ฝึก (Minimum Viable Practice)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/minimum-viable-practice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.patience.patience-and-delayed-gratification",
+    "disciplineId": "self-mastery",
+    "title": "ความอดทนและการรอคอยผลตอบแทน (Patience and Delayed Gratification)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/patience-and-delayed-gratification.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.mental-resilience.resilience-as-a-process",
+    "disciplineId": "self-mastery",
+    "title": "ความยืดหยุ่นทางใจในฐานะกระบวนการ (Resilience as a Process)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/resilience-as-a-process.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.mental-resilience.explanatory-style-and-optimism",
+    "disciplineId": "self-mastery",
+    "title": "รูปแบบการอธิบายเหตุการณ์และการมองโลกในแง่ดี (Explanatory Style and Optimism)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/explanatory-style-and-optimism.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.identity-development.identity-based-change",
+    "disciplineId": "self-mastery",
+    "title": "การเปลี่ยนแปลงจากตัวตน (Identity-based Change)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/identity-based-change.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.identity-development.becoming-who-you-intend-to-be",
+    "disciplineId": "self-mastery",
+    "title": "กลายเป็นคนที่ตั้งใจจะเป็น (Becoming Who You Intend to Be)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/becoming-who-you-intend-to-be.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "self-mastery.personal-responsibility.locus-of-control-and-ownership",
+    "disciplineId": "self-mastery",
+    "title": "ศูนย์ควบคุมและความเป็นเจ้าของ (Locus of Control and Ownership)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/locus-of-control-and-ownership.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.cognitive-flexibility.what-is-cognitive-flexibility",
+    "disciplineId": "adaptation",
+    "title": "ความยืดหยุ่นทางความคิดคืออะไร (What Is Cognitive Flexibility?)",
+    "sourceRef": "content/disciplines/adaptation/lessons/what-is-cognitive-flexibility.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.cognitive-flexibility.switching-perspectives-deliberately",
+    "disciplineId": "adaptation",
+    "title": "สลับมุมมองอย่างตั้งใจ (Switching Perspectives Deliberately)",
+    "sourceRef": "content/disciplines/adaptation/lessons/switching-perspectives-deliberately.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.adaptive-thinking.adaptive-vs-routine-expertise",
+    "disciplineId": "adaptation",
+    "title": "ความเชี่ยวชาญเชิงปรับตัวกับเชิงกิจวัตร (Adaptive vs Routine Expertise)",
+    "sourceRef": "content/disciplines/adaptation/lessons/adaptive-vs-routine-expertise.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.updating-beliefs.updating-beliefs-with-evidence",
+    "disciplineId": "adaptation",
+    "title": "การปรับความเชื่อตามหลักฐาน (Updating Beliefs with Evidence)",
+    "sourceRef": "content/disciplines/adaptation/lessons/updating-beliefs-with-evidence.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.updating-beliefs.strong-opinions-weakly-held",
+    "disciplineId": "adaptation",
+    "title": "ความเห็นที่หนักแน่นแต่พร้อมเปลี่ยน? (Strong Opinions, Weakly Held?)",
+    "sourceRef": "content/disciplines/adaptation/lessons/strong-opinions-weakly-held.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.unlearning.unlearning-outdated-knowledge-and-habits",
+    "disciplineId": "adaptation",
+    "title": "การละทิ้งความรู้และนิสัยที่ล้าสมัย (Unlearning Outdated Knowledge and Habits)",
+    "sourceRef": "content/disciplines/adaptation/lessons/unlearning-outdated-knowledge-and-habits.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.uncertainty-management.risk-uncertainty-and-ambiguity",
+    "disciplineId": "adaptation",
+    "title": "ความเสี่ยง ความไม่แน่นอน และความกำกวม (Risk, Uncertainty and Ambiguity)",
+    "sourceRef": "content/disciplines/adaptation/lessons/risk-uncertainty-and-ambiguity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.uncertainty-management.tolerating-ambiguity",
+    "disciplineId": "adaptation",
+    "title": "การอดทนต่อความกำกวม (Tolerating Ambiguity)",
+    "sourceRef": "content/disciplines/adaptation/lessons/tolerating-ambiguity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.change-management.the-psychology-of-personal-change",
+    "disciplineId": "adaptation",
+    "title": "จิตวิทยาของการเปลี่ยนแปลงส่วนบุคคล (The Psychology of Personal Change)",
+    "sourceRef": "content/disciplines/adaptation/lessons/the-psychology-of-personal-change.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.change-management.transitions-endings-neutral-zone-beginnings",
+    "disciplineId": "adaptation",
+    "title": "ช่วงเปลี่ยนผ่าน: จุดจบ ช่วงกลาง และจุดเริ่ม (Transitions: Endings, Neutral Zone, Beginnings)",
+    "sourceRef": "content/disciplines/adaptation/lessons/transitions-endings-neutral-zone-beginnings.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.environmental-awareness.reading-weak-signals",
+    "disciplineId": "adaptation",
+    "title": "การอ่านสัญญาณอ่อน (Reading Weak Signals)",
+    "sourceRef": "content/disciplines/adaptation/lessons/reading-weak-signals.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.scenario-planning.building-personal-scenarios",
+    "disciplineId": "adaptation",
+    "title": "สร้างฉากทัศน์ส่วนตัว (Building Personal Scenarios)",
+    "sourceRef": "content/disciplines/adaptation/lessons/building-personal-scenarios.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.adaptive-decision-making.reversible-and-irreversible-decisions",
+    "disciplineId": "adaptation",
+    "title": "การตัดสินใจที่ย้อนกลับได้และไม่ได้ (Reversible and Irreversible Decisions)",
+    "sourceRef": "content/disciplines/adaptation/lessons/reversible-and-irreversible-decisions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.adaptive-decision-making.the-ooda-loop",
+    "disciplineId": "adaptation",
+    "title": "วงจร OODA (The OODA Loop)",
+    "sourceRef": "content/disciplines/adaptation/lessons/the-ooda-loop.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.resilience.bouncing-back-and-bouncing-forward",
+    "disciplineId": "adaptation",
+    "title": "ฟื้นกลับและก้าวไปข้างหน้า (Bouncing Back and Bouncing Forward)",
+    "sourceRef": "content/disciplines/adaptation/lessons/bouncing-back-and-bouncing-forward.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.learning-from-failure.types-of-failure",
+    "disciplineId": "adaptation",
+    "title": "ประเภทของความล้มเหลว (Types of Failure)",
+    "sourceRef": "content/disciplines/adaptation/lessons/types-of-failure.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.learning-from-failure.after-action-reviews",
+    "disciplineId": "adaptation",
+    "title": "การทบทวนหลังปฏิบัติการ (After-action Reviews)",
+    "sourceRef": "content/disciplines/adaptation/lessons/after-action-reviews.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.crisis-management.personal-crisis-playbooks",
+    "disciplineId": "adaptation",
+    "title": "คู่มือรับมือวิกฤตส่วนตัว (Personal Crisis Playbooks)",
+    "sourceRef": "content/disciplines/adaptation/lessons/personal-crisis-playbooks.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.risk-adaptation.redundancy-margins-of-safety-and-optionality",
+    "disciplineId": "adaptation",
+    "title": "ความซ้ำซ้อนสำรอง ส่วนเผื่อความปลอดภัย และทางเลือกเปิด (Redundancy, Margins of Safety and Optionality)",
+    "sourceRef": "content/disciplines/adaptation/lessons/redundancy-margins-of-safety-and-optionality.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.continuous-improvement.kaizen-small-continuous-improvements",
+    "disciplineId": "adaptation",
+    "title": "ไคเซ็น: การปรับปรุงเล็ก ๆ อย่างต่อเนื่อง (Kaizen: Small Continuous Improvements)",
+    "sourceRef": "content/disciplines/adaptation/lessons/kaizen-small-continuous-improvements.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "adaptation.continuous-improvement.pdca-cycles-for-personal-growth",
+    "disciplineId": "adaptation",
+    "title": "วงจร PDCA เพื่อการเติบโตส่วนบุคคล (PDCA Cycles for Personal Growth)",
+    "sourceRef": "content/disciplines/adaptation/lessons/pdca-cycles-for-personal-growth.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.strategic-thinking.what-strategy-is-and-is-not",
+    "disciplineId": "strategy",
+    "title": "กลยุทธ์คืออะไร และไม่ใช่อะไร (What Strategy Is (and Is Not))",
+    "sourceRef": "content/disciplines/strategy/lessons/what-strategy-is-and-is-not.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.strategic-thinking.diagnosis-guiding-policy-coherent-action",
+    "disciplineId": "strategy",
+    "title": "การวินิจฉัย นโยบายนำทาง และการกระทำที่สอดประสาน (Diagnosis, Guiding Policy, Coherent Action)",
+    "sourceRef": "content/disciplines/strategy/lessons/diagnosis-guiding-policy-coherent-action.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+    "disciplineId": "strategy",
+    "title": "ต้นทุนค่าเสียโอกาสและการได้อย่างเสียอย่าง (Opportunity Cost and Trade-offs)",
+    "sourceRef": "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "strategy.prioritization.urgent-vs-important",
+    "disciplineId": "strategy",
+    "title": "เร่งด่วนกับสำคัญ (Urgent vs Important)",
+    "sourceRef": "content/disciplines/strategy/lessons/urgent-vs-important.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.prioritization.the-power-of-saying-no",
+    "disciplineId": "strategy",
+    "title": "พลังของการปฏิเสธ (The Power of Saying No)",
+    "sourceRef": "content/disciplines/strategy/lessons/the-power-of-saying-no.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.leverage.forms-of-leverage",
+    "disciplineId": "strategy",
+    "title": "รูปแบบของคานงัด (Forms of Leverage)",
+    "sourceRef": "content/disciplines/strategy/lessons/forms-of-leverage.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.leverage.asymmetric-bets",
+    "disciplineId": "strategy",
+    "title": "การเดิมพันแบบอสมมาตร (Asymmetric Bets)",
+    "sourceRef": "content/disciplines/strategy/lessons/asymmetric-bets.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.sun-tzu.know-yourself-know-the-situation",
+    "disciplineId": "strategy",
+    "title": "รู้เขารู้เรา: การประเมินสถานการณ์ (Know Yourself, Know the Situation)",
+    "sourceRef": "content/disciplines/strategy/lessons/know-yourself-know-the-situation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.sun-tzu.winning-without-fighting",
+    "disciplineId": "strategy",
+    "title": "ชนะโดยไม่ต้องรบ (Winning Without Fighting)",
+    "sourceRef": "content/disciplines/strategy/lessons/winning-without-fighting.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.sun-tzu.reading-sun-tzu-responsibly-context-and-interpretation",
+    "disciplineId": "strategy",
+    "title": "อ่านซุนวูอย่างรับผิดชอบ: บริบทและการตีความ (Reading Sun Tzu Responsibly: Context and Interpretation)",
+    "sourceRef": "content/disciplines/strategy/lessons/reading-sun-tzu-responsibly-context-and-interpretation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.musashi.the-five-rings-as-a-framework-for-mastery",
+    "disciplineId": "strategy",
+    "title": "ห้าห่วงในฐานะกรอบแห่งความเชี่ยวชาญ (The Five Rings as a Framework for Mastery)",
+    "sourceRef": "content/disciplines/strategy/lessons/the-five-rings-as-a-framework-for-mastery.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.musashi.musashis-principles-for-practice",
+    "disciplineId": "strategy",
+    "title": "หลักการฝึกของมุซาชิ (Musashi's Principles for Practice)",
+    "sourceRef": "content/disciplines/strategy/lessons/musashis-principles-for-practice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.decision-theory.expected-value-and-expected-utility",
+    "disciplineId": "strategy",
+    "title": "ค่าคาดหมายและอรรถประโยชน์คาดหมาย (Expected Value and Expected Utility)",
+    "sourceRef": "content/disciplines/strategy/lessons/expected-value-and-expected-utility.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.decision-theory.decisions-under-deep-uncertainty",
+    "disciplineId": "strategy",
+    "title": "การตัดสินใจภายใต้ความไม่แน่นอนลึก (Decisions Under Deep Uncertainty)",
+    "sourceRef": "content/disciplines/strategy/lessons/decisions-under-deep-uncertainty.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.game-theory.introduction-to-game-theory",
+    "disciplineId": "strategy",
+    "title": "ทฤษฎีเกมเบื้องต้น (Introduction to Game Theory)",
+    "sourceRef": "content/disciplines/strategy/lessons/introduction-to-game-theory.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.game-theory.the-prisoners-dilemma-and-cooperation",
+    "disciplineId": "strategy",
+    "title": "ทางสองแพร่งของนักโทษและความร่วมมือ (The Prisoner's Dilemma and Cooperation)",
+    "sourceRef": "content/disciplines/strategy/lessons/the-prisoners-dilemma-and-cooperation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.game-theory.repeated-games-and-reputation",
+    "disciplineId": "strategy",
+    "title": "เกมซ้ำและชื่อเสียง (Repeated Games and Reputation)",
+    "sourceRef": "content/disciplines/strategy/lessons/repeated-games-and-reputation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.risk-management.identifying-and-assessing-risk",
+    "disciplineId": "strategy",
+    "title": "การระบุและประเมินความเสี่ยง (Identifying and Assessing Risk)",
+    "sourceRef": "content/disciplines/strategy/lessons/identifying-and-assessing-risk.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.risk-management.tail-risk-and-ruin",
+    "disciplineId": "strategy",
+    "title": "ความเสี่ยงหางและการล่มสลาย (Tail Risk and Ruin)",
+    "sourceRef": "content/disciplines/strategy/lessons/tail-risk-and-ruin.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.inversion.inversion-avoiding-stupidity",
+    "disciplineId": "strategy",
+    "title": "การคิดย้อนกลับ: หลีกเลี่ยงความผิดพลาดโง่ ๆ (Inversion: Avoiding Stupidity)",
+    "sourceRef": "content/disciplines/strategy/lessons/inversion-avoiding-stupidity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.scenario-analysis.scenario-analysis-for-strategic-choices",
+    "disciplineId": "strategy",
+    "title": "การวิเคราะห์ฉากทัศน์เพื่อการเลือกเชิงกลยุทธ์ (Scenario Analysis for Strategic Choices)",
+    "sourceRef": "content/disciplines/strategy/lessons/scenario-analysis-for-strategic-choices.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.strategic-planning.from-vision-to-strategic-plan",
+    "disciplineId": "strategy",
+    "title": "จากวิสัยทัศน์สู่แผนกลยุทธ์ (From Vision to Strategic Plan)",
+    "sourceRef": "content/disciplines/strategy/lessons/from-vision-to-strategic-plan.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.long-term-planning.compounding-and-long-time-horizons",
+    "disciplineId": "strategy",
+    "title": "พลังทบต้นและขอบฟ้าเวลาที่ยาวไกล (Compounding and Long Time Horizons)",
+    "sourceRef": "content/disciplines/strategy/lessons/compounding-and-long-time-horizons.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.resource-allocation.allocating-time-money-and-attention",
+    "disciplineId": "strategy",
+    "title": "จัดสรรเวลา เงิน และความสนใจ (Allocating Time, Money and Attention)",
+    "sourceRef": "content/disciplines/strategy/lessons/allocating-time-money-and-attention.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.competitive-strategy.competitive-advantage",
+    "disciplineId": "strategy",
+    "title": "ความได้เปรียบเชิงการแข่งขัน (Competitive Advantage)",
+    "sourceRef": "content/disciplines/strategy/lessons/competitive-advantage.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.strategic-positioning.personal-positioning-and-unique-value",
+    "disciplineId": "strategy",
+    "title": "การวางตำแหน่งตนเองและคุณค่าเฉพาะตัว (Personal Positioning and Unique Value)",
+    "sourceRef": "content/disciplines/strategy/lessons/personal-positioning-and-unique-value.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.negotiation-strategy.interests-positions-and-batna",
+    "disciplineId": "strategy",
+    "title": "ผลประโยชน์ จุดยืน และทางเลือกที่ดีที่สุดหากตกลงไม่ได้ (Interests, Positions and BATNA)",
+    "sourceRef": "content/disciplines/strategy/lessons/interests-positions-and-batna.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "strategy.negotiation-strategy.creating-and-claiming-value",
+    "disciplineId": "strategy",
+    "title": "การสร้างและแบ่งปันคุณค่า (Creating and Claiming Value)",
+    "sourceRef": "content/disciplines/strategy/lessons/creating-and-claiming-value.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.goal-setting.goal-setting-theory",
+    "disciplineId": "execution",
+    "title": "ทฤษฎีการตั้งเป้าหมาย (Goal-setting Theory)",
+    "sourceRef": "content/disciplines/execution/lessons/goal-setting-theory.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "execution.goal-setting.outcome-performance-and-process-goals",
+    "disciplineId": "execution",
+    "title": "เป้าหมายผลลัพธ์ ผลงาน และกระบวนการ (Outcome, Performance and Process Goals)",
+    "sourceRef": "content/disciplines/execution/lessons/outcome-performance-and-process-goals.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.action-planning.from-goals-to-next-actions",
+    "disciplineId": "execution",
+    "title": "จากเป้าหมายสู่การกระทำถัดไป (From Goals to Next Actions)",
+    "sourceRef": "content/disciplines/execution/lessons/from-goals-to-next-actions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.implementation-intentions.if-then-planning",
+    "disciplineId": "execution",
+    "title": "การวางแผนแบบ ถ้า–แล้ว (If-Then Planning)",
+    "sourceRef": "content/disciplines/execution/lessons/if-then-planning.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "execution.implementation-intentions.mental-contrasting-and-woop",
+    "disciplineId": "execution",
+    "title": "การเปรียบเทียบในใจและ WOOP (Mental Contrasting and WOOP)",
+    "sourceRef": "content/disciplines/execution/lessons/mental-contrasting-and-woop.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.project-management.personal-project-management-basics",
+    "disciplineId": "execution",
+    "title": "พื้นฐานการบริหารโครงการส่วนตัว (Personal Project Management Basics)",
+    "sourceRef": "content/disciplines/execution/lessons/personal-project-management-basics.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.project-management.estimating-and-the-planning-fallacy",
+    "disciplineId": "execution",
+    "title": "การประมาณการและความผิดพลาดในการวางแผน (Estimating and the Planning Fallacy)",
+    "sourceRef": "content/disciplines/execution/lessons/estimating-and-the-planning-fallacy.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.time-management.time-blocking",
+    "disciplineId": "execution",
+    "title": "การจองเวลาเป็นช่วง (Time Blocking)",
+    "sourceRef": "content/disciplines/execution/lessons/time-blocking.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.time-management.weekly-planning-and-review",
+    "disciplineId": "execution",
+    "title": "การวางแผนและทบทวนรายสัปดาห์ (Weekly Planning and Review)",
+    "sourceRef": "content/disciplines/execution/lessons/weekly-planning-and-review.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.energy-management.managing-energy-not-just-time",
+    "disciplineId": "execution",
+    "title": "จัดการพลังงาน ไม่ใช่แค่เวลา (Managing Energy, Not Just Time)",
+    "sourceRef": "content/disciplines/execution/lessons/managing-energy-not-just-time.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.focus-management.single-tasking-and-attention-residue",
+    "disciplineId": "execution",
+    "title": "การทำทีละอย่างและความสนใจที่ค้างอยู่ (Single-tasking and Attention Residue)",
+    "sourceRef": "content/disciplines/execution/lessons/single-tasking-and-attention-residue.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.deep-work.deep-work-and-shallow-work",
+    "disciplineId": "execution",
+    "title": "งานเชิงลึกกับงานผิวเผิน (Deep Work and Shallow Work)",
+    "sourceRef": "content/disciplines/execution/lessons/deep-work-and-shallow-work.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.deep-work.designing-deep-work-rituals",
+    "disciplineId": "execution",
+    "title": "ออกแบบพิธีกรรมการทำงานเชิงลึก (Designing Deep Work Rituals)",
+    "sourceRef": "content/disciplines/execution/lessons/designing-deep-work-rituals.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.productivity-systems.capture-clarify-organize-review",
+    "disciplineId": "execution",
+    "title": "เก็บ ชี้แจง จัดระเบียบ และทบทวน (Capture, Clarify, Organize, Review)",
+    "sourceRef": "content/disciplines/execution/lessons/capture-clarify-organize-review.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.behavioral-design.motivation-ability-and-prompts",
+    "disciplineId": "execution",
+    "title": "แรงจูงใจ ความสามารถ และสิ่งกระตุ้น (Motivation, Ability and Prompts)",
+    "sourceRef": "content/disciplines/execution/lessons/motivation-ability-and-prompts.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.behavioral-design.friction-adding-and-removing-it",
+    "disciplineId": "execution",
+    "title": "แรงเสียดทาน: เพิ่มและลด (Friction: Adding and Removing It)",
+    "sourceRef": "content/disciplines/execution/lessons/friction-adding-and-removing-it.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.automation.automating-recurring-personal-work",
+    "disciplineId": "execution",
+    "title": "ทำงานซ้ำ ๆ ส่วนตัวให้เป็นอัตโนมัติ (Automating Recurring Personal Work)",
+    "sourceRef": "content/disciplines/execution/lessons/automating-recurring-personal-work.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.personal-operating-systems.designing-your-personal-operating-system",
+    "disciplineId": "execution",
+    "title": "ออกแบบระบบปฏิบัติการส่วนตัว (Designing Your Personal Operating System)",
+    "sourceRef": "content/disciplines/execution/lessons/designing-your-personal-operating-system.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.personal-operating-systems.integrating-learning-training-and-execution",
+    "disciplineId": "execution",
+    "title": "บูรณาการการเรียนรู้ การฝึก และการลงมือทำ (Integrating Learning, Training and Execution)",
+    "sourceRef": "content/disciplines/execution/lessons/integrating-learning-training-and-execution.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.progress-measurement.leading-and-lagging-indicators",
+    "disciplineId": "execution",
+    "title": "ตัวชี้วัดนำและตัวชี้วัดตาม (Leading and Lagging Indicators)",
+    "sourceRef": "content/disciplines/execution/lessons/leading-and-lagging-indicators.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.progress-measurement.goodharts-law-and-measuring-well",
+    "disciplineId": "execution",
+    "title": "กฎของกู๊ดฮาร์ตและการวัดที่ดี (Goodhart's Law and Measuring Well)",
+    "sourceRef": "content/disciplines/execution/lessons/goodharts-law-and-measuring-well.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.feedback-systems.building-personal-feedback-systems",
+    "disciplineId": "execution",
+    "title": "สร้างระบบผลป้อนกลับส่วนตัว (Building Personal Feedback Systems)",
+    "sourceRef": "content/disciplines/execution/lessons/building-personal-feedback-systems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "execution.process-optimization.mapping-and-improving-personal-workflows",
+    "disciplineId": "execution",
+    "title": "แผนผังและปรับปรุงขั้นตอนงานส่วนตัว (Mapping and Improving Personal Workflows)",
+    "sourceRef": "content/disciplines/execution/lessons/mapping-and-improving-personal-workflows.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.general-psychology.psychology-as-a-science",
+    "disciplineId": "understanding-people",
+    "title": "จิตวิทยาในฐานะศาสตร์เชิงประจักษ์ (Psychology as a Science)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/psychology-as-a-science.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.general-psychology.the-replication-crisis-and-what-it-teaches",
+    "disciplineId": "understanding-people",
+    "title": "วิกฤตการทำซ้ำและบทเรียนที่ได้ (The Replication Crisis and What It Teaches)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/the-replication-crisis-and-what-it-teaches.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.social-psychology.the-power-of-the-situation",
+    "disciplineId": "understanding-people",
+    "title": "อิทธิพลของสถานการณ์ (The Power of the Situation)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/the-power-of-the-situation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.social-psychology.conformity-obedience-and-social-influence",
+    "disciplineId": "understanding-people",
+    "title": "การคล้อยตาม การเชื่อฟัง และอิทธิพลทางสังคม (Conformity, Obedience and Social Influence)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/conformity-obedience-and-social-influence.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.behavioral-psychology.conditioning-and-reinforcement",
+    "disciplineId": "understanding-people",
+    "title": "การวางเงื่อนไขและการเสริมแรง (Conditioning and Reinforcement)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/conditioning-and-reinforcement.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.human-nature.nature-nurture-and-their-interaction",
+    "disciplineId": "understanding-people",
+    "title": "พันธุกรรม การเลี้ยงดู และปฏิสัมพันธ์ของทั้งสอง (Nature, Nurture and Their Interaction)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/nature-nurture-and-their-interaction.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.human-nature.perspectives-on-human-nature-across-traditions",
+    "disciplineId": "understanding-people",
+    "title": "มุมมองต่อธรรมชาติมนุษย์จากหลายสำนักคิด (Perspectives on Human Nature Across Traditions)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/perspectives-on-human-nature-across-traditions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.human-motivation.needs-goals-and-values",
+    "disciplineId": "understanding-people",
+    "title": "ความต้องการ เป้าหมาย และคุณค่า (Needs, Goals and Values)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/needs-goals-and-values.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.personality.the-big-five-model",
+    "disciplineId": "understanding-people",
+    "title": "แบบจำลองบุคลิกภาพห้าองค์ประกอบ (Big Five) (The Big Five Model)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/the-big-five-model.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.personality.why-popular-personality-typologies-need-caution",
+    "disciplineId": "understanding-people",
+    "title": "ทำไมแบบทดสอบบุคลิกภาพยอดนิยมจึงต้องใช้อย่างระวัง (Why Popular Personality Typologies Need Caution)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/why-popular-personality-typologies-need-caution.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.emotional-intelligence.models-of-emotional-intelligence",
+    "disciplineId": "understanding-people",
+    "title": "แบบจำลองความฉลาดทางอารมณ์ (Models of Emotional Intelligence)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/models-of-emotional-intelligence.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.emotional-intelligence.emotional-intelligence-evidence-and-critiques",
+    "disciplineId": "understanding-people",
+    "title": "ความฉลาดทางอารมณ์: หลักฐานและข้อวิพากษ์ (Emotional Intelligence: Evidence and Critiques)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/emotional-intelligence-evidence-and-critiques.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.behavioral-decision-making.heuristics-in-human-judgment",
+    "disciplineId": "understanding-people",
+    "title": "ฮิวริสติกในการตัดสินของมนุษย์ (Heuristics in Human Judgment)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/heuristics-in-human-judgment.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.behavioral-decision-making.prospect-theory-and-loss-aversion",
+    "disciplineId": "understanding-people",
+    "title": "ทฤษฎีความคาดหวังและการกลัวการสูญเสีย (Prospect Theory and Loss Aversion)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/prospect-theory-and-loss-aversion.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.empathy.cognitive-emotional-and-compassionate-empathy",
+    "disciplineId": "understanding-people",
+    "title": "ความเข้าใจ ความรู้สึกร่วม และความกรุณา (Cognitive, Emotional and Compassionate Empathy)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/cognitive-emotional-and-compassionate-empathy.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.empathy.limits-and-biases-of-empathy",
+    "disciplineId": "understanding-people",
+    "title": "ข้อจำกัดและอคติของความเห็นอกเห็นใจ (Limits and Biases of Empathy)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/limits-and-biases-of-empathy.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.perspective-taking.perspective-taking-vs-perspective-getting",
+    "disciplineId": "understanding-people",
+    "title": "การคาดเดามุมมองกับการถามเพื่อรู้มุมมองจริง (Perspective Taking vs Perspective Getting)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/perspective-taking-vs-perspective-getting.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.social-perception.first-impressions-and-their-errors",
+    "disciplineId": "understanding-people",
+    "title": "ความประทับใจแรกและความคลาดเคลื่อน (First Impressions and Their Errors)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/first-impressions-and-their-errors.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.social-perception.fundamental-attribution-error",
+    "disciplineId": "understanding-people",
+    "title": "ความคลาดเคลื่อนในการอนุมานสาเหตุพื้นฐาน (Fundamental Attribution Error)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/fundamental-attribution-error.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.active-listening.foundations-of-active-listening",
+    "disciplineId": "understanding-people",
+    "title": "รากฐานของการฟังอย่างตั้งใจ (Foundations of Active Listening)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "understanding-people.active-listening.asking-better-questions",
+    "disciplineId": "understanding-people",
+    "title": "การตั้งคำถามที่ดีขึ้น (Asking Better Questions)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/asking-better-questions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.interpersonal-communication.models-of-communication",
+    "disciplineId": "understanding-people",
+    "title": "แบบจำลองการสื่อสาร (Models of Communication)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/models-of-communication.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.interpersonal-communication.nonviolent-communication",
+    "disciplineId": "understanding-people",
+    "title": "การสื่อสารอย่างสันติ (Nonviolent Communication)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/nonviolent-communication.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.trust.ability-benevolence-integrity",
+    "disciplineId": "understanding-people",
+    "title": "ความสามารถ ความปรารถนาดี และความซื่อตรง (Ability, Benevolence, Integrity)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/ability-benevolence-integrity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.attachment-theory.attachment-theory-origins-and-evidence",
+    "disciplineId": "understanding-people",
+    "title": "ทฤษฎีความผูกพัน: ที่มาและหลักฐาน (Attachment Theory: Origins and Evidence)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/attachment-theory-origins-and-evidence.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.human-relationships.what-sustains-close-relationships",
+    "disciplineId": "understanding-people",
+    "title": "อะไรทำให้ความสัมพันธ์ใกล้ชิดยั่งยืน (What Sustains Close Relationships)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/what-sustains-close-relationships.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.social-dynamics.status-belonging-and-group-behavior",
+    "disciplineId": "understanding-people",
+    "title": "สถานะ ความเป็นส่วนหนึ่ง และพฤติกรรมกลุ่ม (Status, Belonging and Group Behavior)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/status-belonging-and-group-behavior.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.conflict-resolution.sources-of-interpersonal-conflict",
+    "disciplineId": "understanding-people",
+    "title": "ต้นตอของความขัดแย้งระหว่างบุคคล (Sources of Interpersonal Conflict)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/sources-of-interpersonal-conflict.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "understanding-people.conflict-resolution.difficult-conversations",
+    "disciplineId": "understanding-people",
+    "title": "บทสนทนาที่ยาก (Difficult Conversations)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/difficult-conversations.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.observation.the-writers-eye-concrete-observation",
+    "disciplineId": "expression",
+    "title": "ตานักเขียน: การสังเกตอย่างเป็นรูปธรรม (The Writer's Eye: Concrete Observation)",
+    "sourceRef": "content/disciplines/expression/lessons/the-writers-eye-concrete-observation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.observation.observation-journals",
+    "disciplineId": "expression",
+    "title": "สมุดบันทึกการสังเกต (Observation Journals)",
+    "sourceRef": "content/disciplines/expression/lessons/observation-journals.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.theme.what-a-theme-is",
+    "disciplineId": "expression",
+    "title": "แก่นเรื่องคืออะไร (What a Theme Is)",
+    "sourceRef": "content/disciplines/expression/lessons/what-a-theme-is.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.theme.embodying-theme-without-preaching",
+    "disciplineId": "expression",
+    "title": "สื่อแก่นเรื่องโดยไม่เทศนา (Embodying Theme Without Preaching)",
+    "sourceRef": "content/disciplines/expression/lessons/embodying-theme-without-preaching.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.perspective.finding-a-fresh-angle",
+    "disciplineId": "expression",
+    "title": "หามุมมองที่สดใหม่ (Finding a Fresh Angle)",
+    "sourceRef": "content/disciplines/expression/lessons/finding-a-fresh-angle.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.philosophical-depth.writing-with-philosophical-depth",
+    "disciplineId": "expression",
+    "title": "เขียนอย่างมีความลึกซึ้งเชิงปรัชญา (Writing with Philosophical Depth)",
+    "sourceRef": "content/disciplines/expression/lessons/writing-with-philosophical-depth.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.diction.word-choice-precision-and-connotation",
+    "disciplineId": "expression",
+    "title": "การเลือกคำ: ความแม่นยำและความหมายแฝง (Word Choice: Precision and Connotation)",
+    "sourceRef": "content/disciplines/expression/lessons/word-choice-precision-and-connotation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.diction.concrete-vs-abstract-language",
+    "disciplineId": "expression",
+    "title": "ภาษารูปธรรมกับนามธรรม (Concrete vs Abstract Language)",
+    "sourceRef": "content/disciplines/expression/lessons/concrete-vs-abstract-language.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.diction.register-tone-and-voice",
+    "disciplineId": "expression",
+    "title": "ระดับภาษา น้ำเสียง และเสียงของผู้เขียน (Register, Tone and Voice)",
+    "sourceRef": "content/disciplines/expression/lessons/register-tone-and-voice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.contrast.contrast-and-antithesis",
+    "disciplineId": "expression",
+    "title": "การเปรียบต่างและการใช้ความตรงข้าม (Contrast and Antithesis)",
+    "sourceRef": "content/disciplines/expression/lessons/contrast-and-antithesis.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.paradox.paradox-and-oxymoron",
+    "disciplineId": "expression",
+    "title": "ปฏิทรรศน์และปฏิพจน์ (Paradox and Oxymoron)",
+    "sourceRef": "content/disciplines/expression/lessons/paradox-and-oxymoron.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.subtext.writing-what-is-not-said",
+    "disciplineId": "expression",
+    "title": "เขียนสิ่งที่ไม่ได้พูด (Writing What Is Not Said)",
+    "sourceRef": "content/disciplines/expression/lessons/writing-what-is-not-said.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.ambiguity.productive-ambiguity-vs-confusion",
+    "disciplineId": "expression",
+    "title": "ความกำกวมที่มีพลังกับความสับสน (Productive Ambiguity vs Confusion)",
+    "sourceRef": "content/disciplines/expression/lessons/productive-ambiguity-vs-confusion.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.metaphor.how-metaphor-works",
+    "disciplineId": "expression",
+    "title": "อุปลักษณ์ทำงานอย่างไร (How Metaphor Works)",
+    "sourceRef": "content/disciplines/expression/lessons/how-metaphor-works.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.metaphor.extended-and-conceptual-metaphor",
+    "disciplineId": "expression",
+    "title": "อุปลักษณ์ขยายและอุปลักษณ์เชิงมโนทัศน์ (Extended and Conceptual Metaphor)",
+    "sourceRef": "content/disciplines/expression/lessons/extended-and-conceptual-metaphor.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.metaphor.avoiding-dead-and-mixed-metaphors",
+    "disciplineId": "expression",
+    "title": "หลีกเลี่ยงอุปลักษณ์ที่ตายแล้วและอุปลักษณ์ปนกัน (Avoiding Dead and Mixed Metaphors)",
+    "sourceRef": "content/disciplines/expression/lessons/avoiding-dead-and-mixed-metaphors.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.simile.simile-comparison-made-visible",
+    "disciplineId": "expression",
+    "title": "อุปมา: การเปรียบที่มองเห็นได้ (Simile: Comparison Made Visible)",
+    "sourceRef": "content/disciplines/expression/lessons/simile-comparison-made-visible.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.symbolism.symbols-and-motifs",
+    "disciplineId": "expression",
+    "title": "สัญลักษณ์และบันไดภาพซ้ำ (Symbols and Motifs)",
+    "sourceRef": "content/disciplines/expression/lessons/symbols-and-motifs.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.imagery.sensory-imagery",
+    "disciplineId": "expression",
+    "title": "จินตภาพผ่านประสาทสัมผัส (Sensory Imagery)",
+    "sourceRef": "content/disciplines/expression/lessons/sensory-imagery.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.imagery.image-systems-across-a-work",
+    "disciplineId": "expression",
+    "title": "ระบบภาพตลอดทั้งงาน (Image Systems Across a Work)",
+    "sourceRef": "content/disciplines/expression/lessons/image-systems-across-a-work.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.personification.personification",
+    "disciplineId": "expression",
+    "title": "บุคคลวัต: ให้สิ่งไม่มีชีวิตมีชีวิต (Personification)",
+    "sourceRef": "content/disciplines/expression/lessons/personification.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.rhyme.types-of-rhyme-perfect-family-assonance-consonance",
+    "disciplineId": "expression",
+    "title": "ประเภทของสัมผัส: สัมผัสสมบูรณ์ สัมผัสใกล้ สัมผัสสระ สัมผัสพยัญชนะ (Types of Rhyme: Perfect, Family, Assonance, Consonance)",
+    "sourceRef": "content/disciplines/expression/lessons/types-of-rhyme-perfect-family-assonance-consonance.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.rhyme.thai-rhyme-outer-and-inner-rhyme",
+    "disciplineId": "expression",
+    "title": "สัมผัสในภาษาไทย: สัมผัสนอกและสัมผัสใน (Thai Rhyme: Outer and Inner Rhyme)",
+    "sourceRef": "content/disciplines/expression/lessons/thai-rhyme-outer-and-inner-rhyme.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.internal-rhyme.internal-rhyme-and-musicality",
+    "disciplineId": "expression",
+    "title": "สัมผัสในและความไพเราะ (Internal Rhyme and Musicality)",
+    "sourceRef": "content/disciplines/expression/lessons/internal-rhyme-and-musicality.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.assonance.assonance-and-vowel-color",
+    "disciplineId": "expression",
+    "title": "การซ้ำเสียงสระและสีสันของสระ (Assonance and Vowel Color)",
+    "sourceRef": "content/disciplines/expression/lessons/assonance-and-vowel-color.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.alliteration.alliteration-and-consonance",
+    "disciplineId": "expression",
+    "title": "การซ้ำเสียงพยัญชนะต้นและท้าย (Alliteration and Consonance)",
+    "sourceRef": "content/disciplines/expression/lessons/alliteration-and-consonance.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.meter.stress-syllables-and-meter",
+    "disciplineId": "expression",
+    "title": "การเน้นเสียง พยางค์ และจังหวะ (Stress, Syllables and Meter)",
+    "sourceRef": "content/disciplines/expression/lessons/stress-syllables-and-meter.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.meter.thai-prosody-klon-kap-chan-khlong-rai",
+    "disciplineId": "expression",
+    "title": "ฉันทลักษณ์ไทย: กลอน กาพย์ ฉันท์ โคลง ร่าย (Thai Prosody: Klon, Kap, Chan, Khlong, Rai)",
+    "sourceRef": "content/disciplines/expression/lessons/thai-prosody-klon-kap-chan-khlong-rai.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.cadence.sentence-rhythm-and-cadence",
+    "disciplineId": "expression",
+    "title": "จังหวะของประโยคและลีลา (Sentence Rhythm and Cadence)",
+    "sourceRef": "content/disciplines/expression/lessons/sentence-rhythm-and-cadence.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.repetition.repetition-as-a-rhetorical-device",
+    "disciplineId": "expression",
+    "title": "การซ้ำในฐานะกลวิธีทางวาทศิลป์ (Repetition as a Rhetorical Device)",
+    "sourceRef": "content/disciplines/expression/lessons/repetition-as-a-rhetorical-device.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.anaphora.anaphora-and-parallelism-in-great-speeches",
+    "disciplineId": "expression",
+    "title": "การซ้ำคำขึ้นต้นและโครงสร้างคู่ขนานในสุนทรพจน์สำคัญ (Anaphora and Parallelism in Great Speeches)",
+    "sourceRef": "content/disciplines/expression/lessons/anaphora-and-parallelism-in-great-speeches.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.parallelism.parallel-structure-and-the-rule-of-three",
+    "disciplineId": "expression",
+    "title": "โครงสร้างคู่ขนานและกฎแห่งสาม (Parallel Structure and the Rule of Three)",
+    "sourceRef": "content/disciplines/expression/lessons/parallel-structure-and-the-rule-of-three.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.emotional-architecture.designing-the-readers-emotional-journey",
+    "disciplineId": "expression",
+    "title": "ออกแบบการเดินทางทางอารมณ์ของผู้อ่าน (Designing the Reader's Emotional Journey)",
+    "sourceRef": "content/disciplines/expression/lessons/designing-the-readers-emotional-journey.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.emotional-arc.emotional-arcs-in-stories-and-songs",
+    "disciplineId": "expression",
+    "title": "เส้นโค้งอารมณ์ในเรื่องเล่าและเพลง (Emotional Arcs in Stories and Songs)",
+    "sourceRef": "content/disciplines/expression/lessons/emotional-arcs-in-stories-and-songs.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.tension-and-release.tension-and-release",
+    "disciplineId": "expression",
+    "title": "การสร้างและคลายความตึงเครียด (Tension and Release)",
+    "sourceRef": "content/disciplines/expression/lessons/tension-and-release.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.storytelling.the-elements-of-a-story",
+    "disciplineId": "expression",
+    "title": "องค์ประกอบของเรื่องเล่า (The Elements of a Story)",
+    "sourceRef": "content/disciplines/expression/lessons/the-elements-of-a-story.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.storytelling.stories-in-everyday-communication",
+    "disciplineId": "expression",
+    "title": "การเล่าเรื่องในการสื่อสารประจำวัน (Stories in Everyday Communication)",
+    "sourceRef": "content/disciplines/expression/lessons/stories-in-everyday-communication.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.narrative-structure.three-act-structure",
+    "disciplineId": "expression",
+    "title": "โครงสร้างสามองก์ (Three-act Structure)",
+    "sourceRef": "content/disciplines/expression/lessons/three-act-structure.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.narrative-structure.alternative-structures-kishotenketsu-and-nonlinear-narratives",
+    "disciplineId": "expression",
+    "title": "โครงสร้างทางเลือก: คิโชเท็นเค็ตสึและการเล่าแบบไม่เป็นเส้นตรง (Alternative Structures: Kishōtenketsu and Nonlinear Narratives)",
+    "sourceRef": "content/disciplines/expression/lessons/alternative-structures-kishotenketsu-and-nonlinear-narratives.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.character-development.want-need-and-flaw",
+    "disciplineId": "expression",
+    "title": "สิ่งที่อยาก สิ่งที่ต้องการจริง และจุดบกพร่อง (Want, Need and Flaw)",
+    "sourceRef": "content/disciplines/expression/lessons/want-need-and-flaw.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.conflict.conflict-drives-story",
+    "disciplineId": "expression",
+    "title": "ความขัดแย้งขับเคลื่อนเรื่องเล่า (Conflict Drives Story)",
+    "sourceRef": "content/disciplines/expression/lessons/conflict-drives-story.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.point-of-view.first-second-and-third-person",
+    "disciplineId": "expression",
+    "title": "บุรุษที่หนึ่ง สอง และสาม (First, Second and Third Person)",
+    "sourceRef": "content/disciplines/expression/lessons/first-second-and-third-person.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.show-dont-tell.show-dont-tell",
+    "disciplineId": "expression",
+    "title": "แสดงให้เห็น อย่าบอกเล่า (Show, Don't Tell)",
+    "sourceRef": "content/disciplines/expression/lessons/show-dont-tell.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.foreshadowing.foreshadowing-and-payoff",
+    "disciplineId": "expression",
+    "title": "การปูเรื่องและการเฉลย (Foreshadowing and Payoff)",
+    "sourceRef": "content/disciplines/expression/lessons/foreshadowing-and-payoff.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.pacing.controlling-pace",
+    "disciplineId": "expression",
+    "title": "การควบคุมจังหวะการเล่า (Controlling Pace)",
+    "sourceRef": "content/disciplines/expression/lessons/controlling-pace.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.rhetoric.what-rhetoric-is",
+    "disciplineId": "expression",
+    "title": "วาทศิลป์คืออะไร (What Rhetoric Is)",
+    "sourceRef": "content/disciplines/expression/lessons/what-rhetoric-is.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.rhetoric.rhetorical-analysis-of-a-historic-speech",
+    "disciplineId": "expression",
+    "title": "การวิเคราะห์วาทศิลป์ของสุนทรพจน์ประวัติศาสตร์ (Rhetorical Analysis of a Historic Speech)",
+    "sourceRef": "content/disciplines/expression/lessons/rhetorical-analysis-of-a-historic-speech.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.rhetorical-appeals.ethos-pathos-logos-and-kairos",
+    "disciplineId": "expression",
+    "title": "เอโทส พาทอส โลโกส และไคโรส (Ethos, Pathos, Logos and Kairos)",
+    "sourceRef": "content/disciplines/expression/lessons/ethos-pathos-logos-and-kairos.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.ethos.building-credibility",
+    "disciplineId": "expression",
+    "title": "สร้างความน่าเชื่อถือ (Building Credibility)",
+    "sourceRef": "content/disciplines/expression/lessons/building-credibility.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.pathos.ethical-use-of-emotional-appeal",
+    "disciplineId": "expression",
+    "title": "การใช้อารมณ์โน้มน้าวอย่างมีจริยธรรม (Ethical Use of Emotional Appeal)",
+    "sourceRef": "content/disciplines/expression/lessons/ethical-use-of-emotional-appeal.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.logos.reasoning-that-persuades",
+    "disciplineId": "expression",
+    "title": "เหตุผลที่โน้มน้าว (Reasoning That Persuades)",
+    "sourceRef": "content/disciplines/expression/lessons/reasoning-that-persuades.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.kairos.timing-and-the-rhetorical-moment",
+    "disciplineId": "expression",
+    "title": "จังหวะเวลาและช่วงเวลาทางวาทศิลป์ (Timing and the Rhetorical Moment)",
+    "sourceRef": "content/disciplines/expression/lessons/timing-and-the-rhetorical-moment.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.argumentation.the-toulmin-model-of-argument",
+    "disciplineId": "expression",
+    "title": "แบบจำลองการโต้แย้งของทูลมิน (The Toulmin Model of Argument)",
+    "sourceRef": "content/disciplines/expression/lessons/the-toulmin-model-of-argument.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.persuasion.persuasion-without-manipulation",
+    "disciplineId": "expression",
+    "title": "การโน้มน้าวโดยไม่บงการ (Persuasion Without Manipulation)",
+    "sourceRef": "content/disciplines/expression/lessons/persuasion-without-manipulation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.speechwriting.writing-for-the-ear",
+    "disciplineId": "expression",
+    "title": "เขียนเพื่อการฟัง (Writing for the Ear)",
+    "sourceRef": "content/disciplines/expression/lessons/writing-for-the-ear.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.speechwriting.structuring-a-memorable-speech",
+    "disciplineId": "expression",
+    "title": "โครงสร้างสุนทรพจน์ที่น่าจดจำ (Structuring a Memorable Speech)",
+    "sourceRef": "content/disciplines/expression/lessons/structuring-a-memorable-speech.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.public-speaking.managing-speaking-anxiety",
+    "disciplineId": "expression",
+    "title": "การจัดการความประหม่าเมื่อพูด (Managing Speaking Anxiety)",
+    "sourceRef": "content/disciplines/expression/lessons/managing-speaking-anxiety.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.public-speaking.voice-pause-and-delivery",
+    "disciplineId": "expression",
+    "title": "น้ำเสียง การเว้นจังหวะ และการนำเสนอ (Voice, Pause and Delivery)",
+    "sourceRef": "content/disciplines/expression/lessons/voice-pause-and-delivery.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.poetry.reading-poetry-closely",
+    "disciplineId": "expression",
+    "title": "การอ่านบทกวีอย่างพินิจ (Reading Poetry Closely)",
+    "sourceRef": "content/disciplines/expression/lessons/reading-poetry-closely.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.poetry.the-line-and-the-line-break",
+    "disciplineId": "expression",
+    "title": "บรรทัดและการตัดบรรทัด (The Line and the Line Break)",
+    "sourceRef": "content/disciplines/expression/lessons/the-line-and-the-line-break.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.poetry.writing-thai-klon-paet",
+    "disciplineId": "expression",
+    "title": "การแต่งกลอนแปด (Writing Thai Klon Paet)",
+    "sourceRef": "content/disciplines/expression/lessons/writing-thai-klon-paet.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.songwriting.song-structure-verse-chorus-and-bridge",
+    "disciplineId": "expression",
+    "title": "โครงสร้างเพลง: ท่อน verse ท่อนฮุก และท่อน bridge (Song Structure: Verse, Chorus and Bridge)",
+    "sourceRef": "content/disciplines/expression/lessons/song-structure-verse-chorus-and-bridge.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.songwriting.writing-a-hook",
+    "disciplineId": "expression",
+    "title": "การเขียนท่อนฮุก (Writing a Hook)",
+    "sourceRef": "content/disciplines/expression/lessons/writing-a-hook.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.songwriting.prosody-matching-words-and-music",
+    "disciplineId": "expression",
+    "title": "ฉันทลักษณ์ในเพลง: ทำให้คำกับดนตรีไปด้วยกัน (Prosody: Matching Words and Music)",
+    "sourceRef": "content/disciplines/expression/lessons/prosody-matching-words-and-music.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.songwriting.lyric-imagery-and-point-of-view-in-songs",
+    "disciplineId": "expression",
+    "title": "จินตภาพและมุมมองในเนื้อเพลง (Lyric Imagery and Point of View in Songs)",
+    "sourceRef": "content/disciplines/expression/lessons/lyric-imagery-and-point-of-view-in-songs.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.songwriting.thai-tonal-language-and-melody",
+    "disciplineId": "expression",
+    "title": "ภาษาไทยที่มีวรรณยุกต์กับทำนองเพลง (Thai Tonal Language and Melody)",
+    "sourceRef": "content/disciplines/expression/lessons/thai-tonal-language-and-melody.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.creative-writing.starting-a-writing-practice",
+    "disciplineId": "expression",
+    "title": "เริ่มต้นการฝึกเขียน (Starting a Writing Practice)",
+    "sourceRef": "content/disciplines/expression/lessons/starting-a-writing-practice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.creative-writing.flash-fiction",
+    "disciplineId": "expression",
+    "title": "เรื่องสั้นขนาดสั้นมาก (Flash Fiction)",
+    "sourceRef": "content/disciplines/expression/lessons/flash-fiction.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.screenwriting.scenes-beats-and-visual-storytelling",
+    "disciplineId": "expression",
+    "title": "ฉาก จังหวะเรื่อง และการเล่าด้วยภาพ (Scenes, Beats and Visual Storytelling)",
+    "sourceRef": "content/disciplines/expression/lessons/scenes-beats-and-visual-storytelling.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.artistic-voice.developing-an-artistic-voice",
+    "disciplineId": "expression",
+    "title": "พัฒนาเสียงทางศิลปะของตนเอง (Developing an Artistic Voice)",
+    "sourceRef": "content/disciplines/expression/lessons/developing-an-artistic-voice.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.editing-and-refinement.revision-passes-structure-line-word",
+    "disciplineId": "expression",
+    "title": "รอบการแก้: โครงสร้าง บรรทัด และถ้อยคำ (Revision Passes: Structure, Line, Word)",
+    "sourceRef": "content/disciplines/expression/lessons/revision-passes-structure-line-word.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.editing-and-refinement.cutting-the-art-of-omission",
+    "disciplineId": "expression",
+    "title": "การตัด: ศิลปะแห่งการละเว้น (Cutting: The Art of Omission)",
+    "sourceRef": "content/disciplines/expression/lessons/cutting-the-art-of-omission.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.cross-disciplinary-composition.composing-with-philosophy-psychology-and-strategy",
+    "disciplineId": "expression",
+    "title": "ประพันธ์ด้วยปรัชญา จิตวิทยา และกลยุทธ์ (Composing with Philosophy, Psychology and Strategy)",
+    "sourceRef": "content/disciplines/expression/lessons/composing-with-philosophy-psychology-and-strategy.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "expression.cross-disciplinary-composition.capstone-a-work-that-integrates-every-discipline",
+    "disciplineId": "expression",
+    "title": "งานปิดหลักสูตร: ผลงานที่บูรณาการทุกศาสตร์ (Capstone: A Work That Integrates Every Discipline)",
+    "sourceRef": "content/disciplines/expression/lessons/capstone-a-work-that-integrates-every-discipline.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.leadership-principles.what-leadership-is",
+    "disciplineId": "leadership",
+    "title": "ภาวะผู้นำคืออะไร (What Leadership Is)",
+    "sourceRef": "content/disciplines/leadership/lessons/what-leadership-is.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.leadership-principles.leadership-theories-a-critical-overview",
+    "disciplineId": "leadership",
+    "title": "ทฤษฎีภาวะผู้นำ: ภาพรวมเชิงวิพากษ์ (Leadership Theories: A Critical Overview)",
+    "sourceRef": "content/disciplines/leadership/lessons/leadership-theories-a-critical-overview.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.vision.crafting-a-compelling-vision",
+    "disciplineId": "leadership",
+    "title": "สร้างวิสัยทัศน์ที่จับใจ (Crafting a Compelling Vision)",
+    "sourceRef": "content/disciplines/leadership/lessons/crafting-a-compelling-vision.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.ethical-leadership.integrity-and-ethical-leadership",
+    "disciplineId": "leadership",
+    "title": "ความซื่อตรงและภาวะผู้นำเชิงจริยธรรม (Integrity and Ethical Leadership)",
+    "sourceRef": "content/disciplines/leadership/lessons/integrity-and-ethical-leadership.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.accountability.accountability-without-blame",
+    "disciplineId": "leadership",
+    "title": "ความรับผิดชอบโดยไม่กล่าวโทษ (Accountability Without Blame)",
+    "sourceRef": "content/disciplines/leadership/lessons/accountability-without-blame.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.trust-building.how-leaders-build-trust",
+    "disciplineId": "leadership",
+    "title": "ผู้นำสร้างความไว้วางใจอย่างไร (How Leaders Build Trust)",
+    "sourceRef": "content/disciplines/leadership/lessons/how-leaders-build-trust.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.team-dynamics.psychological-safety-in-teams",
+    "disciplineId": "leadership",
+    "title": "ความปลอดภัยทางจิตใจในทีม (Psychological Safety in Teams)",
+    "sourceRef": "content/disciplines/leadership/lessons/psychological-safety-in-teams.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.team-dynamics.stages-of-team-development",
+    "disciplineId": "leadership",
+    "title": "ขั้นการพัฒนาของทีม (Stages of Team Development)",
+    "sourceRef": "content/disciplines/leadership/lessons/stages-of-team-development.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.collaboration.designing-effective-collaboration",
+    "disciplineId": "leadership",
+    "title": "ออกแบบการทำงานร่วมกันที่ได้ผล (Designing Effective Collaboration)",
+    "sourceRef": "content/disciplines/leadership/lessons/designing-effective-collaboration.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.organizational-psychology.motivation-at-work",
+    "disciplineId": "leadership",
+    "title": "แรงจูงใจในการทำงาน (Motivation at Work)",
+    "sourceRef": "content/disciplines/leadership/lessons/motivation-at-work.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.organizational-psychology.organizational-culture",
+    "disciplineId": "leadership",
+    "title": "วัฒนธรรมองค์กร (Organizational Culture)",
+    "sourceRef": "content/disciplines/leadership/lessons/organizational-culture.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.decision-making.decision-rights-and-decision-processes",
+    "disciplineId": "leadership",
+    "title": "สิทธิ์ในการตัดสินใจและกระบวนการตัดสินใจ (Decision Rights and Decision Processes)",
+    "sourceRef": "content/disciplines/leadership/lessons/decision-rights-and-decision-processes.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.decision-making.group-decision-making-and-its-pitfalls",
+    "disciplineId": "leadership",
+    "title": "การตัดสินใจแบบกลุ่มและกับดัก (Group Decision Making and Its Pitfalls)",
+    "sourceRef": "content/disciplines/leadership/lessons/group-decision-making-and-its-pitfalls.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.influence.principles-of-influence",
+    "disciplineId": "leadership",
+    "title": "หลักการของอิทธิพล (Principles of Influence)",
+    "sourceRef": "content/disciplines/leadership/lessons/principles-of-influence.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.negotiation.negotiating-as-a-leader",
+    "disciplineId": "leadership",
+    "title": "การเจรจาในฐานะผู้นำ (Negotiating as a Leader)",
+    "sourceRef": "content/disciplines/leadership/lessons/negotiating-as-a-leader.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.strategic-communication.communicating-decisions-and-direction",
+    "disciplineId": "leadership",
+    "title": "สื่อสารการตัดสินใจและทิศทาง (Communicating Decisions and Direction)",
+    "sourceRef": "content/disciplines/leadership/lessons/communicating-decisions-and-direction.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.conflict-management.task-conflict-vs-relationship-conflict",
+    "disciplineId": "leadership",
+    "title": "ความขัดแย้งด้านงานกับด้านความสัมพันธ์ (Task Conflict vs Relationship Conflict)",
+    "sourceRef": "content/disciplines/leadership/lessons/task-conflict-vs-relationship-conflict.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.delegation.levels-of-delegation",
+    "disciplineId": "leadership",
+    "title": "ระดับของการมอบหมายงาน (Levels of Delegation)",
+    "sourceRef": "content/disciplines/leadership/lessons/levels-of-delegation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.coaching.the-grow-model",
+    "disciplineId": "leadership",
+    "title": "แบบจำลอง GROW (The GROW Model)",
+    "sourceRef": "content/disciplines/leadership/lessons/the-grow-model.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.coaching.coaching-questions",
+    "disciplineId": "leadership",
+    "title": "คำถามสำหรับการโค้ช (Coaching Questions)",
+    "sourceRef": "content/disciplines/leadership/lessons/coaching-questions.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.mentorship.being-a-mentor-and-finding-mentors",
+    "disciplineId": "leadership",
+    "title": "การเป็นพี่เลี้ยงและการหาพี่เลี้ยง (Being a Mentor and Finding Mentors)",
+    "sourceRef": "content/disciplines/leadership/lessons/being-a-mentor-and-finding-mentors.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.change-leadership.leading-change",
+    "disciplineId": "leadership",
+    "title": "การนำการเปลี่ยนแปลง (Leading Change)",
+    "sourceRef": "content/disciplines/leadership/lessons/leading-change.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "leadership.change-leadership.leading-in-complexity",
+    "disciplineId": "leadership",
+    "title": "การนำท่ามกลางความซับซ้อน (Leading in Complexity)",
+    "sourceRef": "content/disciplines/leadership/lessons/leading-in-complexity.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-literacy.what-ai-literacy-means",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ความรู้เท่าทัน AI หมายถึงอะไร (What AI Literacy Means)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/what-ai-literacy-means.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-fundamentals.a-short-history-of-ai",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ประวัติย่อของปัญญาประดิษฐ์ (A Short History of AI)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/a-short-history-of-ai.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-fundamentals.machine-learning-in-plain-language",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การเรียนรู้ของเครื่องด้วยภาษาง่าย ๆ (Machine Learning in Plain Language)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/machine-learning-in-plain-language.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-fundamentals.how-language-models-generate-text",
+    "disciplineId": "intelligence-augmentation",
+    "title": "โมเดลภาษาสร้างข้อความอย่างไร (How Language Models Generate Text)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/how-language-models-generate-text.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.capabilities-and-limitations.what-ai-does-well-and-poorly",
+    "disciplineId": "intelligence-augmentation",
+    "title": "สิ่งที่ AI ทำได้ดีและทำได้ไม่ดี (What AI Does Well and Poorly)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/what-ai-does-well-and-poorly.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.capabilities-and-limitations.hallucination-and-confident-errors",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การสร้างข้อมูลเท็จและความผิดพลาดอย่างมั่นใจ (Hallucination and Confident Errors)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/hallucination-and-confident-errors.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.question-engineering.asking-better-questions-of-any-source",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ตั้งคำถามที่ดีกว่ากับทุกแหล่งความรู้ (Asking Better Questions of Any Source)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/asking-better-questions-of-any-source.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.prompt-engineering.clear-instructions-examples-and-constraints",
+    "disciplineId": "intelligence-augmentation",
+    "title": "คำสั่งที่ชัด ตัวอย่าง และข้อจำกัด (Clear Instructions, Examples and Constraints)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/clear-instructions-examples-and-constraints.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.prompt-engineering.iterative-prompt-refinement",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การปรับพรอมต์ซ้ำอย่างเป็นระบบ (Iterative Prompt Refinement)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/iterative-prompt-refinement.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.context-engineering.providing-the-right-context",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ให้บริบทที่ถูกต้อง (Providing the Right Context)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/providing-the-right-context.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.task-decomposition.decomposing-work-for-human-ai-collaboration",
+    "disciplineId": "intelligence-augmentation",
+    "title": "แยกย่อยงานเพื่อการทำงานร่วมระหว่างคนกับ AI (Decomposing Work for Human-AI Collaboration)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/decomposing-work-for-human-ai-collaboration.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.human-ai-collaboration.roles-in-human-ai-collaboration",
+    "disciplineId": "intelligence-augmentation",
+    "title": "บทบาทในการทำงานร่วมระหว่างคนกับ AI (Roles in Human-AI Collaboration)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/roles-in-human-ai-collaboration.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.human-ai-collaboration.automation-bias-and-over-reliance",
+    "disciplineId": "intelligence-augmentation",
+    "title": "อคติต่อระบบอัตโนมัติและการพึ่งพามากเกินไป (Automation Bias and Over-reliance)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/automation-bias-and-over-reliance.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-assisted-learning.using-ai-as-a-tutor-without-outsourcing-thinking",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ใช้ AI เป็นผู้สอนโดยไม่โยนความคิดให้ (Using AI as a Tutor Without Outsourcing Thinking)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/using-ai-as-a-tutor-without-outsourcing-thinking.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-assisted-reasoning.ai-as-a-sparring-partner-for-arguments",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ใช้ AI เป็นคู่ซ้อมการโต้แย้ง (AI as a Sparring Partner for Arguments)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/ai-as-a-sparring-partner-for-arguments.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-assisted-creativity.keeping-your-voice-when-creating-with-ai",
+    "disciplineId": "intelligence-augmentation",
+    "title": "รักษาเสียงของตนเมื่อสร้างสรรค์ร่วมกับ AI (Keeping Your Voice When Creating with AI)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/keeping-your-voice-when-creating-with-ai.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-assisted-research.research-workflows-with-citation-checking",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ขั้นตอนการค้นคว้าพร้อมตรวจสอบการอ้างอิง (Research Workflows with Citation Checking)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/research-workflows-with-citation-checking.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-workflow-design.designing-reliable-ai-assisted-workflows",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ออกแบบขั้นตอนงานที่มี AI ช่วยอย่างน่าเชื่อถือ (Designing Reliable AI-assisted Workflows)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/designing-reliable-ai-assisted-workflows.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-agents.what-ai-agents-are",
+    "disciplineId": "intelligence-augmentation",
+    "title": "เอเจนต์ AI คืออะไร (What AI Agents Are)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/what-ai-agents-are.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-agents.supervising-autonomous-systems",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การกำกับดูแลระบบที่ทำงานเอง (Supervising Autonomous Systems)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/supervising-autonomous-systems.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.output-verification.verifying-ai-outputs",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การตรวจสอบผลลัพธ์จาก AI (Verifying AI Outputs)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md",
+    "status": "audited",
+    "reason": null
+  },
+  {
+    "lessonId": "intelligence-augmentation.output-verification.verification-strategies-by-task-type",
+    "disciplineId": "intelligence-augmentation",
+    "title": "กลยุทธ์การตรวจสอบตามประเภทงาน (Verification Strategies by Task Type)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/verification-strategies-by-task-type.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-ethics.bias-fairness-and-accountability-in-ai",
+    "disciplineId": "intelligence-augmentation",
+    "title": "อคติ ความเป็นธรรม และความรับผิดชอบใน AI (Bias, Fairness and Accountability in AI)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/bias-fairness-and-accountability-in-ai.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.ai-ethics.authorship-attribution-and-honesty",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ความเป็นผู้ประพันธ์ การระบุที่มา และความซื่อตรง (Authorship, Attribution and Honesty)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/authorship-attribution-and-honesty.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.privacy-and-security.what-not-to-share-with-ai-tools",
+    "disciplineId": "intelligence-augmentation",
+    "title": "สิ่งที่ไม่ควรแชร์กับเครื่องมือ AI (What Not to Share with AI Tools)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/what-not-to-share-with-ai-tools.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.privacy-and-security.prompt-injection-and-other-risks",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การแทรกคำสั่งและความเสี่ยงอื่น ๆ (Prompt Injection and Other Risks)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/prompt-injection-and-other-risks.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.intelligence-augmentation.augmentation-vs-automation",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การเสริมศักยภาพกับการแทนที่ด้วยระบบอัตโนมัติ (Augmentation vs Automation)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/augmentation-vs-automation.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  },
+  {
+    "lessonId": "intelligence-augmentation.intelligence-augmentation.your-personal-augmented-thinking-system",
+    "disciplineId": "intelligence-augmentation",
+    "title": "ระบบการคิดเสริมศักยภาพส่วนตัว (Your Personal Augmented Thinking System)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/your-personal-augmented-thinking-system.md",
+    "status": "pending",
+    "reason": "Queued for post-pilot batch audit (Stage 2 expansion after Opus pilot validation)"
+  }
+]

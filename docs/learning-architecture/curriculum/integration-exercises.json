@@ -1,0 +1,166 @@
+[
+  {
+    "exerciseKey": "int.learning-self-mastery.sustainable-retrieval-system",
+    "title": "ออกแบบระบบการเรียนรู้ที่ยั่งยืนด้วย Active Recall + Attention + Habit Loop",
+    "lessonIds": [
+      "learning.active-recall.active-recall-and-the-testing-effect",
+      "learning.spaced-repetition.the-spacing-effect",
+      "self-mastery.attention-management.attention-as-a-scarce-resource",
+      "self-mastery.habit-formation.how-habits-form"
+    ],
+    "disciplineIds": [
+      "learning",
+      "self-mastery"
+    ],
+    "scenario": "คุณต้องศึกษาและจดจำองค์ความรู้ในทักษะใหม่ตลอด 14 วันท่ามกลางงานประจำที่มีการแจ้งเตือนตลอดเวลา โดยไม่กลับไปใช้วิธีอ่านซ้ำหรือเลิกกลางคันในสัปดาห์ที่สอง",
+    "instructions": "1) เลือกหัวข้อที่ต้องการฝึกใน Training Ground และสร้างการ์ดทบทวนเชิงเหตุผล/ประยุกต์อย่างน้อย 5 ใบ 2) วางตารางเว้นระยะย้อนหลังจากวันที่ 14 3) ออกแบบสภาพแวดล้อมลดสิ่งรบกวนและแผน Ready-to-Resume 4) ผูกช่วงฝึก 10–15 นาทีเข้ากับบริบทประจำวันคงที่พร้อมเวอร์ชันขั้นต่ำ ≤5 นาที 5) บันทึกผลจริง 7 วันใน Journal (ประเภท training) และสรุปว่าส่วนใดช่วยรักษาความสม่ำเสมอได้จริง",
+    "expectedEvidence": "ชุดการ์ดทบทวน ≥5 ใบใน Review + แผนบริบทและสภาพแวดล้อม + บันทึกการฝึกจริง ≥5 วันใน Training/Journal (เชื่อมโยงเป็นหลักฐานใน Mastery Evidence)",
+    "assessmentCriteria": [
+      "คำถามทบทวนถามความเข้าใจ/การประยุกต์ ไม่ใช่การจำคำศัพท์อย่างเดียว",
+      "ตารางเว้นระยะควบคุมทั้งเวลาเรียนรวมและระยะก่อนวันใช้งานจริง",
+      "นิสัยผูกกับบริบทสังเกตได้จริงและมีแผนกลับมาทำต่อเมื่อพลาด 1 วัน",
+      "มีบันทึกสิ่งที่รบกวนความสนใจและวิธีจัดการจริงจากข้อมูลไม่น้อยกว่า 5 วัน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "exerciseKey": "int.wisdom-critical-thinking.examined-claim-audit",
+    "title": "ตรวจสอบข้ออ้างสำคัญด้วยโยนิโสมนสิการ + ความถ่อมตนทางปัญญา + การประเมินหลักฐาน",
+    "lessonIds": [
+      "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+      "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+      "thinking.critical-thinking.what-is-critical-thinking",
+      "thinking.critical-thinking.evaluating-claims-and-evidence"
+    ],
+    "disciplineIds": [
+      "wisdom",
+      "thinking"
+    ],
+    "scenario": "คุณเจอข้อถกเถียงสำคัญในที่ทำงานหรือสื่อสาธารณะที่กระตุ้นอารมณ์เห็นด้วยหรือไม่เห็นด้วยทันที และคุณต้องตัดสินใจหรือแสดงจุดยืนอย่างรับผิดชอบ",
+    "instructions": "1) ทำ Reaction Audit แยกข้อเท็จจริง ปฏิกิริยาอารมณ์ และการตีความแรก 2) จัดทำบัญชี 3 ช่อง: สิ่งที่รู้พร้อมหลักฐาน / ค่าประมาณ / ข้อมูลที่ขาด 3) จำแนกประเภทข้ออ้าง (ข้อเท็จจริง เหตุผล คุณค่า นโยบาย) และตรวจด้วยคำถามหลักฐาน 5 ข้อ + Lateral Reading 4) เขียนข้อโต้แย้งแบบ Steelman ของฝ่ายที่เห็นต่าง 5) ประเมินมิติจริยธรรม (อุปปาทกมนสิการ) ก่อนบันทึกข้อสรุปและเงื่อนไขที่พร้อมเปลี่ยนใจลงใน Decision/Philosophy Journal หรือ Portfolio (essay)",
+    "expectedEvidence": "บันทึกการวิเคราะห์ครบ 5 ขั้นใน Journal หรือ Portfolio ระบุแหล่งตรวจอิสระและข้อโต้แย้ง Steelman อย่างชัดเจน",
+    "assessmentCriteria": [
+      "แยกข้อเท็จจริง การตีความ และปฏิกิริยาอารมณ์ของตนเองออกได้ชัดเจน",
+      "ระบุข้อมูลที่ยังขาดและคำถามที่จะเปลี่ยนข้อสรุปได้จริง",
+      "จำแนกประเภทข้ออ้างและตรวจแหล่งที่มาแบบ Lateral Reading ด้วยแหล่งอิสระ",
+      "นำเสนอข้อโต้แย้งของฝ่ายตรงข้ามอย่างยุติธรรม (Steelman) และพิจารณาผลกระทบทางจริยธรรม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "exerciseKey": "int.systems-strategy.bottleneck-and-tradeoff-plan",
+    "title": "วิเคราะห์คอขวดเชิงระบบก่อนเลือกกลยุทธ์และจัดสรรทรัพยากร",
+    "lessonIds": [
+      "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+      "problem-solving.problem-identification.what-is-a-problem",
+      "strategy.opportunity-cost.opportunity-cost-and-trade-offs"
+    ],
+    "disciplineIds": [
+      "thinking",
+      "problem-solving",
+      "strategy"
+    ],
+    "scenario": "โครงการหรืองานประจำของคุณมีงานค้างสะสมเพิ่มขึ้นทุกสัปดาห์และทีมเริ่มเหนื่อยล้า แม้ทุกคนจะทำงานหนักขึ้นแล้วก็ตาม",
+    "instructions": "1) เขียนข้อความปัญหาแบบช่องว่างโดยไม่มีทางแก้แฝง 2) วาดขอบเขตระบบ ระบุสต็อก (งานค้าง) กระแสเข้า กระแสออก กระแสงานตีกลับ และวงจรป้อนกลับที่ทำให้งานค้างบวม 3) ใช้หลัก Opportunity Cost ระบุ 2–3 กิจกรรมที่ต้องหยุดหรือปฏิเสธ (Not-to-do List) เพื่อคลายคอขวด 4) บันทึกเป็นรายงานแผนกลยุทธ์ใน Portfolio (ประเภท strategic_plan)",
+    "expectedEvidence": "รายงาน Portfolio 1 ชิ้นที่ประกอบด้วย ข้อความปัญหาแบบช่องว่าง + แบบจำลองสต็อก–กระแส 3 รอบ + Not-to-do List พร้อมการประเมิน trade-off",
+    "assessmentCriteria": [
+      "ข้อความปัญหาบรรยายสภาพปัจจุบันด้วยข้อมูลที่วัดได้และไม่แฝงทางแก้",
+      "แบบจำลองสต็อก–กระแสใช้หน่วยเวลาและขอบเขตเดียวกันตลอดและแยก rework flow",
+      "ระบุวงจรป้อนกลับและจุดคานงัดที่เป็นไปได้อย่างมีเหตุผล",
+      "การตัดสินใจเชิงกลยุทธ์ระบุชัดว่าจะไม่ทำอะไรและยอมแลกกับต้นทุนค่าเสียโอกาสใด"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "exerciseKey": "int.psychology-rhetoric.audience-first-persuasion",
+    "title": "ฟังเพื่อเข้าใจผู้ฟังก่อนออกแบบการสื่อสารโน้มน้าวอย่างมีจริยธรรม",
+    "lessonIds": [
+      "understanding-people.active-listening.foundations-of-active-listening",
+      "self-mastery.self-awareness.internal-and-external-self-awareness",
+      "expression.rhetorical-appeals.ethos-pathos-logos-and-kairos"
+    ],
+    "disciplineIds": [
+      "understanding-people",
+      "self-mastery",
+      "expression"
+    ],
+    "scenario": "คุณต้องนำเสนอแนวคิดหรือข้อเสนอที่สำคัญต่อผู้ฟังที่มีข้อกังวลและมุมมองต่างจากคุณ โดยต้องการสื่อสารอย่างจริงใจและไม่บงการ",
+    "instructions": "1) สัมภาษณ์หรือสนทนากับตัวแทนผู้ฟังอย่างน้อย 1–2 คนโดยใช้ Active Listening (ทวนความและสะท้อนความรู้สึกให้เขายืนยัน) 2) ตรวจช่องว่างเจตนา–ผลกระทบที่อาจเกิดจากวิธีพูดปกติของคุณ 3) ร่างบทพูดหรือบันทึกข้อเสนอ 1 หน้าโดยจัดสมดุล Ethos (ความน่าเชื่อถือ), Logos (หลักฐานตรวจสอบได้), Pathos (เชื่อมโยงคุณค่าจริงโดยไม่ปั่นอารมณ์) และ Kairos (จังหวะเวลา) 4) เก็บฉบับร่างและฉบับปรับปรุงเป็น v1/v2 ใน Portfolio (ประเภท speech หรือ essay)",
+    "expectedEvidence": "บันทึกการฟังผู้ฟังใน Journal + งานเขียน v1 และ v2 ใน Portfolio ที่แสดงการปรับเนื้อหาตามมุมมองจริงของผู้ฟัง",
+    "assessmentCriteria": [
+      "มีหลักฐานการตรวจสอบความเข้าใจมุมมองผู้ฟังจริงแทนการคาดเดา",
+      "ระบุจุดบอดหรือช่องว่างเจตนา–ผลกระทบที่ปรับแก้ระหว่าง v1 กับ v2",
+      "ใช้ Ethos/Pathos/Logos/Kairos อย่างสมดุลและตรวจสอบได้ว่าไม่บิดเบือนหลักฐาน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "exerciseKey": "int.creativity-problem-solving.diverge-before-converge",
+    "title": "นิยามปัญหาใหม่และสร้างทางเลือกหลากหลายก่อนคัดเลือกทางออก",
+    "lessonIds": [
+      "problem-solving.problem-identification.what-is-a-problem",
+      "creativity.divergent-thinking.divergent-and-convergent-thinking",
+      "strategy.opportunity-cost.opportunity-cost-and-trade-offs"
+    ],
+    "disciplineIds": [
+      "problem-solving",
+      "creativity",
+      "strategy"
+    ],
+    "scenario": "คุณติดอยู่กับปัญหาที่แก้ด้วยวิธีเดิมซ้ำ ๆ แล้วไม่ได้ผล และมักรีบตัดสินตัดไอเดียทิ้งตั้งแต่ยังคิดไม่ครบ",
+    "instructions": "1) เขียนข้อความปัญหาแบบช่องว่างและวางกรอบใหม่ (reframe) อย่างน้อย 3 มุม 2) แยกช่วง Divergent Thinking 15 นาทีเพื่อสร้างทางเลือกอย่างน้อย 12 ข้อโดยห้ามวิจารณ์ระหว่างคิด 3) เปลี่ยนเข้าช่วง Convergent Thinking คัดเหลือ 3 ทางเลือกโดยเทียบด้วยต้นทุนค่าเสียโอกาสและข้อจำกัดจริง 4) ออกแบบการทดลองขนาดเล็ก 1 ชิ้นและบันทึกผลใน Portfolio (ประเภท problem_report)",
+    "expectedEvidence": "รายงานใน Portfolio แสดง 3 กรอบปัญหา + รายการ ≥12 ไอเดียช่วง Divergent + เกณฑ์คัดเลือกช่วง Convergent + ผลทดสอบเบื้องต้น",
+    "assessmentCriteria": [
+      "แยกจังหวะ Divergent ออกจาก Convergent ชัดเจนโดยไม่ปนการวิจารณ์ขณะสร้างทางเลือก",
+      "กรอบปัญหาทั้ง 3 มุมเปิดพื้นที่ทางเลือกที่แตกต่างกันจริง",
+      "การคัดเลือกทางออกชี้ชัดถึง trade-off และข้อจำกัดที่ตรวจสอบได้"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "exerciseKey": "int.self-mastery-execution.emotion-proof-if-then-system",
+    "title": "เปลี่ยนเป้าหมายเป็นการลงมือทำจริงที่ทนต่อแรงต้านทางอารมณ์",
+    "lessonIds": [
+      "self-mastery.emotional-regulation.understanding-emotions",
+      "self-mastery.habit-formation.how-habits-form",
+      "execution.implementation-intentions.if-then-planning"
+    ],
+    "disciplineIds": [
+      "self-mastery",
+      "execution"
+    ],
+    "scenario": "คุณมีงานหรือการฝึกสำคัญที่ผัดวันประกันพรุ่งบ่อยครั้งเมื่อเกิดความรู้สึกอาย กังวล หรือเหนื่อยล้า",
+    "instructions": "1) ถอดองค์ประกอบอารมณ์ที่เป็นตัวขัดขวางงานนี้ (สิ่งเร้า อาการกาย การตีความ ชื่ออารมณ์ แรงกระตุ้นหนี) 2) ออกแบบแผน ถ้า–แล้ว สำหรับเริ่มต้นงาน (Starter Plan) และแผนรับมือเมื่ออารมณ์ต้านเกิด (Coping Plan) 3) ปรับสภาพแวดล้อมเพื่อลดแรงเสียดทานและนำเข้า Daily Planner ต่อเนื่อง 7 วัน 4) สรุปผลจริงและปรับแผนรอบที่สองใน Journal",
+    "expectedEvidence": "บันทึกการแยกองค์ประกอบอารมณ์ + แผน ถ้า–แล้ว (Starter + Coping) + ประวัติการทำตามแผนใน Daily Planner/Training Ground 7 วัน",
+    "assessmentCriteria": [
+      "ระบุชื่ออารมณ์และแรงกระตุ้นที่ทำให้ผัดวันประกันพรุ่งได้จำเพาะ",
+      "แผน ถ้า–แล้ว ใช้สัญญาณสังเกตได้จริงและมีการกระทำเริ่มต้นขนาดเล็ก",
+      "แผนรับมืออุปสรรคเชื่อมตรงกับอารมณ์หรือสิ่งรบกวนที่เกิดจริงและมีการปรับแผนจากข้อมูลสัปดาห์แรก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "exerciseKey": "int.ai-verification-workflow.risk-tiered-research-brief",
+    "title": "โครงการวิจัยย่อที่มี AI ช่วยพร้อมกระบวนการตรวจสอบอิสระตามความเสี่ยง",
+    "lessonIds": [
+      "thinking.critical-thinking.what-is-critical-thinking",
+      "thinking.critical-thinking.evaluating-claims-and-evidence",
+      "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "disciplineIds": [
+      "intelligence-augmentation",
+      "thinking",
+      "wisdom"
+    ],
+    "scenario": "คุณต้องการใช้เครื่องมือ AI ภายนอกช่วยสำรวจหัวข้อที่ไม่คุ้นเคยเพื่อเขียนบทสรุปอ้างอิงใช้งานจริง โดยต้องป้องกัน Hallucination และ Automation Bias (หมายเหตุ: แอปไม่มี AI ในตัว — ผู้เรียนนำผลลัพธ์จากเครื่องมือภายนอกมาฝึกตรวจ)",
+    "instructions": "1) ระบุระดับความเสี่ยงของงานและสิ่งที่ยังไม่รู้ก่อนเริ่มค้น 2) คัดข้ออ้างและแหล่งอ้างอิงที่ได้จาก AI อย่างน้อย 5 รายการ 3) ตรวจสอบทุกรายการด้วยแหล่งปฐมภูมิอิสระและ SIFT/Lateral Reading 4) แยกผลลัพธ์เป็น ยืนยันแล้ว / คลาดเคลื่อน / ตรวจไม่พบ แล้วเขียนสรุปฉบับตรวจสอบแล้วพร้อมแหล่งอ้างอิงที่ตรวจจริงลง Portfolio (ประเภท research_note)",
+    "expectedEvidence": "ตารางตรวจสอบข้ออ้าง ≥5 รายการ + บทสรุปฉบับตรวจแล้วใน Portfolio ที่บันทึกความคลาดเคลื่อนที่พบจริงและระดับความมั่นใจที่ปรับเทียบแล้ว",
+    "assessmentCriteria": [
+      "ไม่ใช้การถาม AI ซ้ำเป็นวิธีตรวจสอบ และระบุแหล่งอิสระภายนอกสำหรับทุกข้ออ้างสำคัญ",
+      "จำแนกความเสี่ยงของงานและระบุขอบเขตสิ่งที่ยังไม่มีข้อมูลได้ซื่อตรง",
+      "แยกข้อเท็จจริงที่ยืนยันแล้วออกจากข้ออ้างที่ถูกแต่งขึ้นหรือคลาดเคลื่อนได้อย่างชัดเจน"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

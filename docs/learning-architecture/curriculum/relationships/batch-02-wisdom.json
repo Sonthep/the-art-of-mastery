@@ -1,0 +1,464 @@
+[
+  {
+    "sourceLessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "targetLessonId": "wisdom.yoniso-manasikara.ten-methods-of-wise-reflection",
+    "type": "required_prerequisite",
+    "reason": "การเลือกใช้วิธีคิดแบบโยนิโสมนสิการ 10 วิธีให้เหมาะกับประเภทปัญหาจำเป็นต้องเข้าใจนิยาม หลักการ และความแตกต่างจากอโยนิโสมนสิการในบทหลักก่อน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §2, §5: นิยามและโครงสร้างพื้นฐานของโยนิโสมนสิการ",
+      "content/disciplines/wisdom/lessons/ten-methods-of-wise-reflection.md §2, §5: ต่อยอดจากหลักโยนิโสมนสิการสู่การเลือกวิธีคิดเฉพาะแบบ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.values-and-principles.discovering-your-core-values",
+    "targetLessonId": "wisdom.values-and-principles.turning-values-into-operating-principles",
+    "type": "required_prerequisite",
+    "reason": "การแปลงคุณค่านามธรรมเป็นกฎปฏิบัติที่มีสัญญาณเริ่ม การกระทำ และข้อยกเว้นจำเป็นต้องระบุและแยกแยะคุณค่าหลักออกจากเครื่องมือให้ชัดก่อน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/discovering-your-core-values.md §2, §5: แยกคุณค่าปลายทางออกจากวิธีที่เปลี่ยนตามสถานการณ์",
+      "content/disciplines/wisdom/lessons/turning-values-into-operating-principles.md §2, §5: \"หลักดำเนินชีวิตแปลงคุณค่านามธรรมเป็นการกระทำที่ระบุสถานการณ์และข้อยกเว้นได้\""
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.philosophy.what-is-philosophy",
+    "targetLessonId": "wisdom.philosophy.the-main-branches-of-philosophy",
+    "type": "recommended_prerequisite",
+    "reason": "การแยกคำถามเชิงข้อเท็จจริง นิยาม และคุณค่าเป็นฐานช่วยจัดคำถามลงสาขาปรัชญา (ญาณวิทยา ตรรกศาสตร์ จริยศาสตร์ อภิปรัชญา) ได้แม่นยำขึ้น",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/what-is-philosophy.md §2, §5: แยกคำถามเชิงข้อเท็จจริง นิยาม และคุณค่า",
+      "content/disciplines/wisdom/lessons/the-main-branches-of-philosophy.md §2, §5: จัดกลุ่มคำถามตามสาขาหลักของปรัชญา"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.philosophy.what-is-philosophy",
+    "targetLessonId": "wisdom.philosophy.doing-philosophy-questions-arguments-and-thought-experiments",
+    "type": "recommended_prerequisite",
+    "reason": "การตั้งคำถามและออกแบบการทดลองทางความคิดเพื่อแยกตัวแปรสำคัญต่อยอดจากการรู้จักธรรมชาติของคำถามปรัชญา",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/what-is-philosophy.md §2: ปรัชญาตั้งคำถามกับสมมติฐานพื้นฐาน",
+      "content/disciplines/wisdom/lessons/doing-philosophy-questions-arguments-and-thought-experiments.md §2, §5: ใช้คำถาม ข้ออ้าง และกรณีสมมติตรวจหลักการ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.knowledge-and-wisdom.data-information-knowledge-wisdom",
+    "targetLessonId": "wisdom.knowledge-and-wisdom.theoretical-wisdom-and-practical-wisdom",
+    "type": "recommended_prerequisite",
+    "reason": "การเข้าใจว่าปัญญาต้องอาศัยเกณฑ์คุณค่าและบริบทนอกเหนือจากข้อมูลช่วยปูทางสู่การแยกปัญญาเชิงทฤษฎีออกจากปัญญาเชิงปฏิบัติ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/data-information-knowledge-wisdom.md §5: ปัญญาต้องใช้เกณฑ์คุณค่าและผลระยะยาว",
+      "content/disciplines/wisdom/lessons/theoretical-wisdom-and-practical-wisdom.md §2, §5: แยกหลักทั่วไปออกจากปัญญาเชิงปฏิบัติในบริบทจริง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.knowledge-and-wisdom.theoretical-wisdom-and-practical-wisdom",
+    "targetLessonId": "wisdom.knowledge-and-wisdom.psychological-research-on-wisdom",
+    "type": "advanced_continuation",
+    "reason": "ต่อยอดจากแนวคิดเชิงปรัชญาเรื่องปัญญาเชิงทฤษฎี–ปฏิบัติ สู่การประเมินวิธีวัดปัญญาเชิงประจักษ์และข้อจำกัดของแบบสอบถามทางจิตวิทยา",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/theoretical-wisdom-and-practical-wisdom.md §2: กรอบปรัชญาว่าด้วยปัญญาเชิงปฏิบัติ",
+      "content/disciplines/wisdom/lessons/psychological-research-on-wisdom.md §2, §5: งานวิจัยจิตวิทยาเรื่องปัญญาที่ผันแปรตามบริบท"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.epistemology.what-does-it-mean-to-know",
+    "targetLessonId": "wisdom.epistemology.justification-evidence-and-belief",
+    "type": "recommended_prerequisite",
+    "reason": "เมื่อเข้าใจว่าเหตุผลรองรับแยกการรู้จริงออกจากความเชื่อที่ถูกโดยบังเอิญแล้ว ผู้เรียนจะพร้อมปรับระดับความมั่นใจให้สมส่วนกับหลักฐาน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/what-does-it-mean-to-know.md §2, §5: ความจริง ความเชื่อ และเหตุผลรองรับที่เชื่อถือได้",
+      "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md §2, §5: การเทียบความมั่นใจกับคุณภาพหลักฐาน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.epistemology.justification-evidence-and-belief",
+    "targetLessonId": "wisdom.epistemology.sources-of-knowledge-perception-reason-testimony",
+    "type": "recommended_prerequisite",
+    "reason": "การชั่งน้ำหนักหลักฐานนำไปสู่การจำแนกและตรวจจุดอ่อนเฉพาะของแหล่งความรู้ทั้งสาม (ประสาทสัมผัส เหตุผล คำบอกเล่า)",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md §5: ตรวจคุณภาพหลักฐานและวิธีเก็บข้อมูล",
+      "content/disciplines/wisdom/lessons/sources-of-knowledge-perception-reason-testimony.md §2, §5: จับคู่แหล่งความรู้ทั้งสามกับวิธีตรวจความคลาดเคลื่อน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.epistemology.sources-of-knowledge-perception-reason-testimony",
+    "targetLessonId": "wisdom.epistemology.skepticism-and-its-limits",
+    "type": "advanced_continuation",
+    "reason": "เมื่อเห็นข้อจำกัดของทุกแหล่งความรู้แล้ว บทความสงสัยเชิงปรัชญาช่วยวางขอบเขตไม่ให้การตรวจสอบกลายเป็นอัมพาตจากการปฏิเสธทุกหลักฐาน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/sources-of-knowledge-perception-reason-testimony.md §5, §11: จุดอ่อนของประสาทสัมผัส เหตุผล และคำบอกเล่า",
+      "content/disciplines/wisdom/lessons/skepticism-and-its-limits.md §2, §5: แยกความสงสัยเชิงตรวจสอบออกจากการปฏิเสธทุกหลักฐาน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+    "targetLessonId": "wisdom.intellectual-humility.practicing-intellectual-humility-in-disagreement",
+    "type": "recommended_prerequisite",
+    "reason": "การตระหนักถึงขอบเขตความรู้ของตนเองเป็นรากฐานก่อนฝึกสรุปมุมมองฝ่ายตรงข้ามอย่างเป็นธรรมในสถานการณ์เห็นต่าง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/knowing-the-limits-of-your-knowledge.md §2, §5: แยกส่วนที่รู้จริงออกจากส่วนที่เดา",
+      "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md §2, §5: ทวนเหตุผลฝ่ายตรงข้ามและแยกจุดต่างหลัก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.buddhist-philosophy.the-four-noble-truths-as-a-problem-solving-structure",
+    "targetLessonId": "wisdom.buddhist-philosophy.the-three-characteristics-impermanence-suffering-non-self",
+    "type": "recommended_prerequisite",
+    "reason": "โครงสร้างวิเคราะห์ทุกข์และเหตุปูพื้นสู่การทำความเข้าใจธรรมชาติของความไม่เที่ยง ความบีบคั้น และการพึ่งพาเหตุปัจจัยในไตรลักษณ์",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-four-noble-truths-as-a-problem-solving-structure.md §2: โครงสร้างวิเคราะห์สภาพปัญหาและเหตุ",
+      "content/disciplines/wisdom/lessons/the-three-characteristics-impermanence-suffering-non-self.md §2: อนิจจัง ทุกขัง อนัตตา และการยึดติด"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.buddhist-philosophy.the-four-noble-truths-as-a-problem-solving-structure",
+    "targetLessonId": "wisdom.buddhist-philosophy.the-middle-way-in-practical-life",
+    "type": "recommended_prerequisite",
+    "reason": "มัชฌิมาปฏิปทาเป็นแนวทางลงมือปฏิบัติในขั้นมรรคที่ช่วยกำหนดความพอดีอย่างยั่งยืนแทนสองขั้วสุดโต่ง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-four-noble-truths-as-a-problem-solving-structure.md §2: ขั้นแนวทางปฏิบัติที่สอดคล้องกับเหตุ",
+      "content/disciplines/wisdom/lessons/the-middle-way-in-practical-life.md §2, §5: หาจุดพอดีจากผลลัพธ์จริงแทนสองขั้วสุดโต่ง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.yoniso-manasikara.ten-methods-of-wise-reflection",
+    "targetLessonId": "wisdom.yoniso-manasikara.applying-wise-attention-to-daily-decisions",
+    "type": "practical_application",
+    "reason": "แปลงคลังวิธีคิดโยนิโสมนสิการให้เป็นเช็กลิสต์สั้น 3 ข้อที่ใช้ชะลอและตรวจสอบการตัดสินใจประจำวันภายใต้แรงกดดัน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/ten-methods-of-wise-reflection.md §2: เลือกวิธีคิดให้เข้ากับปัญหา",
+      "content/disciplines/wisdom/lessons/applying-wise-attention-to-daily-decisions.md §2, §15: การ์ดคำถามสามข้อก่อนตอบโต้หรือตัดสินใจ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+    "targetLessonId": "wisdom.conditionality-and-causality.dependent-origination-as-a-model-of-experience",
+    "type": "recommended_prerequisite",
+    "reason": "ปฏิจจสมุปบาทนำหลักอิทัปปัจจยตาว่าสิ่งทั้งหลายเกิดจากเงื่อนไขมาจำลองเป็นสายโซ่ประสบการณ์ภายในเพื่อหาจุดแทรกแซง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/idappaccayata-things-arise-from-conditions.md §2: สิ่งทั้งหลายเกิดและคงอยู่จากชุดเงื่อนไขร่วม",
+      "content/disciplines/wisdom/lessons/dependent-origination-as-a-model-of-experience.md §2, §5: ถอดลำดับผัสสะ–ความรู้สึก–แรงกระตุ้นเพื่อชี้จุดแทรกแซง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+    "targetLessonId": "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking",
+    "type": "recommended_prerequisite",
+    "reason": "ผู้เรียนต้องเข้าใจกรอบอิทัปปัจจยตาก่อนจึงจะเปรียบเทียบจุดร่วมและขอบเขตความต่างกับการคิดเชิงระบบสมัยใหม่ได้แม่นยำ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/idappaccayata-things-arise-from-conditions.md §2, §5: หลักการพึ่งพาเงื่อนไขร่วมกัน",
+      "content/disciplines/wisdom/lessons/conditionality-and-modern-systems-thinking.md §2, §5: เปรียบเทียบอิทัปปัจจยตากับวงจรป้อนกลับใน Systems Thinking"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.human-suffering.pain-and-suffering-an-important-distinction",
+    "targetLessonId": "wisdom.human-suffering.perspectives-on-suffering-across-traditions",
+    "type": "recommended_prerequisite",
+    "reason": "การแยกความเสียหายจริงออกจากเรื่องเล่าซ้ำเติมเป็นกรอบเริ่มต้นก่อนเปรียบเทียบวิธีมองความทุกข์ของพุทธ สโตอิก และจิตวิทยาสมัยใหม่",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/pain-and-suffering-an-important-distinction.md §2: แยกลูกศรดอกแรกออกจากลูกศรดอกสอง",
+      "content/disciplines/wisdom/lessons/perspectives-on-suffering-across-traditions.md §2: เทียบมุมมองความทุกข์ข้ามสามสำนักคิด"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.stoicism.the-dichotomy-of-control",
+    "targetLessonId": "wisdom.human-suffering.perspectives-on-suffering-across-traditions",
+    "type": "complementary_lesson",
+    "reason": "แนวคิดสิ่งที่ควบคุมได้ของสโตอิกเป็นหนึ่งในสามมุมมองหลักที่ถูกนำมาเปรียบเทียบในบทมุมมองต่อความทุกข์จากหลายสำนักคิด",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §2: หลักแยกสิ่งที่คุมได้และคุมไม่ได้ของสโตอิก",
+      "content/disciplines/wisdom/lessons/perspectives-on-suffering-across-traditions.md §1–§2: เทียบมุมมองพุทธ สโตอิก และจิตวิทยาสมัยใหม่"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.stoicism.the-dichotomy-of-control",
+    "targetLessonId": "wisdom.stoicism.the-four-stoic-virtues",
+    "type": "complementary_lesson",
+    "reason": "Dichotomy of Control กำหนดขอบเขตพลังงานที่ควบคุมได้ ขณะที่คุณธรรมสี่ประการกำหนดทิศทางและมาตรฐานของการใช้พลังนั้น",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §2: โฟกัสที่การเลือกและการกระทำของตน",
+      "content/disciplines/wisdom/lessons/the-four-stoic-virtues.md §2: เกณฑ์ปัญญา ความกล้าหาญ ความยุติธรรม และความพอประมาณ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.stoicism.the-four-stoic-virtues",
+    "targetLessonId": "wisdom.stoicism.stoic-practices-premeditation-view-from-above-evening-review",
+    "type": "practical_application",
+    "reason": "แบบฝึกสโตอิกทั้งสามแปลงหลักสิ่งที่ควบคุมได้และคุณธรรมสี่ประการเป็นกิจวัตรฝึกจริงก่อน ระหว่าง และหลังวันทำงาน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-four-stoic-virtues.md §2: เกณฑ์ตรวจการตัดสินใจแบบสโตอิก",
+      "content/disciplines/wisdom/lessons/stoic-practices-premeditation-view-from-above-evening-review.md §2, §15: วงจรฝึกประจำวัน 3 จังหวะ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.stoicism.the-dichotomy-of-control",
+    "targetLessonId": "wisdom.stoicism.stoicism-and-cognitive-behavioral-therapy",
+    "type": "advanced_continuation",
+    "reason": "ขยายการตรวจการตีความแบบสโตอิกไปสู่การเปรียบเทียบเชิงระเบียบวิธีและขอบเขตความปลอดภัยทางคลินิกกับ CBT",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §2: แยกเหตุการณ์ภายนอกออกจากการตีความและการเลือกของตน",
+      "content/disciplines/wisdom/lessons/stoicism-and-cognitive-behavioral-therapy.md §2, §5: เทียบคติสโตอิกกับการบันทึกความคิดใน CBT และขอบเขตคลินิก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.ethics.why-ethics-matters",
+    "targetLessonId": "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+    "type": "recommended_prerequisite",
+    "reason": "เมื่อเห็นความจำเป็นของจริยธรรมนอกเหนือจากกฎหมายแล้ว จึงพร้อมศึกษาสามกรอบเหตุผลทางจริยศาสตร์เพื่อวิเคราะห์ปัญหา",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/why-ethics-matters.md §2: กฎหมายเพียงอย่างเดียวไม่ครอบคลุมปัญหาความเป็นธรรมและผลกระทบ",
+      "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md §2: สามกรอบวิเคราะห์จริยศาสตร์"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+    "targetLessonId": "wisdom.ethics.applied-ethics-working-through-real-cases",
+    "type": "practical_application",
+    "reason": "นำสามกรอบจริยศาสตร์ไปประยุกต์วิเคราะห์กรณีจริงพร้อมแผนผังผู้มีส่วนได้ส่วนเสียและทางเลือกทดแทน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md §2: กรอบผลนิยม หน้าที่นิยม และคุณธรรม",
+      "content/disciplines/wisdom/lessons/applied-ethics-working-through-real-cases.md §2, §15: วิเคราะห์กรณีจริงและแผนผังผู้ได้รับผลกระทบ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+    "targetLessonId": "wisdom.decision-ethics.ethical-checks-before-important-decisions",
+    "type": "practical_application",
+    "reason": "ย่อแก่นของกรอบจริยศาสตร์เป็นรายการตรวจความโปร่งใส การสลับบทบาท และผลระยะยาวก่อนอนุมัติการตัดสินใจสำคัญ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md §5: ใช้หลายกรอบร่วมกันเพื่อลดจุดบอด",
+      "content/disciplines/wisdom/lessons/ethical-checks-before-important-decisions.md §2, §15: ชุดคำถามตรวจจริยธรรมก่อนลงมือ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.moral-reasoning.moral-intuitions-and-moral-arguments",
+    "targetLessonId": "wisdom.moral-reasoning.resolving-moral-dilemmas",
+    "type": "recommended_prerequisite",
+    "reason": "การแยกสัญชาตญาณฉับพลันออกจากเหตุผลที่ตรวจสอบความสม่ำเสมอช่วยป้องกันอคติเมื่อต้องชั่งคุณค่าที่ขัดกันในทางสองแพร่ง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/moral-intuitions-and-moral-arguments.md §2, §5: ตรวจสัญชาตญาณด้วยกรณีเทียบเคียงและหลักความสม่ำเสมอ",
+      "content/disciplines/wisdom/lessons/resolving-moral-dilemmas.md §2: แจกแจงคุณค่าที่ขัดกันและหาทางเลือกที่ลดความเสียหาย"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.moral-reasoning.resolving-moral-dilemmas",
+    "targetLessonId": "wisdom.decision-ethics.ethics-under-uncertainty-and-conflicting-duties",
+    "type": "advanced_continuation",
+    "reason": "ยกระดับการคลี่คลายทางสองแพร่งไปสู่บริบทที่ข้อมูลไม่ครบ ผลลัพธ์ไม่แน่นอน และต้องออกแบบจุดทบทวนพร้อมมาตรการกันความเสียหายรุนแรง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/resolving-moral-dilemmas.md §2: คลี่คลายคุณค่าที่ขัดกันพร้อมยอมรับต้นทุน",
+      "content/disciplines/wisdom/lessons/ethics-under-uncertainty-and-conflicting-duties.md §2, §5: การตัดสินใจเมื่อข้อมูลไม่ครบและหน้าที่ขัดกัน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.knowledge-and-wisdom.theoretical-wisdom-and-practical-wisdom",
+    "targetLessonId": "wisdom.practical-wisdom.phronesis-aristotles-practical-wisdom",
+    "type": "complementary_lesson",
+    "reason": "เจาะลึกแนวคิดโฟรเนซิสจาก Nicomachean Ethics ของอริสโตเติลต่อจากภาพรวมเปรียบเทียบปัญญาเชิงทฤษฎีกับปฏิบัติ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/theoretical-wisdom-and-practical-wisdom.md §5: นิยามแยก Sophia กับ Phronesis",
+      "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md §2, references: aristotle-nicomachean-ethics"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.practical-wisdom.phronesis-aristotles-practical-wisdom",
+    "targetLessonId": "wisdom.practical-wisdom.rules-context-and-good-judgment",
+    "type": "practical_application",
+    "reason": "ประยุกต์หลักโฟรเนซิสในการอ่านบริบทเฉพาะหน้าเข้ากับการตัดสินใจว่าจะยึดกฎเคร่งครัดหรือขอยกเว้นอย่างโปร่งใส",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md §2: มองเห็นรายละเอียดสำคัญของกรณีเฉพาะ",
+      "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md §2, §5: สืบค้นเจตนารมณ์ของกฎและเกณฑ์ขอยกเว้นอย่างโปร่งใส"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.values-and-principles.turning-values-into-operating-principles",
+    "targetLessonId": "wisdom.practical-wisdom.rules-context-and-good-judgment",
+    "type": "complementary_lesson",
+    "reason": "ทั้งสองบททำงานร่วมกันเรื่องการตั้งกฎปฏิบัติพร้อมขอบเขตข้อยกเว้นที่ตรวจสอบได้โดยไม่เลือกปฏิบัติ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/turning-values-into-operating-principles.md §6: เขียนกฎใช้จริงพร้อมขอบเขตการยกเว้น",
+      "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md §6: ระบุเหตุผลของกฎก่อนตัดสินใจขอยกเว้น"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.judgment.anatomy-of-a-good-judgment",
+    "targetLessonId": "wisdom.judgment.judgment-under-noise-and-bias",
+    "type": "recommended_prerequisite",
+    "reason": "การแยกองค์ประกอบของการตัดสินที่ดี (ข้อมูล เกณฑ์ สมมติฐาน) เป็นฐานก่อนวินิจฉัยความคลาดเคลื่อนแบบอคติและแบบความแปรปรวน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/anatomy-of-a-good-judgment.md §2: ถอดองค์ประกอบการตัดสินและแยกคุณภาพกระบวนการจากโชค",
+      "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md §2, §5: แยก noise ออกจาก bias และออกแบบ Decision Hygiene"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.values-and-principles.discovering-your-core-values",
+    "targetLessonId": "wisdom.meaning-of-life.philosophical-approaches-to-meaning",
+    "type": "recommended_prerequisite",
+    "reason": "ความเข้าใจคุณค่าปลายทางของตนเองช่วยให้วิเคราะห์มิติคุณค่า ความสัมพันธ์ และการมีส่วนร่วมในความหมายของชีวิตได้ลึกซึ้งขึ้น",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/discovering-your-core-values.md §2: แยกคุณค่าปลายทางจากวิธีที่เปลี่ยนตามบริบท",
+      "content/disciplines/wisdom/lessons/philosophical-approaches-to-meaning.md §2: วิเคราะห์ความหมายผ่านคุณค่า ความสัมพันธ์ และการมีส่วนร่วม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.meaning-of-life.philosophical-approaches-to-meaning",
+    "targetLessonId": "wisdom.meaning-of-life.meaning-purpose-and-well-being-what-research-suggests",
+    "type": "recommended_prerequisite",
+    "reason": "กรอบปรัชญาว่าด้วยความหมายปูพื้นก่อนประเมินงานวิจัยเชิงประจักษ์เรื่องความสุขชั่วคราว ความหมาย และจุดมุ่งหมายระยะยาว",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/philosophical-approaches-to-meaning.md §2: กรอบปรัชญาเรื่องความหมาย",
+      "content/disciplines/wisdom/lessons/meaning-purpose-and-well-being-what-research-suggests.md §2, §5: งานวิจัยแยกความสบาย ความหมาย และจุดมุ่งหมาย"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.values-and-principles.turning-values-into-operating-principles",
+    "targetLessonId": "wisdom.meaning-of-life.writing-your-personal-philosophy",
+    "type": "recommended_prerequisite",
+    "reason": "ปรัชญาชีวิตฉบับใช้งาน 1 หน้าต้องสังเคราะห์คุณค่าและหลักปฏิบัติที่มีขอบเขตและรอบทบทวน ไม่ใช่เพียงคำประกาศลอย ๆ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/turning-values-into-operating-principles.md §2: แปลงคุณค่าเป็นหลักปฏิบัติที่มีขอบเขต",
+      "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md §2, §15: เอกสาร 1 หน้าที่มีคุณค่า หลักปฏิบัติ ขอบเขต และรอบทบทวน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.meaning-of-life.philosophical-approaches-to-meaning",
+    "targetLessonId": "wisdom.meaning-of-life.writing-your-personal-philosophy",
+    "type": "advanced_continuation",
+    "reason": "สังเคราะห์การสำรวจแนวทางปรัชญาต่อความหมายของชีวิตสู่ชิ้นงาน Capstone ระดับ L6 คือเอกสารปรัชญาชีวิตส่วนตัวที่ทบทวนได้จริง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/philosophical-approaches-to-meaning.md §2: ความหมายผ่านคุณค่าและการลงมือทำ",
+      "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md §2: ร่างปรัชญาชีวิตฉบับใช้งานที่ทบทวนได้ตามประสบการณ์"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.cognitive-biases.system-1-and-system-2",
+    "targetLessonId": "wisdom.judgment.judgment-under-noise-and-bias",
+    "type": "cross_disciplinary_connection",
+    "reason": "กลไกการคิดเร็ว–คิดช้าและอคติทางความคิดจาก Art of Thinking เชื่อมตรงกับการแยกอคติออกจากความแปรปรวนและการออกแบบ Decision Hygiene (ยืนยันจาก module ref ใน discipline.yaml)",
+    "evidence": [
+      "content/disciplines/wisdom/discipline.yaml: module wisdom.practical-wisdom references thinking.cognitive-biases",
+      "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md §2, §5: อคติที่มีทิศทางเทียบกับความแปรปรวนที่ไร้ทิศทาง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+    "targetLessonId": "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking",
+    "type": "cross_disciplinary_connection",
+    "reason": "ความเข้าใจวงจรป้อนกลับ (Reinforcing/Balancing) จากการคิดเชิงระบบช่วยเทียบจุดร่วมและขอบเขตความต่างกับหลักอิทัปปัจจยตาได้ชัดขึ้น",
+    "evidence": [
+      "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md §2, §5: สะสม กระแสไหล และวงจรป้อนกลับ",
+      "content/disciplines/wisdom/lessons/conditionality-and-modern-systems-thinking.md §1–§2: วาดวงจรป้อนกลับเทียบกรอบอิทัปปัจจยตา"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.epistemology.justification-evidence-and-belief",
+    "targetLessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "type": "cross_disciplinary_connection",
+    "reason": "หลักญาณวิทยาเรื่องการปรับความมั่นใจให้สมส่วนกับหลักฐานเชื่อมตรงกับเครื่องมือตรวจข้ออ้าง 4 แบบและคำถามหลักฐาน 5 ข้อใน Art of Thinking",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md §2, §5: เทียบระดับความมั่นใจกับคุณภาพหลักฐาน",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §2, §5: ประเมินข้ออ้าง หลักฐาน และภาระการพิสูจน์"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.buddhist-philosophy.the-four-noble-truths-as-a-problem-solving-structure",
+    "targetLessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "type": "cross_disciplinary_connection",
+    "reason": "ทั้งสองบทวางวินัยการทำความเข้าใจสภาพปัญหาและสาเหตุให้ชัดก่อนกระโดดสู่การเสนอทางแก้",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-four-noble-truths-as-a-problem-solving-structure.md §1–§2: แยกปัญหา เหตุ เป้าหมาย และทางแก้ก่อนลงมือ",
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §2, §6 #2: นิยามช่องว่างของปัญหาโดยไม่ปนทางแก้แฝง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.stoicism.the-dichotomy-of-control",
+    "targetLessonId": "execution.goal-setting.outcome-performance-and-process-goals",
+    "type": "cross_disciplinary_connection",
+    "reason": "การแยกสิ่งที่ควบคุมได้ของสโตอิกสอดคล้องโดยตรงกับการย้ายโฟกัสจากเป้าหมายผลลัพธ์ภายนอกไปสู่เป้าหมายกระบวนการและผลงานที่ควบคุมได้",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §2, §5: โฟกัสที่การเตรียมการและการเลือกของตนแทนผลลัพธ์ภายนอก",
+      "content/disciplines/execution/lessons/outcome-performance-and-process-goals.md: แยกเป้าหมายผลลัพธ์ ผลงาน และกระบวนการ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.stoicism.stoicism-and-cognitive-behavioral-therapy",
+    "targetLessonId": "self-mastery.emotional-regulation.cognitive-reappraisal",
+    "type": "cross_disciplinary_connection",
+    "reason": "การตรวจการตีความแบบสโตอิกและบันทึกความคิดใน CBT เชื่อมตรงกับทักษะการประเมินสถานการณ์ใหม่ (Cognitive Reappraisal) ในศาสตร์กำกับตนเอง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/stoicism-and-cognitive-behavioral-therapy.md §2: การตรวจการตีความเหตุการณ์และความคิดอัตโนมัติ",
+      "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md: การประเมินความหมายของสถานการณ์ใหม่เพื่อกำกับอารมณ์"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.intellectual-humility.practicing-intellectual-humility-in-disagreement",
+    "targetLessonId": "understanding-people.active-listening.foundations-of-active-listening",
+    "type": "cross_disciplinary_connection",
+    "reason": "การสรุปมุมมองฝ่ายตรงข้ามจนเจ้าของความเห็นยอมรับอาศัยทักษะการฟังอย่างตั้งใจและการทวนความเพื่อยืนยันความเข้าใจร่วมกัน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md §2: สรุปมุมมองอีกฝ่ายให้เขายอมรับก่อนโต้แย้ง",
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §6 #2: ทวนความเพื่อยืนยันสมมติฐานความเข้าใจ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.decision-ethics.ethical-checks-before-important-decisions",
+    "targetLessonId": "leadership.ethical-leadership.integrity-and-ethical-leadership",
+    "type": "cross_disciplinary_connection",
+    "reason": "รายการตรวจสอบเชิงจริยธรรมก่อนตัดสินใจสำคัญเป็นเครื่องมือปฏิบัติจริงของภาวะผู้นำเชิงจริยธรรมและความซื่อตรงในองค์กร",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/ethical-checks-before-important-decisions.md §2, §5: ความโปร่งใส การสลับบทบาท และผลระยะยาว",
+      "content/disciplines/leadership/lessons/integrity-and-ethical-leadership.md: ความซื่อตรงและมาตรฐานจริยธรรมในการนำผู้อื่น"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.causal-reasoning.correlation-is-not-causation",
+    "targetLessonId": "wisdom.meaning-of-life.meaning-purpose-and-well-being-what-research-suggests",
+    "type": "cross_disciplinary_connection",
+    "reason": "การอ่านงานวิจัยด้านความหมายและสุขภาวะอย่างรอบคอบต้องอาศัยหลักแยกความสัมพันธ์ทางสถิติออกจากความเป็นเหตุเป็นผล",
+    "evidence": [
+      "content/disciplines/thinking/lessons/correlation-is-not-causation.md: แยกสหสัมพันธ์ออกจากความเป็นเหตุเป็นผล",
+      "content/disciplines/wisdom/lessons/meaning-purpose-and-well-being-what-research-suggests.md §6, §11: แยกความสัมพันธ์ทางสถิติออกจากคำอธิบายเชิงสาเหตุในงานวิจัยสุขภาวะ"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

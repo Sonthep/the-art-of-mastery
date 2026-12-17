@@ -1,0 +1,375 @@
+[
+  {
+    "sourceNodeKey": "skill:ai-output-verification",
+    "targetNodeKey": "skill:critical-claim-evaluation",
+    "type": "requires",
+    "reason": "ทักษะตรวจสอบผลลัพธ์จาก AI ต้องการความสามารถผ่าข้ออ้าง แยกหลักฐาน และใช้ Lateral Reading เป็นพื้นฐาน (Knowledge-map requires: source ต้องการ target)",
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §16: คำถาม 6 ข้อจากการคิดเชิงวิพากษ์และการอ่านแนวข้างเป็นเครื่องมือหลัก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "lesson:evaluating-claims-and-evidence",
+    "targetNodeKey": "lesson:what-is-critical-thinking",
+    "type": "requires",
+    "reason": "บทเรียน evaluating-claims-and-evidence ต้องการกรอบภาพรวมและนิสัยการคิดเชิงวิพากษ์จาก what-is-critical-thinking",
+    "evidence": [
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §1 และ frontmatter prerequisites"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "lesson:verifying-ai-outputs",
+    "targetNodeKey": "lesson:what-is-critical-thinking",
+    "type": "requires",
+    "reason": "บทเรียน verifying-ai-outputs ต้องการพื้นฐานการคิดเชิงวิพากษ์ในการแยกข้ออ้างออกจากความลื่นไหลของข้อความ",
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md frontmatter prerequisites และ §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "skill:active-listening",
+    "targetNodeKey": "concept:attention-residue",
+    "type": "requires",
+    "reason": "การฟังอย่างตั้งใจต้องการการจัดการความสนใจและลดความสนใจที่ค้างอยู่จากการสลับบริบทเพื่อให้รับรู้คู่สนทนาได้ครบถ้วน",
+    "evidence": [
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §5 (Attention เป็นองค์ประกอบแรก)",
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §1 (อ่านแชตจนพลาดคำถาม)"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "principle:separate-fact-from-interpretation",
+    "targetNodeKey": "skill:problem-framing",
+    "type": "supports",
+    "reason": "การแยกข้อเท็จจริงออกจากการตีความสนับสนุนการเขียนข้อความปัญหาแบบช่องว่างโดยไม่ปนทางแก้แฝง",
+    "evidence": [
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §6 #2, §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:habit-loop",
+    "targetNodeKey": "practice:blank-page-recall-and-srs",
+    "type": "supports",
+    "reason": "การผูกการทบทวนเข้ากับบริบทที่คงที่และลดแรงเสียดทานช่วยให้การฝึก Active Recall และ Spaced Review เกิดขึ้นได้สม่ำเสมอ",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §15–§16",
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:testing-effect",
+    "targetNodeKey": "concept:spacing-effect",
+    "type": "complements",
+    "reason": "การดึงความจำเชิงรุกทำงานร่วมกับการเว้นระยะเพื่อให้ความจำระยะยาวแข็งแรงกว่าการใช้เทคนิคใดเทคนิคหนึ่งลำพัง",
+    "evidence": [
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §6 #4 และ recall #4"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:yoniso-manasikara",
+    "targetNodeKey": "concept:critical-thinking",
+    "type": "complements",
+    "reason": "โยนิโสมนสิการเพิ่มมิติจริยะและการสืบสาวเหตุปัจจัย ขณะที่การคิดเชิงวิพากษ์เพิ่มเครื่องมือประเมินหลักฐานเชิงตรรกะ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §16",
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "lesson:evaluating-claims-and-evidence",
+    "targetNodeKey": "lesson:what-is-critical-thinking",
+    "type": "extends",
+    "reason": "ขยายกรอบการคิดเชิงวิพากษ์สู่การจำแนกข้ออ้าง 4 แบบ คำถามหลักฐาน 5 ข้อ และเทคนิค SIFT",
+    "evidence": [
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §1, §5–§6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:implementation-intentions",
+    "targetNodeKey": "concept:habit-loop",
+    "type": "extends",
+    "reason": "แผน ถ้า–แล้ว ขยายกลไกบริบท–การตอบสนองของนิสัยให้กลายเป็นคำสั่งลงมือปฏิบัติและแผนรับมืออุปสรรคที่เขียนได้ทันที",
+    "evidence": [
+      "content/disciplines/execution/lessons/if-then-planning.md §5, §16",
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "principle:fluency-is-not-competence",
+    "targetNodeKey": "concept:automation-bias",
+    "type": "applies_to",
+    "reason": "หลักความลื่นไหลไม่ใช่ความถูกต้องประยุกต์ใช้โดยตรงกับการรู้ทัน Automation Bias เมื่อ AI ตอบอย่างมั่นใจแต่ผิด",
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §1, §6 #1"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:opportunity-cost",
+    "targetNodeKey": "concept:attention-residue",
+    "type": "applies_to",
+    "reason": "กรอบต้นทุนค่าเสียโอกาสอธิบายต้นทุนแฝงของการแบ่งความสนใจไปสลับดูข้อความหรือทำงานหลายอย่างพร้อมกัน",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §2 และ references frederick-2009-opportunity-cost-neglect",
+      "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md §6 #2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "practice:reaction-audit",
+    "targetNodeKey": "discipline:self-mastery",
+    "type": "applies_to",
+    "reason": "การทำ Reaction Audit ประยุกต์หลักโยนิโสมนสิการเข้ากับการกำกับอารมณ์และการรู้จักตนเองในชีวิตประจำวัน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §16 และ ex-reaction-audit",
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md §5–§6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "discipline:wisdom",
+    "targetNodeKey": "discipline:thinking",
+    "type": "integrates_with",
+    "reason": "ปัญญาเชิงปฏิบัติและโยนิโสมนสิการบูรณาการกับการคิดเชิงวิพากษ์และอคติทางความคิด (ยืนยันจาก module topic ref wisdom.practical-wisdom -> thinking.cognitive-biases)",
+    "evidence": [
+      "content/disciplines/wisdom/discipline.yaml module wisdom.practical-wisdom ref thinking.cognitive-biases",
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:systems-feedback-loops",
+    "targetNodeKey": "discipline:problem-solving",
+    "type": "integrates_with",
+    "reason": "การคิดเชิงระบบบูรณาการกับการแก้ปัญหาซับซ้อนและการหาคอขวด (ยืนยันจาก module topic ref problem-solving.evaluation -> thinking.systems-thinking)",
+    "evidence": [
+      "content/disciplines/problem-solving/discipline.yaml module problem-solving.evaluation ref thinking.systems-thinking",
+      "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "discipline:self-mastery",
+    "targetNodeKey": "discipline:execution",
+    "type": "integrates_with",
+    "reason": "การจัดการความสนใจและนิสัยบูรณาการกับแผน ถ้า–แล้ว และระบบทำงานเชิงลึกเพื่อเปลี่ยนเจตนาเป็นการลงมือทำจริง",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §16",
+      "content/disciplines/execution/lessons/if-then-planning.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "discipline:understanding-people",
+    "targetNodeKey": "discipline:expression",
+    "type": "integrates_with",
+    "reason": "ความเข้าใจธรรมชาติมนุษย์และการฟังอย่างตั้งใจเป็นวัตถุดิบและฐานจริยธรรมของงานประพันธ์และวาทศิลป์ (ยืนยันจาก module topic ref expression.raw-material -> understanding-people.human-nature)",
+    "evidence": [
+      "content/disciplines/expression/discipline.yaml module expression.raw-material ref understanding-people.human-nature",
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "discipline:creativity",
+    "targetNodeKey": "discipline:problem-solving",
+    "type": "integrates_with",
+    "reason": "การคิดแบบอเนกนัยและการท้าทายสมมติฐานบูรณาการกับการนิยามและประเมินทางแก้ปัญหา (ยืนยันจาก topic creative-problem-solving และ expression refs)",
+    "evidence": [
+      "content/disciplines/creativity/discipline.yaml topic creativity.creative-problem-solving",
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §13 ex-five-framings"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "discipline:strategy",
+    "targetNodeKey": "discipline:leadership",
+    "type": "integrates_with",
+    "reason": "กลยุทธ์การเจรจา (Interests, Positions, BATNA) บูรณาการกับภาวะผู้นำและอิทธิพลเชิงจริยธรรม (ยืนยันจาก module topic ref leadership.influence -> strategy.negotiation-strategy)",
+    "evidence": [
+      "content/disciplines/leadership/discipline.yaml module leadership.influence ref strategy.negotiation-strategy"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "discipline:intelligence-augmentation",
+    "targetNodeKey": "discipline:learning",
+    "type": "integrates_with",
+    "reason": "ขั้นตอนงานที่เสริมศักยภาพด้วย AI บูรณาการกับการจัดการความรู้และการทบทวนเชิงรุก (ยืนยันจาก module topic ref intelligence-augmentation.workflows -> learning.knowledge-management)",
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/discipline.yaml module intelligence-augmentation.workflows ref learning.knowledge-management",
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:gettier-epistemology",
+    "targetNodeKey": "skill:critical-claim-evaluation",
+    "type": "supports",
+    "reason": "ฐานญาณวิทยาเรื่องเหตุผลรองรับและการจำแนกแหล่งความรู้สนับสนุนการประเมินข้ออ้างและหลักฐานในการคิดเชิงวิพากษ์",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md §2, §5",
+      "content/disciplines/wisdom/lessons/sources-of-knowledge-perception-reason-testimony.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:idappaccayata",
+    "targetNodeKey": "concept:systems-feedback-loops",
+    "type": "complements",
+    "reason": "อิทัปปัจจยตาและปฏิจจสมุปบาทเติมมิติเหตุปัจจัยภายในจิตใจ ขณะที่ Systems Thinking เติมเครื่องมือจำลองวงจรป้อนกลับและผลหน่วงเวลาเชิงระบบ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/conditionality-and-modern-systems-thinking.md §2, §5, §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "practice:stoic-three-stage-review",
+    "targetNodeKey": "concept:dichotomy-of-control",
+    "type": "requires",
+    "reason": "วงจรฝึกสโตอิก 3 จังหวะต้องการหลักแยกสิ่งที่ควบคุมได้และควบคุมไม่ได้เป็นฐาน เพื่อไม่ให้การคาดการณ์อุปสรรคกลายเป็นการกังวลกับสิ่งนอกการควบคุม",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/stoic-practices-premeditation-view-from-above-evening-review.md §2, §11",
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:three-ethical-frameworks",
+    "targetNodeKey": "discipline:leadership",
+    "type": "applies_to",
+    "reason": "กรอบผลนิยม หน้าที่นิยม จริยศาสตร์คุณธรรม และรายการตรวจจริยธรรมประยุกต์ตรงต่อการตัดสินใจของผู้นำที่มีผลกระทบต่อผู้มีส่วนได้ส่วนเสีย",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/ethical-checks-before-important-decisions.md §2, §5",
+      "content/disciplines/wisdom/lessons/applied-ethics-working-through-real-cases.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:judgment-noise-vs-bias",
+    "targetNodeKey": "principle:separate-outcome-from-decision-quality",
+    "type": "extends",
+    "reason": "แนวคิด Noise vs. Bias และ Decision Hygiene ขยายหลักแยกคุณภาพกระบวนการออกจากโชคของผลลัพธ์ไปสู่การออกแบบระบบประเมินที่ลดความแปรปรวนในระดับองค์กร",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/anatomy-of-a-good-judgment.md §2",
+      "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "skill:steelman-disagreement",
+    "targetNodeKey": "skill:active-listening",
+    "type": "requires",
+    "reason": "การสรุปเหตุผลของฝ่ายตรงข้ามให้เขายอมรับก่อนโต้แย้งต้องอาศัยทักษะการฟังอย่างตั้งใจและการทวนความเพื่อยืนยันความเข้าใจ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md §2",
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §6 #2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:phronesis",
+    "targetNodeKey": "discipline:expression",
+    "type": "integrates_with",
+    "reason": "ปัญญาเชิงปฏิบัติ (Phronesis) ในการอ่านบริบท จังหวะ และลักษณะผู้รับบูรณาการกับไคโรส (Kairos) และวาทศิลป์ในการสื่อสารอย่างรับผิดชอบ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md §1–§2",
+      "content/disciplines/expression/lessons/ethos-pathos-logos-and-kairos.md"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "practice:personal-philosophy-living-doc",
+    "targetNodeKey": "concept:phronesis",
+    "type": "integrates_with",
+    "reason": "เอกสารปรัชญาชีวิต 1 หน้าที่ปรับแก้ได้ตามประสบการณ์บูรณาการคุณค่า หลักปฏิบัติ และปัญญาเชิงปฏิบัติเข้าสู่การนำชีวิตระยะยาว",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md §2, §5, §15",
+      "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:metacognition",
+    "targetNodeKey": "concept:testing-effect",
+    "type": "complements",
+    "reason": "อภิปัญญาใช้วงจรทดสอบดึงความจำเพื่อเปิดเผยความคุ้นตาหลอก แล้วกำกับเลือกทบทวนเฉพาะจุดที่ขาดจริง",
+    "evidence": [
+      "content/disciplines/thinking/lessons/thinking-about-thinking.md §1, §5, §11",
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:cognitive-load",
+    "targetNodeKey": "concept:near-far-transfer",
+    "type": "supports",
+    "reason": "การลดภาระส่วนเกินเปิดพื้นที่ความจำใช้งานให้ผู้เรียนสร้างสคีมาโครงสร้างลึกซึ่งเป็นฐานของการถ่ายโอนความรู้ข้ามบริบท",
+    "evidence": [
+      "content/disciplines/learning/lessons/cognitive-load-theory.md §5",
+      "content/disciplines/learning/lessons/near-and-far-transfer.md §5–§6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "skill:actionable-feedback",
+    "targetNodeKey": "concept:goal-setting-theory",
+    "type": "complements",
+    "reason": "เป้าหมายกำหนดมาตรฐานเทียบ ขณะที่ผลป้อนกลับบอกระยะห่างจากมาตรฐานและก้าวต่อไป ทั้งสองส่วนจึงขาดกันไม่ได้ในวงจรพัฒนาทักษะ",
+    "evidence": [
+      "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md §5",
+      "content/disciplines/execution/lessons/goal-setting-theory.md §2, §6 #3"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:confirmation-bias",
+    "targetNodeKey": "skill:critical-claim-evaluation",
+    "type": "applies_to",
+    "reason": "การรู้ทันอคติยืนยันความเชื่อประยุกต์ตรงต่อการตรวจหลักฐานฝั่งตรงข้ามด้วยเกณฑ์สมมาตรในการประเมินข้ออ้าง",
+    "evidence": [
+      "content/disciplines/thinking/lessons/confirmation-bias.md §5–§6",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:cognitive-reappraisal",
+    "targetNodeKey": "principle:separate-fact-from-interpretation",
+    "type": "requires",
+    "reason": "การประเมินสถานการณ์ใหม่อย่างยึดหลักฐานต้องเริ่มจากการแยกกล้องบันทึกข้อเท็จจริงออกจากเสียงพากย์การตีความก่อนเสมอ",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md §5, §6 #1"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "practice:three-tier-discipline-system",
+    "targetNodeKey": "concept:habit-loop",
+    "type": "extends",
+    "reason": "ระบบวินัย 3 โหมดขยายกลไกตัวกระตุ้น–พฤติกรรมของนิสัยให้รองรับวันยุ่งและแผนกลับมาเริ่มใหม่หลังหลุด 2–4 วัน",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceNodeKey": "concept:first-principles",
+    "targetNodeKey": "skill:problem-framing",
+    "type": "supports",
+    "reason": "การแยกหน้าที่จำเป็นออกจากธรรมเนียมเดิมสนับสนุนการนิยามปัญหาและแยกข้อจำกัดจริงออกจากข้อจำกัดที่คิดไปเอง",
+    "evidence": [
+      "content/disciplines/thinking/lessons/reasoning-from-first-principles.md §5, §16"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

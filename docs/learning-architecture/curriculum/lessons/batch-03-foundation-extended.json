@@ -1,0 +1,644 @@
+[
+  {
+    "lessonId": "thinking.metacognition.thinking-about-thinking",
+    "disciplineId": "thinking",
+    "title": "การคิดเกี่ยวกับความคิด (Thinking About Thinking)",
+    "sourceRef": "content/disciplines/thinking/lessons/thinking-about-thinking.md",
+    "learningObjectives": [
+      "หยุดกลางงานแล้วจดว่ากำลังใช้วิธีใดและจะรู้ได้อย่างไรว่าวิธีนี้ได้ผล",
+      "อธิบายได้ว่าเหตุใดจึงต้องปิดหนังสือทดสอบกับโจทย์ต่างรูป",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Metacognitive Monitoring (การเฝ้าติดตามความเข้าใจและวิธีคิดของตนเอง)",
+      "Metacognitive Regulation / Control (การปรับวิธีเรียนและวิธีแก้ปัญหาตามข้อมูลที่เฝ้าดู)",
+      "Judgment of Learning vs. Actual Recall (ความต่างระหว่างความคุ้นตาเมื่ออ่านกับความสามารถอธิบายเหตุผลจริง)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องความคล่องระหว่างอ่านกับความสามารถที่คงอยู่ (learning.learning-science.what-learning-science-tells-us และ active-recall-and-the-testing-effect)"
+    ],
+    "requiredSkills": [
+      "การทำนายความเข้าใจของตนก่อนทดสอบ การปิดหนังสือทดสอบกับโจทย์ต่างรูป และการเลือกอ่านซ้ำเฉพาะจุดที่ขาด"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "หยุดกลางรอบอ่านหรือทำงานเพื่อทำนายว่าตนอธิบายหัวข้อนั้นได้จริงไหม แล้วปิดตำราทดสอบกับโจทย์ต่างรูป",
+      "ใช้บันทึก 3 ช่อง (ทำนาย → ปิดหนังสือทดสอบ → อ่านเจาะส่วนที่ขาด) ควบคุมคุณภาพการเรียนด้วยตนเอง"
+    ],
+    "relatedDisciplineIds": [
+      "learning",
+      "self-mastery",
+      "wisdom"
+    ],
+    "learningOutcomes": [
+      "แยกการเฝ้าดูตนเอง (monitoring) ออกจากากรกำกับปรับวิธีทำ (control) ได้ชัดเจน",
+      "ตรวจจับความคุ้นตาหลอกและออกแบบการทดสอบที่แยกความจำตำแหน่งข้อความออกจากความเข้าใจเหตุผลได้"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (5,043 อักขระ) ยังไม่มีตารางแยก Metacognitive Knowledge / Monitoring / Regulation และขาด frontmatter relatedConcepts: [metacognition, calibration]"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/thinking-about-thinking.md §1–§2: กรณีจำหน้าหนังสือได้แต่ยังอธิบายเหตุผลไม่ได้จึงปิดเล่มลองเล่า",
+      "content/disciplines/thinking/lessons/thinking-about-thinking.md §5, §11, §16: แยกการเฝ้าดูออกจากการกำกับ และเชื่อมไปที่ learning.self-directed-learning.the-self-directed-learner"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "learning.cognitive-load.cognitive-load-theory",
+    "disciplineId": "learning",
+    "title": "ทฤษฎีภาระทางปัญญา (Cognitive Load Theory)",
+    "sourceRef": "content/disciplines/learning/lessons/cognitive-load-theory.md",
+    "learningObjectives": [
+      "ย้ายคำอธิบายไปใกล้ส่วนที่เกี่ยวข้องแล้วทดสอบการทำงานโดยไม่เปิดคู่มือ",
+      "อธิบายได้ว่าเหตุใดจึงต้องวางป้ายใกล้จุดที่เกี่ยว",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม",
+      "แยกภาระภายในกับภาระส่วนเกิน และอธิบายผลการกลับทางของความชำนาญ"
+    ],
+    "coreConcepts": [
+      "Working Memory Bottleneck vs. Long-Term Memory Schemas (ข้อจำกัดความจำใช้งาน ~4 หน่วยเทียบสคีมาในความจำระยะยาว)",
+      "Intrinsic Load vs. Extraneous Load (ภาระภายในจากความซับซ้อนของเนื้อหาเทียบภาระส่วนเกินจากวิธีนำเสนอ)",
+      "Element Interactivity (ปฏิสัมพันธ์ขององค์ประกอบที่ต้องประมวลพร้อมกัน)",
+      "Worked Example, Split-Attention, Redundancy & Expertise Reversal Effects (ผลสำคัญ 4 ข้อของการออกแบบการสอน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องความจำและการจัดการความสนใจ (attention-as-a-scarce-resource และ what-learning-science-tells-us)"
+    ],
+    "requiredSkills": [
+      "การตรวจจับและตัดภาระส่วนเกินในสื่อการเรียน เอกสาร และตารางฝึกโดยไม่ลดความลึกของเนื้อหา",
+      "การเลือกใช้ Worked Examples สำหรับมือใหม่และค่อย ๆ ถอนความช่วยเหลือตามระดับความชำนาญ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 45,
+    "practicalApplications": [
+      "วางป้ายและคำอธิบายใกล้ภาพหรือขั้นตอนจริงแทนการให้ผู้เรียนพลิกหน้าไปมา (ลด split-attention)",
+      "เมื่อเรียนหัวข้อใหม่ที่ซับซ้อน ให้เริ่มจากตัวอย่างที่แก้ครบ (worked examples) ก่อนลงมือแก้โจทย์อิสระ"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "problem-solving",
+      "expression"
+    ],
+    "learningOutcomes": [
+      "แยกภาระภายใน (intrinsic) ออกจากภาระส่วนเกิน (extraneous) และแยกความต่างจาก Desirable Difficulties ได้",
+      "ตรวจและปรับปรุงสื่อการเรียนหนึ่งชิ้นเพื่อลด split-attention และ redundancy พร้อมอธิบาย Expertise Reversal Effect ได้"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier A ครบถ้วน (11,830 อักขระ) แต่ frontmatter ยังไม่มี relatedConcepts และ references ทั้ง 2 รายการยัง unverified"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/cognitive-load-theory.md §1–§2, §5: นิยาม intrinsic/extraneous load, element interactivity, Cowan (2001) ~4 chunks และ 4 effects",
+      "content/disciplines/learning/lessons/cognitive-load-theory.md §11–§12, §16: แยกจาก desirable difficulties และเชื่อมไปที่ theory-of-constraints-finding-the-bottleneck"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "learning.feedback-loops.fast-specific-actionable-feedback",
+    "disciplineId": "learning",
+    "title": "ผลป้อนกลับที่เร็ว เจาะจง และนำไปใช้ได้ (Fast, Specific, Actionable Feedback)",
+    "sourceRef": "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md",
+    "learningObjectives": [
+      "เปลี่ยนคำวิจารณ์กว้างเป็นข้อสังเกตหนึ่งจุดพร้อมวิธีตรวจหลังแก้",
+      "อธิบายได้ว่าเหตุใดจึงต้องระบุตำแหน่งผิด",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม",
+      "แยกข้อมูลย้อนกลับระดับงาน กระบวนการ และตัวบุคคล และอธิบายว่าเหตุใดข้อมูลย้อนกลับบางแบบจึงทำให้ผลงานแย่ลง"
+    ],
+    "coreConcepts": [
+      "Timely, Specific & Actionable Criteria (เร็วทันรอบถัดไป เจาะจงตำแหน่งเทียบเกณฑ์ และมีสิ่งลองแก้พร้อมวิธีตรวจซ้ำ)",
+      "Four Feedback Levels (ระดับงาน / ระดับกระบวนการ / ระดับการกำกับตนเอง / ระดับตัวบุคคล)",
+      "Task-Focus vs. Ego-Defense Mechanism (การชี้ที่งานและกระบวนการเพื่อป้องกันไม่ให้ผู้รับเข้าโหมดปกป้องตัวตน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องการฝึกอย่างตั้งใจ (what-deliberate-practice-is-and-is-not) และความตระหนักรู้ตนเองภายนอก (internal-and-external-self-awareness)"
+    ],
+    "requiredSkills": [
+      "การเปลี่ยนคำวิจารณ์กว้างให้เป็นข้อสังเกตเฉพาะตำแหน่งเทียบเกณฑ์พร้อมวิธีตรวจหลังแก้",
+      "การขอและออกแบบวงจรผลป้อนกลับแบบปิดวงจร (รับ → แก้ → ตรวจซ้ำ)"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 42,
+    "practicalApplications": [
+      "รีวิวงานในทีมโดยตกลงเกณฑ์ล่วงหน้าและจำกัดข้อสำคัญไม่เกิน 1–3 จุดต่อรอบพร้อมวิธีตรวจหลังแก้",
+      "ขอฟีดแบ็กแบบแคบและชี้จุดแทนการถามกว้าง ๆ ว่า 'เป็นอย่างไรบ้าง'"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "execution",
+      "leadership",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "จำแนกผลป้อนกลับระดับงาน กระบวนการ การกำกับตนเอง และตัวบุคคล และอธิบายว่าเหตุใดคำชม/ติระดับตัวตนมักช่วยการเรียนรู้น้อยที่สุด",
+      "เปลี่ยนคำวิจารณ์ทั่วไปให้เป็นข้อสังเกตที่เร็ว เจาะจง นำไปใช้ได้ และมีเกณฑ์ตรวจซ้ำได้"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier A ครบถ้วน (11,856 อักขระ) แต่ frontmatter ยังไม่มี relatedConcepts และ references ทั้ง 3 รายการยัง unverified"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md §1–§2, §5: ตาราง 3 คุณสมบัติ และกรอบ 3 คำถาม / 4 ระดับของผลป้อนกลับ",
+      "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md §11–§12, §16: ข้อควรระวังเรื่องบอกมากเกินไป/เร็วเกินไปจนผู้เรียนไม่ฝึกตรวจเอง และลิงก์ไป deliberate-practice, personal-feedback-systems"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "learning.knowledge-transfer.near-and-far-transfer",
+    "disciplineId": "learning",
+    "title": "การถ่ายโอนใกล้และไกล (Near and Far Transfer)",
+    "sourceRef": "content/disciplines/learning/lessons/near-and-far-transfer.md",
+    "learningObjectives": [
+      "สร้างโจทย์ใกล้และไกลจากหลักเดียวกันพร้อมระบุสิ่งที่เปลี่ยน",
+      "อธิบายได้ว่าเหตุใดจึงต้องระบุคุณสมบัติที่ย้ายไม่ได้",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม",
+      "แยกลักษณะผิว (surface features) ออกจากโครงสร้างลึก (deep structure) ของปัญหาได้"
+    ],
+    "coreConcepts": [
+      "Near vs. Far Transfer Continuum (ระยะการถ่ายโอนตามมิติโครงปัญหา บริบท เครื่องมือ สัญญาณบอกวิธี และสาขา)",
+      "Surface Features vs. Deep Structure (ลักษณะผิวเรื่องราวเทียบโครงสร้างหลักการลึก)",
+      "Negative Transfer & Non-Transferable Properties (การถ่ายโอนเชิงลบและคุณสมบัติที่ย้ายข้ามบริบทไม่ได้)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องความจำและการถ่ายโอน (what-learning-science-tells-us และ active-recall-and-the-testing-effect)"
+    ],
+    "requiredSkills": [
+      "การเปรียบเทียบตัวอย่างต่างผิวเพื่อดึงโครงสร้างลึกร่วมและการตรวจสอบคุณสมบัติที่ย้ายไม่ได้ก่อนข้ามบริบท"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 40,
+    "practicalApplications": [
+      "สร้างบันไดโจทย์ 5 ขั้นจากโจทย์ใกล้ไปโจทย์ไกลโดยค่อย ๆ ลดคำใบ้ชื่อบทหรือสูตรที่ใช้",
+      "ทำตารางคุณสมบัติที่ย้ายได้และย้ายไม่ได้ก่อนนำบทเรียนจากงานเก่าไปใช้ในบริบทใหม่ (เช่น เงินสะสมได้แต่เวลาสะสมไม่ได้)"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "problem-solving",
+      "adaptation"
+    ],
+    "learningOutcomes": [
+      "แยกลักษณะผิวออกจากโครงสร้างลึกของปัญหาและอธิบายสาเหตุที่การถ่ายโอนไกลเกิดได้ยากโดยธรรมชาติ",
+      "ออกแบบโจทย์ใกล้–ไกลและระบุคุณสมบัติที่ย้ายไม่ได้เพื่อป้องกันการถ่ายโอนเชิงลบได้"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier A ครบถ้วน (11,525 อักขระ) แต่ frontmatter ไม่มี relatedConcepts และ references ยัง unverified"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/near-and-far-transfer.md §1–§2, §5: กรณีจัดงบเงินเทียบจัดเวลา และตาราง 5 มิติของระยะถ่ายโอน",
+      "content/disciplines/learning/lessons/near-and-far-transfer.md §11–§12, §16: ระวัง negative transfer และเชื่อมไปที่ abstraction-and-concrete-examples, learning-for-transfer-across-domains"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.logical-thinking.deduction-induction-and-abduction",
+    "disciplineId": "thinking",
+    "title": "นิรนัย อุปนัย และการอนุมานสู่คำอธิบายที่ดีที่สุด (Deduction, Induction and Abduction)",
+    "sourceRef": "content/disciplines/thinking/lessons/deduction-induction-and-abduction.md",
+    "learningObjectives": [
+      "เขียนเหตุผลสามแบบจากตารางรถและระบุคำตอบใดอาจเปลี่ยนได้",
+      "อธิบายได้ว่าเหตุใดจึงต้องดูว่ากำลังทำนาย สรุปแนวโน้ม หรืออธิบาย",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Deductive Reasoning (นิรนัย — ดึงข้อสรุปที่จำเป็นจากกฎและเงื่อนไขตั้งต้น)",
+      "Inductive Reasoning (อุปนัย — สรุปแนวโน้มหรือกฎทั่วไปจากหลายกรณีที่สังเกต)",
+      "Abductive Reasoning (การอนุมานสู่คำอธิบายที่ดีที่สุด — เลือกสมมติฐานที่เข้ากับหลักฐานที่สุด)",
+      "Certainty vs. Revisability (ระดับความจำเป็นของข้อสรุปและเงื่อนไขที่ข้อมูลใหม่ทำให้คำตอบเปลี่ยนได้)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจโครงสร้างข้ออ้างตั้งต้น ข้อสรุป และสมมติฐานที่ละไว้ (arguments-premises-and-conclusions)"
+    ],
+    "requiredSkills": [
+      "การจำแนกประเภทการอนุมานในข้ออ้างจริงและการระบุข้อมูลที่จะหักล้างหรือปรับคำตอบได้"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ระบุชนิดการอนุมานในรายงานวิเคราะห์เพื่อไม่ปนความแน่ใจเชิงนิรนัยกับการสรุปแนวโน้มหรือการตั้งสมมติฐาน",
+      "ตั้งคำอธิบายคู่แข่งมากกว่าหนึ่งชุดเมื่อใช้การอนุมานเชิงอธิบาย (abduction) ในการแก้ปัญหา"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "wisdom",
+      "adaptation"
+    ],
+    "learningOutcomes": [
+      "จำแนกนิรนัย อุปนัย และการอนุมานสู่คำอธิบายที่ดีที่สุดจากบทบาทของกฎและข้อมูลสังเกตได้",
+      "ระบุได้ว่าข้อสรุปใดเป็นผลจำเป็นและข้อสรุปใดต้องเปิดรับข้อมูลหักล้างเพิ่มเติม"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (5,443 อักขระ) ยังไม่มีตารางเทียบโครงสร้าง ระดับความแน่นอน และความผิดพลาดหลักของทั้ง 3 รูปแบบ รวมถึง frontmatter ไม่มี prerequisites ชี้ไป arguments-premises-and-conclusions"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/deduction-induction-and-abduction.md §1–§2: กรณีร้านปิดวันจันทร์เทียบนิรนัย–อุปนัย–อับดักชัน",
+      "content/disciplines/thinking/lessons/deduction-induction-and-abduction.md §5, §11, §16: เชื่อมไปที่ problem-solving.hypothesis-testing.falsification-and-disconfirming-evidence"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.cognitive-biases.confirmation-bias",
+    "disciplineId": "thinking",
+    "title": "อคติยืนยันความเชื่อ (Confirmation Bias)",
+    "sourceRef": "content/disciplines/thinking/lessons/confirmation-bias.md",
+    "learningObjectives": [
+      "ตั้งคำถามค้นหาหลักฐานฝั่งตรงข้ามแล้วใช้เกณฑ์เดียวกันกับทั้งสองฝั่ง",
+      "อธิบายได้ว่าเหตุใดจึงต้องกำหนดวันสังเกตก่อนเห็นผล",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Confirmation Bias (การเลือกค้น ตีความ และจดจำข้อมูลที่สอดคล้องกับความเชื่อเดิม)",
+      "Diagnosticity of Evidence (น้ำหนักหลักฐานขึ้นกับความสามารถแยกสมมติฐานคู่แข่ง ไม่ใช่ความตรงใจ)",
+      "Pre-Committed Observation & Disconfirming Search (การกำหนดเกณฑ์และวันสังเกตล่วงหน้าพร้อมรวมกรณีที่พลาด)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจระบบคิดเร็ว–ช้า (system-1-and-system-2) และพื้นฐานการคิดเชิงวิพากษ์ (what-is-critical-thinking)"
+    ],
+    "requiredSkills": [
+      "การออกแบบคำถามค้นหาหลักฐานคัดค้านและการเก็บข้อมูลทั้งวันที่สำเร็จและวันที่พลาดด้วยเกณฑ์เดียวกัน"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "กำหนดวันและเกณฑ์เก็บข้อมูลล่วงหน้าก่อนทดสอบนิสัยหรือสมมติฐานงานเพื่อไม่จำเฉพาะวันที่ตรงใจ",
+      "ตั้งคำถาม 'ข้อมูลใดที่จะพิสูจน์ว่าความเชื่อของฉันผิด' ก่อนตัดสินใจลงทุนหรือเปลี่ยนแผน"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "wisdom",
+      "adaptation"
+    ],
+    "learningOutcomes": [
+      "อธิบายกลไกของอคติยืนยันความเชื่อทั้ง 3 ช่องทาง (เลือกค้น เลือกตีความ เลือกจำ) และชี้ว่าเหตุใดการหาข้อมูลเพิ่มข้างเดียวจึงยิ่งตอกความเชื่อเดิม",
+      "ออกแบบแผนเก็บข้อมูลล่วงหน้าและคำถามหาหลักฐานหักล้างที่ใช้มาตรฐานเดียวกันทั้งสองฝั่งได้"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,832 อักขระ) ยังไม่มีตัวอย่าง Wason 2-4-6 task หรือตารางกลไกเลือกค้น/ตีความ/จำ และ frontmatter ไม่มี relatedConcepts: [confirmation-bias, cognitive-bias]"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/confirmation-bias.md §1–§2: กรณีคนชอบเรียนเช้าจำวันที่ทำได้ดีแต่ลืมวันที่ง่วง",
+      "content/disciplines/thinking/lessons/confirmation-bias.md §5, §11, §16: น้ำหนักหลักฐานต้องแยกคำอธิบายได้ และเชื่อมไปที่ falsification-and-disconfirming-evidence"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.first-principles.reasoning-from-first-principles",
+    "disciplineId": "thinking",
+    "title": "การใช้เหตุผลจากหลักการพื้นฐานแรก (Reasoning from First Principles)",
+    "sourceRef": "content/disciplines/thinking/lessons/reasoning-from-first-principles.md",
+    "learningObjectives": [
+      "แยกความจำเป็นออกจากธรรมเนียมแล้วสร้างทางเลือกจากความจำเป็นเพียงอย่างเดียว",
+      "อธิบายได้ว่าเหตุใดจึงต้องตัดรูปแบบที่เคยใช้ชั่วคราว",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "First Principles vs. Reasoning by Analogy (การตั้งต้นจากข้อจำกัดและหน้าที่จำเป็นเทียบการลอกรูปแบบเดิม)",
+      "Essential Function vs. Inherited Convention (การแยกผลลัพธ์ที่ต้องทำให้ได้ออกจากวิธีที่เคยทำกันมา)",
+      "Cost of Discarding Accumulated Wisdom (ข้อควรระวังว่าการรื้อทุกอย่างอาจทิ้งความรู้สะสมที่ซ่อนในธรรมเนียมเดิม)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเรื่องสมมติฐานที่ละไว้ (arguments-premises-and-conclusions) และการตั้งคำถามเชิงวิพากษ์ (what-is-critical-thinking)"
+    ],
+    "requiredSkills": [
+      "การนิยามผลลัพธ์ขั้นต่ำ การแยกข้อบังคับจริงออกจากธรรมเนียม และการสร้างทางเลือกใหม่แล้วตรวจกลับกับข้อจำกัด"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ทบทวนกระบวนการงานหรือการประชุมประจำสัปดาห์โดยถามถึงหน้าที่จำเป็นจริงก่อนเลือกรูปแบบเครื่องมือ",
+      "ใช้ร่วมกับการแยกข้อจำกัดจริงกับข้อจำกัดที่คิดไปเองเมื่อออกแบบทางออกภายใต้ทรัพยากรจำกัด"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "creativity",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "แยกข้อบังคับและหน้าที่จำเป็นออกจากธรรมเนียมปฏิบัติเดิมเพื่อสร้างทางเลือกใหม่ได้",
+      "ระบุข้อจำกัดของแนวคิดนี้และตรวจสอบว่าสิ่งที่คิดว่าเป็นพื้นฐานแท้จริงยังเป็นความเคยชินหรือละเลยความรู้สะสมเดิมหรือไม่"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (5,028 อักขระ) ยังไม่มีตารางเทียบ Reasoning by Analogy vs. First Principles และตัวอย่างเชิงเปรียบเทียบ"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/reasoning-from-first-principles.md §1–§2: กรณีการอัปเดตสถานะงานผ่านกระดานงานแทนการประชุมพร้อมกัน",
+      "content/disciplines/thinking/lessons/reasoning-from-first-principles.md §5, §11–§12, §16: เตือนว่ารื้อทั้งหมดอาจทิ้งความรู้สะสม และเชื่อมไปที่ real-vs-assumed-constraints"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.mental-models.what-are-mental-models",
+    "disciplineId": "thinking",
+    "title": "โมเดลความคิดคืออะไร (What Are Mental Models?)",
+    "sourceRef": "content/disciplines/thinking/lessons/what-are-mental-models.md",
+    "learningObjectives": [
+      "วาดแบบจำลองหนึ่งภาพและระบุคำถามที่มันตอบไม่ได้",
+      "อธิบายได้ว่าเหตุใดจึงต้องเลือกหน่วยที่ใกล้เวลาทำงาน",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Mental Models as Selective Simplifications (แบบจำลองย่อโลกเพื่อเผยความสัมพันธ์สำคัญโดยจงใจละรายละเอียดอื่น)",
+      "Map vs. Territory / Model Blind Spots (ทุกแบบจำลองมีคำถามที่ตอบไม่ได้และหน่วยวัดที่อาจซ่อนความต่าง)",
+      "Multi-Model Calibration (การเทียบคำทำนายของแบบจำลองกับผลจริงและเลือกหน่วยที่เปลี่ยนการตัดสินใจ)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องสต็อก การไหล และวงจรป้อนกลับ (stocks-flows-and-feedback-loops)"
+    ],
+    "requiredSkills": [
+      "การเลือกแบบจำลองและหน่วยวัดให้เหมาะกับคำถาม พร้อมระบุข้อจำกัดและสิ่งที่แบบจำลองละไว้"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เมื่อใช้แบบจำลอง (เช่น น้ำในถังสำหรับงานค้าง) ให้ระบุชัดว่าแบบจำลองตอบคำถามใดได้และซ่อนอะไรไว้ (เช่น ความยากหรือลำดับพึ่งพาของงาน)",
+      "ตรวจคำทำนายของแบบจำลองกับผลจริงและสลับหน่วยวัดเมื่อหน่วยเดิมพาตัดสินใจพลาด"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "learning",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "อธิบายได้ว่าเหตุใดแบบจำลองที่ดีจึงไม่จำเป็นต้องซับซ้อนที่สุด แต่ต้องรักษาตัวแปรที่เปลี่ยนการตัดสินใจ",
+      "วาดแบบจำลองหนึ่งภาพพร้อมระบุขอบเขตคำถามที่แบบจำลองนั้นตอบไม่ได้"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,961 อักขระ) ยังไม่มี frontmatter relatedConcepts: [model-map-territory, systems-thinking] และขาดตัวอย่างหลายโมเดลคู่เทียบ"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/what-are-mental-models.md §1–§2: กรณีเปรียบงานค้างกับน้ำในถังที่เห็นปริมาณแต่ไม่เห็นความยากของแต่ละชิ้น",
+      "content/disciplines/thinking/lessons/what-are-mental-models.md §5, §11–§12, §16: เตือนแบบจำลองซับซ้อนเกินไปเพิ่มค่าที่ต้องเดา และเชื่อมไปที่ theory-of-constraints-finding-the-bottleneck"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "self-mastery.discipline.discipline-as-systems-not-willpower",
+    "disciplineId": "self-mastery",
+    "title": "วินัยคือระบบ ไม่ใช่กำลังใจ (Discipline as Systems, Not Willpower)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md",
+    "learningObjectives": [
+      "วางแผนสำหรับวันยุ่งและวันปกติ",
+      "อธิบายเหตุผลในการเลือกวิธีรับมือกรณี “เตรียมสมุดไว้แล้วมีรอบชดเชยสั้น”",
+      "ประยุกต์กับโจทย์ใหม่โดยทำงานต่อไปนี้ให้ได้ — วางระบบกลับมาฝึกเมื่อสัปดาห์หน้าไม่มีเวลาประจำเลย",
+      "วิเคราะห์สาเหตุที่พฤติกรรมไม่เกิดด้วยแบบจำลองพฤติกรรมของ Fogg (แรงจูงใจ ความสามารถ และตัวกระตุ้น)",
+      "ออกแบบทางกลับมาเริ่มใหม่หลังขาดช่วงโดยไม่ทบงานสองเท่าและไม่ยึดติดสถิติวันติดกัน"
+    ],
+    "coreConcepts": [
+      "Systems-Based Discipline (วินัยจากสัญญาณเริ่ม อุปกรณ์พร้อม ขนาดงานยืดหยุ่น และทางกลับมาเริ่มใหม่)",
+      "Fogg Behavior Model B = MAP (Motivation, Ability, Prompt)",
+      "Three-Tier Practice System (โหมดวันปกติ / โหมดวันยุ่งที่ยังมีทักษะแกน / ทางกลับหลังหลุดโดยไม่ทบหนี้สองเท่า)",
+      "Streak Trap vs. Quality Continuity (การวัดคุณภาพควบคู่ความต่อเนื่องโดยไม่ยอมให้สถิติหลอก)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจกลไกการก่อตัวของนิสัย (how-habits-form) และการจัดการความสนใจ (attention-as-a-scarce-resource)"
+    ],
+    "requiredSkills": [
+      "การวินิจฉัยพฤติกรรมที่ไม่เกิดด้วยกรอบ B = MAP",
+      "การออกแบบระบบฝึก 3 โหมด (วันปกติ–วันยุ่ง–ทางกลับ) ที่รองรับความผันผวนของชีวิตจริง"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 40,
+    "practicalApplications": [
+      "เตรียมอุปกรณ์และเปิดบทเรียนล่วงหน้าตั้งแต่คืนก่อนพร้อมกำหนดโหมดวันยุ่ง 5–10 นาทีที่ยังฝึกทักษะแกนจริง",
+      "ตั้งกฎกลับมาต่อที่จุดค้างหลังหลุด 2–4 วันแทนการทบงานสองเท่าจนท้อเลิก"
+    ],
+    "relatedDisciplineIds": [
+      "execution",
+      "learning",
+      "adaptation"
+    ],
+    "learningOutcomes": [
+      "วิเคราะห์สาเหตุที่พฤติกรรมไม่เกิดด้วย B = MAP และแก้ที่ตัวกระตุ้นหรือความง่ายแทนการโทษกำลังใจได้",
+      "ออกแบบระบบฝึก 3 โหมดสำหรับทักษะจริงหนึ่งอย่างพร้อมมาตรการกันกับดัก streak ได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "practice",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier A ครบถ้วน (16,000 อักขระ) แต่ frontmatter ไม่มี relatedConcepts: [habit-loop, implementation-intentions] และ references ทั้ง 5 รายการยัง unverified"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md §1–§2, §5: ตารางวินัยแบบพึ่งกำลังใจ vs. เชิงระบบ, กรอบ B = MAP และระบบ 3 โหมด",
+      "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md §11–§12, §16: เตือนกับดักทบหนี้สองเท่าและกับดักความง่ายจนทักษะหยุดนิ่ง เชื่อมไปที่ from-goals-to-next-actions, minimum-viable-practice"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+    "disciplineId": "self-mastery",
+    "title": "แรงจูงใจภายในและภายนอก (Intrinsic and Extrinsic Motivation)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/intrinsic-and-extrinsic-motivation.md",
+    "learningObjectives": [
+      "แยกเหตุผลที่ยังอยู่เมื่อไม่มีรางวัล",
+      "อธิบายเหตุผลในการเลือกวิธีรับมือกรณี “วาดเพราะสนุกและเพื่อส่งประกวด”",
+      "ประยุกต์กับโจทย์ใหม่โดยทำงานต่อไปนี้ให้ได้ — ออกแบบวิธีรับคำวิจารณ์ที่ช่วยให้เห็นพัฒนาการโดยไม่ต้องจัดอันดับ",
+      "จำแนกคุณภาพแรงจูงใจภายนอกตามระดับการเห็นคุณค่าด้วยตนเอง แทนการแบ่งขาวดำว่า “ภายในดี ภายนอกแย่”",
+      "แยกรางวัลหรือคำวิจารณ์แบบ “ควบคุม” ออกจากแบบ “ให้ข้อมูลพัฒนาการ” เพื่อรักษาความอยากทำต่อระยะยาว"
+    ],
+    "coreConcepts": [
+      "Intrinsic vs. Extrinsic Motivation Continuum (แรงจูงใจภายในเทียบระดับคุณภาพของแรงจูงใจภายนอก เช่น identified)",
+      "Controlling vs. Informational Aspect of Rewards & Feedback (หน้าควบคุมที่บั่นทอนอิสระเทียบหน้าให้ข้อมูลพัฒนาการ)",
+      "Protected Autonomous Space (การกันพื้นที่อิสระคู่กับพื้นที่เกณฑ์และเส้นตาย)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องการรู้จักตนเองภายใน (internal-and-external-self-awareness) และวินัยเชิงระบบ (discipline-as-systems-not-willpower)"
+    ],
+    "requiredSkills": [
+      "การทำแผนที่แรงจูงใจหลายชั้นและการออกแบบเกณฑ์หรือคำวิจารณ์เชิงพัฒนาการโดยไม่ฆ่าความสนุกของกิจกรรม"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 40,
+    "practicalApplications": [
+      "ใช้เส้นตายและรางวัลเป็นนั่งร้านเริ่มต้นควบคู่กับพื้นที่ทดลองอิสระที่ไม่มีเกณฑ์จัดอันดับ",
+      "เปลี่ยนการขอคะแนนรวมเป็นการขอข้อมูลจุดแข็งและจุดพัฒนาเฉพาะเรื่อง"
+    ],
+    "relatedDisciplineIds": [
+      "learning",
+      "execution",
+      "understanding-people",
+      "leadership"
+    ],
+    "learningOutcomes": [
+      "แยกคุณภาพแรงจูงใจหลายชั้นได้โดยไม่ติดกับดักขาวดำว่าแรงจูงใจภายนอกแย่เสมอ",
+      "ออกแบบวิธีใช้รางวัล เส้นตาย และคำวิจารณ์แบบให้ข้อมูลพัฒนาการพร้อมพื้นที่อิสระได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier A ครบถ้วน (16,024 อักขระ) แต่ frontmatter ไม่มี relatedConcepts และ references ทั้ง 4 รายการยัง unverified"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/intrinsic-and-extrinsic-motivation.md §1–§2, §5: กรณีวาดเพื่อสนุกและส่งประกวด ตาราง SDT และหน้าควบคุม vs. หน้าให้ข้อมูลของรางวัล",
+      "content/disciplines/self-mastery/lessons/intrinsic-and-extrinsic-motivation.md §11–§12, §16: เชื่อมไปที่ self-determination-theory, conditioning-and-reinforcement, motivation-and-persistence-in-lifelong-learning"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "self-mastery.emotional-regulation.cognitive-reappraisal",
+    "disciplineId": "self-mastery",
+    "title": "การประเมินสถานการณ์ใหม่ (Cognitive Reappraisal)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md",
+    "learningObjectives": [
+      "เขียนสองการตีความและข้อมูลที่จะช่วยแยก",
+      "อธิบายเหตุผลในการเลือกวิธีรับมือกรณี “คำถามละเอียดอาจสะท้อนความสนใจแทนความไม่ไว้ใจ”",
+      "ประยุกต์กับโจทย์ใหม่โดยทำงานต่อไปนี้ให้ได้ — ร่างคำตอบรับข้อวิจารณ์ที่ไม่ต้องเดาเจตนาผู้พูด",
+      "แยกการประเมินสถานการณ์ใหม่ที่ยึดหลักฐานออกจากการมองโลกในแง่ดีแบบปิดหูปิดตาและการกดอารมณ์",
+      "ประเมินระดับความเข้มของอารมณ์เพื่อตัดสินใจว่าควรประเมินใหม่ทันทีหรือพักลดความเข้มก่อน"
+    ],
+    "coreConcepts": [
+      "Cognitive Reappraisal vs. Expressive Suppression (การปรับกรอบความหมายตามหลักฐานเทียบการกดอารมณ์ไว้ภายใน)",
+      "Three Reappraisal Tactics (Reinterpretation การตีความใหม่ / Distancing การสร้างระยะห่าง / Content vs. Delivery แยกเนื้อหาจากน้ำเสียง)",
+      "Evidence-Based Reappraisal & Boundary Ethics (ไม่ใช้การตีความใหม่กล่อมตัวเองให้ทนต่อความไม่เป็นธรรมหรือเพิกเฉยต่อคำเตือนจริง)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจองค์ประกอบของอารมณ์ (self-mastery.emotional-regulation.understanding-emotions)"
+    ],
+    "requiredSkills": [
+      "การแยกกล้องบันทึกข้อเท็จจริงจากเสียงพากย์ตีความ การสร้างอย่างน้อย 2 สมมติฐาน และระบุเบาะแสแยกทาง",
+      "การตัดสินใจว่าเมื่อใดควรพักลดความเข้มอารมณ์หรือปรับสถานการณ์แทนการฝืนประเมินใหม่ทันที"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 40,
+    "practicalApplications": [
+      "เมื่อถูกซักถามหรือวิจารณ์งาน ให้แยกข้อเท็จจริงที่ใช้แก้งานออกจากน้ำเสียงและการเดาเจตนาผู้พูด",
+      "ใช้การสร้างระยะห่าง (distancing) และชะลอคำตอบ 5 นาทีก่อนตอบแชตงานที่ตึงเครียด"
+    ],
+    "relatedDisciplineIds": [
+      "wisdom",
+      "thinking",
+      "execution",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "แยกการประเมินสถานการณ์ใหม่ที่ยึดหลักฐานออกจากการกดอารมณ์และการมองโลกในแง่ดีเกินจริงได้",
+      "ร่างอย่างน้อย 2 การตีความพร้อมหลักฐานที่จะช่วยแยกและตอบรับคำวิจารณ์โดยไม่เดาเจตนาอีกฝ่ายได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "drill",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier A ครบถ้วน (17,348 อักขระ) แต่ frontmatter ไม่มี prerequisites ชี้ไป understanding-emotions และ references ทั้ง 4 รายการยัง unverified"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md §1–§2, §5: กรณีถูกซักตัวเลขในรายงาน ตาราง Reappraisal vs. Suppression และ 3 วิธีประเมินใหม่",
+      "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md §11–§12, §16: เตือนเรื่องไม่ยอมทนความไม่เป็นธรรม และเชื่อมไปที่ friction-adding-and-removing-it, understanding-emotions, epictetus-enchiridion"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "execution.goal-setting.goal-setting-theory",
+    "disciplineId": "execution",
+    "title": "ทฤษฎีการตั้งเป้าหมาย (Goal-setting Theory)",
+    "sourceRef": "content/disciplines/execution/lessons/goal-setting-theory.md",
+    "learningObjectives": [
+      "เขียนเกณฑ์สำเร็จและวิธีรับผลสะท้อน",
+      "อธิบายเหตุผลในการเลือกวิธีรับมือกรณี “ตั้งใจอ่านให้เก่งขึ้นวัดยากกว่าสรุปบทความให้เพื่อนตอบถูกสามข้อ”",
+      "ประยุกต์กับโจทย์ใหม่โดยทำงานต่อไปนี้ให้ได้ — ตั้งเป้าคุณภาพสำหรับคู่มือให้พนักงานใหม่ค้นหาคำตอบได้",
+      "อธิบายกลไกสี่ทางที่เป้าหมายส่งผลต่อผลงาน และตัวแปรกำกับหลัก (ความผูกพัน ข้อมูลย้อนกลับ ความซับซ้อนของงาน)",
+      "เลือกได้ว่าเมื่อใดควรตั้งเป้าผลงาน และเมื่อใดควรตั้งเป้าการเรียนรู้แทน"
+    ],
+    "coreConcepts": [
+      "Specific & Challenging Goals vs. 'Do Your Best' (เป้าหมายที่เจาะจงและท้าทายสร้างมาตรฐานภายนอกที่ชัดกว่า)",
+      "Performance Goals vs. Learning Goals (เป้าผลงานสำหรับงานที่รู้วิธีแล้วเทียบเป้าการเรียนรู้สำหรับงานใหม่ซับซ้อน)",
+      "Goal Moderators (ความผูกพัน ข้อมูลย้อนกลับ ความซับซ้อนของงาน และความสามารถ/Self-Efficacy)",
+      "Narrow Goal Side Effects (ความเสี่ยงของตัวเลขแคบที่ละเลยคุณภาพ จริยธรรม หรือความร่วมมือ)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องแรงจูงใจ (intrinsic-and-extrinsic-motivation) และผลป้อนกลับ (fast-specific-actionable-feedback)"
+    ],
+    "requiredSkills": [
+      "การแปลงเป้าคลุมเครือเป็นเกณฑ์สำเร็จที่ตรวจสอบตรงกันได้ พร้อมระบุแหล่งข้อมูลย้อนกลับ",
+      "การเลือกตั้งเป้าการเรียนรู้แทนเป้าผลงานเมื่อเผชิญงานใหม่หรือซับซ้อน"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 40,
+    "practicalApplications": [
+      "เปลี่ยนเป้า 'อ่านให้เก่งขึ้น' เป็นเป้าที่มีเส้นชัยตรวจสอบได้ (เช่น สรุป 1 หน้าให้ผู้ไม่ได้อ่านตอบถูก 3 ข้อ)",
+      "ตั้ง Learning Goal (ค้นหาวิธีที่ได้ผล 3 แบบ) ก่อนตั้ง Performance Goal เมื่อเริ่มทักษะใหม่"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "learning",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "อธิบายกลไกและตัวแปรกำกับ 4 ข้อของ Goal-setting Theory (Locke & Latham) ได้",
+      "แยกสถานการณ์ที่ควรใช้ Learning Goal ออกจาก Performance Goal และเขียนเป้าที่ป้องกันผลข้างเคียงของตัวเลขแคบได้"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "drill",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier A ครบถ้วน (12,198 อักขระ) แต่ frontmatter ไม่มี relatedConcepts และ references ทั้ง 3 รายการยัง unverified"
+    ],
+    "evidence": [
+      "content/disciplines/execution/lessons/goal-setting-theory.md §1–§2, §5: กรณี 'อ่านให้เก่งขึ้น' เทียบ 'สรุปให้เพื่อนตอบถูก 3 ข้อ' และข้อเสนอหลัก + moderators ของ Locke & Latham (2002)",
+      "content/disciplines/execution/lessons/goal-setting-theory.md §11–§12, §16: เชื่อมไปที่ the-spacing-effect, outcome-performance-and-process-goals, if-then-planning, goodharts-law-and-measuring-well"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

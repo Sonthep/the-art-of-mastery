@@ -1,0 +1,627 @@
+[
+  {
+    "assessmentKey": "assess.justification-evidence.understanding",
+    "lessonId": "wisdom.epistemology.justification-evidence-and-belief",
+    "kind": "understanding",
+    "instructions": "ประเมินความสามารถในการเทียบระดับความมั่นใจให้สมส่วนกับน้ำหนักหลักฐานและกำหนดเงื่อนไขเปลี่ยนใจ",
+    "items": [
+      {
+        "itemKey": "jeb-und-1",
+        "prompt": "ร้านอาหารแห่งหนึ่งมีรีวิวดีเยี่ยม 3 ชิ้นจากเพื่อนสนิท เทียบกับผลสำรวจลูกค้า 200 คนแบบสุ่มที่มีคะแนนเฉลี่ยปานกลาง ข้อใดสะท้อนการให้เหตุผลรองรับที่รอบคอบที่สุด: (A) เชื่อรีวิวเพื่อน 100% เพราะรู้จักตัวจริง (B) ปรับความมั่นใจให้สมส่วนกับคุณภาพและวิธีเก็บข้อมูลของทั้งสองชุด โดยตรวจด้วยว่าผลสำรวจ 200 คนเก็บข้อมูลอย่างไร (C) ปฏิเสธข้อมูลทั้งสองชุดเพราะไม่ตรงกัน",
+        "expectedEvidence": "เลือก (B) เทียบทั้งปริมาณและวิธีเก็บหลักฐานโดยไม่ด่วนสรุป",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "jeb-und-2",
+        "prompt": "เลือกความเชื่อหรือข้อเสนอในงานของคุณ 2 ข้อ ระบุระดับความมั่นใจ (%) หลักฐานหลักที่ใช้รองรับ และระบุชัดว่า 'หลักฐานแบบใดที่จะทำให้คุณลดความมั่นใจหรือเปลี่ยนใจ'",
+        "expectedEvidence": "เชื่อมระดับความมั่นใจกับหลักฐานจริงและระบุเงื่อนไขเปลี่ยนใจที่ตรวจได้",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "jeb-r2",
+        "description": "ปรับระดับความมั่นใจให้สมส่วนกับคุณภาพและวิธีเก็บหลักฐานได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ jeb-und-1 ถูกต้อง (B) และระบุเงื่อนไขเปลี่ยนใจที่ตรวจสอบได้ใน jeb-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "jeb-ready-1",
+        "description": "เข้าใจพื้นฐานเรื่องความเชื่อและเหตุผลรองรับ",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.epistemology.what-does-it-mean-to-know",
+          "completed:wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.idappaccayata.understanding",
+    "lessonId": "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+    "kind": "understanding",
+    "instructions": "ตรวจความเข้าใจหลักอิทัปปัจจยตาในการมองชุดเงื่อนไขร่วมแทนสาเหตุเดียว",
+    "items": [
+      {
+        "itemKey": "ida-und-1",
+        "prompt": "พนักงานสมาธิหลุดขณะทำงานบ่อยครั้งในช่วงสัปดาห์นี้ ข้อใดประยุกต์หลักอิทัปปัจจยตาได้แม่นยำที่สุด: (A) สรุปว่าสาเหตุเดียวคือขาดวินัยส่วนตัว (B) แยกชุดเงื่อนไขร่วมหลายด้าน (เช่น การนอน สภาพเสียง แจ้งเตือน ความชัดของงาน) แล้วเลือกปรับเงื่อนไขที่แก้ได้ก่อน (C) รอให้สถานการณ์คลี่คลายเองเพราะทุกอย่างไม่เที่ยง",
+        "expectedEvidence": "เลือก (B) มองผลลัพธ์จากชุดเงื่อนไขร่วมและเลือกจุดปรับแก้ที่ทำได้จริง",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ida-und-2",
+        "prompt": "เลือกพฤติกรรมหรือปัญหาที่เกิดซ้ำในชีวิตคุณ 1 เรื่อง แจกแจงเงื่อนไขสนับสนุนอย่างน้อย 3 ด้าน (กายภาพ/สภาพแวดล้อม/ความคิดหรือทักษะ) และระบุเงื่อนไข 1 ข้อที่จะทดลองปรับในสัปดาห์นี้",
+        "expectedEvidence": "ระบุครบอย่างน้อย 3 เงื่อนไขร่วมและชี้เงื่อนไขที่ควบคุม/ปรับได้จริง",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ida-r2",
+        "description": "วิเคราะห์ปัญหาจากชุดเงื่อนไขร่วมหลายด้านแทนการหาสาเหตุเดียวได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ ida-und-1 ถูกต้อง (B) และแจกแจงเงื่อนไขอย่างน้อย 3 ด้านพร้อมแผนปรับใน ida-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ida-ready-1",
+        "description": "ผ่านพื้นฐานโยนิโสมนสิการหรืออริยสัจ 4",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.metacognition.diagnostic",
+    "lessonId": "thinking.metacognition.thinking-about-thinking",
+    "kind": "diagnostic",
+    "instructions": "ประเมินความเข้าใจการแยกการเฝ้าติดตามความเข้าใจ (Monitoring) ออกจากการกำกับปรับวิธีเรียน (Regulation)",
+    "items": [
+      {
+        "itemKey": "meta-diag-1",
+        "prompt": "ผู้เรียนอ่านบทเรียนซ้ำจนจำตำแหน่งหัวข้อบนหน้าจอได้หมดและรู้สึกว่าเข้าใจแล้ว แต่เมื่อปิดหน้าจอแล้วต้องอธิบายด้วยโจทย์ใหม่กลับตอบไม่ได้ ข้อใดแก้จุดอ่อนด้านอภิปัญญาได้ตรงจุดที่สุด: (A) อ่านซ้ำอีกรอบให้จำหน้าได้แม่นขึ้น (B) ทำนายก่อนว่าตนอธิบายอะไรได้ แล้วปิดเนื้อหาทดสอบกับโจทย์ต่างรูปเพื่อนำผลไปเลือกทบทวนเฉพาะส่วนที่ขาด (C) เชื่อความรู้สึกคุ้นตาเพราะแปลว่าสมองเก็บข้อมูลแล้ว",
+        "expectedEvidence": "เลือก (B) เชื่อม Monitoring กับ Regulation ด้วยการทดสอบแบบไม่ดูต้นฉบับ",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "meta-diag-2",
+        "prompt": "ออกแบบคำถามตรวจสอบความเข้าใจ 1 ข้อสำหรับเนื้อหาที่คุณกำลังเรียนอยู่ โดยต้องทำให้คนที่จำตำแหน่งข้อความได้แต่ไม่เข้าใจเหตุผลตอบได้ยาก",
+        "expectedEvidence": "คำถามต้องเปลี่ยนบริบทหรือให้เปรียบเทียบเงื่อนไข แทนการถามนิยามตรงตัว",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "meta-r1",
+        "description": "แยกความคุ้นตาออกจากความเข้าใจจริงและเชื่อม Monitoring กับ Regulation ได้",
+        "masteryLevel": 1,
+        "passCondition": "ตอบ meta-diag-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "meta-r2",
+        "description": "ออกแบบโจทย์ตรวจสอบที่แยกการจำผิวเผินออกจากความเข้าใจเหตุผลได้",
+        "masteryLevel": 2,
+        "passCondition": "meta-diag-2 เปลี่ยนรูปคำถามหรือเงื่อนไขอย่างชัดเจน (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "meta-ready-1",
+        "description": "ผ่านพื้นฐาน Active Recall หรือ Learning Science",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:learning.active-recall.active-recall-and-the-testing-effect",
+          "completed:learning.learning-science.what-learning-science-tells-us"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.cognitive-load.understanding",
+    "lessonId": "learning.cognitive-load.cognitive-load-theory",
+    "kind": "understanding",
+    "instructions": "ตรวจความเข้าใจเรื่องภาระภายใน ภาระส่วนเกิน และผลของการออกแบบสื่อการเรียนต่อความจำใช้งาน",
+    "items": [
+      {
+        "itemKey": "clt-und-1",
+        "prompt": "คู่มือประกอบอุปกรณ์วางรูปชิ้นส่วนไว้หน้า 1 และวางคำอธิบายหมายเลขชิ้นส่วนไว้หน้า 5 ทำให้มือใหม่ต้องพลิกไปมาจนงง ภาระที่เพิ่มขึ้นนี้คือภาระชนิดใดและควรแก้อย่างไร: (A) ภาระภายใน (Intrinsic Load) — ต้องตัดชิ้นส่วนอุปกรณ์ออก (B) ภาระส่วนเกิน (Extraneous Load) จาก Split-Attention Effect — ควรย้ายป้ายคำอธิบายมาวางติดตำแหน่งชิ้นส่วนบนภาพ (C) ความยากที่พึงประสงค์ (Desirable Difficulty) — ควรคงไว้เพื่อให้จำได้ดีขึ้น",
+        "expectedEvidence": "เลือก (B) แยกภาระส่วนเกินออกจากภาระภายในและ Desirable Difficulty",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "clt-und-2",
+        "prompt": "เลือกสไลด์ คู่มือ หรือโน้ตสรุปของคุณ 1 ชิ้น ระบุภาระส่วนเกินอย่างน้อย 2 จุด (เช่น Split-Attention หรือ Redundancy) และอธิบายวิธีปรับแก้โดยไม่ลดความลึกของเนื้อหา",
+        "expectedEvidence": "ชี้ตำแหน่งภาระส่วนเกินได้ตรงหลักและเสนอการแก้ไขที่ยังคงภาระภายในไว้",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "clt-r2",
+        "description": "แยกภาระภายใน ภาระส่วนเกิน และความยากที่พึงประสงค์ได้ถูกต้อง",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ clt-und-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "clt-r3",
+        "description": "ตรวจจับและลดภาระส่วนเกินในสื่อการเรียนจริงได้โดยไม่ตัดสาระสำคัญ",
+        "masteryLevel": 3,
+        "passCondition": "clt-und-2 ระบุปัญหาและวิธีแก้ได้อย่างเป็นรูปธรรมอย่างน้อย 2 จุด (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "clt-ready-1",
+        "description": "เข้าใจข้อจำกัดของความสนใจและความจำใช้งาน",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.attention-management.attention-as-a-scarce-resource"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.feedback-loops.practice",
+    "lessonId": "learning.feedback-loops.fast-specific-actionable-feedback",
+    "kind": "practice",
+    "instructions": "ฝึกแยกประเภทผลป้อนกลับและเปลี่ยนคำวิจารณ์กว้างให้เป็นข้อสังเกตที่เร็ว เจาะจง นำไปใช้ได้ และตรวจซ้ำได้",
+    "items": [
+      {
+        "itemKey": "fb-prac-1",
+        "prompt": "ข้อใดเป็นผลป้อนกลับระดับงาน/กระบวนการที่เร็ว เจาะจง และนำไปใช้ได้ดีที่สุดสำหรับการซ้อมนำเสนอ: (A) 'คุณเป็นคนนำเสนอเก่งอยู่แล้ว แค่เพิ่มความมั่นใจอีกนิด' (B) 'สไลด์หน้า 3 ตัวอักษรแกน Y เล็กจนแถวหลังอ่านหน่วยไม่ออก ลองขยายจาก 12pt เป็น 20pt แล้วให้เพื่อนที่นั่งหลังห้องลองอ่านในรอบซ้อมพรุ่งนี้' (C) 'สไลด์ทั้งหมดยังไม่ค่อยดี ต้องปรับใหม่เกือบหมด'",
+        "expectedEvidence": "เลือก (B) ระบุตำแหน่ง เกณฑ์ ข้อเสนอที่ลองได้ และวิธีตรวจหลังแก้",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "fb-prac-2",
+        "prompt": "เปลี่ยนคำวิจารณ์กว้าง 2 ข้อนี้ให้เป็นผลป้อนกลับแบบเร็ว-เจาะจง-นำไปใช้ได้: (1) 'รายงานนี้อ่านยาก' (2) 'อธิบายยังไม่ชัดเจน'",
+        "expectedEvidence": "แต่ละข้อต้องระบุตำแหน่งเทียบเกณฑ์ สิ่งที่ลองแก้ 1 อย่าง และวิธีตรวจว่าแก้ได้ผลแล้ว",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "fb-r2",
+        "description": "แยกผลป้อนกลับระดับงาน/กระบวนการออกจากคำชมหรือติระดับตัวตนได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ fb-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "fb-r3",
+        "description": "เขียนผลป้อนกลับที่เจาะจง นำไปใช้ได้ และมีเกณฑ์ตรวจซ้ำได้จริง",
+        "masteryLevel": 3,
+        "passCondition": "fb-prac-2 ครบองค์ประกอบ ตำแหน่ง–เกณฑ์–สิ่งให้ลอง–วิธีตรวจ ทั้งสองข้อ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "fb-ready-1",
+        "description": "เข้าใจบทบาทของข้อมูลย้อนกลับในการฝึกอย่างตั้งใจ",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:learning.deliberate-practice.what-deliberate-practice-is-and-is-not"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.near-far-transfer.transfer",
+    "lessonId": "learning.knowledge-transfer.near-and-far-transfer",
+    "kind": "transfer",
+    "instructions": "ทดสอบการแยกลักษณะผิวออกจากโครงสร้างลึกและการระบุคุณสมบัติที่ย้ายข้ามบริบทไม่ได้",
+    "items": [
+      {
+        "itemKey": "nft-tr-1",
+        "prompt": "เมื่อนำหลักจัดสรรงบประมาณการเงินมาใช้จัดสรรเวลาซ้อมในแต่ละวัน เหตุใดจึงต้องตรวจสอบ 'คุณสมบัติที่ย้ายไม่ได้' ก่อนประยุกต์ใช้: (A) เพราะเงินและเวลาไม่มีความคล้ายกันเลย (B) เพราะเงินที่ไม่ได้ใช้วันนี้เก็บสะสมข้ามเดือนได้ แต่เวลาในแต่ละวันเก็บสะสมไว้ใช้เดือนหน้าไม่ได้ การละเลยจุดต่างนี้อาจทำให้เกิดการถ่ายโอนเชิงลบ (C) เพราะการถ่ายโอนไกลใช้ได้เฉพาะวิชาคณิตศาสตร์",
+        "expectedEvidence": "เลือก (B) แยกโครงสร้างลึกร่วม (ทรัพยากรจำกัด/การจัดสรร) ออกจากคุณสมบัติที่ย้ายไม่ได้",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "nft-tr-2",
+        "prompt": "เลือกหลักการ 1 ข้อจากชุด Core Foundation แล้วออกแบบโจทย์ 2 ชุด: (1) โจทย์ถ่ายโอนใกล้ (Near) และ (2) โจทย์ถ่ายโอนไกลข้ามบริบท (Far) พร้อมระบุ 1 คุณสมบัติที่ย้ายไม่ได้ระหว่างสองบริบทนั้น",
+        "expectedEvidence": "แยกความต่างของลักษณะผิว คงโครงสร้างลึกเดียวกัน และชี้ข้อจำกัดการย้ายบริบทได้ชัด",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "nft-r2",
+        "description": "แยกลักษณะผิว โครงสร้างลึก และความเสี่ยงของการถ่ายโอนเชิงลบได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ nft-tr-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "nft-r4",
+        "description": "สร้างโจทย์ถ่ายโอนใกล้–ไกลและระบุคุณสมบัติที่ย้ายไม่ได้ข้ามบริบทจริงได้",
+        "masteryLevel": 4,
+        "passCondition": "nft-tr-2 แสดงโครงสร้างลึกร่วมและคุณสมบัติที่ย้ายไม่ได้อย่างแม่นยำ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "nft-ready-1",
+        "description": "เข้าใจความต่างระหว่างผลงานระหว่างฝึกกับการถ่ายโอนหลังเว้นช่วง",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:learning.learning-science.what-learning-science-tells-us"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.deduction-induction-abduction.understanding",
+    "lessonId": "thinking.logical-thinking.deduction-induction-and-abduction",
+    "kind": "understanding",
+    "instructions": "ตรวจความสามารถจำแนกการอนุมานแบบนิรนัย อุปนัย และอับดักชัน รวมถึงระดับความแน่นอนของข้อสรุปแต่ละแบบ",
+    "items": [
+      {
+        "itemKey": "dia-und-1",
+        "prompt": "คุณเดินผ่านร้านกาแฟเวลาเที่ยง เห็นไฟในร้านดับและประตูล็อก จึงสันนิษฐานว่าวันนี้ร้านปิด การให้เหตุผลนี้เป็นการอนุมานแบบใดและต้องระวังอะไร: (A) นิรนัย — แน่นอน 100% ว่าร้านปิด (B) อับดักชัน (การอนุมานสู่คำอธิบายที่ดีที่สุด) — มีคำอธิบายคู่แข่งอื่นได้ เช่น ไฟดับชั่วคราวหรือเจ้าของออกไปธุระครู่เดียว (C) อุปนัย — พิสูจน์กฎสากลว่าร้านนี้ปิดทุกวันเที่ยง",
+        "expectedEvidence": "เลือก (B) จำแนก Abduction และเห็นว่ามีสมมติฐานคู่แข่งอื่นที่เข้ากับข้อมูลชุดเดียวกันได้",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "dia-und-2",
+        "prompt": "จากสถานการณ์ในงานหรือชีวิตประจำวัน 1 เรื่อง เขียนตัวอย่างการให้เหตุผลให้ครบทั้ง 3 แบบ (นิรนัย / อุปนัย / อับดักชัน) และระบุว่าข้อสรุปใดเปลี่ยนได้เมื่อมีข้อมูลใหม่",
+        "expectedEvidence": "แยกบทบาทกฎกับข้อสังเกตถูกครบทั้ง 3 แบบและชี้ความอ่อนไหวต่อข้อมูลใหม่ได้",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "dia-r2",
+        "description": "จำแนกนิรนัย อุปนัย และอับดักชัน พร้อมระดับความจำเป็นของข้อสรุปได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ dia-und-1 ถูกต้อง (B) และเขียนตัวอย่างครบทั้ง 3 แบบใน dia-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "dia-ready-1",
+        "description": "เข้าใจโครงสร้างข้ออ้างตั้งต้นและข้อสรุป",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.logical-thinking.arguments-premises-and-conclusions"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.confirmation-bias.practice",
+    "lessonId": "thinking.cognitive-biases.confirmation-bias",
+    "kind": "practice",
+    "instructions": "ฝึกตรวจจับอคติยืนยันความเชื่อและออกแบบการเก็บหลักฐานที่ยุติธรรมต่อทั้งสองฝั่ง",
+    "items": [
+      {
+        "itemKey": "cb-prac-1",
+        "prompt": "คุณเชื่อว่าตนเองทำงานตอนเช้าได้ผลดีกว่าตอนเย็น จึงลองสังเกตตัวเองแล้วจดเฉพาะเช้าวันที่ทำงานเสร็จเร็ว วิธีใดลด Confirmation Bias ได้ตรงจุดที่สุด: (A) อ่านบทความเรื่องประโยชน์ของการตื่นเช้าเพิ่มอีก 5 บทความ (B) กำหนดวันสังเกตล่วงหน้าและจดผลลัพธ์ด้วยเกณฑ์เดียวกันครบทั้งช่วงเช้า–เย็น รวมถึงวันที่พลาดหรือง่วง (C) ถามเพื่อนที่ตื่นเช้าเหมือนกันว่าคิดตรงกันหรือไม่",
+        "expectedEvidence": "เลือก (B) ใช้ pre-committed observation และเก็บทั้งกรณีสำเร็จและล้มเหลวด้วยเกณฑ์เดียวกัน",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "cb-prac-2",
+        "prompt": "เลือกความเชื่อหนึ่งข้อเกี่ยวกับนิสัยการทำงานหรือการตัดสินใจของคุณ แล้วเขียน: (1) คำถามค้นหาหลักฐานฝั่งตรงข้าม 2 ข้อ (2) เกณฑ์วัดผลที่กำหนดล่วงหน้าก่อนเก็บข้อมูล",
+        "expectedEvidence": "คำถามต้องเปิดทางให้พิสูจน์ว่าความเชื่อเดิมผิดได้จริง ไม่ใช่คำถามชี้นำ",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "cb-r2",
+        "description": "แยกวิธีลด Confirmation Bias ออกจากการหาข้อมูลข้างเดียวที่ยิ่งตอกความเชื่อเดิมได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ cb-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "cb-r3",
+        "description": "ออกแบบแผนเก็บหลักฐานแบบ pre-committed ที่ตรวจสอบความเชื่อตนเองได้อย่างเป็นธรรม",
+        "masteryLevel": 3,
+        "passCondition": "cb-prac-2 ระบุคำถามหักล้างและเกณฑ์ล่วงหน้าที่สมมาตรทั้งสองฝั่ง (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "cb-ready-1",
+        "description": "เข้าใจกรอบ System 1/2 และการคิดเชิงวิพากษ์",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.cognitive-biases.system-1-and-system-2",
+          "completed:thinking.critical-thinking.what-is-critical-thinking"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.first-principles.practice",
+    "lessonId": "thinking.first-principles.reasoning-from-first-principles",
+    "kind": "practice",
+    "instructions": "ฝึกแยกหน้าที่จำเป็นและข้อบังคับจริงออกจากธรรมเนียมปฏิบัติเดิมโดยไม่ทิ้งความรู้สะสมที่มีคุณค่า",
+    "items": [
+      {
+        "itemKey": "fp-prac-1",
+        "prompt": "ทีมประชุมอัปเดตงานทุกเช้าวันละ 1 ชั่วโมงเพราะเคยทำมาตั้งแต่ปีก่อน เมื่อใช้ First Principles ควรเริ่มจากขั้นตอนใดก่อน: (A) ยกเลิกการประชุมทุกชนิดทันทีโดยไม่ตรวจผลกระทบ (B) นิยามหน้าที่ผลลัพธ์ขั้นต่ำที่ต้องทำให้ได้ (เช่น ทุกคนเห็นสถานะงานและแก้จุดติดขัดทันเวลา) แล้วแยกข้อบังคับจริงออกจากรูปแบบการประชุมเดิม (C) ลดเวลาประชุมลงครึ่งหนึ่งโดยไม่ตั้งคำถามว่าทำไมต้องประชุม",
+        "expectedEvidence": "เลือก (B) ตั้งต้นจากหน้าที่จำเป็นและแยกข้อบังคับออกจากธรรมเนียมโดยไม่รื้อแบบไม่ตรวจสอบ",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "fp-prac-2",
+        "prompt": "เลือกกิจวัตรหรือกระบวนการงาน 1 อย่างในชีวิตคุณ แยกออกเป็น (1) ผลลัพธ์จำเป็นขั้นต่ำ (2) ธรรมเนียมที่เคยทำตามกันมา (3) ทางเลือกใหม่ 1 แบบ พร้อมระบุความรู้สะสมเดิม 1 ข้อที่ต้องระวังไม่เผลอทิ้งไป",
+        "expectedEvidence": "แยกความจำเป็นออกจากธรรมเนียมได้ชัดและชี้ข้อจำกัด/ความรู้สะสมเดิมอย่างรอบคอบ",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "fp-r2",
+        "description": "แยกหน้าที่จำเป็นออกจากรูปแบบเดิมและตระหนักถึงต้นทุนของการรื้อทิ้งทั้งหมดได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ fp-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "fp-r3",
+        "description": "ออกแบบทางเลือกใหม่จากหลักพื้นฐานแรกพร้อมตรวจข้อบังคับและความรู้สะสมเดิมได้",
+        "masteryLevel": 3,
+        "passCondition": "fp-prac-2 ครบทั้ง 3 ส่วนและชี้ความเสี่ยงของการรื้อวิธีเดิมได้ชัด (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "fp-ready-1",
+        "description": "ผ่านพื้นฐานการแยกสมมติฐานและการคิดเชิงวิพากษ์",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.critical-thinking.what-is-critical-thinking",
+          "completed:thinking.logical-thinking.arguments-premises-and-conclusions"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.mental-models.understanding",
+    "lessonId": "thinking.mental-models.what-are-mental-models",
+    "kind": "understanding",
+    "instructions": "ตรวจความเข้าใจธรรมชาติและขอบเขตของแบบจำลองทางความคิดในการตัดสินใจ",
+    "items": [
+      {
+        "itemKey": "mm-und-1",
+        "prompt": "ทีมใช้แบบจำลอง 'น้ำในถัง' นับจำนวนชิ้นงานที่เข้า–ออกต่อสัปดาห์ แบบจำลองนี้มีประโยชน์แต่ซ่อนความเสี่ยงใดไว้: (A) นับจำนวนชิ้นไม่ได้เลย (B) ไม่บอกว่างานแต่ละชิ้นใช้เวลาต่างกัน 10 เท่าหรือมีงานที่ต้องรอกันหรือไม่ จึงอาจต้องเปลี่ยนหน่วยวัดเป็นชั่วโมงหรือเพิ่มมุมมองลำดับพึ่งพา (C) แบบจำลองที่ดีต้องใส่ตัวแปรทุกอย่างในโลกให้ครบจึงจะใช้ได้",
+        "expectedEvidence": "เลือก (B) เข้าใจว่าทุกแบบจำลองตัดรายละเอียดออกและต้องตรวจหน่วยวัดกับคำถามที่ตอบไม่ได้",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "mm-und-2",
+        "prompt": "เลือกแบบจำลองความคิด 1 แบบที่คุณใช้ในงานหรือการเรียน อธิบายว่ามันช่วยให้เห็นความสัมพันธ์ใดได้ชัดขึ้น และระบุคำถามสำคัญอย่างน้อย 2 ข้อที่แบบจำลองนี้ตอบไม่ได้",
+        "expectedEvidence": "ระบุทั้งจุดแข็งในการตัดรายละเอียดและจุดบอดของแบบจำลองได้อย่างชัดเจน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "mm-r2",
+        "description": "อธิบายบทบาทของแบบจำลองความคิดและระบุคำถามที่แบบจำลองตอบไม่ได้อย่างแม่นยำ",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ mm-und-1 ถูกต้อง (B) และระบุจุดแข็ง–จุดบอดของแบบจำลองจริงใน mm-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "mm-ready-1",
+        "description": "เข้าใจตัวอย่างระบบสต็อกและการไหล",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:thinking.systems-thinking.stocks-flows-and-feedback-loops"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.discipline-systems.practice",
+    "lessonId": "self-mastery.discipline.discipline-as-systems-not-willpower",
+    "kind": "practice",
+    "instructions": "ฝึกวิเคราะห์พฤติกรรมด้วยแบบจำลอง Fogg (B = MAP) และออกแบบระบบฝึก 3 โหมดที่รองรับวันยุ่งและวันหลุด",
+    "items": [
+      {
+        "itemKey": "ds-prac-1",
+        "prompt": "หลังจากเดินทาง 3 วันจนไม่ได้ฝึกเลย ข้อใดเป็นวิธีกลับมาฝึกตามหลัก 'วินัยเชิงระบบ' ที่ลดโอกาสเลิกถาวรได้ดีที่สุด: (A) ทบเวลาซ้อมชดเชยเป็น 3 เท่าในคืนแรกที่กลับมาเพื่อไม่ให้เสียสถิติ (B) กลับเข้าที่จุดค้างด้วยรอบสั้น 5–10 นาทีในวันแรกที่กลับมาโดยไม่ทบหนี้สองเท่า และตรวจสอบว่าตัวกระตุ้นยังทำงานอยู่ไหม (C) รอเริ่มต้นใหม่ต้นเดือนหน้าเมื่อมีกำลังใจเต็มร้อย",
+        "expectedEvidence": "เลือก (B) ลดแรงต้านตอนกลับมาเริ่มใหม่และหลีกเลี่ยงกับดักทบหนี้สองเท่า",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ds-prac-2",
+        "prompt": "ออกแบบระบบฝึก 3 โหมดสำหรับทักษะที่คุณกำลังฝึกในแอปนี้: (1) โหมดวันปกติ (2) โหมดวันยุ่งที่ยังคงฝึกทักษะแกนจริง (3) แผนกลับมาเริ่มใหม่หลังหลุด 2–4 วัน พร้อมระบุ Prompt ที่ผูกกับกิจวัตรเดิม",
+        "expectedEvidence": "ระบุครบ 3 โหมด มี Prompt ชัดเจน และโหมดวันยุ่งยังแตะทักษะแกนจริงไม่ใช่แค่ติ๊กเอาสถิติ",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ds-r2",
+        "description": "แยกการออกแบบระบบฝึกออกจากการพึ่งกำลังใจหรือการทบหนี้สองเท่าได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ ds-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "ds-r3",
+        "description": "สร้างและนำระบบฝึก 3 โหมดไปใช้จริงในตารางประจำวันได้",
+        "masteryLevel": 3,
+        "passCondition": "ds-prac-2 ครบ 3 โหมดพร้อม Prompt ที่ใช้งานได้จริง (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ds-ready-1",
+        "description": "ผ่านพื้นฐานกลไกการก่อตัวของนิสัย",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.habit-formation.how-habits-form"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.motivation.reflection",
+    "lessonId": "self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+    "kind": "reflection",
+    "instructions": "วิเคราะห์ชั้นแรงจูงใจของกิจกรรมจริงและออกแบบการใช้เกณฑ์หรือรางวัลแบบให้ข้อมูลพัฒนาการโดยไม่ฆ่าความสนุก",
+    "items": [
+      {
+        "itemKey": "mot-ref-1",
+        "prompt": "ข้อใดอธิบายผลของรางวัลหรือคำวิจารณ์จากภายนอกต่อแรงจูงใจภายในได้แม่นยำที่สุด: (A) รางวัลจากภายนอกทำลายแรงจูงใจภายในเสมอทุกกรณี (B) รางวัลหรือเกณฑ์ที่ถูกรับรู้ว่า 'ควบคุม' มักบั่นทอนอิสระและความสนุก แต่หากออกแบบในหน้า 'ให้ข้อมูลพัฒนาการ' และมีพื้นที่อิสระควบคู่กัน จะสามารถเสริมแรงจูงใจได้ (C) แรงจูงใจภายในและภายนอกไม่สามารถเกิดพร้อมกันในกิจกรรมเดียวกันได้",
+        "expectedEvidence": "เลือก (B) แยกหน้าควบคุม (controlling) ออกจากหน้าให้ข้อมูล (informational)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "mot-ref-2",
+        "prompt": "ทำแผนที่แรงจูงใจของงานหรือการเรียนรู้หลักของคุณ 1 เรื่อง แยกส่วนที่เป็น (1) แรงจูงใจภายใน (2) ภายนอกแบบเห็นคุณค่า (identified) (3) แรงกดดันภายนอก พร้อมเสนอวิธีกันพื้นที่อิสระ 1 รูปแบบ",
+        "expectedEvidence": "แยกชั้นแรงจูงใจครบทั้ง 3 ระดับและออกแบบพื้นที่อิสระที่ทำได้จริงในตารางสัปดาห์",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "mot-r2",
+        "description": "แยกหน้าควบคุมกับหน้าให้ข้อมูลของรางวัลและระดับคุณภาพแรงจูงใจภายนอกได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ mot-ref-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "mot-r3",
+        "description": "วิเคราะห์แผนที่แรงจูงใจของตนเองและออกแบบพื้นที่อิสระควบคู่เกณฑ์ได้",
+        "masteryLevel": 3,
+        "passCondition": "mot-ref-2 แยกครบ 3 ชั้นและมีแผนปรับตารางจริง (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "mot-ready-1",
+        "description": "เข้าใจการรู้จักตนเองภายใน",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.self-awareness.internal-and-external-self-awareness"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.cognitive-reappraisal.practice",
+    "lessonId": "self-mastery.emotional-regulation.cognitive-reappraisal",
+    "kind": "practice",
+    "instructions": "ฝึกแยกข้อเท็จจริงออกจากการตีความ สร้างสองสมมติฐานที่ยึดหลักฐาน และตระหนักถึงขอบเขตที่ไม่ควรใช้การประเมินใหม่เพื่อยอมทนความไม่เป็นธรรม",
+    "items": [
+      {
+        "itemKey": "cr-prac-1",
+        "prompt": "เพื่อนร่วมงานซักที่มาของตัวเลขในรายงานคุณทุกบรรทัดด้วยน้ำเสียงห้วน ข้อใดเป็นการประเมินสถานการณ์ใหม่ (Cognitive Reappraisal) ที่ยึดหลักฐานได้ดีที่สุด: (A) ฝืนยิ้มแล้วเก็บความโกรธไว้ในใจโดยไม่เช็กตัวเลข (B) ปลอบใจตัวเองว่าเขาชื่นชมงานเรามากจึงถามละเอียด (C) แยกน้ำเสียงห้วนออกจากข้อเท็จจริง ตั้งสมมติฐานทางเลือกอย่างน้อย 2 แบบ (เช่น เขากำลังเช็กความเสี่ยงก่อนส่งผู้บริหาร หรือตัวเลขมีจุดผิดจริง) แล้วขอเช็กไฟล์ร่วมกัน",
+        "expectedEvidence": "เลือก (C) แยก Reappraisal ที่ยึดหลักฐานออกจาก Suppression และ Toxic Positivity",
+        "answerKey": "C"
+      },
+      {
+        "itemKey": "cr-prac-2",
+        "prompt": "เลือกเหตุการณ์ที่ทำให้คุณตั้งรับหรือหงุดหงิดในสัปดาห์นี้ 1 เหตุการณ์ เขียน: (1) ข้อเท็จจริงแบบกล้องบันทึก (2) การตีความอัตโนมัติแรก (3) การตีความทางเลือกที่ยึดหลักฐาน (4) เบาะแสที่จะช่วยแยกทั้งสองข้อ พร้อมระบุว่าสถานการณ์นี้ควรปรับความคิดหรือควรตั้งขอบเขต/ปรับสถานการณ์",
+        "expectedEvidence": "แยกกล้องบันทึกจากเสียงพากย์ชัดเจนและตรวจขอบเขตความเหมาะสมของการประเมินใหม่",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "cr-r2",
+        "description": "แยก Cognitive Reappraisal ที่ยึดหลักฐานออกจากการกดอารมณ์และการคิดบวกแบบปิดหูปิดตาได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ cr-prac-1 ถูกต้อง (C)"
+      },
+      {
+        "criterionKey": "cr-r3",
+        "description": "ประยุกต์แยกข้อเท็จจริงกับเรื่องเล่าและตัดสินใจระหว่างปรับความคิดกับการปรับสถานการณ์จริงได้",
+        "masteryLevel": 3,
+        "passCondition": "cr-prac-2 ครบทั้ง 4 ส่วนพร้อมคำตอบที่ไม่เดาเจตนาอีกฝ่าย (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "cr-ready-1",
+        "description": "ผ่านพื้นฐานเรื่ององค์ประกอบของอารมณ์",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.emotional-regulation.understanding-emotions"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.goal-setting-theory.practice",
+    "lessonId": "execution.goal-setting.goal-setting-theory",
+    "kind": "practice",
+    "instructions": "ฝึกแปลงเป้าหมายคลุมเครือเป็นเป้าหมายที่มีเกณฑ์สำเร็จชัดเจน พร้อมเลือกใช้ Learning Goal vs. Performance Goal ให้เหมาะกับงาน",
+    "items": [
+      {
+        "itemKey": "gst-prac-1",
+        "prompt": "เมื่อเริ่มเรียนรู้ทักษะใหม่ที่ซับซ้อนและยังไม่รู้วิธีการที่ได้ผล เป้าหมายแบบใดเหมาะสมกว่าตาม Goal-setting Theory: (A) เป้า 'ทำให้ดีที่สุด' โดยไม่ต้องมีตัวชี้วัด (B) เป้าการเรียนรู้ (Learning Goal) เช่น 'ทดลองและเปรียบเทียบวิธีสรุปบทเรียน 3 แบบภายใน 2 สัปดาห์เพื่อหาวิธีที่ทำคะแนนดึงความจำได้สูงสุด' (C) เป้าผลงานตัวเลขสูงทันทีตั้งแต่วันแรกเพื่อกดดันตัวเอง",
+        "expectedEvidence": "เลือก (B) เลือกใช้ Learning Goal สำหรับงานใหม่และซับซ้อนก่อนตั้ง Performance Goal",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "gst-prac-2",
+        "prompt": "แปลงเป้าหมายคลุมเครือของคุณ 1 ข้อให้เป็นเป้าหมายที่ใช้งานได้ โดยระบุ: (1) ประเภทเป้า (Learning หรือ Performance พร้อมเหตุผล) (2) เส้นชัยที่คนสองคนอ่านแล้วตรวจผลตรงกัน (3) แหล่งข้อมูลย้อนกลับและรอบตรวจ (4) ผลข้างเคียงของตัวเลขแคบ 1 ข้อที่ต้องกันไว้",
+        "expectedEvidence": "มีเกณฑ์ตรวจสอบตรงกัน แหล่งข้อมูลย้อนกลับ และมาตรการกันผลข้างเคียงของเป้าแคบ",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "gst-r2",
+        "description": "เลือกใช้ Learning Goal กับ Performance Goal ให้เหมาะกับความซับซ้อนของงานได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ gst-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "gst-r3",
+        "description": "เขียนเป้าหมายที่เจาะจง ท้าทาย มีข้อมูลย้อนกลับ และป้องกันผลข้างเคียงของเป้าแคบได้",
+        "masteryLevel": 3,
+        "passCondition": "gst-prac-2 ครบทั้ง 4 องค์ประกอบอย่างชัดเจน (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "gst-ready-1",
+        "description": "เข้าใจแรงจูงใจและบทบาทของผลป้อนกลับ",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+          "completed:learning.feedback-loops.fast-specific-actionable-feedback"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  }
+]

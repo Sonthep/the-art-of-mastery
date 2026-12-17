@@ -1,0 +1,244 @@
+[
+  {
+    "sourceLessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "targetLessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "type": "required_prerequisite",
+    "reason": "บทเรียน evaluating-claims-and-evidence ต่อยอดจากกรอบการคิดเชิงวิพากษ์ (ข้ออ้าง เหตุผล สมมติฐาน และความยุติธรรมต่อหลักฐาน) โดยระบุใน §1 ชัดเจนว่าบทก่อนหน้าให้ภาพรวมก่อนเจาะการจำแนกข้ออ้างและประเมินหลักฐาน",
+    "evidence": [
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md frontmatter prerequisites: [thinking.critical-thinking.what-is-critical-thinking]",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §1: \"บทเรียนก่อนหน้าให้ภาพรวมของการคิดเชิงวิพากษ์ บทนี้เจาะสองทักษะที่ใช้บ่อยที่สุด\""
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "targetLessonId": "intelligence-augmentation.output-verification.verifying-ai-outputs",
+    "type": "required_prerequisite",
+    "reason": "การตรวจสอบผลลัพธ์ AI อาศัยทักษะแยกข้ออ้าง–หลักฐาน–สมมติฐานและคำถามพื้นฐาน 6 ข้อจากการคิดเชิงวิพากษ์โดยตรง เพื่อไม่ถูกความลื่นไหลของข้อความหลอก",
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md frontmatter prerequisites: [thinking.critical-thinking.what-is-critical-thinking]",
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §16: \"การคิดเชิงวิพากษ์: คำถาม 6 ข้อใช้กับผลลัพธ์ AI ได้ทันที\""
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.logical-thinking.arguments-premises-and-conclusions",
+    "targetLessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "type": "recommended_prerequisite",
+    "reason": "การแยกข้อสรุป ข้ออ้างตั้งต้น และสมมติฐานที่ละไว้ช่วยให้จำแนกข้ออ้าง 4 ประเภทและประเมินภาระการพิสูจน์ได้แม่นยำขึ้น แต่ผู้เรียนที่มีพื้นฐานอยู่แล้วสามารถเรียน evaluating-claims-and-evidence ได้โดยไม่ต้องบังคับ",
+    "evidence": [
+      "content/disciplines/thinking/lessons/arguments-premises-and-conclusions.md §2, §5: โครงสร้างข้ออ้างตั้งต้น–ข้อสรุปและกฎที่ละไว้",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §2, §5: นิยามข้ออ้าง หลักฐาน และภาระการพิสูจน์"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.cognitive-biases.system-1-and-system-2",
+    "targetLessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "type": "recommended_prerequisite",
+    "reason": "การเข้าใจว่าระบบคิดเร็ว (System 1) ด่วนสรุปจากความคุ้นเคยช่วยให้ผู้เรียนรู้จังหวะชะลอและเปิดระบบคิดช้ามาใช้คำถามตรวจหลักฐาน 5 ข้อ",
+    "evidence": [
+      "content/disciplines/thinking/lessons/system-1-and-system-2.md §5: \"การตอบเร็วอาศัยแบบแผนคุ้นเคย ส่วนการตรวจช้าช่วยทดสอบว่าข้อมูลสำคัญครบหรือยัง\"",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md frontmatter references: kahneman-2011-thinking-fast-slow"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "targetLessonId": "intelligence-augmentation.output-verification.verifying-ai-outputs",
+    "type": "advanced_continuation",
+    "reason": "ต่อยอดทักษะ SIFT และการอ่านแนวข้าง (Lateral Reading) จากการประเมินข้ออ้างทั่วไป ไปสู่การตรวจสอบผลลัพธ์และการอ้างอิงที่ AI สร้างขึ้นตามตารางระดับความเสี่ยง",
+    "evidence": [
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §15–§16: \"การใช้ AI: ผลลัพธ์จาก AI เป็นข้ออ้างที่ต้องตรวจเหมือนกัน (ดูบทเรียนการตรวจสอบผลลัพธ์จาก AI)\"",
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §16, references: caulfield-wineburg-2023-verified และ lateral-reading"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.learning-science.what-learning-science-tells-us",
+    "targetLessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "type": "recommended_prerequisite",
+    "reason": "การเข้าใจความต่างระหว่างผลงานระหว่างฝึกกับความสามารถที่คงอยู่หลังเว้นช่วงเป็นกรอบอธิบายว่าเหตุใดการอ่านซ้ำจึงสร้างภาพลวงของความเชี่ยวชาญ",
+    "evidence": [
+      "content/disciplines/learning/lessons/what-learning-science-tells-us.md §2, §5: แยกผลงานระหว่างฝึกออกจากความสามารถที่คงอยู่และนำไปใช้ภายหลัง",
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §5: กลไก Illusion of Competence และ Testing Effect"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "targetLessonId": "learning.spaced-repetition.the-spacing-effect",
+    "type": "recommended_prerequisite",
+    "reason": "active-recall วางหลักดึงก่อนดูทีหลังและชี้ว่าต้องเว้นระยะเมื่อเริ่มจะลืม ส่วน the-spacing-effect ขยายหลักการวางตารางเว้นระยะและการแยกระยะระหว่างรอบฝึกออกจากระยะถึงวันวัดผล",
+    "evidence": [
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §6 #4, §7 ขั้น 5: เว้นระยะดึงซ้ำเมื่อเริ่มลืม",
+      "content/disciplines/learning/lessons/the-spacing-effect.md §2, §5: การกระจายรอบฝึกเพื่อให้ต้องเรียกความรู้กลับมาอีกครั้ง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "targetLessonId": "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+    "type": "complementary_lesson",
+    "reason": "การระลึกเชิงรุกพัฒนาความจำและความเข้าใจเชิงแนวคิด ขณะที่การฝึกอย่างตั้งใจเจาะจุดอ่อนเฉพาะของทักษะเชิงปฏิบัติพร้อมผลป้อนกลับ — บท active-recall §12 ระบุชัดว่าต้องใช้ควบคู่กัน",
+    "evidence": [
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §12, §16: \"ทักษะเชิงปฏิบัติยังต้องการการฝึกอย่างตั้งใจและผลป้อนกลับ\"",
+      "content/disciplines/learning/lessons/what-deliberate-practice-is-and-is-not.md §2: การฝึกอย่างจงใจมุ่งจุดอ่อนเฉพาะและแก้ซ้ำตามข้อมูลย้อนกลับ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+    "targetLessonId": "self-mastery.emotional-regulation.understanding-emotions",
+    "type": "recommended_prerequisite",
+    "reason": "การสังเกตเจตนา–ความรู้สึกภายในแยกจากพฤติกรรมภายนอกช่วยให้ถอดองค์ประกอบของอารมณ์ (เหตุ อาการกาย การตีความ แรงกระตุ้น) ได้ชัดขึ้น",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/internal-and-external-self-awareness.md §2: ความตระหนักภายในเห็นเจตนา ความรู้สึก และแบบแผนความคิด",
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md §5–§6: แยกสิ่งเร้า อาการกาย การตีความ ความรู้สึก และแรงกระตุ้น"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+    "targetLessonId": "understanding-people.active-listening.foundations-of-active-listening",
+    "type": "recommended_prerequisite",
+    "reason": "ผู้เรียนที่เห็นช่องว่างเจตนา–ผลกระทบของตนเองจะเข้าใจเหตุผลของการรอให้คู่สนทนาพูดจบและทวนความเพื่อตรวจสอบความเข้าใจได้ลึกกว่า",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/internal-and-external-self-awareness.md §16: เชื่อมตรงถึง foundations-of-active-listening เพื่อฝึกรอให้พูดจบและทวนความ",
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §6 #2: ความเข้าใจของเราเป็นสมมติฐานจนกว่าผู้พูดยืนยัน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.attention-management.attention-as-a-scarce-resource",
+    "targetLessonId": "understanding-people.active-listening.foundations-of-active-listening",
+    "type": "complementary_lesson",
+    "reason": "ความใส่ใจเต็มที่โดยไม่แบ่งสมาธิไปสิ่งอื่นเป็นองค์ประกอบแรกของการฟังอย่างตั้งใจ",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §1: กรณีอ่านแชตจนพลาดคำถามระหว่างประชุม",
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §5: ตารางองค์ประกอบระบุ ความใส่ใจ (Attention) เป็นข้อแรก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.habit-formation.how-habits-form",
+    "targetLessonId": "execution.implementation-intentions.if-then-planning",
+    "type": "practical_application",
+    "reason": "หลักการเชื่อมโยงบริบท–การตอบสนองใน how-habits-form ถูกแปลงเป็นเครื่องมือปฏิบัติที่ชัดเจนผ่านรูปแบบ \"ถ้า [สถานการณ์] แล้วฉันจะ [การกระทำ]\" ใน if-then-planning",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §16: \"รูปแบบ 'ถ้า–แล้ว' เป็นเครื่องมือสร้างความเชื่อมโยงบริบท–การตอบสนอง\"",
+      "content/disciplines/execution/lessons/if-then-planning.md §16: \"แผน ถ้า–แล้ว คือการเริ่มสร้างความเชื่อมโยงบริบท–การตอบสนอง\""
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "learning.spaced-repetition.the-spacing-effect",
+    "targetLessonId": "execution.implementation-intentions.if-then-planning",
+    "type": "practical_application",
+    "reason": "ตารางทบทวนแบบเว้นระยะจะได้ผลจริงเมื่อผูกเข้ากับสัญญาณเริ่มต้นที่ชัดเจนในชีวิตประจำวันด้วยแผน ถ้า–แล้ว",
+    "evidence": [
+      "content/disciplines/execution/lessons/if-then-planning.md §15–§16: \"แผนการทบทวนแบบเว้นระยะต้องการจุดเริ่มที่ชัดเจน\" และผูก Review กับสัญญาณประจำวัน",
+      "content/disciplines/learning/lessons/the-spacing-effect.md §15: การกำหนดวันฝึกเป็นรอบอย่างสม่ำเสมอ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "targetLessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "type": "cross_disciplinary_connection",
+    "reason": "ทั้งสองบทฝึกการแยกข้อเท็จจริงออกจากการตีความและสืบหาเหตุผลอย่างเป็นลำดับ โดยโยนิโสมนสิการเพิ่มมิติจริยธรรม (อุปปาทกมนสิการ) ขณะที่การคิดเชิงวิพากษ์เน้นกรอบประเมินหลักฐานเชิงตรรกะ",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §16: ตารางเปรียบเทียบโยนิโสมนสิการกับ Critical Thinking",
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §16: เปรียบเทียบความทับซ้อนและมิติจริยะของโยนิโสมนสิการ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "targetLessonId": "self-mastery.emotional-regulation.understanding-emotions",
+    "type": "cross_disciplinary_connection",
+    "reason": "การทำ Reaction Audit ในโยนิโสมนสิการและการแยกเหตุ–อาการกาย–การตีความ–แรงกระตุ้นใน understanding-emotions ทำงานเสริมกันที่ช่องว่างระหว่างสิ่งเร้ากับการตอบสนอง",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §5, §16: ช่องว่างระหว่างสิ่งเร้ากับการตอบสนองและเชื่อมโยงกับ Emotional Regulation",
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md §5–§6: แยกสิ่งเร้า อาการกาย การตีความ และแรงกระตุ้น"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+    "targetLessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "type": "cross_disciplinary_connection",
+    "reason": "ความสามารถแยกสิ่งที่นับได้ ค่าประมาณ และข้อมูลที่ขาดเป็นรากฐานด้านท่าทีทางญาณวิทยา (epistemic calibration) สำหรับการปรับความมั่นใจให้สมดุลกับน้ำหนักหลักฐาน",
+    "evidence": [
+      "content/disciplines/wisdom/lessons/knowing-the-limits-of-your-knowledge.md §2, §5: รอยต่อระหว่างสิ่งที่รู้ อนุมาน และยังไม่มีข้อมูล",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §1, relatedConcepts: ปรับความมั่นใจให้พอดีกับหลักฐาน (calibration)"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "targetLessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "type": "recommended_prerequisite",
+    "reason": "การนิยามสภาพปัจจุบันอย่างปราศจากทางแก้แฝงต้องอาศัยทักษะแยกข้อเท็จจริงออกจากการตีความจากการคิดเชิงวิพากษ์",
+    "evidence": [
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §16: \"การคิดเชิงวิพากษ์: แยกข้อเท็จจริงออกจากการตีความในการบรรยายสภาพปัจจุบัน\"",
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §6: หลักการแยกข้ออ้าง หลักฐาน และสมมติฐาน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "targetLessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "type": "cross_disciplinary_connection",
+    "reason": "โครงสร้างการสืบสาวเหตุปัจจัยและกรอบอริยสัจ (ทุกข์–สมุทัย–นิโรธ–มรรค) เทียบเคียงกับการนิยามช่องว่างปัญหา สาเหตุ เป้าหมาย และวิธีการ",
+    "evidence": [
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §16: \"โยนิโสมนสิการ (วิธีคิดแบบอริยสัจ): โครงสร้าง ทุกข์–สมุทัย–นิโรธ–มรรค เทียบเคียงได้กับ ปัญหา–สาเหตุ–เป้าหมาย–วิธีการ\"",
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §6 #2, §15: การสืบสาวเหตุปัจจัยหลายชั้น"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+    "targetLessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "type": "cross_disciplinary_connection",
+    "reason": "ปัญหาที่เกิดซ้ำและแก้ไม่หายมักมาจากโครงสร้างสต็อก–กระแสและวงจรป้อนกลับในระบบ ไม่ใช่เหตุการณ์เดี่ยว",
+    "evidence": [
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §16: \"การคิดเชิงระบบ: ปัญหาที่ดื้อยามักเกิดจากโครงสร้างของระบบ ไม่ใช่เหตุการณ์เดี่ยว\"",
+      "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md §2, §5: สต็อก กระแสเข้าออก และวงจรป้อนกลับ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "self-mastery.attention-management.attention-as-a-scarce-resource",
+    "targetLessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+    "type": "cross_disciplinary_connection",
+    "reason": "ความสนใจเป็นทรัพยากรที่มีต้นทุนค่าเสียโอกาสสูงที่สุดอย่างหนึ่ง — ทั้งสองบทใช้กรอบ opportunity cost neglect (Frederick et al., 2009) ร่วมกัน",
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §2, references: \"มีต้นทุนค่าเสียโอกาสเสมอ\" และอ้างอิง frederick-2009-opportunity-cost-neglect",
+      "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md §6 #2, references: \"ทรัพยากรที่หายากที่สุดคือเวลาและความสนใจ\" และอ้างอิง frederick-2009-opportunity-cost-neglect"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "targetLessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+    "type": "cross_disciplinary_connection",
+    "reason": "หลังจากนิยามปัญหาเป็นช่องว่างแล้ว กลยุทธ์ใช้ต้นทุนค่าเสียโอกาสคัดเลือกเฉพาะปัญหาที่คุ้มค่าทรัพยากรที่จะปิด ไม่ใช่แก้ทุกช่องว่างพร้อมกัน",
+    "evidence": [
+      "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md §16: \"การนิยามปัญหา: ไม่ใช่ทุกช่องว่างที่คุ้มค่าจะปิด\"",
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §6 #4: \"รู้ว่าทำไมปัญหานี้สำคัญ — ช่องว่างทุกอันไม่ได้คุ้มค่าที่จะปิด\""
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "sourceLessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+    "targetLessonId": "execution.implementation-intentions.if-then-planning",
+    "type": "practical_application",
+    "reason": "เมื่อตัดสินใจเลือกสิ่งที่สำคัญและสิ่งที่ต้องปฏิเสธด้วยต้นทุนค่าเสียโอกาสแล้ว แผน ถ้า–แล้ว ช่วยปกป้องช่วงเวลาที่เลือกให้เกิดขึ้นจริงโดยไม่หลุดไปทำสิ่งอื่น",
+    "evidence": [
+      "content/disciplines/execution/lessons/if-then-planning.md §16: \"ต้นทุนค่าเสียโอกาส: การเลือกว่าจะทำอะไรในช่วงเวลาไหนคือการตัดสินใจเชิงกลยุทธ์\"",
+      "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md frontmatter relatedLessons: execution.implementation-intentions.if-then-planning"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

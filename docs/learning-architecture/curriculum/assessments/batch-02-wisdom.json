@@ -1,0 +1,675 @@
+[
+  {
+    "assessmentKey": "assess.what-is-philosophy.diagnostic",
+    "lessonId": "wisdom.philosophy.what-is-philosophy",
+    "kind": "diagnostic",
+    "instructions": "ตอบคำถาม 2 ข้อเพื่อตรวจความสามารถในการแยกคำถามเชิงข้อเท็จจริง นิยาม และคุณค่าก่อนเริ่มหมวดปรัชญา",
+    "items": [
+      {
+        "itemKey": "phil-diag-1",
+        "prompt": "ทีมถกเถียงกันว่า 'นโยบายขึ้นเงินเดือนปีนี้ยุติธรรมหรือไม่' โดยยังไม่ได้ตกลงว่า 'ยุติธรรม' หมายถึงเท่ากันทุกคนหรือตามผลงาน ข้อใดเป็นจุดติดขัดหลักในขั้นแรก: (A) ขาดข้อมูลตัวเลขเงินเดือนเท่านั้น (B) ขาดการตกลงนิยามและเกณฑ์คุณค่าร่วมกันก่อนตรวจข้อมูล (C) เป็นคำถามที่ห้ามใช้ข้อมูลเชิงประจักษ์มาประกอบ",
+        "expectedEvidence": "เลือก (B) แยกคำถามเชิงนิยามและคุณค่าออกจากคำถามเชิงข้อเท็จจริง",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "phil-diag-2",
+        "prompt": "ยกข้อถกเถียงในงานหรือชีวิตประจำวัน 1 เรื่อง แล้วแยกออกเป็นส่วนที่ตรวจได้ด้วยข้อมูลกับส่วนที่ต้องตกลงนิยามหรือคุณค่า",
+        "expectedEvidence": "ระบุทั้งส่วนข้อเท็จจริงที่วัดได้และส่วนนิยาม/คุณค่าที่ต้องตกลงเกณฑ์อย่างชัดเจน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "phil-r1",
+        "description": "แยกคำถามเชิงนิยามและคุณค่าออกจากคำถามเชิงข้อเท็จจริงได้",
+        "masteryLevel": 1,
+        "passCondition": "ตอบข้อ phil-diag-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "phil-r2",
+        "description": "ประยุกต์การแยกประเภทคำถามกับข้อถกเถียงจริงได้",
+        "masteryLevel": 2,
+        "passCondition": "คำตอบข้อ phil-diag-2 แยกส่วนข้อมูลและส่วนนิยาม/คุณค่าได้อย่างชัดเจน (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "phil-ready-1",
+        "description": "บทเรียนเริ่มต้นของหมวดปรัชญา ไม่มีบทเรียนบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.dikw.understanding",
+    "lessonId": "wisdom.knowledge-and-wisdom.data-information-knowledge-wisdom",
+    "kind": "understanding",
+    "instructions": "ประเมินความเข้าใจความแตกต่างระหว่างข้อมูล สารสนเทศ ความรู้ และปัญญาในการตัดสินใจจริง",
+    "items": [
+      {
+        "itemKey": "dikw-und-1",
+        "prompt": "บริษัทมีแดชบอร์ดยอดขายครบทุกช่องทางและเข้าใจสาเหตุที่บริการหนึ่งขาดทุนแล้ว แต่ทีมยังตัดสินใจไม่ได้ว่าควรตัดบริการนั้นเพื่อลดต้นทุนหรือคงไว้เพื่อดูแลลูกค้ากลุ่มเปราะบาง ทีมกำลังขาดสิ่งใดมากที่สุด: (A) ข้อมูลดิบเพิ่มเติม (B) เกณฑ์คุณค่าและจุดมุ่งหมายระยะยาวในระดับปัญญา (C) โปรแกรมสร้างกราฟที่ละเอียดขึ้น",
+        "expectedEvidence": "เลือก (B) แยกปัญหาการขาดเกณฑ์คุณค่าออกจากการขาดข้อมูล",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "dikw-und-2",
+        "prompt": "ยกตัวอย่างการตัดสินใจในงานของคุณ 1 เรื่อง แล้วจัดองค์ประกอบลง 4 ระดับ (ข้อมูล / สารสนเทศ / ความรู้ / ปัญญา) พร้อมชี้คอขวดจริง",
+        "expectedEvidence": "แยกได้ครบทั้ง 4 ระดับและระบุได้ชัดว่าการตัดสินใจติดขัดที่ระดับใด",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "dikw-r2",
+        "description": "วินิจฉัยได้ว่าคอขวดของการตัดสินใจเกิดจากการขาดข้อมูลหรือขาดเกณฑ์คุณค่า",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ dikw-und-1 ถูกต้อง (B) และจำแนกตัวอย่างครบ 4 ระดับใน dikw-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "dikw-ready-1",
+        "description": "ไม่มีบทเรียนบังคับก่อน",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.epistemology-know.diagnostic",
+    "lessonId": "wisdom.epistemology.what-does-it-mean-to-know",
+    "kind": "diagnostic",
+    "instructions": "ตรวจความเข้าใจเรื่ององค์ประกอบของการรู้และความต่างระหว่างการรู้จริงกับความเชื่อที่ถูกโดยบังเอิญ",
+    "items": [
+      {
+        "itemKey": "epi-diag-1",
+        "prompt": "คุณมองนาฬิกาแขวนที่หยุดเดินตั้งแต่เมื่อวานเวลา 10:00 น. ในจังหวะที่เป็นเวลา 10:00 น. พอดี จึงเชื่อว่าตอนนี้สิบโมงเช้า ทำไมนักญาณวิทยาจึงมองว่ากรณีนี้ยังไม่ใช่ 'การรู้' อย่างสมบูรณ์: (A) เพราะความเชื่อไม่ตรงความจริง (B) เพราะความเชื่อเป็นจริงโดยบังเอิญ ไม่ได้เชื่อมโยงกับกลไกหลักฐานที่เชื่อถือได้ (C) เพราะไม่สามารถรู้เวลาจากการดูนาฬิกาได้เลย",
+        "expectedEvidence": "เลือก (B) เข้าใจปัญหาการถูกโดยบังเอิญ (Epistemic Luck / Gettier case)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "epi-diag-2",
+        "prompt": "ยกตัวอย่างในชีวิตจริง 1 กรณีที่คนทายหรือตัดสินใจได้ผลลัพธ์ถูก แต่กระบวนการให้เหตุผลไม่น่าเชื่อถือ พร้อมอธิบายจุดอ่อนของเหตุผลนั้น",
+        "expectedEvidence": "แยกผลลัพธ์ที่บังเอิญถูกออกจากคุณภาพเหตุผลรองรับได้ชัดเจน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "epi-r1",
+        "description": "แยกความเชื่อที่ถูกโดยบังเอิญออกจากการรู้ที่มีหลักฐานรองรับเชื่อถือได้",
+        "masteryLevel": 1,
+        "passCondition": "ตอบ epi-diag-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "epi-r2",
+        "description": "วิเคราะห์จุดอ่อนของกระบวนการให้เหตุผลแม้ผลลัพธ์จะบังเอิญถูกต้องได้",
+        "masteryLevel": 2,
+        "passCondition": "epi-diag-2 ยกกรณีและระบุช่องโหว่ของหลักฐานได้ชัดเจน (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "epi-ready-1",
+        "description": "บทเรียนเริ่มต้นของหมวดญาณวิทยา",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.epistemology-sources.understanding",
+    "lessonId": "wisdom.epistemology.sources-of-knowledge-perception-reason-testimony",
+    "kind": "understanding",
+    "instructions": "ตรวจความสามารถจำแนกแหล่งความรู้ทั้งสามและเลือกวิธีตรวจความคลาดเคลื่อนให้ตรงประเภท",
+    "items": [
+      {
+        "itemKey": "src-und-1",
+        "prompt": "เมื่อได้รับข้อมูลสุขภาพจากโพสต์ที่อ้างชื่อแพทย์ที่มีชื่อเสียง แหล่งความรู้หลักคือประเภทใดและควรตรวจอะไรเป็นลำดับแรก: (A) ประสาทสัมผัส — ตรวจสายตาตนเอง (B) คำบอกเล่า (Testimony) — ตรวจแหล่งต้นทาง ความเชี่ยวชาญเฉพาะด้าน แรงจูงใจ และหลักฐานอ้างอิงอิสระ (C) เหตุผลล้วน — ใช้การคำนวณอย่างเดียวโดยไม่ต้องตรวจแหล่งอ้างอิง",
+        "expectedEvidence": "เลือก (B) จับคู่แหล่งความรู้แบบคำบอกเล่ากับวิธีตรวจสอบที่ตรงประเภท",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "src-und-2",
+        "prompt": "เลือกข้อเท็จจริงหรือความเชื่อที่คุณใช้ตัดสินใจในสัปดาห์นี้ 1 เรื่อง แล้วแจกแจงว่าส่วนใดมาจากประสาทสัมผัส เหตุผล และคำบอกเล่า พร้อมระบุวิธีตรวจไขว้ข้ามแหล่ง",
+        "expectedEvidence": "จำแนกทั้ง 3 แหล่งได้ถูกต้องและเสนอวิธีตรวจสอบที่ลดจุดอ่อนของแหล่งหลัก",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "src-r2",
+        "description": "จับคู่แหล่งความรู้ทั้งสามกับวิธีตรวจสอบความคลาดเคลื่อนเฉพาะทางได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ src-und-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "src-r3",
+        "description": "ตรวจไขว้ข้อมูลข้ามแหล่งความรู้ในกรณีจริงได้",
+        "masteryLevel": 3,
+        "passCondition": "src-und-2 จำแนกแหล่งที่มาและระบุการตรวจไขว้ข้ามแหล่งได้ครบ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "src-ready-1",
+        "description": "เข้าใจการเทียบน้ำหนักหลักฐานกับระดับความมั่นใจ",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.epistemology.justification-evidence-and-belief",
+          "diagnostic_pass:assess.epistemology-know.diagnostic"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.humility-disagreement.practice",
+    "lessonId": "wisdom.intellectual-humility.practicing-intellectual-humility-in-disagreement",
+    "kind": "practice",
+    "instructions": "ฝึกสรุปมุมมองของฝ่ายเห็นต่างอย่างเป็นธรรมและชี้จุดต่างหลักก่อนโต้แย้ง",
+    "items": [
+      {
+        "itemKey": "hum-prac-1",
+        "prompt": "ข้อใดแสดงถึง 'ความถ่อมตนทางปัญญาเมื่อเห็นต่าง' ได้แม่นยำที่สุด: (A) ยอมเห็นด้วยกับอีกฝ่ายทุกเรื่องเพื่อเลี่ยงความขัดแย้ง (B) สรุปเหตุผลที่แข็งแรงที่สุดของอีกฝ่ายให้เขายอมรับก่อน แล้วค่อยชี้จุดต่างด้านข้อมูลหรือค่านิยมเพื่อตรวจสอบร่วมกัน (C) รอให้อีกฝ่ายพูดจบแล้วชี้ช่องโหว่ทันทีโดยไม่ต้องทวนความเข้าใจ",
+        "expectedEvidence": "เลือก (B) แยกความถ่อมตนทางปัญญาออกจากการยอมตามไร้หลักฐานและการโจมตีอัตตา",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "hum-prac-2",
+        "prompt": "หยิบประเด็นที่คุณเห็นต่างกับเพื่อนร่วมงานหรือคนรอบตัว 1 เรื่อง แล้วเขียน: (1) สรุปเหตุผลที่ดีที่สุดของอีกฝ่าย 3–4 ประโยค (2) จุดต่างหลัก (ข้อมูล vs. ค่านิยม) (3) คำถามเปิด 1 ข้อที่ช่วยตรวจสอบร่วมกัน",
+        "expectedEvidence": "บทสรุปไม่บิดเบือนหรือลดทอนมุมมองอีกฝ่าย และระบุจุดต่างหลักได้ชัด",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "hum-r2",
+        "description": "แยกความถ่อมตนทางปัญญาออกจากการยอมตามโดยไม่ตรวจหลักฐานได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ hum-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "hum-r3",
+        "description": "เขียน Steelman summary และระบุ crux ของความเห็นต่างจริงได้",
+        "masteryLevel": 3,
+        "passCondition": "ส่งผลงาน hum-prac-2 ครบ 3 ส่วนพร้อมภาษาที่เป็นธรรม (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "hum-ready-1",
+        "description": "ผ่านพื้นฐานเรื่องขอบเขตความรู้ของตนเอง",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.four-noble-truths.understanding",
+    "lessonId": "wisdom.buddhist-philosophy.the-four-noble-truths-as-a-problem-solving-structure",
+    "kind": "understanding",
+    "instructions": "ตรวจความเข้าใจการใช้โครงสร้าง 4 ขั้น (สภาพปัญหา เหตุ เป้าหมาย แนวทาง) ในการวิเคราะห์ปัญหาโดยไม่รีบกระโดดไปที่ทางแก้",
+    "items": [
+      {
+        "itemKey": "fnt-und-1",
+        "prompt": "ทีมส่งงานช้าซ้ำสามสัปดาห์ หัวหน้าจึงสั่งทำงานล่วงเวลาทุกเย็นทันทีโดยยังไม่ตรวจว่าความล่าช้าเกิดจากข้อกำหนดไม่ชัดหรือคอขวดการอนุมัติ ความผิดพลาดนี้ละเลยขั้นตอนใดในโครงสร้าง 4 ขั้น: (A) กำหนดเป้าหมาย (นิโรธ) (B) การตรวจสภาพปัญหาและสืบค้นเหตุที่แท้จริง (ทุกข์และสมุทัย) ก่อนเลือกวิธีแก้ (มรรค) (C) การสื่อสารคำสั่งให้ชัดเจน",
+        "expectedEvidence": "เลือก (B) ชี้ความผิดพลาดของการกระโดดสู่วิธีแก้โดยยังไม่วินิจฉัยเหตุ",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "fnt-und-2",
+        "prompt": "เขียนตาราง 4 ช่องสำหรับปัญหาจริงที่เกิดซ้ำในชีวิตหรือการทำงานของคุณ (สภาพปัญหา / เหตุปัจจัย / ภาวะที่ต้องการ / แนวทางที่ตรงเหตุ) พร้อมตรวจ 1 จุดว่าวิธีแก้เดิมของคุณไม่ตรงเหตุอย่างไร",
+        "expectedEvidence": "ระบุครบ 4 ช่องโดยแนวทางปฏิบัติผูกตรงกับเหตุที่วิเคราะห์ได้",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "fnt-r2",
+        "description": "วางโครงสร้างวิเคราะห์ปัญหา 4 ขั้นและตรวจความสอดคล้องระหว่างวิธีแก้กับเหตุได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ fnt-und-1 ถูกต้อง (B) และเขียนตาราง 4 ช่องที่เชื่อมเหตุกับวิธีแก้ตรงกันใน fnt-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "fnt-ready-1",
+        "description": "บทเรียนเริ่มต้นของหมวดพุทธปรัชญา",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.ten-methods-wise-reflection.practice",
+    "lessonId": "wisdom.yoniso-manasikara.ten-methods-of-wise-reflection",
+    "kind": "practice",
+    "instructions": "ฝึกเลือกและเปรียบเทียบวิธีคิดแบบโยนิโสมนสิการอย่างน้อย 2 วิธีกับปัญหาจริงหนึ่งเรื่อง",
+    "items": [
+      {
+        "itemKey": "ym10-prac-1",
+        "prompt": "เมื่อต้องตัดสินใจระหว่างข้อเสนองานใหม่ที่รายได้สูงขึ้นกับงานเดิมที่มีเวลาพัฒนาทักษะและครอบครัว คู่วิธีคิดใดช่วยเปิดมุมมองครบทั้งสาเหตุและทางเลือกได้ดีที่สุด: (A) ท่องจำชื่อครบทั้ง 10 วิธีตามลำดับ (B) ใช้ 'วิธีคิดแบบคุณโทษและทางออก' ควบคู่กับ 'วิธีคิดแบบอรรถธรรมสัมพันธ์' (เชื่อมเป้าหมายกับวิธีปฏิบัติ) (C) ใช้เฉพาะวิธีคิดแบบแยกแยะองค์ประกอบโดยไม่ดูผลได้ผลเสีย",
+        "expectedEvidence": "เลือก (B) จับคู่วิธีคิดให้สอดคล้องกับลักษณะของปัญหาการตัดสินใจ",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "ym10-prac-2",
+        "prompt": "นำปัญหาจริง 1 เรื่องมาวิเคราะห์ด้วย 2 วิธีคิด (วิธีสืบสาวเหตุปัจจัย และวิธีคิดคุณโทษและทางออก) แล้วเปรียบเทียบว่าวิธีใดเผยจุดบอดที่อีกวิธีมองไม่เห็น",
+        "expectedEvidence": "แสดงผลวิเคราะห์แยก 2 วิธีชัดเจนและสรุปความต่างของข้อมูลที่ได้จากแต่ละวิธี",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "ym10-r2",
+        "description": "จับคู่วิธีคิดแบบโยนิโสมนสิการให้ตรงกับประเภทปัญหาได้",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ ym10-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "ym10-r3",
+        "description": "เปรียบเทียบมุมมองจากสองวิธีคิดบนปัญหาจริงเพื่อลดจุดบอดได้",
+        "masteryLevel": 3,
+        "passCondition": "ส่งผลวิเคราะห์เทียบ 2 วิธีใน ym10-prac-2 พร้อมข้อค้นพบที่ต่างกัน (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "ym10-ready-1",
+        "description": "ต้องเข้าใจหลักโยนิโสมนสิการพื้นฐานก่อน (Required Prerequisite)",
+        "required": true,
+        "acceptableEvidence": [
+          "completed:wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+          "diagnostic_pass:assess.yoniso-manasikara.diagnostic"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.conditionality-systems.transfer",
+    "lessonId": "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking",
+    "kind": "transfer",
+    "instructions": "ทดสอบการถ่ายโอนและเปรียบเทียบกรอบอิทัปปัจจยตากับการคิดเชิงระบบสมัยใหม่ในปัญหาซับซ้อนจริง",
+    "items": [
+      {
+        "itemKey": "csys-tr-1",
+        "prompt": "ข้อใดสรุปความสัมพันธ์ระหว่างหลักอิทัปปัจจยตากับการคิดเชิงระบบสมัยใหม่ (Systems Thinking) ได้แม่นยำและรอบคอบที่สุด: (A) ทั้งสองคือสิ่งเดียวกัน 100% ต่างกันแค่ภาษา (B) ทั้งสองมีจุดร่วมเรื่องการมองเหตุปัจจัยที่เชื่อมโยงกันไม่แยกเดี่ยว แต่ต่างกันที่เป้าหมาย จุดเน้นด้านสภาวะจิตใจ และเครื่องมือวัดเชิงปริมาณ (C) ทั้งสองขัดแย้งกันโดยสิ้นเชิงและไม่สามารถใช้ร่วมกันได้",
+        "expectedEvidence": "เลือก (B) เคารพจุดร่วมและขอบเขตความต่างของทั้งสองกรอบโดยไม่จับเท่ากันแบบหยาบ",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "csys-tr-2",
+        "prompt": "วาดหรืออธิบายวงจรป้อนกลับของปัญหาซ้ำซากในองค์กรหรือชีวิตคุณ 1 เรื่อง (อย่างน้อย 4 ข้อต่อ) แล้วระบุว่า (1) ส่วนใดใช้ Systems Thinking ออกแบบจุดคานงัดได้ชัดกว่า และ (2) ส่วนใดต้องอาศัยกรอบอิทัปปัจจยตา/สภาวะใจภายในประกอบ",
+        "expectedEvidence": "อธิบายวงจรป้อนกลับครบวงและชี้ขอบเขตการทำงานร่วมกันของทั้งสองกรอบได้แม่นยำ",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "csys-r3",
+        "description": "เทียบจุดร่วมและขอบเขตความต่างของอิทัปปัจจยตากับ Systems Thinking ได้แม่นยำ",
+        "masteryLevel": 3,
+        "passCondition": "ตอบ csys-tr-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "csys-r4",
+        "description": "ถ่ายโอนทั้งสองกรอบมาวิเคราะห์วงจรป้อนกลับและจุดแทรกแซงในปัญหาจริงได้",
+        "masteryLevel": 4,
+        "passCondition": "คำตอบ csys-tr-2 แสดงวงจรป้อนกลับครบวงและแยกบทบาทของสองกรอบได้อย่างชัดเจน (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "csys-ready-1",
+        "description": "เข้าใจหลักอิทัปปัจจยตาและพื้นฐานวงจรป้อนกลับใน Systems Thinking",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+          "completed:thinking.systems-thinking.stocks-flows-and-feedback-loops"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.dichotomy-of-control.diagnostic",
+    "lessonId": "wisdom.stoicism.the-dichotomy-of-control",
+    "kind": "diagnostic",
+    "instructions": "ตรวจความเข้าใจหลักสิ่งที่ควบคุมได้และควบคุมไม่ได้ของสโตอิก รวมถึงความเข้าใจผิดที่พบบ่อย",
+    "items": [
+      {
+        "itemKey": "doc-diag-1",
+        "prompt": "ข้อใดตีความ 'สิ่งที่ควบคุมได้และควบคุมไม่ได้' (Dichotomy of Control) ผิดพลาด: (A) โฟกัสที่การเตรียมข้อมูลและซ้อมนำเสนอแทนการกังวลว่ากรรมการจะอารมณ์ดีหรือไม่ (B) ในเมื่อนโยบายที่ไม่เป็นธรรมอยู่นอกการควบคุมโดยตรงของเรา เราจึงไม่ควรแสดงจุดยืนหรือร่วมผลักดันการเปลี่ยนแปลงใด ๆ เลย (C) ยอมรับสภาพอากาศที่เปลี่ยนไม่ได้แล้วปรับแผนการเดินทางให้เหมาะสม",
+        "expectedEvidence": "เลือก (B) เข้าใจว่าการแยกสิ่งที่คุมได้ไม่ได้แปลว่ายอมจำนนต่อความไม่เป็นธรรม แต่ให้เลือกการกระทำที่อยู่ในอำนาจตน",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "doc-diag-2",
+        "prompt": "เลือกเป้าหมายหรือเหตุการณ์สำคัญที่กำลังจะมาถึง 1 เรื่อง แล้วแยกองค์ประกอบออกเป็น 'ส่วนที่คุมได้โดยตรง' และ 'ส่วนที่คุมไม่ได้' อย่างน้อยอย่างละ 3 ข้อ",
+        "expectedEvidence": "แยกการกระทำ/การเตรียมการของตนออกจากผลลัพธ์และปฏิกิริยาภายนอกได้ถูกต้อง",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "doc-r1",
+        "description": "แยกสิ่งที่ควบคุมได้ออกจากสิ่งที่ควบคุมไม่ได้โดยไม่สับสนกับการยอมจำนน",
+        "masteryLevel": 1,
+        "passCondition": "ตอบ doc-diag-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "doc-r2",
+        "description": "ประยุกต์แยกองค์ประกอบเป้าหมายจริงเพื่อย้ายพลังงานสู่การลงมือทำได้",
+        "masteryLevel": 2,
+        "passCondition": "doc-diag-2 แยกครบทั้งสองฝั่งและระบุการกระทำที่ลงมือได้จริง (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "doc-ready-1",
+        "description": "บทเรียนเริ่มต้นของหมวดสโตอิก",
+        "required": false,
+        "acceptableEvidence": [
+          "voluntary_start"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.stoic-virtues.recall",
+    "lessonId": "wisdom.stoicism.the-four-stoic-virtues",
+    "kind": "recall",
+    "instructions": "ปิดเนื้อหาแล้วระลึกคุณธรรมสี่ประการของสโตอิกและกลไกการทำงานร่วมกัน",
+    "items": [
+      {
+        "itemKey": "sv-rec-1",
+        "prompt": "คุณธรรมสี่ประการของสโตอิกประกอบด้วยข้อใดบ้าง: (A) ปัญญา ความกล้าหาญ ความยุติธรรม และความพอประมาณ (B) ความมั่งคั่ง อำนาจ ชื่อเสียง และความสงบ (C) ความอดทน การยอมจำนน ความเงียบ และความสันโดษ",
+        "expectedEvidence": "เลือก (A)",
+        "answerKey": "A"
+      },
+      {
+        "itemKey": "sv-rec-2",
+        "prompt": "อธิบายด้วยคำพูดของตนเองว่าเหตุใด 'ความกล้าหาญ' เพียงข้อเดียวโดยไม่เชื่อมกับ 'ปัญญา' และ 'ความยุติธรรม' จึงอาจสร้างความเสียหายได้",
+        "expectedEvidence": "อธิบายได้ว่าความกล้าที่ขาดปัญญาอาจกลายเป็นความบุ่มบ่าม และหากขาดความยุติธรรมอาจใช้เพื่อผลประโยชน์ตนจนเบียดเบียนผู้อื่น",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "sv-r1",
+        "description": "ระลึกคุณธรรมสโตอิกทั้งสี่ประการและการถ่วงดุลระหว่างกันได้",
+        "masteryLevel": 1,
+        "passCondition": "ตอบ sv-rec-1 ถูกต้อง (A) และอธิบายความเชื่อมโยงใน sv-rec-2 ได้ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "sv-ready-1",
+        "description": "ผ่านพื้นฐานเรื่อง Dichotomy of Control",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.stoicism.the-dichotomy-of-control"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.stoic-cbt.understanding",
+    "lessonId": "wisdom.stoicism.stoicism-and-cognitive-behavioral-therapy",
+    "kind": "understanding",
+    "instructions": "ตรวจความเข้าใจเรื่องจุดร่วมทางความคิด จุดต่างทางระเบียบวิธี และขอบเขตความปลอดภัยทางคลินิกระหว่างสโตอิกกับ CBT",
+    "items": [
+      {
+        "itemKey": "scbt-und-1",
+        "prompt": "ข้อใดกล่าวถูกต้องเกี่ยวกับความสัมพันธ์ระหว่างปรัชญาสโตอิกกับการบำบัด CBT: (A) สโตอิกสามารถใช้แทนการรักษาโรคซึมเศร้าหรือวิตกกังวลรุนแรงได้สมบูรณ์เพราะมีหลักคิดคล้ายกัน (B) ทั้งสองมีจุดร่วมเรื่องการตรวจสอบการตีความเหตุการณ์ แต่ CBT มีการวิจัยคลินิกและขั้นตอนดูแลเฉพาะทาง สโตอิกจึงไม่สามารถทดแทนการรักษาทางคลินิกได้ (C) CBT ไม่มีส่วนเกี่ยวข้องกับแนวคิดเรื่องการตีความเลย",
+        "expectedEvidence": "เลือก (B) แยกขอบเขตปรัชญาชีวิตออกจากการดูแลทางคลินิกอย่างรับผิดชอบ",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "scbt-und-2",
+        "prompt": "เปรียบเทียบตารางบันทึกความคิดอัตโนมัติใน CBT กับการตรวจการตีความแบบสโตอิก พร้อมระบุสัญญาณอย่างน้อย 2 ข้อที่ชี้ว่าควรแนะนำให้พบผู้เชี่ยวชาญทางคลินิกแทนการฝึกปรัชญาด้วยตนเอง",
+        "expectedEvidence": "ระบุทั้งจุดร่วม จุดต่าง และเกณฑ์ส่งต่อผู้เชี่ยวชาญอย่างรับผิดชอบ",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "scbt-r3",
+        "description": "แยกขอบเขตการใช้ปรัชญาสโตอิกออกจากการดูแลทางคลินิกได้อย่างแม่นยำและปลอดภัย",
+        "masteryLevel": 3,
+        "passCondition": "ตอบ scbt-und-1 ถูกต้อง (B) และระบุเกณฑ์ขอบเขตคลินิกครบใน scbt-und-2 (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "scbt-ready-1",
+        "description": "เข้าใจพื้นฐานสโตอิกและกลไกการตีความอารมณ์",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.stoicism.the-dichotomy-of-control",
+          "completed:self-mastery.emotional-regulation.understanding-emotions"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.three-ethical-frameworks.understanding",
+    "lessonId": "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+    "kind": "understanding",
+    "instructions": "ประเมินความเข้าใจและจุดเน้นที่ต่างกันของผลนิยม หน้าที่นิยม และจริยศาสตร์คุณธรรม",
+    "items": [
+      {
+        "itemKey": "eth3-und-1",
+        "prompt": "ในการพิจารณาว่าควรเปิดเผยข้อมูลลูกค้าส่วนหนึ่งเพื่อหยุดขบวนการฉ้อโกงหรือไม่ ฝ่ายหนึ่งแย้งว่า 'เราผิดสัญญาเรื่องความเป็นส่วนตัวไม่ได้ ไม่ว่าผลรวมจะคุ้มแค่ไหน' คำโต้แย้งนี้สะท้อนกรอบจริยศาสตร์ใดเป็นหลัก: (A) ผลนิยม (Consequentialism) (B) หน้าที่นิยม (Deontology) (C) จริยศาสตร์คุณธรรม (Virtue Ethics)",
+        "expectedEvidence": "เลือก (B) หน้าที่นิยมมุ่งประเมินจากหน้าที่ สิทธิ และกฎที่ไม่ควรละเมิด",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "eth3-und-2",
+        "prompt": "วิเคราะห์กรณีตัดสินใจที่อ่อนไหว 1 กรณีผ่านทั้ง 3 กรอบ (ผลนิยม / หน้าที่นิยม / จริยศาสตร์คุณธรรม) พร้อมชี้ว่าแต่ละกรอบเปิดเผยความเสี่ยงใดที่อีกสองกรอบอาจมองข้าม",
+        "expectedEvidence": "วิเคราะห์ครบ 3 กรอบและระบุจุดบอดของแต่ละกรอบได้อย่างสมดุล",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "eth3-r2",
+        "description": "จำแนกจุดเน้นของผลนิยม หน้าที่นิยม และจริยศาสตร์คุณธรรมได้ถูกต้อง",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ eth3-und-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "eth3-r3",
+        "description": "เทียบเหตุผลและจุดบอดของทั้งสามกรอบบนกรณีจริงได้",
+        "masteryLevel": 3,
+        "passCondition": "eth3-und-2 วิเคราะห์ครบ 3 เลนส์พร้อมระบุข้อจำกัดของแต่ละเลนส์ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "eth3-ready-1",
+        "description": "เข้าใจความต่างระหว่างกฎหมายกับจริยธรรม",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.ethics.why-ethics-matters"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.values-to-principles.practice",
+    "lessonId": "wisdom.values-and-principles.turning-values-into-operating-principles",
+    "kind": "practice",
+    "instructions": "ฝึกแปลงคุณค่านามธรรมเป็นหลักปฏิบัติที่ระบุสัญญาณเริ่ม การกระทำ ขอบเขตข้อยกเว้น และผู้ตรวจสอบได้จริง",
+    "items": [
+      {
+        "itemKey": "vop-prac-1",
+        "prompt": "ทำไมหลักปฏิบัติที่เขียนว่า 'ต้องซื่อสัตย์ทุกกรณีไม่มีข้อยกเว้นใด ๆ' มักใช้งานจริงได้ยากกว่ากฎที่มีเกณฑ์ความสำคัญและขอบเขตข้อยกเว้นชัดเจน: (A) เพราะความซื่อสัตย์ไม่สำคัญเท่าความเร็ว (B) เพราะการแจ้งทุกรายละเอียดเล็กน้อยที่ตกลงปัดเศษกันไว้แล้วอาจกลบความผิดสำคัญ และขาดกลไกตรวจว่าไม่ได้ออกข้อยกเว้นเข้าข้างตนเอง (C) เพราะหลักปฏิบัติไม่ควรมีสัญญาณเริ่มหรือผู้รับผิดชอบ",
+        "expectedEvidence": "เลือก (B) เข้าใจหลักการตั้งกฎพร้อมเกณฑ์ materiality และผู้ตรวจสอบภายนอก",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "vop-prac-2",
+        "prompt": "เลือกคุณค่าหลักของคุณ 1 ข้อ แล้วแปลงเป็น Operating Principle ที่ระบุครบ 4 ส่วน: (1) สัญญาณเริ่ม (Trigger) (2) การกระทำที่ต้องทำ (3) ขอบเขตข้อยกเว้นที่สมเหตุผล (4) ผู้ที่สามารถตรวจสอบความสม่ำเสมอได้",
+        "expectedEvidence": "หลักปฏิบัติระบุพฤติกรรมที่ตรวจได้จริง ไม่ใช่คำขวัญนามธรรม และมีเงื่อนไขยกเว้นชัดเจน",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "vop-r2",
+        "description": "เข้าใจเหตุผลของการกำหนดขอบเขตข้อยกเว้นและผู้ตรวจสอบในหลักปฏิบัติ",
+        "masteryLevel": 2,
+        "passCondition": "ตอบ vop-prac-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "vop-r3",
+        "description": "เขียน Operating Principle ครบทั้ง 4 ส่วนที่ใช้ปฏิบัติจริงได้",
+        "masteryLevel": 3,
+        "passCondition": "ส่งผลงาน vop-prac-2 ครบทั้ง Trigger, Action, Exception, Accountability (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "vop-ready-1",
+        "description": "ต้องระบุคุณค่าหลักของตนเองได้ก่อน (Required Prerequisite)",
+        "required": true,
+        "acceptableEvidence": [
+          "completed:wisdom.values-and-principles.discovering-your-core-values"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.judgment-noise-bias.transfer",
+    "lessonId": "wisdom.judgment.judgment-under-noise-and-bias",
+    "kind": "transfer",
+    "instructions": "ทดสอบการแยกอคติ (Bias) ออกจากความแปรปรวน (Noise) และการออกแบบ Decision Hygiene ในกระบวนการตัดสินใจจริง",
+    "items": [
+      {
+        "itemKey": "jnb-tr-1",
+        "prompt": "กรรมการคัดเลือก 4 คนประเมินใบสมัครชุดเดียวกัน แต่คะแนนของคนเดียวกันต่างกันมากระหว่างช่วงเช้ากับช่วงบ่ายและต่างกันมากระหว่างกรรมการแต่ละคนโดยไม่มีแนวโน้มเอียงไปทางใดทางหนึ่งโดยเฉพาะ ปัญหานี้คืออะไรเป็นหลัก: (A) อคติที่มีทิศทาง (Bias) (B) ความแปรปรวนที่ไร้ทิศทาง (Noise) (C) การขาดข้อมูลประวัติผู้สมัคร",
+        "expectedEvidence": "เลือก (B) แยก Noise (การกระจายไร้ทิศทาง) ออกจาก Bias (ความคลาดเคลื่อนที่มีทิศทางซ้ำเดิม)",
+        "answerKey": "B"
+      },
+      {
+        "itemKey": "jnb-tr-2",
+        "prompt": "ออกแบบกระบวนการ Decision Hygiene 3 ขั้นตอนสำหรับกระบวนการคัดเลือก ให้คะแนน หรืออนุมัติงานจริงในบริบทของคุณ เพื่อลดทั้ง Noise และ Bias พร้อมอธิบายว่าแต่ละขั้นตอนลดความคลาดเคลื่อนอย่างไร",
+        "expectedEvidence": "มีอย่างน้อย 3 กลไก (เช่น แยกเกณฑ์ย่อยเป็นมิติ / ให้คะแนนอิสระก่อนถก / ชะลอข้อสรุปรวมหรือเทียบมาตรฐานอ้างอิง)",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "jnb-r3",
+        "description": "แยกความคลาดเคลื่อนแบบอคติ (Bias) ออกจากความแปรปรวน (Noise) ได้แม่นยำ",
+        "masteryLevel": 3,
+        "passCondition": "ตอบ jnb-tr-1 ถูกต้อง (B)"
+      },
+      {
+        "criterionKey": "jnb-r4",
+        "description": "ออกแบบระบบ Decision Hygiene เพื่อลดความแปรปรวนในกระบวนการตัดสินใจจริงได้",
+        "masteryLevel": 4,
+        "passCondition": "jnb-tr-2 เสนอกระบวนการ 3 ขั้นพร้อมเหตุผลกลไกที่ตรวจสอบได้ (self-assessed)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "jnb-ready-1",
+        "description": "เข้าใจองค์ประกอบการตัดสินที่ดีและระบบคิดเร็ว–ช้า",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.judgment.anatomy-of-a-good-judgment",
+          "completed:thinking.cognitive-biases.system-1-and-system-2"
+        ]
+      }
+    ],
+    "evidenceType": "mixed_auto_and_self_assessed",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "assessmentKey": "assess.personal-philosophy.reflection",
+    "lessonId": "wisdom.meaning-of-life.writing-your-personal-philosophy",
+    "kind": "reflection",
+    "instructions": "ชิ้นงานสังเคราะห์ระดับ Capstone (L6): ร่างเอกสารปรัชญาชีวิตฉบับใช้งาน 1 หน้า และบันทึกแผนทบทวนตามประสบการณ์จริง",
+    "items": [
+      {
+        "itemKey": "pp-ref-1",
+        "prompt": "ร่างเอกสาร 'ปรัชญาชีวิตฉบับใช้งาน v1' ความยาวไม่เกิน 1 หน้า ที่มีครบ 4 ส่วน: (1) คุณค่าหลัก 3–5 ข้อ (2) หลักปฏิบัติจริง (Operating Principles) พร้อมข้อยกเว้น (3) เส้นแดงหรือขอบเขตที่ไม่ยอมละเมิด (4) รอบเวลาและหลักฐานที่ใช้ทบทวนปรับแก้ในอนาคต",
+        "expectedEvidence": "เอกสารครบทั้ง 4 ส่วน มีความเฉพาะเจาะจงจนนำไปตรวจเทียบกับพฤติกรรมจริงได้ ไม่ใช่คำคมลอย ๆ",
+        "answerKey": null
+      },
+      {
+        "itemKey": "pp-ref-2",
+        "prompt": "เลือกการตัดสินใจยาก 1 เรื่องในรอบ 30 วันที่ผ่านมา แล้วตรวจเทียบกับเอกสารปรัชญาชีวิตที่คุณร่างว่าส่วนใดสอดคล้อง ส่วนใดขัดแย้ง และต้องปรับที่พฤติกรรมหรือปรับที่ถ้อยคำหลักการ",
+        "expectedEvidence": "แสดงการตรวจสอบแบบไม่อวยตนเอง พร้อมระบุสิ่งที่จะทดลองปรับในรอบ 30 วันถัดไป",
+        "answerKey": null
+      }
+    ],
+    "rubric": [
+      {
+        "criterionKey": "pp-r5",
+        "description": "สังเคราะห์คุณค่า หลักปฏิบัติ เส้นแดง และกลไกทบทวนเป็นเอกสารใช้งานจริงได้ครบถ้วน",
+        "masteryLevel": 5,
+        "passCondition": "ส่งเอกสาร v1 ครบ 4 ส่วนใน Portfolio พร้อมหลักฐานการตรวจเทียบกับกรณีจริงใน pp-ref-2 (self-assessed)"
+      },
+      {
+        "criterionKey": "pp-r6",
+        "description": "ปรับปรุงปรัชญาชีวิตข้ามรอบทบทวนจริงโดยอิงหลักฐานพฤติกรรมและผลลัพธ์ระยะยาว",
+        "masteryLevel": 6,
+        "passCondition": "มีบันทึกการทบทวนและปรับรุ่น v2 ใน Portfolio หลังใช้งานจริงอย่างน้อย 1 ไตรมาส (peer/mentor/self verified)"
+      }
+    ],
+    "readinessCriteria": [
+      {
+        "criterionKey": "pp-ready-1",
+        "description": "ควรผ่านการค้นหาคุณค่า หลักปฏิบัติ และแนวทางปรัชญาต่อความหมายของชีวิตก่อนทำ Capstone",
+        "required": false,
+        "acceptableEvidence": [
+          "completed:wisdom.values-and-principles.discovering-your-core-values",
+          "completed:wisdom.values-and-principles.turning-values-into-operating-principles",
+          "completed:wisdom.meaning-of-life.philosophical-approaches-to-meaning"
+        ]
+      }
+    ],
+    "evidenceType": "self_assessed_and_portfolio_evidence",
+    "reviewStatus": "reviewed"
+  }
+]

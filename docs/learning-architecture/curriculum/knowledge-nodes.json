@@ -1,0 +1,836 @@
+[
+  {
+    "nodeKey": "domain:foundation",
+    "type": "domain",
+    "label": "Foundation — รากฐานทางปัญญาและการเรียนรู้",
+    "description": "ขอบเขตความสามารถตั้งต้นที่เตรียมความพร้อมให้ผู้เรียนศึกษาและประยุกต์ทุกศาสตร์ได้อย่างมีประสิทธิภาพ (Wisdom, Learning, Self-Mastery, Thinking)",
+    "lessonIds": [
+      "learning.learning-science.what-learning-science-tells-us",
+      "learning.active-recall.active-recall-and-the-testing-effect",
+      "self-mastery.self-awareness.internal-and-external-self-awareness",
+      "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+      "thinking.critical-thinking.what-is-critical-thinking"
+    ],
+    "evidence": [
+      "content/paths/foundations-of-mastery.yaml และโครงสร้าง 4 เสาหลักของ Foundations of Mastery"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "domain:cognitive-development",
+    "type": "domain",
+    "label": "Cognitive Development — การพัฒนาความสามารถทางปัญญา",
+    "description": "ขอบเขตการยกระดับการวิเคราะห์ การแก้ปัญหา ความคิดสร้างสรรค์ และการคิดเชิงซับซ้อน",
+    "lessonIds": [
+      "thinking.critical-thinking.evaluating-claims-and-evidence",
+      "problem-solving.problem-identification.what-is-a-problem"
+    ],
+    "evidence": [
+      "content/disciplines/problem-solving/discipline.yaml และ content/disciplines/creativity/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "domain:practical-application",
+    "type": "domain",
+    "label": "Practical Application — กลยุทธ์ การลงมือทำ และการปรับตัว",
+    "description": "ขอบเขตการแปลงความเข้าใจเป็นทางเลือกเชิงกลยุทธ์ การลงมือปฏิบัติ และการปรับตัวภายใต้ความไม่แน่นอน",
+    "lessonIds": [
+      "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+      "execution.implementation-intentions.if-then-planning"
+    ],
+    "evidence": [
+      "content/disciplines/strategy/discipline.yaml, execution/discipline.yaml และ adaptation/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "domain:human-understanding",
+    "type": "domain",
+    "label": "Human Understanding & Expression — ความเข้าใจมนุษย์และการถ่ายทอด",
+    "description": "ขอบเขตการเข้าใจจิตวิทยามนุษย์ การฟังอย่างตั้งใจ และศิลปะการสื่อสาร/วาทศิลป์",
+    "lessonIds": [
+      "understanding-people.active-listening.foundations-of-active-listening"
+    ],
+    "evidence": [
+      "content/disciplines/understanding-people/discipline.yaml และ content/disciplines/expression/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "domain:integration-augmentation",
+    "type": "domain",
+    "label": "Integration & Augmentation — การบูรณาการและเสริมศักยภาพทางปัญญา",
+    "description": "ขอบเขตการบูรณาการข้ามศาสตร์ การเสริมศักยภาพด้วย AI อย่างมีวิจารณญาณ และการเรียนรู้ตลอดชีวิต",
+    "lessonIds": [
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/discipline.yaml และบท capstone ใน wisdom/execution/expression"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:wisdom",
+    "type": "discipline",
+    "label": "Art of Wisdom — ศาสตร์แห่งปัญญาและวิจารณญาณ",
+    "description": "Seeing clearly, judging well, living rightly. (43 บทเรียน)",
+    "lessonIds": [
+      "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+      "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:thinking",
+    "type": "discipline",
+    "label": "Art of Thinking — ศาสตร์แห่งความคิด",
+    "description": "Think about how you think. (40 บทเรียน)",
+    "lessonIds": [
+      "thinking.logical-thinking.arguments-premises-and-conclusions",
+      "thinking.critical-thinking.what-is-critical-thinking",
+      "thinking.critical-thinking.evaluating-claims-and-evidence",
+      "thinking.cognitive-biases.system-1-and-system-2",
+      "thinking.systems-thinking.stocks-flows-and-feedback-loops"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:learning",
+    "type": "discipline",
+    "label": "Art of Learning — ศาสตร์แห่งการเรียนรู้",
+    "description": "Learn how to learn — then learn anything. (38 บทเรียน)",
+    "lessonIds": [
+      "learning.learning-science.what-learning-science-tells-us",
+      "learning.active-recall.active-recall-and-the-testing-effect",
+      "learning.spaced-repetition.the-spacing-effect",
+      "learning.deliberate-practice.what-deliberate-practice-is-and-is-not"
+    ],
+    "evidence": [
+      "content/disciplines/learning/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:problem-solving",
+    "type": "discipline",
+    "label": "Art of Problem Solving — ศาสตร์แห่งการแก้ปัญหา",
+    "description": "A problem well stated is half solved. (30 บทเรียน)",
+    "lessonIds": [
+      "problem-solving.problem-identification.what-is-a-problem"
+    ],
+    "evidence": [
+      "content/disciplines/problem-solving/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:creativity",
+    "type": "discipline",
+    "label": "Art of Creativity — ศาสตร์แห่งความคิดสร้างสรรค์",
+    "description": "Creativity is a skill, not a gift. (26 บทเรียน)",
+    "lessonIds": [
+      "creativity.divergent-thinking.divergent-and-convergent-thinking"
+    ],
+    "evidence": [
+      "content/disciplines/creativity/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:self-mastery",
+    "type": "discipline",
+    "label": "Art of Self-Mastery — ศาสตร์แห่งการกำกับตนเอง",
+    "description": "Govern the self before governing anything else. (32 บทเรียน)",
+    "lessonIds": [
+      "self-mastery.self-awareness.internal-and-external-self-awareness",
+      "self-mastery.attention-management.attention-as-a-scarce-resource",
+      "self-mastery.emotional-regulation.understanding-emotions",
+      "self-mastery.habit-formation.how-habits-form"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:adaptation",
+    "type": "discipline",
+    "label": "Art of Adaptation — ศาสตร์แห่งการปรับตัว",
+    "description": "Bend without breaking; learn without stopping. (21 บทเรียน)",
+    "lessonIds": [
+      "adaptation.updating-beliefs.updating-beliefs-with-evidence"
+    ],
+    "evidence": [
+      "content/disciplines/adaptation/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:strategy",
+    "type": "discipline",
+    "label": "Art of Strategy — ศาสตร์แห่งกลยุทธ์",
+    "description": "Choose what not to do. (28 บทเรียน)",
+    "lessonIds": [
+      "strategy.opportunity-cost.opportunity-cost-and-trade-offs"
+    ],
+    "evidence": [
+      "content/disciplines/strategy/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:execution",
+    "type": "discipline",
+    "label": "Art of Execution — ศาสตร์แห่งการลงมือทำ",
+    "description": "Ideas are cheap; execution compounds. (23 บทเรียน)",
+    "lessonIds": [
+      "execution.implementation-intentions.if-then-planning"
+    ],
+    "evidence": [
+      "content/disciplines/execution/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:understanding-people",
+    "type": "discipline",
+    "label": "Art of Understanding People — ศาสตร์แห่งการเข้าใจมนุษย์",
+    "description": "Seek first to understand. (29 บทเรียน)",
+    "lessonIds": [
+      "understanding-people.active-listening.foundations-of-active-listening"
+    ],
+    "evidence": [
+      "content/disciplines/understanding-people/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:expression",
+    "type": "discipline",
+    "label": "Art of Expression — ศาสตร์แห่งการประพันธ์และการถ่ายทอด",
+    "description": "Say what you mean — so it moves the reader. (74 บทเรียน)",
+    "lessonIds": [
+      "expression.rhetorical-appeals.ethos-pathos-logos-and-kairos"
+    ],
+    "evidence": [
+      "content/disciplines/expression/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:leadership",
+    "type": "discipline",
+    "label": "Art of Leadership — ศาสตร์แห่งการนำ",
+    "description": "Lead yourself, then help others grow. (23 บทเรียน)",
+    "lessonIds": [
+      "leadership.team-dynamics.psychological-safety-in-teams"
+    ],
+    "evidence": [
+      "content/disciplines/leadership/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "discipline:intelligence-augmentation",
+    "type": "discipline",
+    "label": "Art of Intelligence Augmentation — ศาสตร์แห่งการเสริมศักยภาพทางปัญญาด้วย AI",
+    "description": "Use machines to think better — not to stop thinking. (28 บทเรียน)",
+    "lessonIds": [
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/discipline.yaml"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:testing-effect",
+    "type": "concept",
+    "label": "Testing Effect & Active Recall — ผลของการทดสอบและการระลึกเชิงรุก",
+    "description": "การดึงความรู้ออกจากความจำด้วยตนเองทำให้คงอยู่ระยะยาวดีกว่าการอ่านซ้ำและเปิดเผยภาพลวงของความเชี่ยวชาญ",
+    "lessonIds": [
+      "learning.active-recall.active-recall-and-the-testing-effect",
+      "learning.learning-science.what-learning-science-tells-us"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#testing-effect",
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:spacing-effect",
+    "type": "concept",
+    "label": "Spacing Effect — ผลของการเว้นระยะ",
+    "description": "การกระจายเวลาฝึกออกเป็นหลายรอบโดยเว้นระยะช่วยเพิ่มความคงอยู่ระยะยาวมากกว่าการอัดรวดเดียว",
+    "lessonIds": [
+      "learning.spaced-repetition.the-spacing-effect",
+      "learning.active-recall.active-recall-and-the-testing-effect"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#spacing-effect",
+      "content/disciplines/learning/lessons/the-spacing-effect.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:yoniso-manasikara",
+    "type": "concept",
+    "label": "Yoniso Manasikara — โยนิโสมนสิการ",
+    "description": "การใส่ใจพิจารณาโดยแยบคาย คิดถูกวิธี เป็นลำดับ สืบสาวเหตุปัจจัย และมุ่งสู่กุศล",
+    "lessonIds": [
+      "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#yoniso-manasikara",
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:critical-thinking",
+    "type": "concept",
+    "label": "Critical Thinking — การคิดเชิงวิพากษ์",
+    "description": "การคิดอย่างมีเหตุผลและไตร่ตรองเพื่อตัดสินว่าจะเชื่อหรือทำอะไร ประกอบด้วยทั้งทักษะทางความคิดและนิสัยความเป็นธรรมทางปัญญา",
+    "lessonIds": [
+      "thinking.critical-thinking.what-is-critical-thinking",
+      "thinking.critical-thinking.evaluating-claims-and-evidence"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#critical-thinking",
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:attention-residue",
+    "type": "concept",
+    "label": "Attention Residue — ความสนใจที่ค้างอยู่",
+    "description": "เศษความคิดจากงานหรือข้อความที่ยังค้างอยู่ซึ่งแย่งพื้นที่ความจำใช้งานแม้จะสลับกลับมาทำงานเดิมแล้ว",
+    "lessonIds": [
+      "self-mastery.attention-management.attention-as-a-scarce-resource"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:habit-loop",
+    "type": "concept",
+    "label": "Context-Response Habit Loop — วงจรบริบทและการตอบสนองของนิสัย",
+    "description": "แนวโน้มการตอบสนองอัตโนมัติที่ถูกกระตุ้นโดยบริบทที่คงที่ผ่านการทำซ้ำ",
+    "lessonIds": [
+      "self-mastery.habit-formation.how-habits-form"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#habit-loop",
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:implementation-intentions",
+    "type": "concept",
+    "label": "Implementation Intentions — เจตนาการลงมือทำ (ถ้า–แล้ว)",
+    "description": "การระบุสถานการณ์กระตุ้นล่วงหน้าคู่กับการกระทำที่เจาะจง เพื่อปิดช่องว่างระหว่างเจตนากับการลงมือทำ",
+    "lessonIds": [
+      "execution.implementation-intentions.if-then-planning"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#implementation-intentions",
+      "content/disciplines/execution/lessons/if-then-planning.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:opportunity-cost",
+    "type": "concept",
+    "label": "Opportunity Cost — ต้นทุนค่าเสียโอกาส",
+    "description": "มูลค่าของทางเลือกที่ดีที่สุดถัดไปที่ถูกสละไปเมื่อตัดสินใจเลือกใช้เวลา เงิน หรือความสนใจกับสิ่งหนึ่ง",
+    "lessonIds": [
+      "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+      "self-mastery.attention-management.attention-as-a-scarce-resource"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#opportunity-cost",
+      "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:systems-feedback-loops",
+    "type": "concept",
+    "label": "Stocks, Flows & Feedback Loops — สต็อก กระแส และวงจรป้อนกลับ",
+    "description": "โครงสร้างการสะสมและเปลี่ยนแปลงของระบบเมื่อปริมาณสะสมย้อนกลับไปเปลี่ยนกระแสเข้าออก",
+    "lessonIds": [
+      "thinking.systems-thinking.stocks-flows-and-feedback-loops"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#model-feedback-loops",
+      "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:automation-bias",
+    "type": "concept",
+    "label": "Automation Bias — อคติต่อระบบอัตโนมัติ",
+    "description": "แนวโน้มที่มนุษย์เชื่อคำแนะนำหรือผลลัพธ์จากระบบอัตโนมัติ/AI มากเกินไปและละเลยการตรวจสอบด้วยแหล่งอิสระ",
+    "lessonIds": [
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "evidence": [
+      "content/library/concepts.yaml#automation-bias",
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "lesson:what-is-critical-thinking",
+    "type": "lesson",
+    "label": "What Is Critical Thinking? (บทเรียนแกนหลัก)",
+    "description": "บทเรียนฐานด้านการคิดเชิงวิพากษ์ที่เป็น required prerequisite ของบทประเมินหลักฐานและบทตรวจสอบผลลัพธ์ AI",
+    "lessonIds": [
+      "thinking.critical-thinking.what-is-critical-thinking"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "lesson:evaluating-claims-and-evidence",
+    "type": "lesson",
+    "label": "Evaluating Claims and Evidence (บทเรียนระดับกลาง)",
+    "description": "บทเรียนเจาะการจำแนกข้ออ้าง 4 แบบ คำถามหลักฐาน 5 ข้อ และ SIFT/Lateral Reading",
+    "lessonIds": [
+      "thinking.critical-thinking.evaluating-claims-and-evidence"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "lesson:verifying-ai-outputs",
+    "type": "lesson",
+    "label": "Verifying AI Outputs (บทเรียนประยุกต์ Phase 6)",
+    "description": "บทเรียนตรวจสอบผลลัพธ์และการอ้างอิงจาก AI ด้วยแหล่งอิสระและตารางความเสี่ยง",
+    "lessonIds": [
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "skill:critical-claim-evaluation",
+    "type": "skill",
+    "label": "Claim Dissection & Evidence Evaluation — ทักษะผ่าข้ออ้างและประเมินหลักฐาน",
+    "description": "ความสามารถแยกข้ออ้าง เหตุผล สมมติฐาน ตรวจแหล่งด้วย Lateral Reading และเสนอคำอธิบายทางเลือก",
+    "lessonIds": [
+      "thinking.logical-thinking.arguments-premises-and-conclusions",
+      "thinking.critical-thinking.what-is-critical-thinking",
+      "thinking.critical-thinking.evaluating-claims-and-evidence"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §13",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §5–§6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "skill:problem-framing",
+    "type": "skill",
+    "label": "Problem Framing — ทักษะการนิยามปัญหาแยกจากอาการและทางแก้แฝง",
+    "description": "ความสามารถเขียนข้อความปัญหาแบบช่องว่างจากข้อเท็จจริงที่สังเกตได้ก่อนเลือกวิธีแก้",
+    "lessonIds": [
+      "problem-solving.problem-identification.what-is-a-problem"
+    ],
+    "evidence": [
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §2, §6, §13"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "skill:ai-output-verification",
+    "type": "skill",
+    "label": "Independent AI Verification — ทักษะตรวจสอบผลลัพธ์จาก AI ตามความเสี่ยง",
+    "description": "ความสามารถตรวจอ้างอิง ตัวเลข และข้อเท็จจริงที่ AI สร้างขึ้นผ่านแหล่งอิสระภายนอกตามระดับความเสี่ยงของงาน",
+    "lessonIds": [
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §6, §13"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "skill:active-listening",
+    "type": "skill",
+    "label": "Active Listening — ทักษะการฟังอย่างตั้งใจและสะท้อนความ",
+    "description": "ความสามารถฟังเนื้อหาและความรู้สึก ทวนความอย่างถ่อมตน และให้ผู้พูดยืนยันก่อนแสดงความเห็น",
+    "lessonIds": [
+      "understanding-people.active-listening.foundations-of-active-listening",
+      "self-mastery.self-awareness.internal-and-external-self-awareness"
+    ],
+    "evidence": [
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §5–§6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "principle:fluency-is-not-competence",
+    "type": "principle",
+    "label": "Fluency ≠ Competence — ความลื่นไหลและคุ้นเคยไม่ใช่ความเข้าใจหรือความถูกต้อง",
+    "description": "หลักการข้ามศาสตร์ที่ปรากฏทั้งใน Illusion of Competence (การเรียน), System 1 Fluency (การคิด) และ AI Hallucination (ความลื่นไหลของภาษา AI ไม่เท่ากับความจริง)",
+    "lessonIds": [
+      "learning.active-recall.active-recall-and-the-testing-effect",
+      "thinking.cognitive-biases.system-1-and-system-2",
+      "intelligence-augmentation.output-verification.verifying-ai-outputs"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §5",
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §6 #1: \"ความลื่นไหล ≠ ความถูกต้อง\""
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "principle:separate-fact-from-interpretation",
+    "type": "principle",
+    "label": "Separate Fact from Interpretation — แยกข้อเท็จจริงออกจากการตีความ",
+    "description": "หลักการแกนกลางที่เชื่อมโยนิโสมนสิการ การกำกับอารมณ์ การคิดเชิงวิพากษ์ และการนิยามปัญหาเข้าด้วยกัน",
+    "lessonIds": [
+      "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+      "self-mastery.emotional-regulation.understanding-emotions",
+      "thinking.critical-thinking.what-is-critical-thinking",
+      "problem-solving.problem-identification.what-is-a-problem"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §6 #3",
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md §6 #1",
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §16"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "practice:blank-page-recall-and-srs",
+    "type": "practice",
+    "label": "Blank Page Recall & Spaced Review — การเขียนจากความจำและการทบทวนเว้นระยะ",
+    "description": "แนวปฏิบัติประจำวัน 10–15 นาทีที่ผูก Active Recall, Spacing Effect และ If-Then Planning เข้ากับระบบ Review",
+    "lessonIds": [
+      "learning.active-recall.active-recall-and-the-testing-effect",
+      "learning.spaced-repetition.the-spacing-effect",
+      "self-mastery.habit-formation.how-habits-form",
+      "execution.implementation-intentions.if-then-planning"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §13, §15",
+      "content/disciplines/execution/lessons/if-then-planning.md §15"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "practice:reaction-audit",
+    "type": "practice",
+    "label": "Reaction & Emotion Audit — การตรวจปฏิกิริยาแรกและองค์ประกอบอารมณ์",
+    "description": "แนวปฏิบัติ 5 ขั้นตอนในการบันทึกเหตุการณ์ ความคิดแรก อารมณ์ เหตุปัจจัยหลายชั้น และทางเลือกใหม่ใน Journal",
+    "lessonIds": [
+      "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+      "self-mastery.emotional-regulation.understanding-emotions"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md exercises: wisdom.yoniso.ex-reaction-audit",
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md exercises: granularity-log"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:gettier-epistemology",
+    "type": "concept",
+    "label": "Justified True Belief & Epistemic Luck — การรู้จริงกับการถูกโดยบังเอิญ",
+    "description": "ความแตกต่างระหว่างความเชื่อที่มีเหตุผลรองรับเชื่อถือได้กับความเชื่อที่บังเอิญตรงความจริง รวมถึงการเทียบน้ำหนักหลักฐานจากประสาทสัมผัส เหตุผล และคำบอกเล่า",
+    "lessonIds": [
+      "wisdom.epistemology.what-does-it-mean-to-know",
+      "wisdom.epistemology.justification-evidence-and-belief",
+      "wisdom.epistemology.sources-of-knowledge-perception-reason-testimony"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/what-does-it-mean-to-know.md §1–§2, §5",
+      "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:idappaccayata",
+    "type": "concept",
+    "label": "Idappaccayata & Dependent Origination — อิทัปปัจจยตาและสายโซ่เหตุปัจจัย",
+    "description": "กรอบมองว่าผลลัพธ์และประสบการณ์เกิดขึ้นจากชุดเงื่อนไขที่เชื่อมโยงกัน ไม่ใช่สาเหตุเดียว และมีจุดแทรกแซงระหว่างความรู้สึกกับแรงกระตุ้น",
+    "lessonIds": [
+      "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+      "wisdom.conditionality-and-causality.dependent-origination-as-a-model-of-experience",
+      "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/idappaccayata-things-arise-from-conditions.md §2, §5",
+      "content/disciplines/wisdom/lessons/dependent-origination-as-a-model-of-experience.md §2, §5"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:dichotomy-of-control",
+    "type": "concept",
+    "label": "Dichotomy of Control — สิ่งที่ควบคุมได้และควบคุมไม่ได้",
+    "description": "หลักสโตอิกในการย้ายพลังงานจากผลลัพธ์ภายนอกที่คุมไม่ได้มาที่การเลือก การเตรียมการ และคุณธรรมที่อยู่ในอำนาจของตน",
+    "lessonIds": [
+      "wisdom.stoicism.the-dichotomy-of-control",
+      "wisdom.stoicism.the-four-stoic-virtues",
+      "wisdom.stoicism.stoicism-and-cognitive-behavioral-therapy"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §2, §5",
+      "content/disciplines/wisdom/lessons/the-four-stoic-virtues.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:three-ethical-frameworks",
+    "type": "concept",
+    "label": "Consequentialism, Deontology & Virtue Ethics — สามกรอบจริยศาสตร์",
+    "description": "สามเลนส์การให้เหตุผลทางจริยศาสตร์ (ผลรวมของผลลัพธ์ / หน้าที่และสิทธิ / อุปนิสัยและคุณธรรม) ที่ใช้ร่วมกันเพื่อลดจุดบอดในการตัดสินใจจริง",
+    "lessonIds": [
+      "wisdom.ethics.why-ethics-matters",
+      "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+      "wisdom.ethics.applied-ethics-working-through-real-cases",
+      "wisdom.decision-ethics.ethical-checks-before-important-decisions"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md §2, §5",
+      "content/disciplines/wisdom/lessons/applied-ethics-working-through-real-cases.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:phronesis",
+    "type": "concept",
+    "label": "Phronesis — ปัญญาเชิงปฏิบัติของอริสโตเติล",
+    "description": "ความสามารถไตร่ตรองอย่างดีเพื่อเลือกการกระทำที่สอดคล้องกับจุดมุ่งหมายที่ดี จังหวะเวลา และรายละเอียดเฉพาะของผู้รับ โดยต่างจากความเก่งเทคนิค (techne)",
+    "lessonIds": [
+      "wisdom.knowledge-and-wisdom.theoretical-wisdom-and-practical-wisdom",
+      "wisdom.practical-wisdom.phronesis-aristotles-practical-wisdom",
+      "wisdom.practical-wisdom.rules-context-and-good-judgment"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md §2, §5",
+      "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md §2"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:judgment-noise-vs-bias",
+    "type": "concept",
+    "label": "Noise vs. Bias & Decision Hygiene — ความแปรปรวน อคติ และสุขอนามัยการตัดสินใจ",
+    "description": "การแยกความคลาดเคลื่อนที่มีทิศทาง (Bias) ออกจากการกระจายไร้ทิศทาง (Noise) และออกแบบขั้นตอนประเมินอิสระแยกมิติเพื่อยกระดับความสม่ำเสมอของการตัดสิน",
+    "lessonIds": [
+      "wisdom.judgment.anatomy-of-a-good-judgment",
+      "wisdom.judgment.judgment-under-noise-and-bias"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md §2, §5, §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "principle:separate-outcome-from-decision-quality",
+    "type": "principle",
+    "label": "Decision Quality ≠ Outcome Luck — แยกคุณภาพการตัดสินใจออกจากโชคของผลลัพธ์",
+    "description": "หลักประเมินการตัดสินใจจากข้อมูล เกณฑ์ สมมติฐาน และความเสี่ยง ณ เวลาที่เลือก แทนการดูเพียงผลลัพธ์ปลายทางที่อาจถูกกำหนดด้วยความบังเอิญ",
+    "lessonIds": [
+      "wisdom.epistemology.what-does-it-mean-to-know",
+      "wisdom.judgment.anatomy-of-a-good-judgment",
+      "wisdom.decision-ethics.ethics-under-uncertainty-and-conflicting-duties"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/anatomy-of-a-good-judgment.md §2, §5, §11",
+      "content/disciplines/wisdom/lessons/what-does-it-mean-to-know.md §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "skill:steelman-disagreement",
+    "type": "skill",
+    "label": "Charitable Reconstruction in Disagreement — ทักษะสรุปเหตุผลฝ่ายตรงข้ามอย่างเป็นธรรม",
+    "description": "ความสามารถสรุปมุมมองของฝ่ายเห็นต่างจนอีกฝ่ายยอมรับและชี้จุดต่างหลักด้านข้อมูลหรือค่านิยมก่อนโต้แย้ง",
+    "lessonIds": [
+      "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+      "wisdom.intellectual-humility.practicing-intellectual-humility-in-disagreement"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md §2, §6, §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "practice:stoic-three-stage-review",
+    "type": "practice",
+    "label": "Stoic Daily Cadence — วงจรฝึกสโตอิก 3 จังหวะ (Premeditation · View from Above · Evening Review)",
+    "description": "กิจวัตรฝึกประจำวันก่อนเริ่มงาน ระหว่างเผชิญแรงกดดัน และหลังจบวัน ที่เชื่อมตรงกับ Daily Planner และ Journal",
+    "lessonIds": [
+      "wisdom.stoicism.the-dichotomy-of-control",
+      "wisdom.stoicism.stoic-practices-premeditation-view-from-above-evening-review"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/stoic-practices-premeditation-view-from-above-evening-review.md §2, §6, §15"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "practice:personal-philosophy-living-doc",
+    "type": "practice",
+    "label": "Living Personal Philosophy — เอกสารปรัชญาชีวิต 1 หน้าที่ทบทวนได้จริง",
+    "description": "ชิ้นงานสังเคราะห์ระดับ Capstone (L6) ที่รวบรวมคุณค่าหลัก หลักปฏิบัติ ขอบเขต และรอบทบทวนลงใน Portfolio เพื่อตรวจเทียบกับพฤติกรรมจริง",
+    "lessonIds": [
+      "wisdom.values-and-principles.discovering-your-core-values",
+      "wisdom.values-and-principles.turning-values-into-operating-principles",
+      "wisdom.meaning-of-life.writing-your-personal-philosophy"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md §2, §5, §15"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:metacognition",
+    "type": "concept",
+    "label": "Metacognition — อภิปัญญา (การเฝ้าดูและกำกับความคิดตนเอง)",
+    "description": "ความสามารถเฝ้าติดตามความเข้าใจของตนเองแยกจากความคุ้นตาหลอก และปรับวิธีเรียนหรือวิธีคิดตามข้อมูลที่ตรวจพบ",
+    "lessonIds": [
+      "thinking.metacognition.thinking-about-thinking",
+      "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/thinking-about-thinking.md §2, §5, §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:cognitive-load",
+    "type": "concept",
+    "label": "Cognitive Load Theory — ทฤษฎีภาระทางปัญญา",
+    "description": "กรอบจัดการข้อจำกัดความจำใช้งานโดยแยกภาระภายใน (intrinsic) ออกจากภาระส่วนเกินจากการนำเสนอ (extraneous) เพื่อสร้างสคีมาในความจำระยะยาว",
+    "lessonIds": [
+      "learning.cognitive-load.cognitive-load-theory"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/cognitive-load-theory.md §2, §5, §6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:near-far-transfer",
+    "type": "concept",
+    "label": "Near & Far Transfer — การถ่ายโอนใกล้และไกล",
+    "description": "การนำความรู้ไปใช้ข้ามบริบทโดยแยกลักษณะผิวออกจากโครงสร้างลึกและตรวจสอบคุณสมบัติที่ย้ายข้ามไม่ได้เพื่อป้องกันการถ่ายโอนเชิงลบ",
+    "lessonIds": [
+      "learning.knowledge-transfer.near-and-far-transfer",
+      "learning.learning-science.what-learning-science-tells-us"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/near-and-far-transfer.md §2, §5, §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:confirmation-bias",
+    "type": "concept",
+    "label": "Confirmation Bias — อคติยืนยันความเชื่อ",
+    "description": "แนวโน้มเลือกค้น ตีความ และจดจำเฉพาะข้อมูลที่เข้าข้างความเชื่อเดิม ซึ่งต้องรับมือด้วยการกำหนดเกณฑ์สังเกตล่วงหน้าและค้นหาหลักฐานหักล้าง",
+    "lessonIds": [
+      "thinking.cognitive-biases.confirmation-bias",
+      "thinking.cognitive-biases.system-1-and-system-2"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/confirmation-bias.md §2, §5, §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:first-principles",
+    "type": "concept",
+    "label": "First Principles Thinking — การคิดจากหลักการพื้นฐานแรก",
+    "description": "การแยกหน้าที่และข้อบังคับจำเป็นออกจากธรรมเนียมปฏิบัติเดิมเพื่อสร้างทางเลือกใหม่ โดยไม่ทิ้งความรู้สะสมที่มีคุณค่า",
+    "lessonIds": [
+      "thinking.first-principles.reasoning-from-first-principles",
+      "thinking.mental-models.what-are-mental-models"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/reasoning-from-first-principles.md §2, §5, §11"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:cognitive-reappraisal",
+    "type": "concept",
+    "label": "Cognitive Reappraisal — การประเมินสถานการณ์ใหม่",
+    "description": "การปรับกรอบความหมายของเหตุการณ์บนฐานหลักฐานผ่านการตีความใหม่ การสร้างระยะห่าง และแยกเนื้อหาจากน้ำเสียง โดยไม่กลายเป็นการกดอารมณ์หรือยอมทนความไม่เป็นธรรม",
+    "lessonIds": [
+      "self-mastery.emotional-regulation.cognitive-reappraisal",
+      "self-mastery.emotional-regulation.understanding-emotions"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/cognitive-reappraisal.md §2, §5, §11–§12"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "concept:goal-setting-theory",
+    "type": "concept",
+    "label": "Goal-Setting Theory — ทฤษฎีการตั้งเป้าหมาย (Learning vs. Performance Goals)",
+    "description": "หลักการตั้งเป้าหมายที่เจาะจงและท้าทายพร้อมความผูกพัน ข้อมูลย้อนกลับ และการเลือกเป้าการเรียนรู้สำหรับงานใหม่ซับซ้อน",
+    "lessonIds": [
+      "execution.goal-setting.goal-setting-theory",
+      "self-mastery.motivation.intrinsic-and-extrinsic-motivation"
+    ],
+    "evidence": [
+      "content/disciplines/execution/lessons/goal-setting-theory.md §2, §5, §6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "skill:actionable-feedback",
+    "type": "skill",
+    "label": "Fast, Specific, Actionable Feedback — ทักษะออกแบบและรับผลป้อนกลับ",
+    "description": "ความสามารถชี้จุดต่างจากเกณฑ์ เสนอสิ่งลองแก้ที่ลงมือได้ทันรอบถัดไป และแยกผลป้อนกลับระดับงาน–กระบวนการออกจากคำตัดสินตัวบุคคล",
+    "lessonIds": [
+      "learning.feedback-loops.fast-specific-actionable-feedback",
+      "learning.deliberate-practice.what-deliberate-practice-is-and-is-not"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/fast-specific-actionable-feedback.md §2, §5, §6"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "nodeKey": "practice:three-tier-discipline-system",
+    "type": "practice",
+    "label": "Three-Tier Discipline System — ระบบวินัย 3 โหมด (วันปกติ · วันยุ่ง · ทางกลับมาเริ่มใหม่)",
+    "description": "การออกแบบโครงสร้างฝึกด้วยแบบจำลอง B = MAP ที่ลดแรงเสียดทานตอนเริ่ม คงทักษะแกนในวันยุ่ง และมีทางกลับมาต่อหลังหลุดโดยไม่ทบหนี้สองเท่า",
+    "lessonIds": [
+      "self-mastery.discipline.discipline-as-systems-not-willpower",
+      "self-mastery.habit-formation.how-habits-form"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/discipline-as-systems-not-willpower.md §2, §5, §6"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

@@ -1,0 +1,478 @@
+[
+  {
+    "pathKey": "foundations-of-mastery-core",
+    "title": "Foundations of Mastery (Core) — รากฐานแห่งความเชี่ยวชาญ (ชุดแกนหลัก)",
+    "description": "เส้นทางเริ่มต้นแบบข้ามศาสตร์ที่กระชับ (14 บทเรียน ~8 ชั่วโมง) ครอบคลุม 4 เสาหลัก: การเรียนรู้ การกำกับตนเอง ปัญญา และการคิด เพื่อสร้างความพร้อมก่อนต่อยอดสู่ทุกศาสตร์โดยไม่เสียเวลานานเกินไปก่อนลงมือปฏิบัติ (ลำดับเป็นคำแนะนำ ไม่ใช่การล็อกบังคับ)",
+    "kind": "foundation_core",
+    "steps": [
+      {
+        "lessonId": "learning.learning-science.what-learning-science-tells-us",
+        "phase": 1,
+        "order": 1,
+        "reason": "วางกรอบแยกผลงานระหว่างฝึกออกจากความสามารถที่คงอยู่และถ่ายโอนได้จริง ก่อนเริ่มเรียนบทอื่นทั้งหมด"
+      },
+      {
+        "lessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+        "phase": 1,
+        "order": 2,
+        "reason": "เปลี่ยนวิธีเรียนจากการอ่านซ้ำเป็นการระลึกเชิงรุก ทำให้ทุกบทถัดไปในระบบได้ผลสูงขึ้นและใช้งานหน้า Review ได้เต็มศักยภาพ"
+      },
+      {
+        "lessonId": "self-mastery.attention-management.attention-as-a-scarce-resource",
+        "phase": 1,
+        "order": 3,
+        "reason": "ปกป้องความสนใจและลด attention residue เพื่อให้มีพื้นที่สมองสำหรับการศึกษาและฝึกฝนอย่างมีคุณภาพ"
+      },
+      {
+        "lessonId": "self-mastery.habit-formation.how-habits-form",
+        "phase": 1,
+        "order": 4,
+        "reason": "เปลี่ยนความตั้งใจฝึกเป็นระบบบริบท–การตอบสนองที่ทำได้สม่ำเสมอโดยไม่ต้องพึ่งกำลังใจรายวัน"
+      },
+      {
+        "lessonId": "learning.spaced-repetition.the-spacing-effect",
+        "phase": 1,
+        "order": 5,
+        "reason": "ต่อยอดจาก Active Recall และ Habit Formation เพื่อวางตารางทบทวนแบบเว้นระยะให้ยั่งยืน"
+      },
+      {
+        "lessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+        "phase": 1,
+        "order": 6,
+        "reason": "วางรากฐานการใส่ใจพิจารณาโดยแยบคาย สืบสาวเหตุปัจจัย และแยกข้อเท็จจริง–การตีความ–มิติจริยธรรม"
+      },
+      {
+        "lessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+        "phase": 1,
+        "order": 7,
+        "reason": "สร้างความตระหนักรู้ทางญาณวิทยา (Epistemic Awareness) แยกสิ่งที่รู้ ค่าประมาณ และข้อมูลที่ขาดก่อนประเมินข้ออ้าง"
+      },
+      {
+        "lessonId": "thinking.logical-thinking.arguments-premises-and-conclusions",
+        "phase": 1,
+        "order": 8,
+        "reason": "ฝึกแยกข้อสรุป ข้ออ้างตั้งต้น และสมมติฐานที่ละไว้ เป็นโครงสร้างตรรกะฐานก่อนเข้าสู่การคิดเชิงวิพากษ์"
+      },
+      {
+        "lessonId": "thinking.critical-thinking.what-is-critical-thinking",
+        "phase": 1,
+        "order": 9,
+        "reason": "สร้างทักษะและนิสัยการคิดเชิงวิพากษ์ (คำถาม 6 ข้อและหลัก Steelman) ซึ่งเป็นฐานของทั้งการแก้ปัญหาและการตรวจ AI"
+      },
+      {
+        "lessonId": "thinking.cognitive-biases.system-1-and-system-2",
+        "phase": 1,
+        "order": 10,
+        "reason": "ทำความเข้าใจระบบคิดอัตโนมัติกับระบบคิดช้า เพื่อรู้จังหวะชะลอและตรวจสอบการตัดสินใจสำคัญ"
+      },
+      {
+        "lessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+        "phase": 1,
+        "order": 11,
+        "reason": "เชื่อมการรู้จักตนเองภายใน (เจตนา–คุณค่า) กับภายนอก (ผลกระทบต่อผู้อื่น) เพื่อขอและรับคำสะท้อนอย่างแม่นยำ"
+      },
+      {
+        "lessonId": "self-mastery.emotional-regulation.understanding-emotions",
+        "phase": 1,
+        "order": 12,
+        "reason": "ถอดองค์ประกอบอารมณ์ออกเป็นเหตุ การตีความ อาการกาย และแรงกระตุ้น เพื่อไม่ให้อารมณ์บดบังวิจารณญาณและการลงมือทำ"
+      },
+      {
+        "lessonId": "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+        "phase": 1,
+        "order": 13,
+        "reason": "ขยายจากการจำความรู้สู่การพัฒนาทักษะปฏิบัติอย่างจงใจ โดยเจาะจุดอ่อนเฉพาะและใช้ผลป้อนกลับ"
+      },
+      {
+        "lessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+        "phase": 1,
+        "order": 14,
+        "reason": "ปิดชุด Core Foundation ด้วยการมองความสัมพันธ์เชิงระบบ (สต็อก กระแส วงจรป้อนกลับ) เตรียมพร้อมสู่การแก้ปัญหาและกลยุทธ์"
+      }
+    ]
+  },
+  {
+    "pathKey": "foundations-of-mastery-extended",
+    "title": "Foundations of Mastery (Extended) — รากฐานแห่งความเชี่ยวชาญ (ชุดต่อยอด)",
+    "description": "เส้นทางต่อยอดจาก Core Foundation (16 บทเรียน) เติมเต็มหัวข้อในกรอบ 4 เสาหลักให้ครบถ้วน: ปรัชญา ญาณวิทยา อิทัปปัจจยตา ภาระทางปัญญา การถ่ายโอน อภิปัญญา First Principles โมเดลความคิด วินัย แรงจูงใจ และการตั้งเป้าหมาย",
+    "kind": "foundation_extended",
+    "steps": [
+      {
+        "lessonId": "wisdom.philosophy.what-is-philosophy",
+        "phase": 1,
+        "order": 1,
+        "reason": "เข้าใจธรรมชาติของปรัชญาและการตั้งคำถามพื้นฐาน (Foundations of Wisdom)"
+      },
+      {
+        "lessonId": "wisdom.epistemology.justification-evidence-and-belief",
+        "phase": 1,
+        "order": 2,
+        "reason": "ลงลึกความสัมพันธ์ระหว่างความเชื่อ หลักฐาน และการให้เหตุผลรองรับ (Epistemic Awareness)"
+      },
+      {
+        "lessonId": "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+        "phase": 1,
+        "order": 3,
+        "reason": "ขยายหลักเหตุและปัจจัยในมิติปรัชญาพุทธและเชื่อมสู่การคิดเชิงสาเหตุ"
+      },
+      {
+        "lessonId": "thinking.metacognition.thinking-about-thinking",
+        "phase": 1,
+        "order": 4,
+        "reason": "วางหลักอภิปัญญา (Metacognition) สำหรับการเฝ้าติดตามและกำกับกระบวนการคิดของตนเอง"
+      },
+      {
+        "lessonId": "learning.cognitive-load.cognitive-load-theory",
+        "phase": 1,
+        "order": 5,
+        "reason": "เข้าใจข้อจำกัดความจำใช้งานและจัดการภาระทางปัญญาเมื่อเรียนเรื่องซับซ้อน"
+      },
+      {
+        "lessonId": "learning.feedback-loops.fast-specific-actionable-feedback",
+        "phase": 1,
+        "order": 6,
+        "reason": "ออกแบบวงจรผลป้อนกลับที่เร็ว เจาะจง และนำไปปรับปรุงการฝึกได้จริง"
+      },
+      {
+        "lessonId": "learning.knowledge-transfer.near-and-far-transfer",
+        "phase": 1,
+        "order": 7,
+        "reason": "เข้าใจความต่างระหว่างการถ่ายโอนใกล้และไกล เพื่อไม่ให้ความรู้ติดอยู่เฉพาะบริบทเดิม"
+      },
+      {
+        "lessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+        "phase": 1,
+        "order": 8,
+        "reason": "ยกระดับการคิดเชิงวิพากษ์สู่การจำแนกข้ออ้าง 4 แบบ การตรวจหลักฐาน 5 ข้อ และ SIFT"
+      },
+      {
+        "lessonId": "thinking.logical-thinking.deduction-induction-and-abduction",
+        "phase": 1,
+        "order": 9,
+        "reason": "แยกแยะนิรนัย อุปนัย และการอนุมานสู่คำอธิบายที่ดีที่สุดเพื่อใช้เหตุผลอย่างแม่นยำ"
+      },
+      {
+        "lessonId": "thinking.cognitive-biases.confirmation-bias",
+        "phase": 1,
+        "order": 10,
+        "reason": "รู้ทันอคติยืนยันความเชื่อที่เป็นอุปสรรคสำคัญที่สุดต่อการประเมินหลักฐานอย่างเป็นธรรม"
+      },
+      {
+        "lessonId": "thinking.first-principles.reasoning-from-first-principles",
+        "phase": 1,
+        "order": 11,
+        "reason": "ฝึกแยกย่อยปัญหาลงสู่ข้อเท็จจริงพื้นฐานแทนการลอกเลียนแบบโดยไม่ตรวจสอบ"
+      },
+      {
+        "lessonId": "thinking.mental-models.what-are-mental-models",
+        "phase": 1,
+        "order": 12,
+        "reason": "เข้าใจธรรมชาติและข้อจำกัดของโมเดลความคิดในการสร้างโครงข่ายความรู้ข้ามศาสตร์"
+      },
+      {
+        "lessonId": "self-mastery.discipline.discipline-as-systems-not-willpower",
+        "phase": 1,
+        "order": 13,
+        "reason": "เปลี่ยนมุมมองเรื่องวินัยจากการฝืนใจเป็นระบบโครงสร้างที่สนับสนุนพฤติกรรมระยะยาว"
+      },
+      {
+        "lessonId": "self-mastery.motivation.intrinsic-and-extrinsic-motivation",
+        "phase": 1,
+        "order": 14,
+        "reason": "เข้าใจพลวัตของแรงจูงใจภายในและภายนอกเพื่อรักษาความต่อเนื่องของการเรียนรู้ตลอดชีวิต"
+      },
+      {
+        "lessonId": "self-mastery.emotional-regulation.cognitive-reappraisal",
+        "phase": 1,
+        "order": 15,
+        "reason": "ฝึกการประเมินสถานการณ์ใหม่เป็นเครื่องมือกำกับอารมณ์เชิงรุกต่อยอดจาก Understanding Emotions"
+      },
+      {
+        "lessonId": "execution.goal-setting.goal-setting-theory",
+        "phase": 1,
+        "order": 16,
+        "reason": "เชื่อมโยงเสาหลัก Self-Mastery เข้ากับ Goal Setting Theory (บทเรียนจริงอยู่ในศาสตร์ execution เพื่อไม่สร้างเนื้อหาซ้ำ)"
+      }
+    ]
+  },
+  {
+    "pathKey": "mastery-roadmap-6-phases",
+    "title": "6-Phase Mastery Roadmap — แผนที่เส้นทางความเชี่ยวชาญ 6 ระยะ",
+    "description": "เส้นทางนำทางระดับมหภาคครบทั้ง 6 Phases และทั้ง 13 ศาสตร์ (36 บทหมุดหมาย) — ออกแบบเป็น Guided Roadmap ที่เรียนควบคู่กันข้ามศาสตร์และย้อนกลับมาเสริมพื้นฐานได้เสมอ",
+    "kind": "roadmap",
+    "steps": [
+      {
+        "lessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+        "phase": 1,
+        "order": 1,
+        "reason": "Phase 1 Foundation (Learning): วางระบบการดึงความรู้เพื่อใช้กับทั้งหลักสูตร"
+      },
+      {
+        "lessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+        "phase": 1,
+        "order": 2,
+        "reason": "Phase 1 Foundation (Wisdom): พัฒนาการใส่ใจพิจารณาโดยแยบคายและสืบสาวเหตุปัจจัย"
+      },
+      {
+        "lessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+        "phase": 1,
+        "order": 3,
+        "reason": "Phase 1 Foundation (Self-Mastery): เห็นทั้งเจตนาภายในและผลกระทบภายนอก"
+      },
+      {
+        "lessonId": "self-mastery.habit-formation.how-habits-form",
+        "phase": 1,
+        "order": 4,
+        "reason": "Phase 1 Foundation (Self-Mastery): สร้างระบบนิสัยการฝึกที่ยั่งยืน"
+      },
+      {
+        "lessonId": "thinking.critical-thinking.what-is-critical-thinking",
+        "phase": 1,
+        "order": 5,
+        "reason": "Phase 1 Foundation (Thinking): วางทักษะและนิสัยการคิดเชิงวิพากษ์"
+      },
+      {
+        "lessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+        "phase": 1,
+        "order": 6,
+        "reason": "Phase 1 Foundation (Thinking): ปูพื้นการมองระบบก่อนเข้าสู่ปัญหาซับซ้อน"
+      },
+      {
+        "lessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+        "phase": 2,
+        "order": 7,
+        "reason": "Phase 2 Cognitive Development (Reasoning): ยกระดับการประเมินข้ออ้างและหลักฐาน"
+      },
+      {
+        "lessonId": "problem-solving.problem-identification.what-is-a-problem",
+        "phase": 2,
+        "order": 8,
+        "reason": "Phase 2 Cognitive Development (Problem Solving): นิยามช่องว่างปัญหาแยกจากอาการและทางแก้แฝง"
+      },
+      {
+        "lessonId": "problem-solving.problem-decomposition.issue-trees-and-mece-thinking",
+        "phase": 2,
+        "order": 9,
+        "reason": "Phase 2 Cognitive Development (Problem Solving): แยกย่อยปัญหาอย่างมีโครงสร้างด้วย Issue Tree & MECE"
+      },
+      {
+        "lessonId": "creativity.divergent-thinking.divergent-and-convergent-thinking",
+        "phase": 2,
+        "order": 10,
+        "reason": "Phase 2 Cognitive Development (Creativity): แยกจังหวะการสร้างทางเลือกออกจากการคัดเลือก"
+      },
+      {
+        "lessonId": "creativity.lateral-thinking.challenging-dominant-assumptions",
+        "phase": 2,
+        "order": 11,
+        "reason": "Phase 2 Cognitive Development (Creativity): ท้าทายสมมติฐานหลักเพื่อเปิดกรอบทางออกใหม่"
+      },
+      {
+        "lessonId": "thinking.probabilistic-thinking.thinking-in-probabilities-not-certainties",
+        "phase": 2,
+        "order": 12,
+        "reason": "Phase 2 Cognitive Development (Complex Thinking): คิดเป็นความน่าจะเป็นและปรับความเชื่อตามหลักฐาน"
+      },
+      {
+        "lessonId": "problem-solving.complex-problem-solving.the-cynefin-framework",
+        "phase": 2,
+        "order": 13,
+        "reason": "Phase 2 Cognitive Development (Complex Thinking): จำแนกระดับความซับซ้อนของปัญหาเพื่อเลือกวิธีตอบสนอง"
+      },
+      {
+        "lessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+        "phase": 3,
+        "order": 14,
+        "reason": "Phase 3 Practical Application (Strategy): ตัดสินใจภายใต้ทรัพยากรจำกัดด้วยต้นทุนค่าเสียโอกาส"
+      },
+      {
+        "lessonId": "strategy.strategic-thinking.diagnosis-guiding-policy-coherent-action",
+        "phase": 3,
+        "order": 15,
+        "reason": "Phase 3 Practical Application (Strategy): ออกแบบแก่นกลยุทธ์ที่สอดประสานจากการวินิจฉัยจริง"
+      },
+      {
+        "lessonId": "execution.implementation-intentions.if-then-planning",
+        "phase": 3,
+        "order": 16,
+        "reason": "Phase 3 Practical Application (Execution): ปิดช่องว่างระหว่างความตั้งใจกับการลงมือทำ"
+      },
+      {
+        "lessonId": "execution.deep-work.deep-work-and-shallow-work",
+        "phase": 3,
+        "order": 17,
+        "reason": "Phase 3 Practical Application (Execution): จัดโครงสร้างการทำงานเชิงลึกสำหรับงานที่ใช้ปัญญาสูง"
+      },
+      {
+        "lessonId": "adaptation.updating-beliefs.updating-beliefs-with-evidence",
+        "phase": 3,
+        "order": 18,
+        "reason": "Phase 3 Practical Application (Adaptation): ปรับความเชื่อและแผนเมื่อหลักฐานจริงเปลี่ยน"
+      },
+      {
+        "lessonId": "adaptation.adaptive-decision-making.reversible-and-irreversible-decisions",
+        "phase": 3,
+        "order": 19,
+        "reason": "Phase 3 Practical Application (Decision Making & Adaptation): จัดความเร็วและความรอบคอบตามลักษณะการตัดสินใจ"
+      },
+      {
+        "lessonId": "adaptation.learning-from-failure.after-action-reviews",
+        "phase": 3,
+        "order": 20,
+        "reason": "Phase 3 Practical Application (Adaptation): ถอดบทเรียนหลังปฏิบัติจริงเพื่อปรับปรุงรอบถัดไป"
+      },
+      {
+        "lessonId": "understanding-people.social-psychology.the-power-of-the-situation",
+        "phase": 4,
+        "order": 21,
+        "reason": "Phase 4 Human Understanding (Human Psychology): เข้าใจอิทธิพลของบริบทต่อพฤติกรรมมนุษย์"
+      },
+      {
+        "lessonId": "understanding-people.perspective-taking.perspective-taking-vs-perspective-getting",
+        "phase": 4,
+        "order": 22,
+        "reason": "Phase 4 Human Understanding (Understanding People): ถามเพื่อรับมุมมองจริงแทนการคาดเดาใจ"
+      },
+      {
+        "lessonId": "understanding-people.active-listening.foundations-of-active-listening",
+        "phase": 4,
+        "order": 23,
+        "reason": "Phase 4 Human Understanding (Communication): ฟังเพื่อเข้าใจเนื้อหาและความรู้สึกก่อนตอบหรือโน้มน้าว"
+      },
+      {
+        "lessonId": "expression.metaphor.how-metaphor-works",
+        "phase": 4,
+        "order": 24,
+        "reason": "Phase 4 Human Understanding (Expression): ใช้ภาพพจน์ถ่ายทอดแนวคิดนามธรรมให้จับต้องได้"
+      },
+      {
+        "lessonId": "expression.rhetorical-appeals.ethos-pathos-logos-and-kairos",
+        "phase": 4,
+        "order": 25,
+        "reason": "Phase 4 Human Understanding (Rhetoric): เข้าใจและใช้องค์ประกอบวาทศิลป์อย่างสมดุล"
+      },
+      {
+        "lessonId": "expression.argumentation.the-toulmin-model-of-argument",
+        "phase": 4,
+        "order": 26,
+        "reason": "Phase 4 Human Understanding (Rhetoric & Reasoning): โครงสร้างการโต้แย้งที่ชัดเจนและตรวจสอบได้"
+      },
+      {
+        "lessonId": "understanding-people.trust.ability-benevolence-integrity",
+        "phase": 5,
+        "order": 27,
+        "reason": "Phase 5 Human Influence (Trust Foundation): องค์ประกอบความไว้วางใจที่เป็นฐานของภาวะผู้นำ"
+      },
+      {
+        "lessonId": "leadership.team-dynamics.psychological-safety-in-teams",
+        "phase": 5,
+        "order": 28,
+        "reason": "Phase 5 Human Influence (Leadership & Collaboration): สร้างสภาพแวดล้อมที่ทีมกล้าพูดความจริงและเรียนรู้จากความผิดพลาด"
+      },
+      {
+        "lessonId": "leadership.ethical-leadership.integrity-and-ethical-leadership",
+        "phase": 5,
+        "order": 29,
+        "reason": "Phase 5 Human Influence (Ethical Influence): ยึดความซื่อตรงและกรอบจริยธรรมในการนำ"
+      },
+      {
+        "lessonId": "strategy.negotiation-strategy.interests-positions-and-batna",
+        "phase": 5,
+        "order": 30,
+        "reason": "Phase 5 Human Influence (Negotiation): แยกผลประโยชน์ออกจากจุดยืนและประเมิน BATNA"
+      },
+      {
+        "lessonId": "expression.persuasion.persuasion-without-manipulation",
+        "phase": 5,
+        "order": 31,
+        "reason": "Phase 5 Human Influence (Ethical Influence): โน้มน้าวอย่างเคารพเสรีภาพและวิจารณญาณของอีกฝ่าย"
+      },
+      {
+        "lessonId": "intelligence-augmentation.output-verification.verifying-ai-outputs",
+        "phase": 6,
+        "order": 32,
+        "reason": "Phase 6 Integration & Augmentation (Intelligence Augmentation): ตรวจสอบผลลัพธ์ AI ด้วยแหล่งอิสระและตารางความเสี่ยง"
+      },
+      {
+        "lessonId": "intelligence-augmentation.intelligence-augmentation.augmentation-vs-automation",
+        "phase": 6,
+        "order": 33,
+        "reason": "Phase 6 Integration & Augmentation (Intelligence Augmentation): แยกการใช้ AI เสริมการคิดออกจากการโยนความคิดให้เครื่อง"
+      },
+      {
+        "lessonId": "learning.knowledge-transfer.learning-for-transfer-across-domains",
+        "phase": 6,
+        "order": 34,
+        "reason": "Phase 6 Integration & Augmentation (Knowledge Synthesis): สังเคราะห์และถ่ายโอนหลักการข้ามศาสตร์สู่บริบทใหม่"
+      },
+      {
+        "lessonId": "execution.personal-operating-systems.integrating-learning-training-and-execution",
+        "phase": 6,
+        "order": 35,
+        "reason": "Phase 6 Integration & Augmentation (Lifelong Learning OS): บูรณาการการเรียนรู้ การฝึกฝน และการลงมือทำเป็นระบบชีวิต"
+      },
+      {
+        "lessonId": "wisdom.meaning-of-life.writing-your-personal-philosophy",
+        "phase": 6,
+        "order": 36,
+        "reason": "Phase 6 Integration & Augmentation (Cross-disciplinary Integration): สังเคราะห์คุณค่า หลักการ และปรัชญาการดำเนินชีวิตของตนเอง"
+      }
+    ]
+  },
+  {
+    "pathKey": "cross-disciplinary-clear-judgment-to-action",
+    "title": "From Clear Judgment to Disciplined Action — จากวิจารณญาณสู่การลงมือทำ (Pilot Transfer Path)",
+    "description": "เส้นทางบูรณาการข้ามศาสตร์ที่ใช้บทเรียนในชุด Pilot ทั้งหมด เพื่อฝึกวงจรเต็มรูปแบบ: ตั้งสติและรู้ขอบเขตความรู้ → ประเมินข้ออ้าง → นิยามปัญหา → เลือกทางเลือกด้วยต้นทุนค่าเสียโอกาส → แปลงเป็นแผน ถ้า–แล้ว → ตรวจสอบผลลัพธ์จาก AI",
+    "kind": "cross_disciplinary",
+    "steps": [
+      {
+        "lessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+        "phase": 1,
+        "order": 1,
+        "reason": "หยุดปฏิกิริยาอัตโนมัติและแยกข้อเท็จจริงจากการตีความ"
+      },
+      {
+        "lessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+        "phase": 1,
+        "order": 2,
+        "reason": "ทำบัญชีสิ่งที่รู้ ค่าประมาณ และข้อมูลที่ขาดก่อนประเมินข้ออ้าง"
+      },
+      {
+        "lessonId": "thinking.critical-thinking.what-is-critical-thinking",
+        "phase": 1,
+        "order": 3,
+        "reason": "ใช้คำถามพื้นฐาน 6 ข้อและหลัก Steelman ตรวจสอบเหตุผล"
+      },
+      {
+        "lessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+        "phase": 2,
+        "order": 4,
+        "reason": "จำแนกข้ออ้าง 4 แบบ ตรวจหลักฐาน 5 ข้อ และใช้ SIFT"
+      },
+      {
+        "lessonId": "problem-solving.problem-identification.what-is-a-problem",
+        "phase": 2,
+        "order": 5,
+        "reason": "นิยามช่องว่างปัญหาที่แท้จริงโดยไม่ปนทางแก้แฝง"
+      },
+      {
+        "lessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+        "phase": 3,
+        "order": 6,
+        "reason": "ตัดสินใจว่าปัญหาใดคุ้มค่าเวลาและความสนใจที่จะปิดก่อน"
+      },
+      {
+        "lessonId": "execution.implementation-intentions.if-then-planning",
+        "phase": 3,
+        "order": 7,
+        "reason": "แปลงการตัดสินใจเป็นแผน ถ้า–แล้ว พร้อมแผนรับมืออุปสรรค"
+      },
+      {
+        "lessonId": "intelligence-augmentation.output-verification.verifying-ai-outputs",
+        "phase": 6,
+        "order": 8,
+        "reason": "ประยุกต์มาตรฐานการประเมินหลักฐานกับการตรวจสอบข้อมูลและงานที่ใช้ AI ช่วย"
+      }
+    ]
+  }
+]

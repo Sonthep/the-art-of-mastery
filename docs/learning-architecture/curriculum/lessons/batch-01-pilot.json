@@ -1,0 +1,1105 @@
+[
+  {
+    "lessonId": "learning.learning-science.what-learning-science-tells-us",
+    "disciplineId": "learning",
+    "title": "วิทยาศาสตร์การเรียนรู้บอกอะไรเรา (What Learning Science Tells Us)",
+    "sourceRef": "content/disciplines/learning/lessons/what-learning-science-tells-us.md",
+    "learningObjectives": [
+      "ออกแบบการวัดหลังเว้นช่วงและการใช้กับตัวอย่างที่ผู้เรียนไม่เคยเห็น",
+      "อธิบายได้ว่าเหตุใดจึงต้องตรวจโจทย์เดิมหลังเว้นช่วง",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Performance vs. Learning Distinction (ผลงานระหว่างฝึกกับความสามารถที่คงอยู่)",
+      "Delayed Retention Testing (การวัดหลังเว้นช่วง)",
+      "Near/Far Transfer to Novel Problems (การถ่ายโอนสู่โจทย์ใหม่)"
+    ],
+    "knowledgeRequirements": [
+      "ประสบการณ์พื้นฐานในการอ่านหรือฝึกทักษะด้วยตนเอง (ไม่ต้องมีบทเรียนบังคับก่อน)"
+    ],
+    "requiredSkills": [
+      "การบันทึกและเปรียบเทียบผลการฝึกของตนเองระหว่างช่วงทันทีกับหลังเว้นช่วง"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "บันทึกสามช่องสำหรับงานที่กำลังฝึก: ทดสอบทันทีโดยไม่ดู → ตรวจโจทย์เดิมหลังเว้นช่วง → เพิ่มโจทย์ใหม่ที่ใช้หลักเดิม",
+      "แยกปัญหาการลืมออกจากปัญหาการประยุกต์ใช้เมื่อฝึกทักษะใหม่"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "self-mastery"
+    ],
+    "learningOutcomes": [
+      "แยกความคล่องระหว่างฝึกออกจากความสามารถที่คงอยู่และถ่ายโอนได้จริง",
+      "ออกแบบชุดตรวจความจำและการถ่ายโอนหลังเว้นช่วงได้เอง"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยกระดับเนื้อหาเป็น Tier A (contentVersion 1.2) แล้วพร้อมตารางเปรียบเทียบ ความเข้าใจผิด บัตรทบทวน 6 ใบ และ relatedLessons/relatedConcepts ครบถ้วน — เหลือเพียง Human Reference Verification ของแหล่งอ้างอิงใน content/references/ (gap.reference-verification-zero)"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/what-learning-science-tells-us.md §1–§2: นิยามแยกผลงานระหว่างฝึกออกจากความสามารถที่คงอยู่",
+      "content/disciplines/learning/lessons/what-learning-science-tells-us.md §5, §15: กรอบทดสอบทันที → หลังเว้นช่วง → โจทย์ใหม่",
+      "content/disciplines/learning/lessons/what-learning-science-tells-us.md §16: เชื่อมโยงไปที่ thinking.scientific-thinking.how-science-builds-reliable-knowledge"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "learning.active-recall.active-recall-and-the-testing-effect",
+    "disciplineId": "learning",
+    "title": "การระลึกเชิงรุกและผลของการทดสอบ (Active Recall and the Testing Effect)",
+    "sourceRef": "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md",
+    "learningObjectives": [
+      "อธิบายผลของการทดสอบ (testing effect) และหลักฐานสนับสนุนได้",
+      "อธิบายว่าทำไมการอ่านซ้ำจึงให้ \"ภาพลวงของความเชี่ยวชาญ\"",
+      "เปลี่ยนวิธีทบทวนของตนเองจากการอ่านซ้ำไปเป็นการระลึกเชิงรุกได้",
+      "เขียนคำถามทบทวนที่ดีสำหรับบทเรียนที่เรียนได้"
+    ],
+    "coreConcepts": [
+      "Active Recall (การระลึกเชิงรุก)",
+      "Retrieval Practice (การฝึกดึงความรู้)",
+      "Testing Effect (ผลของการทดสอบ)",
+      "Illusion of Competence (ภาพลวงของความเชี่ยวชาญ)",
+      "Desirable Difficulties (ความยากที่พึงประสงค์)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานว่าความคล่องระหว่างอ่านไม่เท่ากับความจำระยะยาว (แนะนำเรียน what-learning-science-tells-us ก่อน)"
+    ],
+    "requiredSkills": [
+      "การสรุปเนื้อหาจากความจำโดยไม่เปิดดูต้นฉบับ (Blank Page Recall)",
+      "การตั้งคำถามแบบ \"ทำไม\" และ \"ใช้อย่างไร\" เพื่อทบทวน"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 43,
+    "practicalApplications": [
+      "ใช้ระบบ Review ในแอปวันละ 10–15 นาทีด้วยหลักดึงก่อนดูทีหลัง",
+      "เขียนสรุปจากความจำหลังประชุมหรือจบแต่ละบทหนังสือ",
+      "ซ้อมพูดโดยไม่ดูสคริปต์แล้วตรวจเทียบ"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "self-mastery",
+      "intelligence-augmentation"
+    ],
+    "learningOutcomes": [
+      "แทนที่การอ่านซ้ำและไฮไลต์ด้วยวงจร เรียน → ปิด → ดึง → ตรวจ → เว้นระยะ",
+      "สร้างการ์ดทบทวนที่วัดความเข้าใจและการประยุกต์ได้จริง"
+    ],
+    "assessmentMethods": [
+      "drill",
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "แหล่งอ้างอิงทั้ง 4 รายการ (roediger-karpicke-2006 ฯลฯ) ยังมีสถานะ unverified ใน content/references/references.yaml"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §1–§2: นิยาม Active Recall, Retrieval Practice, Testing Effect",
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §5–§7: กลไก Illusion of Competence และวงจร 5 ขั้น",
+      "content/disciplines/learning/lessons/active-recall-and-the-testing-effect.md §12, §16: ชี้ข้อจำกัดและเชื่อมโยงกับ metacognition, habit-formation, deliberate-practice และ AI-assisted learning"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "learning.spaced-repetition.the-spacing-effect",
+    "disciplineId": "learning",
+    "title": "ผลของการเว้นระยะ (The Spacing Effect)",
+    "sourceRef": "content/disciplines/learning/lessons/the-spacing-effect.md",
+    "learningObjectives": [
+      "วางตารางสองแบบที่เวลาเรียนรวมเท่ากันและทดสอบหลังจบรอบสุดท้ายห่างเท่ากัน",
+      "อธิบายได้ว่าเหตุใดจึงต้องวางวันฝึกย้อนจากวันวัด",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Spacing Effect (ผลของการเว้นระยะ)",
+      "Distributed Practice vs. Massed Practice",
+      "Inter-study Interval vs. Retention Interval (ระยะระหว่างรอบฝึกกับระยะถึงวันวัดผล)"
+    ],
+    "knowledgeRequirements": [
+      "เข้าใจหลักการดึงความรู้จากความจำ (แนะนำ active-recall-and-the-testing-effect ก่อน)"
+    ],
+    "requiredSkills": [
+      "การวางตารางทบทวนย้อนหลังจากวันใช้งานจริงหรือวันสอบ"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "แบ่งเวลาฝึก 30 นาทีเป็น 3 รอบคนละวันแทนอัดรวดเดียว",
+      "กำหนดตารางทบทวนโดยคำนวณย้อนจากวันใช้งานจริงและเชื่อมกับระบบ Review"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "execution",
+      "self-mastery"
+    ],
+    "learningOutcomes": [
+      "วางแผนตารางฝึกแบบเว้นระยะที่ควบคุมเวลาเรียนรวมและระยะห่างก่อนวันวัดผลได้",
+      "ระบุได้ว่าทำไมการเว้นระยะที่นานเกินไปหรือสั้นเกินไปจึงลดประสิทธิภาพ"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยกระดับเนื้อหาเป็น Tier A (contentVersion 1.2) แล้วพร้อมตารางเปรียบเทียบ ความเข้าใจผิด บัตรทบทวน 6 ใบ และ relatedLessons/relatedConcepts ครบถ้วน — เหลือเพียง Human Reference Verification ของแหล่งอ้างอิงใน content/references/ (gap.reference-verification-zero)"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/the-spacing-effect.md §1–§2, §5: แยกระยะระหว่างรอบฝึกกับระยะถึงวันวัดผล",
+      "content/disciplines/learning/lessons/the-spacing-effect.md §15–§16: บันทึกสามช่องและการเชื่อมโยงไปยัง thinking.causal-reasoning.counterfactuals-and-causal-inference"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "learning.deliberate-practice.what-deliberate-practice-is-and-is-not",
+    "disciplineId": "learning",
+    "title": "การฝึกอย่างตั้งใจคืออะไร และไม่ใช่อะไร (What Deliberate Practice Is (and Is Not))",
+    "sourceRef": "content/disciplines/learning/lessons/what-deliberate-practice-is-and-is-not.md",
+    "learningObjectives": [
+      "เลือกช่วงที่พลาดบ่อยและกำหนดสัญญาณว่าเริ่มแก้ได้แล้ว",
+      "อธิบายได้ว่าเหตุใดจึงต้องฝึกช้าที่ระดับยังควบคุมได้",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Deliberate Practice (การฝึกอย่างจงใจมุ่งจุดอ่อนเฉพาะ)",
+      "Targeted Weakness Isolation (การแยกจุดที่สะดุดพร้อมบริบทนำเข้า)",
+      "Performance Standards & Feedback Loop (มาตรฐานเทียบเคียงและข้อมูลย้อนกลับ)"
+    ],
+    "knowledgeRequirements": [
+      "เข้าใจว่าการใช้เวลาฝึกซ้ำเฉย ๆ ไม่เท่ากับการพัฒนาทักษะ (แนะนำคู่กับ active-recall-and-the-testing-effect)"
+    ],
+    "requiredSkills": [
+      "การสังเกตและแยกหน่วยย่อยของทักษะที่พลาดซ้ำ",
+      "การตั้งเกณฑ์ตรวจสอบและเชื่อมท่อนที่ซ้อมแยกกลับเข้าสู่งานเต็ม"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ใช้ลำดับ ระบุตำแหน่งพลาด → ฝึกช้าที่ระดับควบคุมได้ → เชื่อมกลับเข้าสู่งานเต็ม ใน Training Ground",
+      "ขอผู้ชำนาญสังเกตจุดบอดที่ตนเองมองไม่เห็น"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "self-mastery",
+      "execution"
+    ],
+    "learningOutcomes": [
+      "แยกการฝึกอย่างตั้งใจออกจากการทำซ้ำตามความเคยชิน (naive practice)",
+      "ออกแบบหน่วยฝึกที่เจาะจุดอ่อนพร้อมเกณฑ์ชี้วัดการพัฒนาได้"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยกระดับเนื้อหาเป็น Tier A (contentVersion 1.2) แล้วพร้อมตารางเปรียบเทียบ ความเข้าใจผิด บัตรทบทวน 6 ใบ และ relatedLessons/relatedConcepts ครบถ้วน — เหลือเพียง Human Reference Verification ของแหล่งอ้างอิงใน content/references/ (gap.reference-verification-zero)"
+    ],
+    "evidence": [
+      "content/disciplines/learning/lessons/what-deliberate-practice-is-and-is-not.md §1–§2, §5: กรณีนักเปียโนแยกสองห้องเพลงและหลักการครอบคลุมจุดสะดุด",
+      "content/disciplines/learning/lessons/what-deliberate-practice-is-and-is-not.md §16: เชื่อมโยงไปที่ problem-solving.constraint-analysis.theory-of-constraints-finding-the-bottleneck"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "self-mastery.self-awareness.internal-and-external-self-awareness",
+    "disciplineId": "self-mastery",
+    "title": "การรู้จักตนเองจากภายในและภายนอก (Internal and External Self-awareness)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/internal-and-external-self-awareness.md",
+    "learningObjectives": [
+      "เทียบเจตนากับคำสะท้อนที่ขอจากเพื่อน",
+      "อธิบายเหตุผลในการเลือกวิธีรับมือกรณี “ตั้งใจช่วยแต่เพื่อนรู้สึกถูกขัด”",
+      "ประยุกต์กับโจทย์ใหม่โดยทำงานต่อไปนี้ให้ได้ — เทียบผลเมื่อรอให้คู่สนทนาสรุปเองก่อนเสนอวิธี",
+      "แยกความตระหนักรู้ภายใน (เจตนา คุณค่า ความรู้สึก) ออกจากความตระหนักรู้ภายนอก (พฤติกรรมที่สังเกตได้และผลต่อผู้อื่น)",
+      "ตั้งคำถามขอคำสะท้อนแบบเจาะจงพฤติกรรมและแยกความเห็นคนหนึ่งคนออกจากคำตัดสินบุคลิกภาพทั้งหมด"
+    ],
+    "coreConcepts": [
+      "Internal Self-awareness (ความตระหนักรู้ภายใน: เจตนา คุณค่า ความรู้สึก)",
+      "External Self-awareness (ความตระหนักรู้ภายนอก: ผลกระทบที่ผู้อื่นรับรู้)",
+      "Intent-Impact Gap (ช่องว่างระหว่างเจตนากับผลกระทบ)",
+      "Behavior-specific Feedback Inquiry (การขอคำสะท้อนแบบเจาะจงพฤติกรรม)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — เป็นจุดเริ่มต้นของสาย Self-Mastery และความสัมพันธ์"
+    ],
+    "requiredSkills": [
+      "การสังเกตและบันทึกพฤติกรรมจริงโดยไม่เหมารวมเป็นนิสัยถาวร",
+      "การตั้งคำถามขอคำสะท้อนอย่างปลอดภัยและรับฟังก่อนอธิบายเจตนา"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 40,
+    "practicalApplications": [
+      "ปิดท้ายการประชุมด้วยการถามจุดที่สื่อสารเร็วไปหรือเข้าใจไม่ตรงกัน",
+      "ถามคู่สนทนาก่อนให้คำแนะนำว่าต้องการให้รับฟังหรือช่วยแก้ปัญหา",
+      "ตรวจช่องว่างเจตนา–ผลกระทบในบทสนทนาจริงและบันทึกใน Journal"
+    ],
+    "relatedDisciplineIds": [
+      "understanding-people",
+      "execution",
+      "wisdom"
+    ],
+    "learningOutcomes": [
+      "แยกเจตนาภายในออกจากผลกระทบภายนอกที่สังเกตได้ในสถานการณ์จริง",
+      "ขอและตีความคำสะท้อนจากผู้อื่นได้อย่างสร้างสรรค์โดยไม่ตั้งรับหรือเสียจุดยืน"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "practice",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ไม่มี relatedConcepts แม้เนื้อหาใช้แนวคิดสำคัญหลายข้อ"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/internal-and-external-self-awareness.md §1–§2, §5: ตาราง 2x2 ความตระหนักภายใน–ภายนอก และกรณีตั้งใจช่วยแต่เพื่อนรู้สึกถูกขัด",
+      "content/disciplines/self-mastery/lessons/internal-and-external-self-awareness.md §16: เชื่อมตรงไปยัง foundations-of-active-listening, perspective-taking-vs-perspective-getting และ weekly-planning-and-review"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "self-mastery.attention-management.attention-as-a-scarce-resource",
+    "disciplineId": "self-mastery",
+    "title": "ความสนใจเป็นทรัพยากรที่มีจำกัด (Attention as a Scarce Resource)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md",
+    "learningObjectives": [
+      "จดสิ่งที่พลาดเมื่อแบ่งความสนใจ",
+      "อธิบายเหตุผลในการเลือกวิธีรับมือกรณี “อ่านแชตจนพลาดคำถาม”",
+      "ประยุกต์กับโจทย์ใหม่โดยทำงานต่อไปนี้ให้ได้ — ออกแบบสัญญาณติดต่อเร่งด่วนที่ไม่ทำให้ทุกคนต้องอ่านทุกข้อความ",
+      "อธิบายกลไกของความสนใจที่ค้างอยู่ (attention residue) และต้นทุนการสลับบริบท (switching cost)",
+      "ใช้แผนพร้อมกลับมาทำต่อ (ready-to-resume plan) เพื่อลดการเสียสมาธิเมื่อถูกขัดจังหวะโดยเลี่ยงไม่ได้"
+    ],
+    "coreConcepts": [
+      "Selective Attention & Scarce Capacity (ความสนใจแบบเลือกและขีดจำกัดการรับรู้)",
+      "Attention Residue (ความสนใจที่ค้างอยู่)",
+      "Context Switching Cost (ต้นทุนการสลับบริบท)",
+      "Opportunity Cost of Attention (ต้นทุนค่าเสียโอกาสของความสนใจ)",
+      "Ready-to-Resume Plan (แผนพร้อมกลับมาทำต่อ)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — รองรับการเรียนและการฟังอย่างมีประสิทธิภาพในทุกศาสตร์"
+    ],
+    "requiredSkills": [
+      "การออกแบบรอบตรวจข้อความ (batching) และแยกช่องทางเร่งด่วน",
+      "การจดบันทึก 1 บรรทัดก่อนถูกขัดจังหวะเพื่อลด attention residue"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ปิดแจ้งเตือนระหว่างเรียนหรือประชุมช่วงละ 25–45 นาที",
+      "ใช้แผนพร้อมกลับมาทำต่อเมื่อถูกแทรกงานกะทันหัน",
+      "แยกผู้ดูแลช่องทางเร่งด่วนออกจากผู้นำประชุม"
+    ],
+    "relatedDisciplineIds": [
+      "execution",
+      "strategy",
+      "learning",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "อธิบายได้ว่าเหตุใดการทำหลายอย่างพร้อมกันในงานคิดจึงเป็นการสลับบริบทที่มีต้นทุน",
+      "ประยุกต์ batching และ ready-to-resume plan ลดสิ่งที่หล่นหายในการเรียนและการทำงาน"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "practice",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ไม่มี relatedConcepts และไม่ได้เชื่อมตรงถึง strategy.opportunity-cost แม้ §2 ใช้แนวคิด opportunity cost และอ้างอิง frederick-2009-opportunity-cost-neglect โดยตรง"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §2, §5: นิยาม opportunity cost ของความสนใจ, attention residue และ switching cost",
+      "content/disciplines/self-mastery/lessons/attention-as-a-scarce-resource.md §16: เชื่อมไปยัง single-tasking-and-attention-residue, deep-work-and-shallow-work และ designing-a-low-distraction-environment"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "self-mastery.emotional-regulation.understanding-emotions",
+    "disciplineId": "self-mastery",
+    "title": "ทำความเข้าใจอารมณ์ (Understanding Emotions)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/understanding-emotions.md",
+    "learningObjectives": [
+      "แยกเหตุ ความรู้สึก และการตอบสนอง",
+      "อธิบายเหตุผลในการเลือกวิธีรับมือกรณี “อ่านคำวิจารณ์แล้วอายและอยากปิดหน้าจอ”",
+      "ประยุกต์กับโจทย์ใหม่โดยทำงานต่อไปนี้ให้ได้ — เทียบคำวิจารณ์เดียวกันเมื่ออ่านก่อนกับหลังรู้เจตนาผู้ให้",
+      "แยกอารมณ์ (emotion) อารมณ์พื้นหลัง (mood) อาการทางกาย และการตีความทางความคิดออกจากกันได้",
+      "ตั้งชื่อความรู้สึกให้จำเพาะขึ้นและแยกแรงกระตุ้นแรกออกจากพฤติกรรมที่เลือกทำได้"
+    ],
+    "coreConcepts": [
+      "Multicomponent Structure of Emotion (เหตุการณ์ อาการกาย การตีความ ความรู้สึก แรงกระตุ้น)",
+      "Emotion vs. Mood (อารมณ์เฉพาะหน้ากับอารมณ์พื้นหลัง)",
+      "Emotional Granularity (ความจำเพาะในการระบุชื่ออารมณ์)",
+      "Action Urge vs. Chosen Response (แรงกระตุ้นกับพฤติกรรมที่เลือก)"
+    ],
+    "knowledgeRequirements": [
+      "ความสามารถสังเกตเหตุการณ์และปฏิกิริยาภายในตน (แนะนำ internal-and-external-self-awareness ก่อน)"
+    ],
+    "requiredSkills": [
+      "การแยกข้อเท็จจริงตามตัวอักษรออกจากคำตีความเมื่อได้รับคำวิจารณ์",
+      "การระบุชื่ออารมณ์ให้ละเอียดกว่าคำกว้าง ๆ เพื่อเปิดทางเลือกการตอบสนอง"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 38,
+    "practicalApplications": [
+      "รับฟีดแบ็กงานหรือการเรียนโดยแยกความอายออกจากข้อมูลที่นำไปแก้ได้",
+      "บันทึกเหตุการณ์–อาการกาย–การตีความ–แรงกระตุ้น–ทางเลือกใน Emotional Reflection Journal"
+    ],
+    "relatedDisciplineIds": [
+      "execution",
+      "wisdom",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "ถอดองค์ประกอบของอารมณ์ออกเป็น 5 ส่วนโดยไม่เหมารวมแรงกระตุ้นเป็นการกระทำ",
+      "ใช้อารมณ์ในฐานะสัญญาณข้อมูลเกี่ยวกับคุณค่าและขอบเขตแทนการตอบโต้อัตโนมัติ"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "practice",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ไม่มี relatedConcepts และยังไม่ได้เชื่อมโยงกับ wisdom.yoniso-manasikara ทั้งที่มีกลไกการแยกข้อเท็จจริงจากการตีความที่เสริมกันชัดเจน"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md §1–§2, §5: กรณีอ่านคำวิจารณ์แล้วอายและกรอบแยกองค์ประกอบอารมณ์",
+      "content/disciplines/self-mastery/lessons/understanding-emotions.md §16: เชื่อมไปยัง cognitive-reappraisal, the-process-model-of-emotion-regulation และ the-pause-between-stimulus-and-response"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "self-mastery.habit-formation.how-habits-form",
+    "disciplineId": "self-mastery",
+    "title": "นิสัยก่อตัวอย่างไร (How Habits Form)",
+    "sourceRef": "content/disciplines/self-mastery/lessons/how-habits-form.md",
+    "learningObjectives": [
+      "อธิบายนิยามเชิงวิทยาศาสตร์ของนิสัยว่าเป็นการเชื่อมโยงระหว่างบริบทกับการตอบสนองได้",
+      "อธิบายผลการศึกษาของ Lally และคณะ (2010) เรื่องระยะเวลาการก่อตัวของนิสัยได้อย่างถูกต้อง",
+      "แยกแยะนิสัยออกจากเป้าหมายและแรงจูงใจได้",
+      "ออกแบบนิสัยใหม่หนึ่งอย่างโดยใช้บริบทที่คงที่และการกระทำขนาดเล็กได้"
+    ],
+    "coreConcepts": [
+      "Context-Response Automaticity (ความอัตโนมัติที่ผูกกับบริบท)",
+      "Habit–Goal Interface (ส่วนต่อประสานระหว่างนิสัยกับเป้าหมาย)",
+      "Friction & Environment Design (แรงเสียดทานและการออกแบบสภาพแวดล้อม)",
+      "Lally et al. (2010) Automaticity Variability (ความแปรผันของระยะเวลาก่อตัวนิสัย)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — เป็นฐานสำคัญของการฝึกประจำวันในแอป"
+    ],
+    "requiredSkills": [
+      "การผูกพฤติกรรมขนาดเล็กเข้ากับบริบทคงที่และออกแบบสภาพแวดล้อมลดแรงเสียดทาน"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ผูกการทบทวน Review 10 นาทีกับกิจวัตรเช้าที่คงที่",
+      "กำหนดเวอร์ชันขั้นต่ำ (minimum viable habit) เพื่อกลับมาทำต่อได้หลังพลาด 1 วัน"
+    ],
+    "relatedDisciplineIds": [
+      "execution",
+      "learning"
+    ],
+    "learningOutcomes": [
+      "ออกแบบระบบนิสัยที่พึ่งบริบทและสภาพแวดล้อมมากกว่ากำลังใจ",
+      "หักล้างความเชื่อผิดเรื่องกฎ 21 วันและความคิดพลาดหนึ่งวันเท่ากับพังทั้งหมด"
+    ],
+    "assessmentMethods": [
+      "project",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "แหล่งอ้างอิง (lally-2010, wood-neal-2007, wood-2019) ยังอยู่ในสถานะ unverified"
+    ],
+    "evidence": [
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §2, §5: นิยาม Wood & Neal (2007) และ Habit–Goal Interface",
+      "content/disciplines/self-mastery/lessons/how-habits-form.md §16: เชื่อมตรงกับ execution.implementation-intentions.if-then-planning และ learning.active-recall.active-recall-and-the-testing-effect"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.yoniso-manasikara.yoniso-manasikara-wise-attention",
+    "disciplineId": "wisdom",
+    "title": "โยนิโสมนสิการ: การพิจารณาโดยแยบคาย (Yoniso Manasikara: Wise Attention)",
+    "sourceRef": "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md",
+    "learningObjectives": [
+      "อธิบายความหมายของโยนิโสมนสิการและลักษณะสำคัญ 4 ประการได้",
+      "แยกแยะโยนิโสมนสิการกับอโยนิโสมนสิการจากตัวอย่างจริงได้",
+      "เปรียบเทียบความเหมือนและความต่างระหว่างโยนิโสมนสิการกับการคิดเชิงวิพากษ์และอภิปัญญาได้",
+      "ใช้คำถามแบบโยนิโสมนสิการพิจารณาสถานการณ์ในชีวิตของตนอย่างน้อยหนึ่งสถานการณ์"
+    ],
+    "coreConcepts": [
+      "Yoniso Manasikara vs. Ayoniso Manasikara (การพิจารณาโดยแยบคายกับไม่แยบคาย)",
+      "Four Characteristics (อุปายมนสิการ ปถมนสิการ การณมนสิการ อุปปาทกมนสิการ)",
+      "Epistemic Boundary: Religious Teaching vs. Philosophical Synthesis",
+      "Conditionality & Ethical Direction of Thought (เหตุปัจจัยและทิศทางเชิงกุศล)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — เป็นแกนรากฐานของ Wisdom และเชื่อมโยงกับการคิดเชิงวิพากษ์"
+    ],
+    "requiredSkills": [
+      "การทำ Reaction Audit แยกข้อเท็จจริง การตีความ และเหตุปัจจัยหลายชั้น",
+      "การตรวจสอบทิศทางจริยธรรมของความคิดก่อนตัดสินใจ"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_analyze",
+    "estimatedStudyMinutes": 48,
+    "practicalApplications": [
+      "ตรวจปฏิกิริยาแรก (Reaction Audit) เมื่อถูกปฏิเสธหรือวิจารณ์",
+      "ใช้คำถามสี่ข้อก่อนตัดสินใจในงาน การเงิน และความสัมพันธ์"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "self-mastery",
+      "problem-solving",
+      "adaptation"
+    ],
+    "learningOutcomes": [
+      "แยกชั้นคำสอนทางศาสนา แนวคิดปรัชญา และการสังเคราะห์ร่วมสมัยได้อย่างซื่อตรงทางญาณวิทยา",
+      "ประยุกต์การสืบสาวเหตุปัจจัยและการแยกข้อเท็จจริงจากการตีความกับเหตุการณ์จริงได้"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "practice",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ในศาสตร์ wisdom ทั้ง 43 บท มีเพียงบทนี้บทเดียวที่มี frontmatter relatedLessons และ relatedConcepts ครบถ้วน — อีก 42 บทใน wisdom ขาดการเชื่อมโยง frontmatter"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §1–§2, §5: คำอธิบาย ป. อ. ปยุตฺโต 4 ประการ และกรอบแยกประเภทความรู้",
+      "content/disciplines/wisdom/lessons/yoniso-manasikara-wise-attention.md §16: ตารางเชื่อมโยงกับ Critical Thinking, Metacognition, Causal Reasoning, Systems Thinking, Emotional Regulation และ Phronesis"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.intellectual-humility.knowing-the-limits-of-your-knowledge",
+    "disciplineId": "wisdom",
+    "title": "รู้ขอบเขตความรู้ของตน (Knowing the Limits of Your Knowledge)",
+    "sourceRef": "content/disciplines/wisdom/lessons/knowing-the-limits-of-your-knowledge.md",
+    "learningObjectives": [
+      "แยกสิ่งที่นับได้ ค่าประมาณ และข้อมูลที่ขาด",
+      "แบ่งบันทึกโครงการเป็นรู้ คาด และยังไม่รู้ แล้วเลือกคำถามที่ช่วยลดความไม่แน่นอนได้มากที่สุด"
+    ],
+    "coreConcepts": [
+      "Intellectual Humility (ความถ่อมตนทางปัญญา)",
+      "Knowns vs. Estimates vs. Missing Data (สิ่งที่นับได้ ค่าประมาณ ข้อมูลที่ขาด)",
+      "Confidence Calibration Against Evidence (การตรวจความมั่นใจเทียบกับหลักอ้างอิง)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — เป็นฐานด้าน Epistemic Awareness ก่อนการประเมินหลักฐานและการปรับความเชื่อ"
+    ],
+    "requiredSkills": [
+      "การทำบัญชีสิ่งที่รู้ สิ่งที่คาด และสิ่งที่ยังไม่รู้ก่อนตัดสินใจ",
+      "การเลือกคำถามที่มีมูลค่าข้อมูลสูงสุดเพื่อลดความไม่แน่นอน"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_analyze",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "แยกข้อเท็จจริงที่นับได้ ค่าประมาณ และช่องว่างข้อมูลก่อนวางแผนโครงการหรืองาน",
+      "เผื่อช่วงประมาณ (range) แทนการรับรองตัวเลขเดียวเมื่อข้อมูลยังไม่ครบ"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "adaptation",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "ระบุรอยต่อระหว่างสิ่งที่อธิบายพร้อมเหตุผลได้ สิ่งที่อนุมาน และสิ่งที่ยังไม่มีข้อมูล",
+      "แยกการพูดว่า \"ไม่แน่ใจ\" แบบผิวเผินออกจากการระบุชัดว่าข้อมูลใดจะเปลี่ยนการตัดสินใจ"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยกระดับเนื้อหาเป็น Tier A (contentVersion 1.2) แล้วพร้อมตารางเปรียบเทียบ ความเข้าใจผิด บัตรทบทวน 6 ใบ และ relatedLessons/relatedConcepts ครบถ้วน — เหลือเพียง Human Reference Verification ของแหล่งอ้างอิงใน content/references/ (gap.reference-verification-zero)"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/knowing-the-limits-of-your-knowledge.md §1–§2, §5: กรณีจัดห้องและรอยต่อระหว่างสิ่งที่รู้–อนุมาน–ขาดข้อมูล",
+      "content/disciplines/wisdom/lessons/knowing-the-limits-of-your-knowledge.md §11: แก้ความเข้าใจผิดว่าแค่พูดว่าไม่แน่ใจก็เท่ากับรู้ขอบเขตดีแล้ว"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.logical-thinking.arguments-premises-and-conclusions",
+    "disciplineId": "thinking",
+    "title": "ข้อโต้แย้ง: ข้ออ้างและข้อสรุป (Arguments: Premises and Conclusions)",
+    "sourceRef": "content/disciplines/thinking/lessons/arguments-premises-and-conclusions.md",
+    "learningObjectives": [
+      "ขีดเส้นใต้ข้อสรุปแล้วเติมเงื่อนไขที่ต้องจริงจึงจะสรุปได้",
+      "อธิบายได้ว่าเหตุใดจึงต้องถามว่าเพราะอะไร",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Premises & Conclusions (ข้ออ้างตั้งต้นและข้อสรุป)",
+      "Hidden / Unstated Assumptions (กฎหรือสมมติฐานที่ละไว้)",
+      "Counterexample Test (การทดสอบว่าเหตุจริงแต่ผลไม่จำเป็นต้องตาม)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — เป็นฐานตรรกะก่อนการประเมินข้ออ้างและหลักฐาน"
+    ],
+    "requiredSkills": [
+      "การแยกประโยคที่เป็นข้อสรุปออกจากเหตุผลรองรับ",
+      "การเติมข้อสมมติที่ไม่ได้พูดออกมาและทดสอบด้วยกรณีแย้ง"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_analyze",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ถอดโครงสร้างข้อเสนอหรือข้อโต้แย้งเป็น 3 ช่อง: ข้อสรุป → เหตุผล → เงื่อนไขที่ละไว้",
+      "แยกข้อจำกัดจริงออกจากสมมติฐานที่คิดไปเองก่อนตัดสินใจ"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "expression",
+      "wisdom"
+    ],
+    "learningOutcomes": [
+      "ระบุข้อสรุป ข้ออ้างตั้งต้น และสมมติฐานแฝงในข้อความชีวิตประจำวันได้",
+      "ทดสอบความเชื่อมโยงระหว่างเหตุกับผลด้วยกรณีแย้งได้โดยไม่รีบกล่าวหาผู้พูด"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยกระดับเนื้อหาเป็น Tier A (contentVersion 1.2) แล้วพร้อมตารางเปรียบเทียบ ความเข้าใจผิด บัตรทบทวน 6 ใบ และ relatedLessons/relatedConcepts ครบถ้วน — เหลือเพียง Human Reference Verification ของแหล่งอ้างอิงใน content/references/ (gap.reference-verification-zero)"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/arguments-premises-and-conclusions.md §1–§2, §5: กรณีรถเที่ยวสุดท้ายกับสมมติฐานที่ละไว้",
+      "content/disciplines/thinking/lessons/arguments-premises-and-conclusions.md §16: เชื่อมไปยัง problem-solving.constraint-analysis.real-vs-assumed-constraints"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.critical-thinking.what-is-critical-thinking",
+    "disciplineId": "thinking",
+    "title": "การคิดเชิงวิพากษ์คืออะไร (What Is Critical Thinking?)",
+    "sourceRef": "content/disciplines/thinking/lessons/what-is-critical-thinking.md",
+    "learningObjectives": [
+      "ให้นิยามการคิดเชิงวิพากษ์และอธิบายองค์ประกอบด้านทักษะและด้านนิสัยได้",
+      "ระบุข้ออ้าง (claim) เหตุผล (reasons) และสมมติฐานที่ซ่อนอยู่ในข้อความได้",
+      "ใช้คำถามพื้นฐาน 6 ข้อประเมินข้ออ้างในชีวิตประจำวันได้",
+      "อธิบายว่าการคิดเชิงวิพากษ์ต่างจากการจับผิดหรือการปฏิเสธทุกอย่างอย่างไร"
+    ],
+    "coreConcepts": [
+      "Critical Thinking Skills (6 Delphi Skills: Interpretation, Analysis, Evaluation, Inference, Explanation, Self-Regulation)",
+      "Critical Thinking Dispositions (ความใฝ่รู้ ความเป็นธรรม ความใจกว้าง)",
+      "Steelman vs. Strawman (การโต้แย้งจุดที่แข็งแรงที่สุด)",
+      "Proportional Belief Calibration (ปรับความเชื่อตามน้ำหนักหลักฐาน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องข้ออ้าง–ข้อสรุป (แนะนำ arguments-premises-and-conclusions ก่อนหรือเรียนคู่กัน)"
+    ],
+    "requiredSkills": [
+      "การใช้คำถาม 6 ข้อผ่าข้ออ้าง (Claim Dissection)",
+      "การสร้างข้อโต้แย้งของฝ่ายตรงข้ามให้แข็งแรงที่สุด (Steelman)"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_analyze",
+    "estimatedStudyMinutes": 48,
+    "practicalApplications": [
+      "ตรวจข่าวและข้อเสนอในที่ทำงานก่อนแชร์หรืออนุมัติ",
+      "ใช้คำถาม 6 ข้อเป็นฐานตรวจสอบผลลัพธ์จาก AI และคำแนะนำด้านสุขภาพ/การเงิน"
+    ],
+    "relatedDisciplineIds": [
+      "wisdom",
+      "learning",
+      "adaptation",
+      "problem-solving",
+      "expression",
+      "intelligence-augmentation"
+    ],
+    "learningOutcomes": [
+      "แยกการคิดเชิงวิพากษ์ออกจากการจับผิดหรือความเย้ยหยัน",
+      "ประเมินข้ออ้างอย่างสมมาตรทั้งฝั่งที่ตนเห็นด้วยและฝั่งที่ตนเห็นต่าง"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "challenge",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "แหล่งอ้างอิง (facione-1990-delphi, ennis-critical-thinking, kahneman-2011) ยังอยู่ในสถานะ unverified"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §2, §5–§6: นิยาม Ennis & Delphi Report, ทักษะ 6 ประการ, หลัก steelman",
+      "content/disciplines/thinking/lessons/what-is-critical-thinking.md §16: เชื่อมโยงตรงกับ yoniso-manasikara, metacognition, updating-beliefs, rhetoric และ verifying-ai-outputs"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.critical-thinking.evaluating-claims-and-evidence",
+    "disciplineId": "thinking",
+    "title": "การประเมินข้ออ้างและหลักฐาน (Evaluating Claims and Evidence)",
+    "sourceRef": "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md",
+    "learningObjectives": [
+      "จำแนกข้ออ้างเป็นข้อเท็จจริง เหตุและผล คุณค่า และนโยบายได้ และบอกได้ว่าแต่ละแบบต้องการหลักฐานอะไร",
+      "ประเมินคุณภาพหลักฐานด้วยคำถามหลัก (แหล่ง วิธีได้มา ขนาด การเปรียบเทียบ ความสอดคล้อง) ได้",
+      "แยกความสัมพันธ์ออกจากความเป็นเหตุเป็นผล และระบุคำอธิบายทางเลือกได้",
+      "ใช้วิธี SIFT และการอ่านข้างเคียงตรวจข้อมูลออนไลน์ได้"
+    ],
+    "coreConcepts": [
+      "Four Claim Types (Fact, Causal, Value, Policy)",
+      "Burden of Proof (ภาระการพิสูจน์)",
+      "Evidence Quality 5-Question Check (ที่มา วิธีได้มา ขนาด ตัวเทียบ ความสอดคล้อง)",
+      "Correlation vs. Causation & Base Rate",
+      "SIFT & Lateral Reading (การอ่านแนวข้าง)"
+    ],
+    "knowledgeRequirements": [
+      "ต้องเข้าใจโครงสร้างและนิสัยของการคิดเชิงวิพากษ์ (required: what-is-critical-thinking)",
+      "แนะนำให้เข้าใจข้ออ้าง–ข้อสรุปและระบบคิดเร็ว/ช้า (arguments-premises-and-conclusions, system-1-and-system-2)"
+    ],
+    "requiredSkills": [
+      "การจำแนกประเภทข้ออ้างและจับคู่กับมาตรฐานหลักฐานที่เหมาะสม",
+      "การทำ Lateral Reading และสร้างคำอธิบายทางเลือก 3 แบบ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 53,
+    "practicalApplications": [
+      "ตรวจสอบตัวเลขและข้อเสนอในที่ประชุมด้วยคำถาม \"เทียบกับอะไร\"",
+      "ตรวจข่าวออนไลน์และผลลัพธ์ AI ด้วยกระบวนการ SIFT ก่อนนำไปอ้างอิง"
+    ],
+    "relatedDisciplineIds": [
+      "adaptation",
+      "intelligence-augmentation",
+      "problem-solving",
+      "expression"
+    ],
+    "learningOutcomes": [
+      "ประเมินความน่าเชื่อถือของข้ออ้างทั้ง 4 ประเภทอย่างเป็นระบบโดยไม่หลงหน้าตาแหล่งข้อมูล",
+      "ตรวจสอบแหล่งข้อมูลและเสนอคำอธิบายทางเลือกก่อนสรุปเหตุและผล"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "drill",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยังไม่มี Diagnostic Assessment เพื่อเปิดทางให้ผู้เรียนที่มีพื้นฐาน critical thinking แข็งแรงอยู่แล้วทดสอบข้ามบทพื้นฐานได้ (เสนอไว้ใน assessments/batch-01-pilot.json)"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §1: อ้างอิงตรงว่า \"บทเรียนก่อนหน้าให้ภาพรวมของการคิดเชิงวิพากษ์ บทนี้เจาะสองทักษะที่ใช้บ่อยที่สุด\"",
+      "content/disciplines/thinking/lessons/evaluating-claims-and-evidence.md §5–§6, §16: ตารางข้ออ้าง 4 ประเภท, คำถามหลักฐาน 5 ข้อ, เชื่อมโยงกับ updating-beliefs, verifying-ai-outputs, symptoms-vs-problems และ rhetoric"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.cognitive-biases.system-1-and-system-2",
+    "disciplineId": "thinking",
+    "title": "ระบบคิดเร็วและระบบคิดช้า (System 1 and System 2)",
+    "sourceRef": "content/disciplines/thinking/lessons/system-1-and-system-2.md",
+    "learningObjectives": [
+      "จดคำตอบแรกแล้วคำนวณใหม่พร้อมระบุจุดที่ควรชะลอการตัดสิน",
+      "อธิบายได้ว่าเหตุใดจึงต้องคำนวณต้นทุนต่อหน่วยที่ใช้ได้",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Dual-Process Model (System 1 อัตโนมัติ vs. System 2 ใช้ความพยายาม)",
+      "Heuristics & Intuitive First Response (คำตอบเร็วจากแบบแผนคุ้นเคย)",
+      "Deliberate Verification Trigger (จุดชะลอเพื่อตรวจข้อมูลสำคัญ)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — เป็นฐานสำคัญของหัวข้อ Cognitive Biases และ Judgment"
+    ],
+    "requiredSkills": [
+      "การบันทึกสัญชาตญาณแรกแยกจากการคำนวณหรือการตรวจซ้ำอย่างตั้งใจ"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "จดคำตอบแรกก่อนคำนวณต้นทุนต่อหน่วยหรือความคุ้มค่าจริงในการซื้อและตัดสินใจ",
+      "กำหนดจุดชะลอ (pause trigger) สำหรับการตัดสินใจที่มีความไม่แน่นอนหรือผลกระทบสูง"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "wisdom",
+      "self-mastery",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "แยกการทำงานของการคิดอัตโนมัติออกจากการตรวจสอบอย่างตั้งใจโดยไม่มองว่า System 1 เลวเสมอ",
+      "ชี้ได้ว่าทำไมการคิดช้าก็ยังผิดได้หากตั้งเกณฑ์หรือตัวหารผิด"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยกระดับเนื้อหาเป็น Tier A (contentVersion 1.2) แล้วพร้อมตารางเปรียบเทียบ ความเข้าใจผิด บัตรทบทวน 6 ใบ และ relatedLessons/relatedConcepts ครบถ้วน — เหลือเพียง Human Reference Verification ของแหล่งอ้างอิงใน content/references/ (gap.reference-verification-zero)"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/system-1-and-system-2.md §1–§2, §5, §11: กรอบสองระบบ, กรณีลดครึ่งราคา, และข้อสังเกตว่าคิดช้าไม่ได้รับประกันว่าเลือกตัวหารถูก",
+      "content/disciplines/thinking/lessons/system-1-and-system-2.md §16: เชื่อมไปยัง problem-solving.solution-evaluation.criteria-and-weighted-decision-matrices"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "thinking.systems-thinking.stocks-flows-and-feedback-loops",
+    "disciplineId": "thinking",
+    "title": "สต็อก การไหล และวงจรป้อนกลับ (Stocks, Flows and Feedback Loops)",
+    "sourceRef": "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md",
+    "learningObjectives": [
+      "คำนวณยอดสามรอบโดยตั้งกฎให้ยอดค้างเปลี่ยนจำนวนที่รับ",
+      "อธิบายได้ว่าเหตุใดจึงต้องเขียนหน่วยต่อรอบ",
+      "วิเคราะห์ข้อจำกัดจากกรณีฝึกและเสนอวิธีตรวจเพิ่ม"
+    ],
+    "coreConcepts": [
+      "Stocks (ปริมาณสะสม ณ เวลาหนึ่ง)",
+      "Inflows & Outflows (กระแสเข้าและออกต่อหน่วยเวลา)",
+      "Balancing & Reinforcing Feedback Loops (วงจรป้อนกลับ)",
+      "System Boundary Consistency (ความสม่ำเสมอของขอบเขตระบบ)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่มีบทเรียนบังคับก่อน — เป็นฐานสำคัญของ Systems Thinking และ Complex Problem Solving"
+    ],
+    "requiredSkills": [
+      "การวาดขอบเขตระบบ ระบุหน่วยต่อรอบ และกระทบยอดสต็อกกับกระแสเข้า–ออกจริง"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_analyze",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "วิเคราะห์คิวงานค้าง (WIP), เวลาว่าง, เงินออม และงานที่ถูกส่งกลับมาแก้ด้วยสมการ สต็อก + เข้า − ออก",
+      "ใช้หาคอขวดในกระบวนการทำงานร่วมกับ Theory of Constraints"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "strategy",
+      "execution",
+      "wisdom"
+    ],
+    "learningOutcomes": [
+      "แยกสต็อกออกจากกระแสและอธิบายได้ว่าวงจรป้อนกลับเปลี่ยนพฤติกรรมระบบอย่างไร",
+      "ตรวจพบความคลาดเคลื่อนจากการนับงานตีกลับและข้อจำกัดของยอดรวมที่ซ่อนอายุงานค้าง"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "ยกระดับเนื้อหาเป็น Tier A (contentVersion 1.2) แล้วพร้อมตารางเปรียบเทียบ ความเข้าใจผิด บัตรทบทวน 6 ใบ และ relatedLessons/relatedConcepts ครบถ้วน — เหลือเพียง Human Reference Verification ของแหล่งอ้างอิงใน content/references/ (gap.reference-verification-zero)"
+    ],
+    "evidence": [
+      "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md §1–§2, §5: สมการยอดปลายรอบและกรณีงานค้างส่งกลับมาแก้",
+      "content/disciplines/thinking/lessons/stocks-flows-and-feedback-loops.md §16: เชื่อมไปยัง problem-solving.constraint-analysis.theory-of-constraints-finding-the-bottleneck"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "problem-solving.problem-identification.what-is-a-problem",
+    "disciplineId": "problem-solving",
+    "title": "ปัญหาคืออะไร (What Is a Problem?)",
+    "sourceRef": "content/disciplines/problem-solving/lessons/what-is-a-problem.md",
+    "learningObjectives": [
+      "ให้นิยามปัญหาในรูปของช่องว่าง (gap) ระหว่างสภาพปัจจุบันกับสภาพที่ต้องการได้",
+      "แยกอาการ (symptom) ออกจากปัญหา และปัญหาออกจากทางแก้ที่แฝงมาได้",
+      "จำแนกปัญหาตามระดับความชัดเจน (well-defined / ill-defined) ได้",
+      "เขียนข้อความปัญหาเบื้องต้นสำหรับปัญหาจริงของตนได้"
+    ],
+    "coreConcepts": [
+      "Problem as Gap + Unknown Path (ช่องว่างระหว่างสภาพปัจจุบันกับเป้าหมาย + ความไม่รู้วิธีปิด)",
+      "Problem vs. Task vs. Symptom vs. Disguised Solution",
+      "Well-defined, Ill-defined, and Wicked Problems"
+    ],
+    "knowledgeRequirements": [
+      "ความสามารถแยกข้อเท็จจริงออกจากการตีความ (แนะนำ what-is-critical-thinking และ yoniso-manasikara ก่อน)"
+    ],
+    "requiredSkills": [
+      "การเขียนข้อความปัญหาแบบปราศจากทางแก้แฝง",
+      "การมองปัญหาหนึ่งจากหลายมุมมอง (reframing)"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_analyze",
+    "estimatedStudyMinutes": 43,
+    "practicalApplications": [
+      "เขียนข้อความปัญหาหนึ่งย่อหน้าที่ทีมเห็นพ้องก่อนเริ่มโครงการ",
+      "แปลงคำบ่นส่วนตัว เช่น \"ฉันไม่มีวินัย\" เป็นข้อความช่องว่างที่วัดได้",
+      "ตั้งโจทย์ปัญหาให้ชัดก่อนเขียนพรอมต์ AI"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "wisdom",
+      "strategy",
+      "intelligence-augmentation"
+    ],
+    "learningOutcomes": [
+      "นิยามปัญหาจริงแยกจากอาการและทางแก้แฝงได้ก่อนลงมือแก้",
+      "จำแนกระดับความชัดเจนของปัญหาเพื่อเลือกวิธีแก้ที่เหมาะสม"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "แหล่งอ้างอิงทั้ง 3 รายการ (polya-1945, dewey-1910, ohno-1988) ยังอยู่ในสถานะ unverified"
+    ],
+    "evidence": [
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §2, §5–§6: สูตรปัญหา = ช่องว่าง + ความไม่รู้, ตารางระดับความชัดเจน",
+      "content/disciplines/problem-solving/lessons/what-is-a-problem.md §16: เชื่อมโยงตรงกับ Critical Thinking, โยนิโสมนสิการ (อริยสัจ 4), กลยุทธ์ (diagnosis) และการคิดเชิงระบบ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "strategy.opportunity-cost.opportunity-cost-and-trade-offs",
+    "disciplineId": "strategy",
+    "title": "ต้นทุนค่าเสียโอกาสและการได้อย่างเสียอย่าง (Opportunity Cost and Trade-offs)",
+    "sourceRef": "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md",
+    "learningObjectives": [
+      "ให้นิยามต้นทุนค่าเสียโอกาสและแยกจากต้นทุนทางบัญชีได้",
+      "อธิบายปรากฏการณ์การละเลยต้นทุนค่าเสียโอกาส (opportunity cost neglect) ได้",
+      "ใช้คำถาม \"เทียบกับอะไร\" ประเมินการตัดสินใจเรื่องเวลา เงิน และความสนใจได้",
+      "อธิบายว่าทำไมกลยุทธ์ที่ดีต้องมีการเลือกที่จะไม่ทำ"
+    ],
+    "coreConcepts": [
+      "Opportunity Cost (มูลค่าทางเลือกที่ดีที่สุดถัดไปที่ถูกสละ)",
+      "Explicit vs. Implicit Costs (ต้นทุนมองเห็นกับมองไม่เห็น)",
+      "Opportunity Cost Neglect (การละเลยต้นทุนค่าเสียโอกาส)",
+      "Sunk Cost Fallacy (ต้นทุนจม)",
+      "Strategic Trade-offs & Not-to-do Decisions"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานว่าความสนใจและเวลาเป็นทรัพยากรจำกัด (เชื่อมกับ attention-as-a-scarce-resource และ what-is-a-problem)"
+    ],
+    "requiredSkills": [
+      "การทำ Time Audit เปรียบเทียบทางเลือกด้วยคำถาม \"เทียบกับอะไร\"",
+      "การสร้างรายการสิ่งที่จะไม่ทำ (Not-to-do List)"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_evaluate",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "เลือก 1–3 ศาสตร์โฟกัสต่อไตรมาสแทนเรียนทุกศาสตร์พร้อมกัน",
+      "ประเมินข้อเสนองาน การใช้จ่าย และการใช้เวลาด้วยสิ่งที่ต้องสละไป"
+    ],
+    "relatedDisciplineIds": [
+      "execution",
+      "problem-solving",
+      "wisdom",
+      "self-mastery"
+    ],
+    "learningOutcomes": [
+      "แยกต้นทุนค่าเสียโอกาสและต้นทุนจมออกจากการตัดสินใจอนาคต",
+      "ตัดสินใจปฏิเสธทางเลือกที่ดีเพื่อรักษาทรัพยากรให้ทางเลือกที่ดีที่สุดได้"
+    ],
+    "assessmentMethods": [
+      "analysis",
+      "reflection",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter relatedDisciplines ยังไม่รวม self-mastery ทั้งที่เนื้อหาเน้นเวลาและความสนใจและใช้แหล่งอ้างอิงเดียวกับ attention-as-a-scarce-resource"
+    ],
+    "evidence": [
+      "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md §2, §5–§6: ตารางต้นทุนมองเห็น–มองไม่เห็น, Sunk Cost, หลัก 5 ข้อ",
+      "content/disciplines/strategy/lessons/opportunity-cost-and-trade-offs.md §16: เชื่อมไปยังการจัดลำดับความสำคัญ การจัดการเวลา การนิยามปัญหา และโยนิโสมนสิการ (คุณค่าแท้–คุณค่าเทียม)"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "execution.implementation-intentions.if-then-planning",
+    "disciplineId": "execution",
+    "title": "การวางแผนแบบ ถ้า–แล้ว (If-Then Planning)",
+    "sourceRef": "content/disciplines/execution/lessons/if-then-planning.md",
+    "learningObjectives": [
+      "อธิบายช่องว่างระหว่างเจตนากับการกระทำ (intention–behavior gap) ได้",
+      "เขียนเจตนาการลงมือทำในรูปแบบ \"ถ้า [สถานการณ์] แล้วฉันจะ [การกระทำ]\" ได้อย่างถูกต้อง",
+      "อธิบายกลไกที่ทำให้เทคนิคนี้ได้ผลและหลักฐานจากงานวิจัยได้",
+      "สร้างแผนรับมืออุปสรรค (coping plans) สำหรับเป้าหมายของตนได้"
+    ],
+    "coreConcepts": [
+      "Intention–Behavior Gap (ช่องว่างระหว่างเจตนากับการกระทำ)",
+      "Implementation Intention vs. Goal Intention",
+      "Cue Accessibility & Automatic Initiation (ส่งต่อการควบคุมให้สิ่งแวดล้อม)",
+      "Coping Plans (แผนรับมืออุปสรรค)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจกลไกบริบท–การตอบสนองของนิสัย (แนะนำเรียนคู่กับ how-habits-form)"
+    ],
+    "requiredSkills": [
+      "การระบุสัญญาณ \"ถ้า\" ที่สังเกตได้จริงและพฤติกรรม \"แล้ว\" ที่เริ่มได้ทันที",
+      "การออกแบบแผนรับมืออุปสรรค (If-obstacle Then-coping)"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ผูก Review และ Training Ground ในแอปเข้ากับสัญญาณประจำวัน",
+      "สร้างแผนรับมืออารมณ์และการสื่อสาร เช่น รอ 1 ชั่วโมงก่อนส่งอีเมลตอนโกรธ"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "strategy",
+      "learning"
+    ],
+    "learningOutcomes": [
+      "แปลงเจตนาเป้าหมายที่คลุมเครือเป็นแผน ถ้า–แล้ว พร้อมแผนรับมืออุปสรรคได้",
+      "แยกข้อจำกัดได้ว่าแผน ถ้า–แล้ว ช่วยผู้ที่ตั้งใจแล้ว ไม่ได้สร้างแรงจูงใจแทน"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "reflection",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "แบบฝึก ex-woop ในบทนี้อ้างอิง WOOP ซึ่งสอนละเอียดในบทถัดไป (mental-contrasting-and-woop) ควรระบุใน Before/After Learning ให้ชัดว่าเป็นบทนำก่อนต่อยอด"
+    ],
+    "evidence": [
+      "content/disciplines/execution/lessons/if-then-planning.md §2, §5–§6: นิยาม Gollwitzer, กลไก 2 ข้อ และหลักเขียน 5 ข้อ",
+      "content/disciplines/execution/lessons/if-then-planning.md §16: เชื่อมตรงไปยังการสร้างนิสัย การกำกับอารมณ์ ต้นทุนค่าเสียโอกาส และการทบทวนแบบเว้นระยะ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "understanding-people.active-listening.foundations-of-active-listening",
+    "disciplineId": "understanding-people",
+    "title": "รากฐานของการฟังอย่างตั้งใจ (Foundations of Active Listening)",
+    "sourceRef": "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md",
+    "learningObjectives": [
+      "อธิบายความหมายและองค์ประกอบของการฟังอย่างตั้งใจได้",
+      "ใช้เทคนิคการสะท้อนความ (paraphrasing) การสะท้อนความรู้สึก และคำถามปลายเปิดได้",
+      "ระบุพฤติกรรมที่ขัดขวางการฟังของตนเองได้",
+      "อธิบายข้อจำกัดของการฟังอย่างตั้งใจ รวมถึงความเสี่ยงของการ \"แสดงว่าฟัง\" โดยไม่ฟังจริงได้"
+    ],
+    "coreConcepts": [
+      "Active Listening (Rogers & Farson — ฟังทั้งเนื้อหาและความรู้สึกแล้วตรวจสอบความเข้าใจ)",
+      "Paraphrasing & Reflecting Feelings as Hypotheses",
+      "Listening Blockers (สิ่งขัดขวางการฟัง เช่น รอตอบ/ให้คำแนะนำเร็วเกินไป)",
+      "Understanding ≠ Agreeing"
+    ],
+    "knowledgeRequirements": [
+      "ความตระหนักรู้ต่อพฤติกรรมตนเองและความสามารถคงความสนใจ (แนะนำคู่กับ internal-and-external-self-awareness และ attention-as-a-scarce-resource)"
+    ],
+    "requiredSkills": [
+      "การทวนความด้วยภาษาของตนโดยไม่ท่องซ้ำเป็นกลไก",
+      "การสะท้อนความรู้สึกอย่างถ่อมตนในรูปสมมติฐานและการใช้ความเงียบ"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "การประชุมแบบ 1-on-1 และบทสนทนาในครอบครัว (ถามว่าอยากให้ช่วยคิดหรืออยากให้ฟัง)",
+      "การเก็บข้อมูลผู้ใช้หรือคู่สนทนาก่อนนิยามปัญหาหรือออกแบบงานสื่อสาร/วาทศิลป์"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "expression",
+      "self-mastery",
+      "problem-solving"
+    ],
+    "learningOutcomes": [
+      "ประยุกต์การสะท้อนความและการสะท้อนความรู้สึกในบทสนทนาจริงโดยให้ผู้พูดยืนยัน",
+      "ระบุและลดพฤติกรรมขัดขวางการฟังของตนเองพร้อมเข้าใจขอบเขตทางบริบทและวัฒนธรรม"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "self_assessment",
+      "recall"
+    ],
+    "gaps": [
+      "การฝึกฟังอย่างตั้งใจต้องอาศัยคู่สนทนาจริงหรือหลักฐานสะท้อนจากผู้อื่น (external feedback) — ระบบปัจจุบันเก็บได้เพียง self-report ต้องแยกสถานะ self-assessed ออกจาก verified อย่างชัดเจน"
+    ],
+    "evidence": [
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §1–§2, §5–§6: นิยาม Rogers & Farson, องค์ประกอบ 4 ประการ, หลัก 6 ข้อ",
+      "content/disciplines/understanding-people/lessons/foundations-of-active-listening.md §16: เชื่อมไปยัง psychological-safety, problem-identification, mindfulness และ rhetoric"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "intelligence-augmentation.output-verification.verifying-ai-outputs",
+    "disciplineId": "intelligence-augmentation",
+    "title": "การตรวจสอบผลลัพธ์จาก AI (Verifying AI Outputs)",
+    "sourceRef": "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md",
+    "learningObjectives": [
+      "อธิบายว่าทำไมโมเดลภาษาจึงสร้างข้อมูลที่ผิดแต่ฟังดูน่าเชื่อได้",
+      "อธิบายอคติต่อระบบอัตโนมัติและผลต่อการตรวจสอบได้",
+      "ใช้กระบวนการตรวจสอบตามระดับความเสี่ยงของงานได้",
+      "ตรวจสอบการอ้างอิง ตัวเลข และข้ออ้างข้อเท็จจริงจากผลลัพธ์ AI ด้วยแหล่งภายนอกได้"
+    ],
+    "coreConcepts": [
+      "Independent Output Verification (การยืนยันด้วยแหล่งอิสระ)",
+      "Hallucination / Confabulation & Fluency ≠ Accuracy",
+      "Automation Bias (อคติต่อระบบอัตโนมัติ)",
+      "Risk-proportional Verification Matrix (ผลกระทบ × ความยากในการตรวจจับ)"
+    ],
+    "knowledgeRequirements": [
+      "ต้องมีพื้นฐานการคิดเชิงวิพากษ์ (required: what-is-critical-thinking)",
+      "แนะนำให้มีทักษะการประเมินหลักฐานและ SIFT (recommended: evaluating-claims-and-evidence)"
+    ],
+    "requiredSkills": [
+      "การตรวจการอ้างอิง ตัวเลข และข้อเท็จจริงด้วยแหล่งปฐมภูมิภายนอก",
+      "การจำแนกระดับความเสี่ยงของงานเพื่อจัดระดับความเข้มข้นในการตรวจสอบ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ตรวจการอ้างอิงจาก AI ที่แหล่งจริงก่อนนำเข้าการ์ดทบทวนหรือรายงาน",
+      "สร้างตารางระดับความเสี่ยงของงานที่ใช้ AI ช่วยในทีมหรือการทำงานส่วนตัว",
+      "ไม่ส่งข้อมูลส่วนตัวหรือความลับเข้าเครื่องมือ AI โดยไม่ได้รับอนุญาต"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "learning",
+      "adaptation",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "รู้ทัน Automation Bias และไม่ใช้การถาม AI ซ้ำเป็นวิธีตรวจสอบ",
+      "ประยุกต์ตารางความเสี่ยงและการอ่านแนวข้างเพื่อยืนยันผลลัพธ์ AI ก่อนรับผิดชอบเผยแพร่"
+    ],
+    "assessmentMethods": [
+      "practice",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "บทนี้อยู่ในระดับ Level 1 ใน frontmatter แต่เนื้อหาต้องอาศัย Critical Thinking, SIFT และ Risk Assessment (เทียบเท่าระดับ Application/Analysis) — เสนอให้คง ID เดิมแต่แสดง difficulty=intermediate และคง prerequisite จาก what-is-critical-thinking + recommended evaluating-claims-and-evidence"
+    ],
+    "evidence": [
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §1–§2, §5–§6: นิยาม Output Verification, Hallucination, Automation Bias และหลัก 6 ข้อ",
+      "content/disciplines/intelligence-augmentation/lessons/verifying-ai-outputs.md §16: เชื่อมโยงตรงกับ Critical Thinking (6 คำถาม), Updating Beliefs, Lateral Reading และ Risk Management"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]

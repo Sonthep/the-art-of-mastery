@@ -1,0 +1,2150 @@
+[
+  {
+    "lessonId": "wisdom.philosophy.what-is-philosophy",
+    "disciplineId": "wisdom",
+    "title": "ปรัชญาคืออะไร (What Is Philosophy?)",
+    "sourceRef": "content/disciplines/wisdom/lessons/what-is-philosophy.md",
+    "learningObjectives": [
+      "แยกคำถามเชิงข้อเท็จจริงออกจากคำถามเชิงแนวคิดและคุณค่า",
+      "หยิบข้อถกเถียงที่พบจริงแล้วแยกส่วนที่ตรวจด้วยข้อมูลออกจากส่วนที่ต้องตกลงนิยาม"
+    ],
+    "coreConcepts": [
+      "Philosophical Inquiry (การตั้งคำถามต่อสมมติฐานพื้นฐาน)",
+      "Conceptual vs. Empirical Questions (การแยกคำถามเชิงนิยามและคุณค่าออกจากคำถามเชิงข้อเท็จจริง)",
+      "Shared Definition Before Measurement (การตกลงเกณฑ์ก่อนวัดผล)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่ต้องมีบทเรียนบังคับก่อน (Entry-level Philosophy)"
+    ],
+    "requiredSkills": [
+      "การจำแนกประเด็นโต้เถียงออกเป็นข้อเท็จจริง นิยาม และคุณค่า"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "แยกประเด็นถกเถียงในทีมหรือองค์กรก่อนเริ่มเก็บข้อมูล เช่น นิยามคำว่า 'ยุติธรรม' ก่อนตรวจตัวเลข",
+      "เขียนข้อตกลงนิยามและหลักฐานที่ต้องใช้ร่วมกันก่อนเริ่มโครงการ"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "problem-solving",
+      "expression"
+    ],
+    "learningOutcomes": [
+      "ระบุได้ว่าข้อถกเถียงใดแก้ได้ด้วยข้อมูลเพิ่ม และข้อใดต้องตกลงนิยามหรือคุณค่าก่อน",
+      "ตั้งคำถามตรวจสมมติฐานพื้นฐานในข้อเสนอประจำวันได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (3,650 อักขระ) และ frontmatter ไม่มี relatedLessons/relatedConcepts",
+      "§16 เป็นคำถามเทมเพลตทั่วไป ยังไม่ระบุชื่อบทเรียนปลายทางใน thinking หรือ problem-solving"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/what-is-philosophy.md §1–§2: กรณีความยุติธรรมในที่ทำงานและการแยกคำถามเชิงนิยาม–คุณค่า–ข้อเท็จจริง",
+      "content/disciplines/wisdom/lessons/what-is-philosophy.md §5, §11: แยกคำถามที่ตอบด้วยข้อมูลออกจากคำถามที่ต้องตกลงเกณฑ์ และตรวจข้ออ้างว่าปรัชญาไม่ใช้ข้อมูล"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.philosophy.the-main-branches-of-philosophy",
+    "disciplineId": "wisdom",
+    "title": "สาขาหลักของปรัชญา (The Main Branches of Philosophy)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-main-branches-of-philosophy.md",
+    "learningObjectives": [
+      "จัดคำถามลงสาขาที่เหมาะและเลือกวิธีตรวจ",
+      "แยกประโยคสามประโยคออกเป็นคำถามเรื่องความรู้ ตรรกะ และคุณค่า"
+    ],
+    "coreConcepts": [
+      "Epistemology (ญาณวิทยา — คำถามเรื่องความรู้และหลักฐาน)",
+      "Logic (ตรรกศาสตร์ — โครงสร้างเหตุผล)",
+      "Ethics (จริยศาสตร์ — คุณค่าและสิ่งที่ควรทำ)",
+      "Metaphysics (อภิปรัชญา — ธรรมชาติของความจริง)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเบื้องต้นว่าคำถามเชิงข้อเท็จจริง นิยาม และคุณค่าต่างกันอย่างไร (แนะนำเรียน what-is-philosophy ก่อน)"
+    ],
+    "requiredSkills": [
+      "การจำแนกคำถามซับซ้อนตามสาขาปรัชญาเพื่อเลือกเครื่องมือตรวจสอบที่ถูกต้อง"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "remember_understand",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "จัดตารางคำถามสามช่อง (ความรู้ / ตรรกะ / คุณค่า) ก่อนเริ่มถกเถียงนโยบาย เช่น การนำ AI มาคัดกรองผู้สมัครงาน",
+      "ตรวจเช็กว่าข้อโต้เถียงกำลังปนคำถามต่างสาขาเข้าด้วยกันหรือไม่"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "intelligence-augmentation",
+      "problem-solving"
+    ],
+    "learningOutcomes": [
+      "จำแนกคำถามเรื่องความรู้ โครงสร้างเหตุผล คุณค่า และความจริงออกจากกันได้",
+      "เลือกวิธีตรวจสอบที่เหมาะกับแต่ละสาขาคำถามและเชื่อมกลับมาตัดสินใจร่วมกันได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,979 อักขระ) ยังไม่กล่าวถึง Aesthetics และ Political Philosophy อย่างชัดเจนในแผนที่สาขา",
+      "frontmatter ไม่มี relatedLessons/relatedConcepts และ §16 เป็นข้อความเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-main-branches-of-philosophy.md §1–§2: กรณี AI คัดกรองผู้สมัครงานกับการแบ่ง 4 สาขาหลัก",
+      "content/disciplines/wisdom/lessons/the-main-branches-of-philosophy.md §5, §11: เชื่อมญาณวิทยา–ตรรกศาสตร์–จริยศาสตร์เข้าสู่การตัดสินเดียวกัน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.philosophy.doing-philosophy-questions-arguments-and-thought-experiments",
+    "disciplineId": "wisdom",
+    "title": "การทำปรัชญา: คำถาม การให้เหตุผล และการทดลองทางความคิด (Doing Philosophy: Questions, Arguments, and Thought Experiments)",
+    "sourceRef": "content/disciplines/wisdom/lessons/doing-philosophy-questions-arguments-and-thought-experiments.md",
+    "learningObjectives": [
+      "ใช้กรณีสมมติแยกตัวแปรสำคัญโดยไม่เหมารวมว่าเป็นความจริงทั้งหมด",
+      "ตั้งกรณีสมมติหนึ่งกรณีเพื่อตรวจหลักการที่ยึดอยู่แล้วระบุข้อจำกัดของกรณีนั้น"
+    ],
+    "coreConcepts": [
+      "Philosophical Questioning (การตั้งคำถามชี้ชัด)",
+      "Argument Testing & Counterexamples (การตรวจข้ออ้างและตัวอย่างโต้แย้ง)",
+      "Thought Experiments (การทดลองทางความคิดเพื่อแยกตัวแปรหลัก)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องลักษณะคำถามปรัชญา (what-is-philosophy) และโครงสร้างข้ออ้างตั้งต้น–ข้อสรุป (arguments-premises-and-conclusions)"
+    ],
+    "requiredSkills": [
+      "การออกแบบกรณีสมมติที่คุมตัวแปรเพื่อทดสอบหลักการโดยไม่เหมารวมแทนโลกจริง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ใช้กรณีทดสอบแบบสองเงื่อนไขเพื่อแยกหลักการที่ขัดกันก่อนออกกฎหรือข้อกำหนดในองค์กร",
+      "ทดสอบขอบเขตของหลักการที่ยึดถือด้วยการหาตัวอย่างค้านและเงื่อนไขยกเว้น"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "creativity",
+      "problem-solving"
+    ],
+    "learningOutcomes": [
+      "ออกแบบกรณีสมมติเพื่อแยกตัวแปรสำคัญออกจากรายละเอียดรบกวนได้",
+      "อธิบายข้อจำกัดของกรณีสมมติและตรวจสอบกลับกับกรณีจริงในบริบทที่ซับซ้อนกว่าได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,905 อักขระ) ขาดตัวอย่างการทดลองทางความคิดคลาสสิกเปรียบเทียบ (เช่น Ship of Theseus หรือ Veil of Ignorance)",
+      "frontmatter ไม่มี prerequisites/relatedLessons แม้เนื้อหาเชื่อมตรงกับ logical-thinking"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/doing-philosophy-questions-arguments-and-thought-experiments.md §1–§2: กรณีสมมติช่วยชีวิตคนหนึ่งเทียบหลายคนและการตัดตัวแปรรบกวน",
+      "content/disciplines/wisdom/lessons/doing-philosophy-questions-arguments-and-thought-experiments.md §11–§12: ข้อจำกัดของกรณีสมมติที่เกินจริงและการเทียบกลับสู่บริบทจริง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.knowledge-and-wisdom.data-information-knowledge-wisdom",
+    "disciplineId": "wisdom",
+    "title": "ข้อมูล สารสนเทศ ความรู้ และปัญญา (Data, Information, Knowledge, Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/data-information-knowledge-wisdom.md",
+    "learningObjectives": [
+      "ระบุว่ากำลังขาดข้อมูลหรือขาดเกณฑ์ตัดสินใจ",
+      "จัดตัวอย่างจากงานของตนลงสี่ระดับแล้วชี้จุดที่การตัดสินใจติดขัด"
+    ],
+    "coreConcepts": [
+      "DIKW Distinction (ข้อมูล–สารสนเทศ–ความรู้–ปัญญา)",
+      "Data-to-Context Structuring (การจัดบริบทให้ข้อมูลเป็นสารสนเทศ)",
+      "Judgment & Value Criteria (เกณฑ์คุณค่าและผลระยะยาวในระดับปัญญา)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่ต้องมีบทเรียนบังคับก่อน (Entry-level Wisdom)"
+    ],
+    "requiredSkills": [
+      "การวินิจฉัยว่าการตัดสินใจที่ติดขัดขาดข้อมูล ขาดแบบแผน หรือขาดเกณฑ์คุณค่า"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "ทำตาราง 4 ช่องก่อนประชุมตัดสินใจเพื่อแยกส่วนที่ต้องเก็บข้อมูลเพิ่มออกจากส่วนที่ต้องตกลงเกณฑ์คุณค่า",
+      "ป้องกันการเก็บแดชบอร์ดและข้อมูลเพิ่มโดยไม่ตอบคำถามหลักของการตัดสินใจ"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "learning",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "แยกความต่างระหว่างข้อมูล สารสนเทศ ความรู้ และปัญญาในงานจริงได้",
+      "ระบุคอขวดของการตัดสินใจได้ว่าเกิดจากข้อมูลไม่พอหรือเกณฑ์คุณค่าไม่ชัด"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,851 อักขระ) ยังไม่ชี้ข้อวิจารณ์ต่อโมเดลพีระมิด DIKW แบบเส้นตรง",
+      "frontmatter ไม่มี relatedLessons/relatedConcepts"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/data-information-knowledge-wisdom.md §1–§2: กรณีแดชบอร์ดยอดขายครบแต่ยังตอบไม่ได้ว่าควรตัดบริการหรือไม่",
+      "content/disciplines/wisdom/lessons/data-information-knowledge-wisdom.md §5, §11: เตือนว่าข้อมูลมากขึ้นไม่ได้สร้างปัญญาอัตโนมัติหากขาดเกณฑ์ตัดสิน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.knowledge-and-wisdom.theoretical-wisdom-and-practical-wisdom",
+    "disciplineId": "wisdom",
+    "title": "ปัญญาเชิงทฤษฎีและปัญญาเชิงปฏิบัติ (Theoretical Wisdom and Practical Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/theoretical-wisdom-and-practical-wisdom.md",
+    "learningObjectives": [
+      "เลือกผสมความรู้ทั่วไปกับการสังเกตบริบทจริง",
+      "จับคู่หลักทั่วไปหนึ่งข้อกับเงื่อนไขเฉพาะหน้าที่จะเปลี่ยนวิธีปฏิบัติ"
+    ],
+    "coreConcepts": [
+      "Sophia / Theoretical Wisdom (ปัญญาเชิงทฤษฎี — หลักการทั่วไปและโครงสร้างความจริง)",
+      "Phronesis / Practical Wisdom (ปัญญาเชิงปฏิบัติ — การชั่งบริบท จังหวะ และผู้เกี่ยวข้อง)",
+      "Principle-to-Context Calibration (การปรับใช้หลักทั่วไปตามข้อจำกัดเฉพาะหน้า)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเบื้องต้นเรื่องความต่างระหว่างความรู้กับปัญญาในการตัดสินใจ (แนะนำ data-information-knowledge-wisdom)"
+    ],
+    "requiredSkills": [
+      "การแปลงหลักการทั่วไปให้สอดคล้องกับบริบทเฉพาะหน้าโดยไม่ทิ้งเหตุผลรองรับ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เขียนแนวทางปฏิบัติแบบ 2 ชั้น: หลักการแกนกลาง + วิธีปรับตามทรัพยากร เวลา และผู้รับผล",
+      "วินิจฉัยเมื่อแผนที่สวยในทฤษฎีล้มเหลวในหน้างานจริง"
+    ],
+    "relatedDisciplineIds": [
+      "execution",
+      "leadership",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "อธิบายบทบาทที่เสริมกันระหว่างปัญญาเชิงทฤษฎีและปัญญาเชิงปฏิบัติได้",
+      "ระบุเงื่อนไขเฉพาะหน้าที่จะเปลี่ยนวิธีปฏิบัติโดยยังคงเจตนารมณ์ของหลักการไว้ได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,758 อักขระ) ยังไม่ได้เชื่อมข้ามไปยังบท phronesis-aristotles-practical-wisdom ใน frontmatter",
+      "§16 เป็นข้อความเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/theoretical-wisdom-and-practical-wisdom.md §1–§2: กรณีนักวิเคราะห์แผนสมบูรณ์แบบเทียบหัวหน้าหน้างานที่แก้ปัญหาได้ทันเวลา",
+      "content/disciplines/wisdom/lessons/theoretical-wisdom-and-practical-wisdom.md §5, §11: แยก Sophia ออกจาก Phronesis และชี้ว่าประสบการณ์อย่างเดียวก็หลงทางได้หากขาดหลัก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.knowledge-and-wisdom.psychological-research-on-wisdom",
+    "disciplineId": "wisdom",
+    "title": "งานวิจัยทางจิตวิทยาว่าด้วยปัญญา (Psychological Research on Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/psychological-research-on-wisdom.md",
+    "learningObjectives": [
+      "ประเมินข้อจำกัดของการวัดปัญญาด้วยแบบสอบถาม",
+      "ออกแบบวิธีเก็บหลักฐานการตัดสินใจในสถานการณ์จริงแทนการให้คะแนนตนเองอย่างเดียว"
+    ],
+    "coreConcepts": [
+      "Empirical Wisdom Models (การวัดปัญญาเชิงจิตวิทยา: มุมมองรอบด้าน ความถ่อมตนทางปัญญา การชั่งประโยชน์)",
+      "State vs. Trait Wisdom (ปัญญาที่ผันแปรตามบริบทและอารมณ์ ไม่ใช่คุณสมบัติคงที่)",
+      "Self-Report Bias & Ecological Validity (ข้อจำกัดของแบบประเมินตนเองและวิธีเก็บหลักฐานเชิงสถานการณ์)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องความถ่อมตนทางปัญญา (knowing-the-limits-of-your-knowledge) และปัญญาเชิงปฏิบัติ (theoretical-wisdom-and-practical-wisdom)"
+    ],
+    "requiredSkills": [
+      "การวิพากษ์เครื่องมือวัดทางจิตวิทยาและการออกแบบการสังเกตการตัดสินใจในสถานการณ์จริง"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ประเมินการตัดสินใจของตนเองหรือทีมด้วยบันทึกเหตุการณ์และผลป้อนกลับจากผู้อื่นแทนแบบประเมินตนเองอย่างเดียว",
+      "ออกแบบตัวชี้วัดเชิงพฤติกรรมที่สะท้อนการรับฟังหลายมุมและการยอมรับความไม่แน่นอน"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "self-mastery",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "อธิบายได้ว่าการตัดสินอย่างมีปัญญาผันแปรตามบริบทและระดับอารมณ์อย่างไร",
+      "ออกแบบชุดเก็บหลักฐานการตัดสินใจจากสถานการณ์จริงร่วมกับมุมมองผู้เกี่ยวข้องเพื่อลดอคติแบบสอบถามได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 แม้เป็นบทระดับ L4 ที่ต้องวิเคราะห์ระเบียบวิธีวิจัยจิตวิทยา",
+      "เนื้อหาระดับ Tier B กระชับ (4,686 อักขระ) ยังไม่เปรียบเทียบกรอบ Berlin Wisdom Paradigm กับ Grossmann Wise Reasoning Model โดยตรง"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/psychological-research-on-wisdom.md §1–§2: กรณีคะแนนแบบสอบถามสูงแต่ไม่ฟังใครเมื่อถูกวิจารณ์",
+      "content/disciplines/wisdom/lessons/psychological-research-on-wisdom.md §5, §11: ชี้ว่าปัญญาผันแปรตามบริบทและแบบสอบถามประเมินตนเองมีข้อจำกัด"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.epistemology.what-does-it-mean-to-know",
+    "disciplineId": "wisdom",
+    "title": "การ 'รู้' หมายความว่าอะไร (What Does It Mean to Know?)",
+    "sourceRef": "content/disciplines/wisdom/lessons/what-does-it-mean-to-know.md",
+    "learningObjectives": [
+      "แยกความเชื่อที่ถูกโดยบังเอิญออกจากการรู้ที่มีหลักฐาน",
+      "ยกตัวอย่างหนึ่งกรณีที่ความเชื่อเป็นจริงแต่ยังไม่ควรเรียกว่ารู้ พร้อมเหตุผล"
+    ],
+    "coreConcepts": [
+      "Justified True Belief (ความเชื่อที่เป็นจริงและมีเหตุผลรองรับ)",
+      "Gettier Problem / Epistemic Luck (ปัญหาเก็ตเทียร์และการถูกโดยบังเอิญ)",
+      "Reliable Link Between Evidence and Truth (ความเชื่อมโยงที่เชื่อถือได้ระหว่างหลักฐานกับความจริง)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่ต้องมีบทเรียนบังคับก่อน (Entry-level Epistemology)"
+    ],
+    "requiredSkills": [
+      "การตรวจย้อนที่มาของความเชื่อว่าถูกเพราะเหตุผลที่เชื่อถือได้หรือถูกเพราะความบังเอิญ"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เขียนบันทึกความเชื่อ 3 ช่อง (สิ่งที่เชื่อ / หลักฐานที่ใช้ / จุดที่อาจผิดพลาดได้) ก่อนตัดสินใจสำคัญ",
+      "แยกการคาดการณ์ที่ถูกเพราะโชคออกจากกระบวนการตัดสินใจที่ดี"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "adaptation",
+      "learning"
+    ],
+    "learningOutcomes": [
+      "อธิบายองค์ประกอบของการรู้ (ความจริง ความเชื่อ เหตุผลรองรับ) และปัญหาการถูกโดยบังเอิญได้",
+      "ประเมินคุณภาพเหตุผลรองรับแยกออกจากผลลัพธ์ที่บังเอิญถูกได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,862 อักขระ) ยังไม่มีคำศัพท์อ้างอิง Gettier (1963) ชัดในตัวบทและ frontmatter ไม่มี relatedLessons",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/what-does-it-mean-to-know.md §1–§2: กรณีนาฬิกาหยุดเดินแต่บอกเวลาตรงพอดี (Stopped Clock Gettier case)",
+      "content/disciplines/wisdom/lessons/what-does-it-mean-to-know.md §5, §11: เงื่อนไขความจริง–ความเชื่อ–เหตุผลรองรับ และชี้ว่าผลลัพธ์ถูกไม่ได้แปลว่ารู้จริง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.epistemology.justification-evidence-and-belief",
+    "disciplineId": "wisdom",
+    "title": "การให้เหตุผลรองรับ หลักฐาน และความเชื่อ (Justification, Evidence, and Belief)",
+    "sourceRef": "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md",
+    "learningObjectives": [
+      "ปรับระดับความมั่นใจให้สมส่วนกับหลักฐาน",
+      "เรียงระดับความมั่นใจของข้ออ้างสามข้อพร้อมระบุว่าหลักฐานใดจะทำให้เปลี่ยนใจ"
+    ],
+    "coreConcepts": [
+      "Evidential Proportion (การเทียบระดับความมั่นใจให้สมส่วนกับน้ำหนักหลักฐาน)",
+      "Falsification / Belief-Updating Triggers (เงื่อนไขที่จะทำให้เปลี่ยนใจ)",
+      "Confidence Calibration (การแยกความมั่นใจทางอารมณ์ออกจากคุณภาพหลักฐาน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องความเชื่อและเหตุผลรองรับ (แนะนำ what-does-it-mean-to-know)"
+    ],
+    "requiredSkills": [
+      "การชั่งน้ำหนักหลักฐานและการกำหนดเงื่อนไขเปลี่ยนความเชื่อล่วงหน้า"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "ติดระดับความมั่นใจ (ต่ำ/กลาง/สูง) พร้อมแหล่งหลักฐานและเงื่อนไขทบทวนในเอกสารสรุปหรือข้อเสนอโครงการ",
+      "ลดความมั่นใจเกินเหตุเมื่อมีเพียงเรื่องเล่าหรือหลักฐานชิ้นเดียว"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "adaptation",
+      "intelligence-augmentation"
+    ],
+    "learningOutcomes": [
+      "จัดระดับความมั่นใจของข้ออ้างให้สมส่วนกับคุณภาพหลักฐานได้",
+      "ระบุหลักฐานสวนทางที่จะทำให้ตนปรับระดับความเชื่อล่วงหน้าได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,639 อักขระ) ขาดการเชื่อมโยงตรงกับ evaluating-claims-and-evidence และ updating-beliefs-with-evidence ใน frontmatter",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md §1–§2: กรณีรีวิวร้านอาหารสามชิ้นเทียบข้อมูลลูกค้าจำนวนมาก",
+      "content/disciplines/wisdom/lessons/justification-evidence-and-belief.md §5, §11: ชี้ว่าปริมาณตัวอย่างที่มากไม่เท่ากับความน่าเชื่อถือเสมอหากขาดการตรวจวิธีเก็บ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.epistemology.sources-of-knowledge-perception-reason-testimony",
+    "disciplineId": "wisdom",
+    "title": "แหล่งที่มาของความรู้: ประสาทสัมผัส เหตุผล และคำบอกเล่า (Sources of Knowledge: Perception, Reason, Testimony)",
+    "sourceRef": "content/disciplines/wisdom/lessons/sources-of-knowledge-perception-reason-testimony.md",
+    "learningObjectives": [
+      "จับคู่แหล่งความรู้กับวิธีตรวจความคลาดเคลื่อน",
+      "เลือกเรื่องที่เพิ่งเรียนรู้แล้วระบุว่าส่วนใดมาจากตาเห็น เหตุผล และคำบอกเล่า"
+    ],
+    "coreConcepts": [
+      "Perception (ประสาทสัมผัสและข้อจำกัดของการสังเกต)",
+      "Reason (เหตุผลและโครงสร้างข้ออ้างตั้งต้น)",
+      "Testimony (คำบอกเล่าและแรงจูงใจ/ความเชี่ยวชาญของแหล่งอ้างอิง)",
+      "Cross-Source Triangulation (การตรวจทานข้ามแหล่งความรู้)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเรื่องเหตุผลรองรับและคุณภาพหลักฐาน (แนะนำ justification-evidence-and-belief)"
+    ],
+    "requiredSkills": [
+      "การจำแนกแหล่งที่มาของข้อมูลและเลือกวิธีตรวจความคลาดเคลื่อนให้ตรงชนิดแหล่ง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ทำตารางตรวจแหล่งข้อมูล 3 ประเภทก่อนเผยแพร่บทความ รายงาน หรือการตัดสินใจด้านสุขภาพและการเงิน",
+      "ตรวจสอบข้ออ้างที่รับฟังต่อมาจากผู้เชี่ยวชาญหรือสื่อออนไลน์ด้วยวิธีตรวจความน่าเชื่อถือของคำบอกเล่า"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "intelligence-augmentation",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "จำแนกองค์ประกอบความรู้ที่มาจากประสาทสัมผัส เหตุผล และคำบอกเล่าในข้ออ้างจริงได้",
+      "เลือกวิธีตรวจสอบจุดอ่อนเฉพาะของแต่ละแหล่งและใช้การตรวจไขว้ข้ามแหล่งได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,746 อักขระ) ยังไม่เชื่อมโยงกับ epistemic vigilance หรือ AI testimony ใน intelligence-augmentation",
+      "frontmatter ไม่มี prerequisites/relatedLessons"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/sources-of-knowledge-perception-reason-testimony.md §1–§2: กรณีรู้ว่าร้านอาหารเปิดจากป้าย การคิดเอง และคำบอกเพื่อน",
+      "content/disciplines/wisdom/lessons/sources-of-knowledge-perception-reason-testimony.md §5, §11: เตือนว่าเห็นกับตาเองอาจตีความผิดและชี้จุดอ่อนเฉพาะของแต่ละแหล่ง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.epistemology.skepticism-and-its-limits",
+    "disciplineId": "wisdom",
+    "title": "ความสงสัยเชิงปรัชญาและขอบเขตของมัน (Skepticism and Its Limits)",
+    "sourceRef": "content/disciplines/wisdom/lessons/skepticism-and-its-limits.md",
+    "learningObjectives": [
+      "แยกความสงสัยที่สร้างการตรวจออกจากการปฏิเสธทุกหลักฐาน",
+      "ตั้งเกณฑ์ตัดสินใจที่ยอมรับความไม่แน่นอนโดยไม่หยุดลงมือทำ"
+    ],
+    "coreConcepts": [
+      "Constructive vs. Radical Skepticism (ความสงสัยเชิงตรวจสอบกับความสงสัยแบบปฏิเสธทุกสิ่ง)",
+      "Decision-Sufficient Standard (มาตรฐานหลักฐานที่พอเพียงต่อการลงมือทำภายใต้ความเสี่ยง)",
+      "Fallibilism & Revision Triggers (การตัดสินใจโดยเปิดช่องทบทวนเมื่อหลักฐานใหม่มา)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเรื่องแหล่งความรู้และการตรวจหลักฐาน (แนะนำ sources-of-knowledge-perception-reason-testimony)"
+    ],
+    "requiredSkills": [
+      "การกำหนดเกณฑ์หลักฐานที่สมส่วนกับต้นทุนความผิดพลาดเพื่อหลีกเลี่ยงทั้งการเชื่อง่ายและอัมพาตจากการไม่ตัดสินใจ"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ตั้งเกณฑ์ขั้นต่ำของหลักฐานและจุดหยุดทบทวนก่อนตัดสินใจเรื่องที่ข้อมูลไม่สมบูรณ์ 100%",
+      "แยกการขอเวลาตรวจหลักฐานอย่างมีเหตุผลออกจากการผัดวันประกันพรุ่งในคราบความรอบคอบ"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "adaptation",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "แยกความสงสัยที่ช่วยปรับปรุงความถูกต้องออกจากความสงสัยที่ปิดกั้นการตัดสินใจได้",
+      "กำหนดมาตรฐานหลักฐานพอเพียงและเงื่อนไขทบทวนซ้ำให้เหมาะกับระดับความเสี่ยงได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 เท่าบท L1 ทั้งที่เป็นบทระดับ L4",
+      "เนื้อหาระดับ Tier B กระชับ (4,720 อักขระ) ยังไม่เปรียบเทียบ Cartesian/Pyrrhonian skepticism กับ Fallibilism สมัยใหม่"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/skepticism-and-its-limits.md §1–§2: กรณีขอตรวจข้อมูลไม่จบจนงานไม่เดิน",
+      "content/disciplines/wisdom/lessons/skepticism-and-its-limits.md §5, §11: การชั่งต้นทุนของการรอหลักฐานกับต้นทุนของการตัดสินใจผิดพลาด"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.intellectual-humility.practicing-intellectual-humility-in-disagreement",
+    "disciplineId": "wisdom",
+    "title": "ฝึกความถ่อมตนทางปัญญาเมื่อเห็นต่าง (Practicing Intellectual Humility in Disagreement)",
+    "sourceRef": "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md",
+    "learningObjectives": [
+      "สรุปมุมมองฝ่ายตรงข้ามให้เขายอมรับก่อนโต้แย้ง",
+      "ซ้อมสรุปความเห็นที่ไม่เห็นด้วยให้เป็นธรรมแล้วตั้งคำถามตรวจจุดต่าง"
+    ],
+    "coreConcepts": [
+      "Steelmanning / Charitable Reconstruction (การสรุปเหตุผลฝ่ายตรงข้ามในรูปแบบที่แข็งแรงที่สุด)",
+      "Crux Identification (การหาจุดต่างหลักด้านข้อมูลหรือค่านิยม)",
+      "Intellectual Humility Under Conflict (ความถ่อมตนทางปัญญาโดยไม่ทิ้งมาตรฐานหลักฐาน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องขอบเขตความรู้ของตนเอง (แนะนำ knowing-the-limits-of-your-knowledge)"
+    ],
+    "requiredSkills": [
+      "การทวนเหตุผลของฝ่ายเห็นต่างจนอีกฝ่ายยืนยันได้ก่อนโต้แย้ง",
+      "การแยกความต่างเชิงข้อเท็จจริงออกจากความต่างเชิงค่านิยมในวงสนทนา"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ใช้เช็กลิสต์ก่อนโต้แย้งในที่ประชุม: สรุปมุมมองอีกฝ่าย → ให้ยืนยัน → ชี้จุดต่างหลัก → เสนอหลักฐาน",
+      "ลดการโต้เถียงเชิงอัตตาในทีมและในการเจรจาที่มีความเห็นต่าง"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "understanding-people",
+      "strategy",
+      "expression"
+    ],
+    "learningOutcomes": [
+      "สรุปข้อโต้แย้งของฝ่ายตรงข้ามอย่างเป็นธรรมจนเจ้าของความเห็นยอมรับได้",
+      "แยกการรับฟังอย่างถ่อมตนออกจากการยอมตามโดยไม่ตรวจสอบหลักฐานได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,704 อักขระ) ยังไม่มี frontmatter link ไปยัง knowing-the-limits-of-your-knowledge, foundations-of-active-listening หรือ what-is-critical-thinking",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md §1–§2: กรณีข้อถกเถียงเรื่องการทำงานทางไกลและการทวนเหตุผลอีกฝ่าย",
+      "content/disciplines/wisdom/lessons/practicing-intellectual-humility-in-disagreement.md §5, §11: เตือนว่าการถ่อมตนไม่ใช่การเห็นด้วยกับทุกอย่างโดยไม่ตรวจหลักฐาน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.buddhist-philosophy.the-four-noble-truths-as-a-problem-solving-structure",
+    "disciplineId": "wisdom",
+    "title": "อริยสัจ 4 ในฐานะโครงสร้างการแก้ปัญหา (The Four Noble Truths as a Problem-Solving Structure)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-four-noble-truths-as-a-problem-solving-structure.md",
+    "learningObjectives": [
+      "วางโครงสร้างปัญหาแบบสี่ขั้นก่อนลงมือแก้",
+      "เขียนตารางสี่ช่องของปัญหาจริงหนึ่งเรื่องแล้วตรวจว่าวิธีแก้ตรงกับเหตุหรือไม่"
+    ],
+    "coreConcepts": [
+      "Four Noble Truths Diagnostic Structure (ทุกข์–สมุทัย–นิโรธ–มรรค ในฐานะโครงสร้างวิเคราะห์)",
+      "Problem–Cause–Target–Path Alignment (การเรียงลำดับอาการ เหตุ เป้าหมาย และวิธีปฏิบัติให้สอดคล้อง)",
+      "Diagnostic Discipline Before Intervention (การตรวจสภาพปัญหาและเหตุก่อนรีบเสนอทางแก้)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่ต้องมีบทเรียนบังคับก่อน (Entry-level Buddhist Philosophy)"
+    ],
+    "requiredSkills": [
+      "การจำแนกปัญหา เหตุปัจจัย ภาวะที่พึงประสงค์ และแนวทางปฏิบัติอย่างเป็นระบบ"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เขียนตาราง 4 ช่อง (สภาพปัญหา / เหตุ / ผลที่ต้องการ / แนวทางปฏิบัติ) ก่อนแก้ไขปัญหาทีมหรือชีวิตส่วนตัว",
+      "ตรวจสอบว่ามาตรการที่ทำอยู่แก้ที่เหตุจริงหรือเพียงกดอาการชั่วคราว"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "thinking",
+      "self-mastery"
+    ],
+    "learningOutcomes": [
+      "จำแนกปัญหา เหตุ เป้าหมาย และวิธีแก้ในกรณีจริงตามโครงสร้าง 4 ขั้นได้",
+      "ตรวจจับความไม่สอดคล้องระหว่างวิธีแก้ที่เสนอกับเหตุของปัญหาจริงได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (5,071 อักขระ) ยังไม่มี frontmatter link ไปยัง problem-solving.problem-identification.what-is-a-problem",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-four-noble-truths-as-a-problem-solving-structure.md §1–§2: กรณีส่งงานช้าซ้ำแต่รีบสั่งทำงานล่วงเวลาโดยไม่ตรวจสาเหตุ",
+      "content/disciplines/wisdom/lessons/the-four-noble-truths-as-a-problem-solving-structure.md §5, §11: ระบุขอบเขตว่าใช้เป็นกรอบวินิจฉัย 4 ขั้นโดยไม่ลดทอนบริบทธรรมะดั้งเดิม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.buddhist-philosophy.the-three-characteristics-impermanence-suffering-non-self",
+    "disciplineId": "wisdom",
+    "title": "ไตรลักษณ์: อนิจจัง ทุกขัง อนัตตา (The Three Characteristics: Impermanence, Suffering, Non-Self)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-three-characteristics-impermanence-suffering-non-self.md",
+    "learningObjectives": [
+      "สังเกตการยึดติดที่ทำให้ตอบสนองเกินเหตุ",
+      "วิเคราะห์แผนหรือบทบาทหนึ่งอย่างผ่านกรอบความเปลี่ยนแปลงและการพึ่งพาเหตุปัจจัย"
+    ],
+    "coreConcepts": [
+      "Anicca / Impermanence (อนิจจัง — ความไม่เที่ยงและพลวัตการเปลี่ยนแปลง)",
+      "Dukkha / Unsatisfactoriness & Tension (ทุกขัง — ความบีบคั้นเมื่อยึดติดสิ่งที่ไม่คงที่)",
+      "Anatta / Non-Self & Conditionality (อนัตตา — การไม่เป็นอิสระตายตัวและขึ้นกับเหตุปัจจัย)",
+      "Non-Clinging Engagement (การลงมือทำอย่างรับผิดชอบโดยไม่ยึดติดภาพตายตัว)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องกรอบการมองทุกข์และเหตุ (แนะนำ the-four-noble-truths-as-a-problem-solving-structure)"
+    ],
+    "requiredSkills": [
+      "การวางแผนและรับมือความเปลี่ยนแปลงโดยระบุสมมติฐานที่อาจเปลี่ยนและลดการยึดติดตัวตน"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เขียนแผนงานหรือบทบาทพร้อมระบุสมมติฐานที่อาจเปลี่ยนและทางรับมือล่วงหน้า",
+      "ลดความตึงเครียดเมื่อบทบาท ตำแหน่ง หรือความสำเร็จในอดีตเปลี่ยนแปลง"
+    ],
+    "relatedDisciplineIds": [
+      "adaptation",
+      "self-mastery",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "อธิบายความหมายของอนิจจัง ทุกขัง อนัตตา ในฐานะการเห็นธรรมชาติของเหตุปัจจัยโดยไม่แปลเป็นการปล่อยปละละเลยได้",
+      "ระบุการยึดติดที่ทำให้ตอบสนองเกินเหตุและออกแบบแผนรับมือการเปลี่ยนแปลงได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,951 อักขระ) ยังไม่แยกทุกขตา 3 หรือเชื่อมกับ idappaccayata และ cognitive-reappraisal ใน frontmatter",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-three-characteristics-impermanence-suffering-non-self.md §1–§2: กรณียึดติดความสำเร็จเก่าเมื่อตลาดเปลี่ยน",
+      "content/disciplines/wisdom/lessons/the-three-characteristics-impermanence-suffering-non-self.md §5, §11: เตือนความเข้าใจผิดว่าอนิจจังแปลว่าไม่ต้องวางแผน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.buddhist-philosophy.the-middle-way-in-practical-life",
+    "disciplineId": "wisdom",
+    "title": "มัชฌิมาปฏิปทาในชีวิตจริง (The Middle Way in Practical Life)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-middle-way-in-practical-life.md",
+    "learningObjectives": [
+      "หาจุดพอดีจากผลลัพธ์จริงแทนการตัดครึ่งแบบกลไก",
+      "เปรียบเทียบขั้วสุดโต่งสองด้านของงานหรือนิสัยหนึ่งแล้วกำหนดระดับที่ทำได้ต่อเนื่อง"
+    ],
+    "coreConcepts": [
+      "Majjhima Patipada / Dynamic Balance (มัชฌิมาปฏิปทา — ความพอดีที่สอดคล้องกับจุดมุ่งหมายและเหตุปัจจัย)",
+      "Anti-Mechanical Compromise (ความต่างระหว่างความพอดีจริงกับการหารครึ่งแบบกลไก)",
+      "Sustainable Calibration (การปรับระดับการปฏิบัติตามผลลัพธ์ระยะยาว)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องทุกข์–เหตุ และความไม่เที่ยง (แนะนำ the-four-noble-truths-as-a-problem-solving-structure)"
+    ],
+    "requiredSkills": [
+      "การประเมินขั้วสุดโต่งสองด้านและการออกแบบตารางปฏิบัติที่ยั่งยืนพร้อมตัวชี้วัดปรับจูน"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ปรับตารางฝึกหรือการทำงานระหว่างการหักโหมจนหมดไฟกับการหยุดฝึกยาว",
+      "ใช้เกณฑ์ผลลัพธ์จริงปรับความเข้มข้นของงานและนิสัยทุกสัปดาห์"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "execution",
+      "learning"
+    ],
+    "learningOutcomes": [
+      "แยกความพอดีที่สอดคล้องกับจุดมุ่งหมายออกจากการประนีประนอมแบบหารครึ่งได้",
+      "ออกแบบระดับการปฏิบัติที่ทำได้ต่อเนื่องพร้อมสัญญาณปรับจูนได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,853 อักขระ) ยังไม่มี frontmatter link ไปยัง aristotles-practical-wisdom (Golden Mean comparison) หรือ habit-formation",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-middle-way-in-practical-life.md §1–§2: กรณีซ้อมวิ่งหักโหมจนเจ็บเทียบกับการไม่ซ้อม",
+      "content/disciplines/wisdom/lessons/the-middle-way-in-practical-life.md §5, §11: ชี้ว่าทางสายกลางไม่ใช่ค่าเฉลี่ยครึ่งทางระหว่างสองขั้วเสมอไป"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.yoniso-manasikara.ten-methods-of-wise-reflection",
+    "disciplineId": "wisdom",
+    "title": "วิธีคิดแบบโยนิโสมนสิการ 10 วิธี (Ten Methods of Wise Reflection)",
+    "sourceRef": "content/disciplines/wisdom/lessons/ten-methods-of-wise-reflection.md",
+    "learningObjectives": [
+      "เลือกวิธีคิดที่เข้ากับประเภทของปัญหา",
+      "เลือกปัญหาหนึ่งเรื่องแล้วเทียบผลจากการใช้วิธีสืบสาวเหตุปัจจัยกับวิธีคิดคุณโทษและทางออก"
+    ],
+    "coreConcepts": [
+      "Ten Modes of Yoniso Manasikara (วิธีคิดแบบโยนิโสมนสิการ 10 วิธีตามพุทธธรรม)",
+      "Causal Inquiry vs. Value-Cost-Exit Analysis (วิธีสืบสาวเหตุปัจจัยเทียบวิธีคิดคุณโทษและทางออก)",
+      "Method-to-Problem Fit (การเลือกเครื่องมือคิดให้ตรงธรรมชาติของปัญหา)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องโยนิโสมนสิการ (yoniso-manasikara-wise-attention)"
+    ],
+    "requiredSkills": [
+      "การจับคู่วิธีคิดเชิงโยนิโสมนสิการให้ตรงประเภทปัญหาและเปรียบเทียบมุมมองจากมากกว่าหนึ่งวิธี"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ใช้คู่มือย่อเลือกวิธีคิดตามลักษณะปัญหา เช่น สืบสาวเหตุปัจจัยสำหรับปัญหาซ้ำซาก หรือคิดคุณโทษและทางออกสำหรับการเลือกทางเดิน",
+      "เทียบผลวิเคราะห์จาก 2 วิธีคิดเพื่อลดจุดบอดจากความถนัดเดิม"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "problem-solving",
+      "self-mastery"
+    ],
+    "learningOutcomes": [
+      "อธิบายความต่างในการใช้งานของวิธีคิดแบบโยนิโสมนสิการหลัก ๆ ได้",
+      "เปรียบเทียบมุมมองที่ได้จากการใช้สองวิธีคิดกับปัญหาเดียวกันและเลือกวิธีที่เหมาะสมได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (5,113 อักขระ) ยังไม่ได้แจกแจงครบทั้ง 10 วิธีพร้อมตารางเปรียบเทียบการใช้งานจริงในตัวบท",
+      "frontmatter ไม่มี prerequisites ชี้ไปที่ yoniso-manasikara-wise-attention"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/ten-methods-of-wise-reflection.md §1–§2: กรณีเปรียบเทียบการวิเคราะห์เหตุปัจจัยกับการชั่งคุณโทษและทางออก",
+      "content/disciplines/wisdom/lessons/ten-methods-of-wise-reflection.md §5, §11: เตือนว่าไม่ควรท่องจำชื่อครบ 10 วิธีโดยเลือกใช้ให้ตรงปัญหาไม่ได้"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.yoniso-manasikara.applying-wise-attention-to-daily-decisions",
+    "disciplineId": "wisdom",
+    "title": "ประยุกต์โยนิโสมนสิการกับการตัดสินใจประจำวัน (Applying Wise Attention to Daily Decisions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/applying-wise-attention-to-daily-decisions.md",
+    "learningObjectives": [
+      "ใช้เช็กลิสต์สั้นก่อนตัดสินใจเรื่องที่กระทบงานหรือความสัมพันธ์",
+      "นำกรณีตัดสินใจในสัปดาห์นี้มาตรวจด้วยคำถามสามข้อก่อนเลือก"
+    ],
+    "coreConcepts": [
+      "Pre-Decision Wise Attention Check (การชะลอตรวจข้อเท็จจริง แรงจูงใจ และผลกระทบ)",
+      "Impulse vs. Reflective Choice (การสร้างระยะห่างระหว่างสิ่งเร้าและการตอบสนอง)",
+      "Three-Question Daily Decision Protocol (เช็กลิสต์สั้นที่ใช้ได้จริงภายใต้แรงกดดัน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจหลักโยนิโสมนสิการ (yoniso-manasikara-wise-attention) และวิธีเลือกมุมคิด (ten-methods-of-wise-reflection)"
+    ],
+    "requiredSkills": [
+      "การใช้เช็กลิสต์สั้น 3 ข้อเพื่อชะลอและตรวจสอบการตัดสินใจประจำวันก่อนลงมือ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ใช้การ์ดคำถาม 3 ข้อก่อนตอบอีเมลหรือแชตสำคัญที่กระทบงานและความสัมพันธ์",
+      "บันทึกการตัดสินใจที่ชะลอได้สำเร็จเทียบกับการตอบสนองด้วยอารมณ์ใน Journal"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "execution",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "ประยุกต์เช็กลิสต์ 3 ข้อ (ข้อเท็จจริง / แรงจูงใจ / ผลกระทบระยะยาว) กับการตัดสินใจประจำวันได้จริง",
+      "แยกสถานการณ์ที่ควรชะลอไตร่ตรองออกจากสถานการณ์เร่งด่วนที่ต้องใช้กฎตัดสินใจล่วงหน้าได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,781 อักขระ) ยังไม่มี frontmatter link ไปยัง yoniso-manasikara-wise-attention และ understanding-emotions",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/applying-wise-attention-to-daily-decisions.md §1–§2: กรณีตอบแชตงานด้วยความโกรธเทียบกับการพัก 5 นาที",
+      "content/disciplines/wisdom/lessons/applying-wise-attention-to-daily-decisions.md §5, §11: เตือนว่าการรอเวลาอย่างเดียวไม่ช่วยหากไม่ได้ใช้ตรวจข้อเท็จจริงและแรงจูงใจ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.conditionality-and-causality.idappaccayata-things-arise-from-conditions",
+    "disciplineId": "wisdom",
+    "title": "อิทัปปัจจยตา: สิ่งทั้งหลายเกิดจากเหตุปัจจัย (Idappaccayata: Things Arise from Conditions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/idappaccayata-things-arise-from-conditions.md",
+    "learningObjectives": [
+      "ระบุชุดเงื่อนไขที่สนับสนุนให้ผลลัพธ์เกิดซ้ำ",
+      "แยกปัจจัยอย่างน้อยสามด้านที่ทำให้พฤติกรรมหนึ่งเกิดและคงอยู่"
+    ],
+    "coreConcepts": [
+      "Idappaccayata / Conditionality (อิทัปปัจจยตา — เมื่อสิ่งนี้มี สิ่งนี้จึงมี)",
+      "Multi-Factor Conditions vs. Single Cause (ชุดเงื่อนไขร่วมแทนการหาสาเหตุเดียว)",
+      "Leveraging Modifiable Conditions (การแยกเงื่อนไขที่ปรับแก้ได้เพื่อเปลี่ยนผลลัพธ์)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องการมองเหตุและผล (แนะนำ the-four-noble-truths-as-a-problem-solving-structure หรือ yoniso-manasikara-wise-attention)"
+    ],
+    "requiredSkills": [
+      "การเขียนแผนผังชุดเงื่อนไขร่วมและระบุจุดปรับแก้ที่ทำได้จริง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เขียนแผนผังเงื่อนไข (งาน–การนอน–สภาพแวดล้อม–นิสัย) เมื่อวิเคราะห์ปัญหาสมาธิหรือประสิทธิภาพตก",
+      "ออกแบบการปรับสภาพแวดล้อมแทนการโทษความตั้งใจเพียงอย่างเดียว"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "self-mastery",
+      "problem-solving"
+    ],
+    "learningOutcomes": [
+      "อธิบายหลักอิทัปปัจจยตาในฐานะกรอบมองชุดเงื่อนไขที่ทำงานร่วมกันได้",
+      "จำแนกปัจจัยอย่างน้อย 3 ด้านของพฤติกรรมหรือปัญหาหนึ่งและชี้เงื่อนไขที่ปรับได้ก่อน"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,878 อักขระ) ยังไม่มี frontmatter link ไปยัง dependent-origination, systems-thinking หรือ how-habits-form",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/idappaccayata-things-arise-from-conditions.md §1–§2: กรณีสมาธิหลุดจากหลายเงื่อนไขร่วมกัน (นอนน้อย เสียงดัง เป้าหมายไม่ชัด)",
+      "content/disciplines/wisdom/lessons/idappaccayata-things-arise-from-conditions.md §5, §11: เตือนความเชื่อผิดว่าทุกผลลัพธ์มีสาเหตุเดียว"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.conditionality-and-causality.dependent-origination-as-a-model-of-experience",
+    "disciplineId": "wisdom",
+    "title": "ปฏิจจสมุปบาทในฐานะแบบจำลองของประสบการณ์ (Dependent Origination as a Model of Experience)",
+    "sourceRef": "content/disciplines/wisdom/lessons/dependent-origination-as-a-model-of-experience.md",
+    "learningObjectives": [
+      "ระบุจุดคั่นระหว่างความรู้สึกกับแรงผลักให้ทำตามอารมณ์",
+      "ถอดลำดับประสบการณ์ของเหตุการณ์ที่ทำให้หงุดหงิดออกเป็นขั้นแล้วชี้จุดแทรกแซง"
+    ],
+    "coreConcepts": [
+      "Paticcasamuppada / Dependent Origination as Process Model (ปฏิจจสมุปบาทในฐานะสายโซ่ประสบการณ์)",
+      "Contact → Feeling → Craving/Impulse Chain (ลำดับผัสสะ–เวทนา–ตัณหา–การตอบสนอง)",
+      "Intervention Point Between Feeling and Craving (จุดแทรกแซงก่อนความรู้สึกกลายเป็นแรงผลักอัตโนมัติ)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจหลักอิทัปปัจจยตาว่าสิ่งทั้งหลายเกิดจากเงื่อนไข (แนะนำ idappaccayata-things-arise-from-conditions)"
+    ],
+    "requiredSkills": [
+      "การถอดลำดับเหตุการณ์ทางจิตใจออกเป็นช่วงย่อยและระบุจุดแทรกแซงเชิงปฏิบัติ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "เขียนผังสายโซ่สิ่งเร้า–ความรู้สึก–แรงกระตุ้น–การกระทำ เมื่อเจอคำวิจารณ์หรือเหตุการณ์ที่ทำให้หงุดหงิด",
+      "ฝึกสังเกตเวทนา (สุข/ทุกข์/เฉย) ก่อนที่มันจะลากไปสู่การโต้ตอบอัตโนมัติ"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "understanding-people",
+      "thinking"
+    ],
+    "learningOutcomes": [
+      "แยกความรู้สึกที่เกิดขึ้น (เวทนา) ออกจากแรงผลักให้ตอบสนอง (ตัณหา/อุปาทาน) ในเหตุการณ์จริงได้",
+      "ระบุจุดแทรกแซงที่ตัดวงจรการตอบสนองอัตโนมัติในสถานการณ์ตึงเครียดได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (5,018 อักขระ) ยังไม่มีแผนภาพสายโซ่ผัสสะ–เวทนา–ตัณหา และยังไม่เชื่อมกับ understanding-emotions ใน frontmatter",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/dependent-origination-as-a-model-of-experience.md §1–§2: กรณีได้ยินน้ำเสียงตำหนิแล้วหงุดหงิดก่อนรีบแก้ตัว",
+      "content/disciplines/wisdom/lessons/dependent-origination-as-a-model-of-experience.md §5, §11: แยกว่าความรู้สึกไม่ได้บังคับการกระทำโดยอัตโนมัติเมื่อรู้ทันช่วงต่อ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.conditionality-and-causality.conditionality-and-modern-systems-thinking",
+    "disciplineId": "wisdom",
+    "title": "อิทัปปัจจยตากับการคิดเชิงระบบสมัยใหม่ (Conditionality and Modern Systems Thinking)",
+    "sourceRef": "content/disciplines/wisdom/lessons/conditionality-and-modern-systems-thinking.md",
+    "learningObjectives": [
+      "เทียบจุดร่วมและจุดต่างของสองกรอบอย่างแม่นยำ",
+      "วาดวงจรป้อนกลับของปัญหาหนึ่งเรื่องแล้วระบุว่าแนวคิดใดอธิบายส่วนไหนได้ชัดกว่า"
+    ],
+    "coreConcepts": [
+      "Conditionality vs. Systems Thinking Comparison (จุดร่วมเรื่องความสัมพันธ์อิงอาศัยกับจุดต่างเรื่องเป้าหมายและวิธีวัด)",
+      "Feedback Loops & Delayed Effects (วงจรป้อนกลับและผลกระทบแบบหน่วงเวลา)",
+      "Epistemic Boundary Between Frameworks (การเปรียบเทียบกรอบคิดโดยไม่จับเท่ากันแบบหยาบ)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจหลักอิทัปปัจจยตา (idappaccayata-things-arise-from-conditions) และพื้นฐานวงจรป้อนกลับ (thinking.systems-thinking.stocks-flows-and-feedback-loops)"
+    ],
+    "requiredSkills": [
+      "การเปรียบเทียบกรอบปรัชญาและกรอบระบบสมัยใหม่โดยเคารพขอบเขตและเป้าหมายของแต่ละศาสตร์"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "วาดวงจรป้อนกลับของปัญหาองค์กร (เช่น ตัดงบอบรม → ความผิดพลาดเพิ่ม → แก้เฉพาะหน้า → ไม่มีเวลาอบรม)",
+      "แยกประเด็นที่ควรใช้ตัวแบบเชิงปริมาณออกจากประเด็นที่ต้องอาศัยการพิจารณาแรงจูงใจและคุณค่าภายใน"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "problem-solving",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "อธิบายจุดร่วมเรื่องการพึ่งพาเหตุปัจจัยและจุดต่างด้านจุดหมาย–เครื่องมือวัดระหว่างอิทัปปัจจยตากับ Systems Thinking ได้",
+      "วาดวงจรป้อนกลับและระบุว่าส่วนใดใช้กรอบระบบอธิบายและส่วนใดใช้กรอบเหตุปัจจัยภายในอธิบายได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 ทั้งที่เป็นบทบูรณาการข้ามศาสตร์ระดับ L4",
+      "frontmatter ไม่มี prerequisites/relatedLessons ชี้ไปยัง idappaccayata และ stocks-flows-and-feedback-loops"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/conditionality-and-modern-systems-thinking.md §1–§2: กรณีตัดงบอบรมทำให้เกิดวงจรผิดพลาดและแก้ปัญหาเฉพาะหน้าซ้ำ",
+      "content/disciplines/wisdom/lessons/conditionality-and-modern-systems-thinking.md §5, §11: เตือนไม่ให้สรุปว่าสองกรอบคือสิ่งเดียวกันทั้งหมดเพราะต่างกันที่เป้าหมายและวิธีวัด"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.human-suffering.pain-and-suffering-an-important-distinction",
+    "disciplineId": "wisdom",
+    "title": "ความเจ็บปวดกับความทุกข์: ความต่างที่สำคัญ (Pain and Suffering: An Important Distinction)",
+    "sourceRef": "content/disciplines/wisdom/lessons/pain-and-suffering-an-important-distinction.md",
+    "learningObjectives": [
+      "แยกความเสียหายจริงออกจากการขยายความในใจ",
+      "บันทึกเหตุการณ์ที่ไม่พึงประสงค์หนึ่งครั้งโดยแยกส่วนข้อเท็จจริงออกจากเรื่องเล่าที่เติมเพิ่ม"
+    ],
+    "coreConcepts": [
+      "First Arrow vs. Second Arrow (ลูกศรดอกแรกคือความเจ็บปวด/ความสูญเสียจริง ลูกศรดอกสองคือเรื่องเล่าและการดิ้นรนที่เติมเพิ่ม)",
+      "Fact vs. Catastrophic Narrative (การแยกเหตุการณ์จริงออกจากการขยายความ)",
+      "Non-Denial Emotional Clarity (การรับรู้ความเจ็บปวดจริงโดยไม่ลดทอนและไม่ซ้ำเติมตนเอง)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเบื้องต้นเรื่องการสังเกตอารมณ์หรืออริยสัจ 4 (แนะนำ the-four-noble-truths-as-a-problem-solving-structure)"
+    ],
+    "requiredSkills": [
+      "การเขียนแยกข้อเท็จจริงของความเสียหายออกจากเรื่องเล่าซ้ำเติมตนเอง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เขียนบันทึก 2 ช่อง (ข้อเท็จจริงของเหตุการณ์ / เรื่องเล่าที่ใจเติมเพิ่ม) หลังเผชิญความผิดพลาดหรือความสูญเสีย",
+      "ลดความทุกข์ซ้ำซ้อนโดยยังคงดูแลและจัดการปัญหาจริงอย่างเหมาะสม"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "adaptation",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "แยกความเจ็บปวดหรือความเสียหายตามจริงออกจากความทุกข์ที่เกิดจากการตีความซ้ำเติมได้",
+      "ใช้แนวคิดนี้จัดการตนเองโดยไม่กลายเป็นการเพิกเฉยต่อความเจ็บปวดจริงของตนหรือผู้อื่นได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,718 อักขระ) ยังไม่มีการอ้างอิงสัลลัตถสูตร (Sallatha Sutta) โดยตรงในตัวบทและขาด frontmatter link ไปยัง cognitive-reappraisal",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/pain-and-suffering-an-important-distinction.md §1–§2: กรณีข้อเสนอถูกปฏิเสธ (ลูกศรดอกแรก) กับความคิดว่าตนไร้ความสามารถตลอดไป (ลูกศรดอกสอง)",
+      "content/disciplines/wisdom/lessons/pain-and-suffering-an-important-distinction.md §5, §11: เตือนไม่ให้ใช้แนวคิดนี้ปฏิเสธหรือดูเบาความเจ็บปวดจริง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.human-suffering.perspectives-on-suffering-across-traditions",
+    "disciplineId": "wisdom",
+    "title": "มุมมองต่อความทุกข์จากหลายสำนักคิด (Perspectives on Suffering Across Traditions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/perspectives-on-suffering-across-traditions.md",
+    "learningObjectives": [
+      "เปรียบเทียบแนวทางรับมือความทุกข์อย่างเคารพบริบทของแต่ละสำนัก",
+      "เลือกปัญหาหนึ่งเรื่องแล้วเทียบมุมมองแบบพุทธ สโตอิก และจิตวิทยาสมัยใหม่"
+    ],
+    "coreConcepts": [
+      "Comparative Traditions on Suffering (พุทธ: รู้ทันเหตุและการยึดติด / สโตอิก: แยกสิ่งที่ควบคุมได้ / จิตวิทยา: ปรับการตีความและพฤติกรรม)",
+      "Contextual Respect in Comparative Philosophy (การเปรียบเทียบโดยไม่บังคับให้ทุกสำนักพูดเหมือนกัน)",
+      "Multi-Lens Coping Selection (การเลือกแนวทางรับมือให้ตรงธรรมชาติของปัญหา)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องความเจ็บปวดกับความทุกข์ (pain-and-suffering-an-important-distinction) และแนวคิดสโตอิกเรื่องสิ่งที่ควบคุมได้ (the-dichotomy-of-control)"
+    ],
+    "requiredSkills": [
+      "การเปรียบเทียบกรอบปรัชญาและจิตวิทยาหลายสำนักบนปัญหาเดียวกันพร้อมระบุข้อจำกัดของแต่ละกรอบ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 32,
+    "practicalApplications": [
+      "สร้างตารางเทียบ 3 มุมมอง (พุทธ / สโตอิก / จิตวิทยา) สำหรับภาวะสูญเสียหรือความเครียดเรื้อรัง",
+      "เลือกแนวทางรับมือที่เหมาะกับสถานการณ์แทนการยึดคำแนะนำเดียวกับทุกปัญหา"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "adaptation",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "เปรียบเทียบสมมติฐานและวิธีปฏิบัติต่อความทุกข์ของพุทธ สโตอิก และจิตวิทยาสมัยใหม่ได้อย่างเคารพบริบท",
+      "เลือกและผสานมุมมองที่เหมาะสมกับสถานการณ์จริงโดยระบุขอบเขตของแต่ละแนวทางได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,933 อักขระ) ยังไม่มีตารางเปรียบเทียบจุดร่วม–จุดต่าง–ข้อจำกัดของ 3 สำนักอย่างชัดเจน",
+      "frontmatter ไม่มี prerequisites/relatedLessons"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/perspectives-on-suffering-across-traditions.md §1–§2: กรณีความสูญเสียและการเทียบแนวทางรับมือของพุทธ สโตอิก และจิตวิทยา",
+      "content/disciplines/wisdom/lessons/perspectives-on-suffering-across-traditions.md §5, §11: เตือนว่าแต่ละสำนักไม่ได้สอนเหมือนกันทั้งหมดและมีรากฐานคำอธิบายต่างกัน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.stoicism.the-dichotomy-of-control",
+    "disciplineId": "wisdom",
+    "title": "สิ่งที่ควบคุมได้และควบคุมไม่ได้ (The Dichotomy of Control)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md",
+    "learningObjectives": [
+      "ย้ายพลังงานไปสู่การกระทำและการตัดสินใจที่ตนคุมได้",
+      "แยกองค์ประกอบของเป้าหมายสำคัญหนึ่งข้อออกเป็นส่วนที่คุมได้และคุมไม่ได้"
+    ],
+    "coreConcepts": [
+      "Dichotomy of Control (การแยกสิ่งที่อยู่ในอำนาจควบคุมของตนออกจากสิ่งที่อยู่นอกอำนาจ)",
+      "Process Focus vs. Outcome Fixation (การทุ่มพลังงานที่การเตรียมการและการเลือกแทนการกังวลกับผลลัพธ์ภายนอก)",
+      "Active Acceptance Without Passivity (การยอมรับสิ่งนอกการควบคุมโดยไม่ยอมแพ้ต่อส่วนที่ปรับปรุงได้)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่ต้องมีบทเรียนบังคับก่อน (Entry-level Stoicism)"
+    ],
+    "requiredSkills": [
+      "การจำแนกองค์ประกอบของสถานการณ์ตึงเครียดออกเป็นส่วนที่คุมได้ ส่วนที่อิทธิพลได้ และส่วนที่คุมไม่ได้"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เขียนตาราง 2 ช่องก่อนการสัมภาษณ์งาน การนำเสนอ หรือการแข่งขัน เพื่อโฟกัสแผนการฝึกและการเตรียมตัว",
+      "ลดความวิตกกังวลที่สูญเปล่ากับปฏิกิริยาผู้อื่นหรือสภาพอากาศ/ตลาดที่ควบคุมไม่ได้"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "execution",
+      "adaptation"
+    ],
+    "learningOutcomes": [
+      "แยกองค์ประกอบที่คุมได้ออกจากส่วนที่คุมไม่ได้ในเป้าหมายจริงได้ชัดเจน",
+      "อธิบายได้ว่าการแยกสิ่งที่คุมได้ไม่เท่ากับการนิ่งเฉยต่อความอยุติธรรมหรือปัญหาเชิงโครงสร้าง"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,608 อักขระ) ยังไม่กล่าวถึง Trichotomy of Control (ส่วนที่มีอิทธิพลบางส่วน) และยังไม่มี frontmatter link ไปยัง outcome-performance-and-process-goals",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §1–§2: กรณีเตรียมสัมภาษณ์งาน — คุมการเตรียมตัวได้แต่คุมกรรมการไม่ได้",
+      "content/disciplines/wisdom/lessons/the-dichotomy-of-control.md §5, §11: เตือนว่าหลักนี้ไม่ได้สอนให้ยอมจำนนต่อทุกความไม่เป็นธรรม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.stoicism.the-four-stoic-virtues",
+    "disciplineId": "wisdom",
+    "title": "คุณธรรมสี่ประการของสโตอิก (The Four Stoic Virtues)",
+    "sourceRef": "content/disciplines/wisdom/lessons/the-four-stoic-virtues.md",
+    "learningObjectives": [
+      "ใช้คุณธรรมสี่ประการเป็นเกณฑ์ตรวจการตัดสินใจ",
+      "วิเคราะห์ทางเลือกยากหนึ่งกรณีผ่านปัญญา ความกล้าหาญ ความยุติธรรม และความพอประมาณ"
+    ],
+    "coreConcepts": [
+      "Wisdom / Prudence (ปัญญา — แยกแยะสิ่งที่ควรทำและไม่ควรทำ)",
+      "Courage (ความกล้าหาญ — ยืนหยัดในสิ่งที่ถูกแม้มีความเสี่ยง)",
+      "Justice (ความยุติธรรม — ความรับผิดชอบและความเป็นธรรมต่อผู้อื่น)",
+      "Temperance / Moderation (ความพอประมาณ — การยับยั้งชั่งใจไม่เกินขอบเขต)",
+      "Unity of Virtues (การทำงานร่วมกันของคุณธรรมทั้งสี่เพื่อถ่วงดุลกัน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องสโตอิกและสิ่งที่อยู่ในอำนาจควบคุม (แนะนำ the-dichotomy-of-control)"
+    ],
+    "requiredSkills": [
+      "การใช้กรอบคุณธรรมสี่ด้านตรวจทานการตัดสินใจยากอย่างสมดุล"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "ตรวจทานการตัดสินใจสำคัญในงาน เช่น การรายงานข้อผิดพลาดของทีม ผ่านทั้ง 4 ด้าน (ปัญญา กล้าหาญ ยุติธรรม พอประมาณ)",
+      "ป้องกันการอ้างความกล้าหาญจนขาดปัญญาหรืออ้างความพอประมาณเพื่อหนีความรับผิดชอบ"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "self-mastery",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "อธิบายบทบาทและการถ่วงดุลกันของคุณธรรมสโตอิกทั้งสี่ประการได้",
+      "ประเมินทางเลือกยากหนึ่งกรณีด้วยกรอบคุณธรรมทั้งสี่โดยไม่แยกใช้เพียงข้อเดียวได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,665 อักขระ) ยังไม่มี frontmatter link ไปยัง consequentialism-deontology-and-virtue-ethics และ integrity-and-ethical-leadership",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/the-four-stoic-virtues.md §1–§2: กรณีพบข้อผิดพลาดในรายงานก่อนส่งและการชั่งด้วยคุณธรรมทั้งสี่",
+      "content/disciplines/wisdom/lessons/the-four-stoic-virtues.md §5, §11: เตือนว่าความกล้าหาญโดยไม่ใช้ปัญญาและความยุติธรรมอาจกลายเป็นความบุ่มบ่าม"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.stoicism.stoic-practices-premeditation-view-from-above-evening-review",
+    "disciplineId": "wisdom",
+    "title": "แบบฝึกสโตอิก: การคาดการณ์ล่วงหน้า มุมมองจากเบื้องบน และการทบทวนยามค่ำ (Stoic Practices: Premeditation, View from Above, Evening Review)",
+    "sourceRef": "content/disciplines/wisdom/lessons/stoic-practices-premeditation-view-from-above-evening-review.md",
+    "learningObjectives": [
+      "เลือกแบบฝึกสโตอิกให้เหมาะกับจังหวะก่อน ระหว่าง และหลังเหตุการณ์",
+      "ทดลองใช้การคาดการณ์อุปสรรคและการทบทวนยามค่ำกับวันทำงานจริงหนึ่งวัน"
+    ],
+    "coreConcepts": [
+      "Premeditatio Malorum (การคาดการณ์อุปสรรคล่วงหน้าเพื่อเตรียมแผนรับมือ)",
+      "View from Above (การถอยมุมมองออกกว้างเพื่อลดการขยายปัญหาเกินจริง)",
+      "Evening Review (การทบทวนยามค่ำอย่างตรงไปตรงมา: ทำดีอะไร พลาดอะไร ปรับอย่างไร)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องสิ่งที่ควบคุมได้ (the-dichotomy-of-control) และคุณธรรมสี่ประการ (the-four-stoic-virtues)"
+    ],
+    "requiredSkills": [
+      "การออกแบบวงจรฝึกประจำวัน 3 จังหวะ (ก่อนเริ่ม–ระหว่างวัน–หลังจบวัน) โดยไม่กลายเป็นการกังวลหรือตำหนิตัวเองซ้ำ"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ใช้เช็กลิสต์ 3 จังหวะ (เช้า: คาดการณ์อุปสรรค 1 ข้อ + แผนสำรอง / ระหว่างวัน: ถอยมุมมอง / ค่ำ: ทบทวน 3 คำถาม) ใน Daily Planner และ Journal",
+      "เตรียมแผนสำรองก่อนวันทำงานสำคัญโดยไม่วิตกกังวลล่วงหน้าเกินเหตุ"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "execution",
+      "adaptation"
+    ],
+    "learningOutcomes": [
+      "เลือกใช้แบบฝึกสโตอิกทั้งสามให้ตรงกับจังหวะก่อน ระหว่าง และหลังเหตุการณ์ได้",
+      "แยกการคาดการณ์อุปสรรคเพื่อเตรียมการออกจากการครุ่นคิดวิตกกังวลได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,968 อักขระ) ยังไม่มี frontmatter link ไปยัง if-then-planning (premeditation + plan) และ cognitive-reappraisal",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/stoic-practices-premeditation-view-from-above-evening-review.md §1–§2: กรณีเตรียมรับมือการซักถามที่ยากและทบทวนหลังจบงาน",
+      "content/disciplines/wisdom/lessons/stoic-practices-premeditation-view-from-above-evening-review.md §5, §11: เตือนว่า premeditation ต้องจบที่แผนรับมือ ไม่ใช่ความกังวลลอย ๆ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.stoicism.stoicism-and-cognitive-behavioral-therapy",
+    "disciplineId": "wisdom",
+    "title": "สโตอิกกับการบำบัดความคิดและพฤติกรรม (CBT) (Stoicism and Cognitive Behavioral Therapy)",
+    "sourceRef": "content/disciplines/wisdom/lessons/stoicism-and-cognitive-behavioral-therapy.md",
+    "learningObjectives": [
+      "แยกส่วนที่ปรัชญาสโตอิกช่วยได้ออกจากขอบเขตการดูแลทางคลินิก",
+      "เปรียบเทียบการบันทึกความคิดอัตโนมัติใน CBT กับการตรวจการตีความแบบสโตอิก"
+    ],
+    "coreConcepts": [
+      "Shared Cognitive Mediation Premise (จุดร่วมว่าความทุกข์เชื่อมโยงกับการตีความเหตุการณ์ ไม่ใช่เหตุการณ์ลำพัง)",
+      "Philosophical Discipline vs. Clinical Evidence-Based Therapy (จุดต่างเรื่องมาตรฐานการวิจัยคลินิก การวินิจฉัย และขอบเขตผู้เชี่ยวชาญ)",
+      "Safe Referral Boundaries (ขอบเขตที่ต้องพึ่งการดูแลทางคลินิกแทนการฝึกปรัชญาด้วยตนเอง)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องสโตอิก (the-dichotomy-of-control) และกลไกการตีความอารมณ์ (self-mastery.emotional-regulation.understanding-emotions)"
+    ],
+    "requiredSkills": [
+      "การเปรียบเทียบการตรวจการตีความแบบสโตอิกกับ Thought Record ของ CBT พร้อมระบุขอบเขตความปลอดภัยทางคลินิก"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ใช้ตารางตรวจความคิดอัตโนมัติเพื่อแยกเหตุการณ์ การตีความ และหลักฐานประกอบในชีวิตประจำวัน",
+      "ประเมินขอบเขตอาการทางจิตใจเพื่อแยกกรณีที่ฝึกปรัชญาเองได้ออกจากกรณีที่ควรพบผู้เชี่ยวชาญทางคลินิก"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "thinking",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "อธิบายจุดร่วมทางความคิดและจุดต่างด้านระเบียบวิธี–ขอบเขตการดูแลระหว่างสโตอิกกับ CBT ได้แม่นยำ",
+      "ระบุสัญญาณและขอบเขตที่ไม่ควรใช้ปรัชญาสโตอิกทดแทนการรักษาทางคลินิกได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 ทั้งที่เป็นบทเปรียบเทียบระดับ L4 ที่มีความละเอียดอ่อนทางคลินิก",
+      "frontmatter ไม่มี relatedLessons ไปยัง cognitive-reappraisal และ understanding-emotions"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/stoicism-and-cognitive-behavioral-therapy.md §1–§2: กรณีการตรวจความคิดอัตโนมัติใน CBT เทียบคติเอพิกเตตุส",
+      "content/disciplines/wisdom/lessons/stoicism-and-cognitive-behavioral-therapy.md §5, §11: เตือนชัดว่าสโตอิกไม่ได้ทดแทนการบำบัดทางคลินิกที่มีหลักฐานรองรับ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.ethics.why-ethics-matters",
+    "disciplineId": "wisdom",
+    "title": "ทำไมจริยศาสตร์จึงสำคัญ (Why Ethics Matters)",
+    "sourceRef": "content/disciplines/wisdom/lessons/why-ethics-matters.md",
+    "learningObjectives": [
+      "แยกประเด็นกฎหมายออกจากประเด็นจริยธรรม",
+      "วิเคราะห์การกระทำที่ถูกกฎหมายหนึ่งอย่างแต่ยังมีคำถามด้านความเป็นธรรมหรือความเสียหาย"
+    ],
+    "coreConcepts": [
+      "Law vs. Ethics Distinction (ความต่างระหว่างความชอบด้วยกฎหมายกับความเหมาะสมทางจริยธรรม)",
+      "Externalized Harm & Fairness (ความเสียหายต่อผู้อื่นและคำถามเรื่องความเป็นธรรมที่กฎหมายครอบคลุมไม่หมด)",
+      "Long-Term Trust as Ethical Infrastructure (ความไว้วางใจระยะยาวในความสัมพันธ์และองค์กร)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่ต้องมีบทเรียนบังคับก่อน (Entry-level Ethics)"
+    ],
+    "requiredSkills": [
+      "การตรวจสอบผลกระทบต่อผู้เกี่ยวข้องนอกเหนือจากเกณฑ์ความถูกกฎหมายขั้นต่ำ"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "เพิ่มขั้นตอนตรวจผลกระทบต่อผู้ใช้และผู้เสียประโยชน์ก่อนออกเงื่อนไขบริการหรือสัญญาที่ 'ถูกกฎหมายแต่เอาเปรียบ'",
+      "สร้างมาตรฐานการตัดสินใจที่รักษาความไว้วางใจระยะยาวของทีมและองค์กร"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "strategy",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "อธิบายเหตุผลที่ความถูกต้องตามกฎหมายไม่เพียงพอจะรับประกันความถูกต้องทางจริยธรรมได้",
+      "ระบุผู้ได้รับผลกระทบและต้นทุนความไว้วางใจในกรณีที่ถูกกฎหมายแต่เป็นปัญหาจริยธรรมได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,574 อักขระ) ยังไม่มี frontmatter link ไปยัง consequentialism-deontology-and-virtue-ethics และ ethical-leadership",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/why-ethics-matters.md §1–§2: กรณีเขียนเงื่อนไขยกเลิกบริการตัวเล็กเพื่อลดการยกเลิกแม้ไม่ผิดกฎหมาย",
+      "content/disciplines/wisdom/lessons/why-ethics-matters.md §5, §11: เตือนข้ออ้างว่าไม่ผิดกฎหมายก็ถือว่าเหมาะสมแล้ว"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.ethics.consequentialism-deontology-and-virtue-ethics",
+    "disciplineId": "wisdom",
+    "title": "ผลนิยม หน้าที่นิยม และจริยศาสตร์คุณธรรม (Consequentialism, Deontology, and Virtue Ethics)",
+    "sourceRef": "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md",
+    "learningObjectives": [
+      "วิเคราะห์สถานการณ์เดียวกันผ่านสามกรอบจริยศาสตร์",
+      "เทียบเหตุผลของทั้งสามกรอบต่อการตัดสินใจเปิดเผยข้อมูลลูกค้าในกรณีฉุกเฉิน"
+    ],
+    "coreConcepts": [
+      "Consequentialism (ผลนิยม — ประเมินจากผลรวมของประโยชน์และความเสียหาย)",
+      "Deontology (หน้าที่นิยม — ประเมินจากหน้าที่ สิทธิ และกฎที่ไม่ควรละเมิด)",
+      "Virtue Ethics (จริยศาสตร์คุณธรรม — ประเมินจากอุปนิสัยและคุณธรรมของผู้กระทำ)",
+      "Multi-Framework Ethical Triangulation (การใช้สามกรอบร่วมกันเพื่อเปิดเผยจุดบอด)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเบื้องต้นว่าเหตุใดจริยศาสตร์จึงจำเป็นนอกเหนือจากกฎหมาย (แนะนำ why-ethics-matters)"
+    ],
+    "requiredSkills": [
+      "การวิเคราะห์กรณีเดียวผ่านเลนส์ผลลัพธ์ หน้าที่ และคุณธรรมเพื่อเปรียบเทียบจุดเน้นและจุดอ่อน"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ใช้ตาราง 3 เลนส์จริยศาสตร์ก่อนตัดสินใจเรื่องที่อ่อนไหว เช่น การเปิดเผยข้อมูล การลดต้นทุน หรือการจัดสรรทรัพยากรจำกัด",
+      "ระบุว่าความขัดแย้งในทีมเกิดจากการใช้กรอบจริยศาสตร์คนละกรอบหรือไม่"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "thinking",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "แยกจุดเน้นสำคัญของผลนิยม หน้าที่นิยม และจริยศาสตร์คุณธรรมได้ชัดเจน",
+      "เทียบเหตุผลและข้อจำกัดของทั้งสามกรอบบนกรณีปัญหาจริงได้โดยไม่ยึดกรอบเดียวแบบตายตัว"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,873 อักขระ) ยังไม่มีตารางเปรียบเทียบนักคิดหลัก/คำถามนำ/จุดเสี่ยงของทั้ง 3 สำนัก",
+      "frontmatter ไม่มี prerequisites/relatedLessons"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md §1–§2: กรณีเปิดเผยข้อมูลผู้ใช้บางส่วนเพื่อหยุดการฉ้อโกง",
+      "content/disciplines/wisdom/lessons/consequentialism-deontology-and-virtue-ethics.md §5, §11: ชี้ว่าไม่มีกรอบเดียวที่ตอบได้ครบทุกกรณีโดยไม่เกิดจุดบอด"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.ethics.applied-ethics-working-through-real-cases",
+    "disciplineId": "wisdom",
+    "title": "จริยศาสตร์ประยุกต์: วิเคราะห์กรณีจริง (Applied Ethics: Working Through Real Cases)",
+    "sourceRef": "content/disciplines/wisdom/lessons/applied-ethics-working-through-real-cases.md",
+    "learningObjectives": [
+      "วางขั้นตอนวิเคราะห์กรณีจริยธรรมโดยครบผู้มีส่วนได้ส่วนเสีย",
+      "ทำแผนผังผู้ได้รับผลกระทบและทางเลือกทดแทนของกรณีจริงหนึ่งกรณี"
+    ],
+    "coreConcepts": [
+      "Stakeholder Mapping (การระบุผู้มีส่วนได้ส่วนเสียทั้งทางตรงและทางอ้อม)",
+      "Fact-Before-Judgment Protocol (การตรวจข้อเท็จจริงและทางเลือกทดแทนก่อนตัดสิน)",
+      "Mitigation & Accountability Design (การออกแบบมาตรการลดผลกระทบและช่องทางเยียวยา)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจกรอบจริยศาสตร์ 3 สำนัก (แนะนำ consequentialism-deontology-and-virtue-ethics)"
+    ],
+    "requiredSkills": [
+      "การทำ Stakeholder Analysis และออกแบบทางเลือกทดแทนเพื่อลดความเสียหายต่อกลุ่มเปราะบาง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 32,
+    "practicalApplications": [
+      "ประเมินผลกระทบก่อนนำระบบอัตโนมัติ นโยบายราคา หรือนโยบายข้อมูลใหม่มาใช้จริง",
+      "สร้างแบบฟอร์มตรวจผู้มีส่วนได้ส่วนเสียและทางเลือกเยียวยาสำหรับทีมผลิตภัณฑ์หรือบริหาร"
+    ],
+    "relatedDisciplineIds": [
+      "problem-solving",
+      "leadership",
+      "intelligence-augmentation"
+    ],
+    "learningOutcomes": [
+      "วิเคราะห์กรณีจริยธรรมจริงอย่างเป็นขั้นตอนตั้งแต่ข้อเท็จจริง ผู้ได้รับผลกระทบ กรอบเหตุผล ไปจนถึงทางเลือกทดแทนได้",
+      "ตรวจจับกลุ่มเปราะบางที่มักถูกมองข้ามในการตัดสินใจเชิงนโยบายหรือผลิตภัณฑ์ได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,814 อักขระ) ยังไม่มี frontmatter link ไปยัง consequentialism-deontology-and-virtue-ethics และ ethical-checks-before-important-decisions",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/applied-ethics-working-through-real-cases.md §1–§2: กรณีใช้ระบบจองคิวออนไลน์ล้วนที่อาจกีดกันผู้ไม่มีสมาร์ตโฟน",
+      "content/disciplines/wisdom/lessons/applied-ethics-working-through-real-cases.md §5, §11: เตือนไม่ให้ดูเฉพาะประโยชน์เฉลี่ยจนละเลยกลุ่มที่ได้รับผลกระทบหนัก"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.moral-reasoning.moral-intuitions-and-moral-arguments",
+    "disciplineId": "wisdom",
+    "title": "สัญชาตญาณทางศีลธรรมกับการให้เหตุผลทางศีลธรรม (Moral Intuitions and Moral Arguments)",
+    "sourceRef": "content/disciplines/wisdom/lessons/moral-intuitions-and-moral-arguments.md",
+    "learningObjectives": [
+      "แยกความรู้สึกถูกผิดทันทีออกจากเหตุผลที่ตรวจสอบได้",
+      "ตรวจสอบสัญชาตญาณทางศีลธรรมหนึ่งข้อของตนด้วยกรณีเทียบเคียงที่เปลี่ยนตัวละคร"
+    ],
+    "coreConcepts": [
+      "Moral Intuition vs. Moral Reasoning (ความรู้สึกถูกผิดฉับพลันกับเหตุผลที่อธิบายและตรวจสอบได้)",
+      "Post-Hoc Rationalization Risk (ความเสี่ยงของการแต่งเหตุผลตามหลังความรู้สึก)",
+      "Reflective Equilibrium (การปรับเทียบไปมาระหว่างสัญชาตญาณกับหลักการทั่วไป)",
+      "Role-Reversal / Consistency Test (การทดสอบความสม่ำเสมอเมื่อเปลี่ยนตัวละคร)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องโครงสร้างข้ออ้างเหตุผล (แนะนำ arguments-premises-and-conclusions หรือ why-ethics-matters)"
+    ],
+    "requiredSkills": [
+      "การทดสอบความสม่ำเสมอของสัญชาตญาณทางศีลธรรมด้วยการเปลี่ยนตัวละครหรือกลุ่มอ้างอิง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ตรวจเช็กอคติพวกพ้องเมื่อรู้สึกโกรธหรือเห็นใจต่อข่าวและกรณีขัดแย้งในที่ทำงาน",
+      "ใช้คำถามทดสอบ 'ถ้าเปลี่ยนฝ่ายเป็นคนใกล้ตัว เรายังใช้เหตุผลเดิมหรือไม่' ก่อนตัดสินผู้อื่น"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "self-mastery",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "แยกความรู้สึกถูกผิดฉับพลันออกจากเหตุผลทางศีลธรรมที่ตรวจสอบความสม่ำเสมอได้",
+      "ใช้การสลับตัวละครและหลักสมดุลเชิงไตร่ตรองตรวจสอบอคติในข้อตัดสินทางศีลธรรมของตนเองได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,739 อักขระ) ยังไม่มี frontmatter link ไปยัง system-1-and-system-2 และ resolving-moral-dilemmas",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/moral-intuitions-and-moral-arguments.md §1–§2: กรณีความรู้สึกไม่สบายใจต่อการแซงคิวและการตรวจด้วยกรณีเทียบเคียง",
+      "content/disciplines/wisdom/lessons/moral-intuitions-and-moral-arguments.md §5, §11: เตือนว่าความรู้สึกแรงไม่เท่ากับความถูกต้องและต้องเทียบกับหลักการที่สม่ำเสมอ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.moral-reasoning.resolving-moral-dilemmas",
+    "disciplineId": "wisdom",
+    "title": "การคลี่คลายทางสองแพร่งทางศีลธรรม (Resolving Moral Dilemmas)",
+    "sourceRef": "content/disciplines/wisdom/lessons/resolving-moral-dilemmas.md",
+    "learningObjectives": [
+      "หาทางเลือกที่ลดความเสียหายโดยไม่แสร้งว่าไม่มีต้นทุน",
+      "แจกแจงคุณค่าที่ขัดกันในทางสองแพร่งหนึ่งกรณีแล้วเสนอทางเลือกที่สามพร้อมเหตุผล"
+    ],
+    "coreConcepts": [
+      "Genuine Moral Dilemmas (ภาวะที่คุณค่าหรือหน้าที่สองอย่างขัดกันจริงและทุกทางเลือกมีต้นทุน)",
+      "False Binary Breaking (การตรวจสอบว่ามีทางเลือกที่สามหรือการจัดการลำดับเวลาได้หรือไม่)",
+      "Moral Residue & Transparent Repair (การยอมรับต้นทุนที่เหลืออยู่และการเยียวยาอย่างโปร่งใส)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจกรอบจริยศาสตร์ 3 สำนัก (consequentialism-deontology-and-virtue-ethics) และการตรวจเหตุผลทางศีลธรรม (moral-intuitions-and-moral-arguments)"
+    ],
+    "requiredSkills": [
+      "การแจกแจงคุณค่าที่ขัดกัน การหาทางเลือกที่สาม และการจัดทำแผนชดเชยความเสียหายที่หลีกเลี่ยงไม่ได้"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 32,
+    "practicalApplications": [
+      "คลี่คลายทางสองแพร่งในงานบริหาร เช่น การรักษาความลับเพื่อนร่วมงานเทียบกับการปกป้องทีมจากความเสี่ยง",
+      "สื่อสารการตัดสินใจที่เจ็บปวดอย่างโปร่งใสพร้อมระบุมาตรการลดผลกระทบ"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "problem-solving",
+      "strategy"
+    ],
+    "learningOutcomes": [
+      "ระบุคุณค่าที่ขัดกันและตรวจหาทางเลือกที่สามก่อนยอมรับกรอบสองขั้วได้",
+      "เลือกทางออกที่อธิบายเหตุผลและวางแผนเยียวยาต้นทุนที่หลีกเลี่ยงไม่ได้ได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,887 อักขระ) ยังไม่มี frontmatter link ไปยัง ethics-under-uncertainty-and-conflicting-duties และ opportunity-cost-and-trade-offs",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/resolving-moral-dilemmas.md §1–§2: กรณีรู้ความลับเพื่อนร่วมงานที่อาจกระทบความปลอดภัยหรือทีม",
+      "content/disciplines/wisdom/lessons/resolving-moral-dilemmas.md §5, §11: เตือนไม่ให้หลอกตัวเองว่ามีทางออกที่ไม่มีใครเสียอะไรเลยเมื่อความขัดแย้งเป็นเรื่องจริง"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.decision-ethics.ethical-checks-before-important-decisions",
+    "disciplineId": "wisdom",
+    "title": "การตรวจสอบเชิงจริยธรรมก่อนการตัดสินใจสำคัญ (Ethical Checks Before Important Decisions)",
+    "sourceRef": "content/disciplines/wisdom/lessons/ethical-checks-before-important-decisions.md",
+    "learningObjectives": [
+      "ใช้ชุดคำถามตรวจจริยธรรมก่อนอนุมัติหรือลงมือ",
+      "ตรวจแผนตัดสินใจสำคัญหนึ่งเรื่องด้วยเกณฑ์ความโปร่งใส การสลับบทบาท และผลระยะยาว"
+    ],
+    "coreConcepts": [
+      "Pre-Decision Ethical Checklist (ชุดคำถามตรวจจริยธรรมก่อนลงมือจริง)",
+      "Transparency / Publicity Test (เกณฑ์ความโปร่งใสหากต้องอธิบายต่อสาธารณะหรือผู้รับผล)",
+      "Role-Reversal Test (เกณฑ์การสลับบทบาทเป็นผู้ได้รับผลกระทบ)",
+      "Long-Term & Systemic Impact Check (การประเมินผลระยะยาวหากทุกคนทำแบบเดียวกัน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจกรอบจริยศาสตร์ประยุกต์ (แนะนำ applied-ethics-working-through-real-cases หรือ consequentialism-deontology-and-virtue-ethics)"
+    ],
+    "requiredSkills": [
+      "การบูรณาการรายการตรวจจริยธรรมเข้ากับขั้นตอนอนุมัติงานจริงโดยไม่ปล่อยให้กลายเป็นพิธีกรรม"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "แทรกรายการตรวจ 4 ข้อ (ความโปร่งใส / สลับบทบาท / ผลต่อกลุ่มเปราะบาง / ผลระยะยาว) ก่อนอนุมัติสัญญา โปรโมชัน หรือฟีเจอร์ใหม่",
+      "ใช้ร่วมกับผู้เห็นต่างหรือผู้แทนกลุ่มได้รับผลกระทบเพื่อลดจุดบอดของเจ้าของแผน"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "strategy",
+      "execution"
+    ],
+    "learningOutcomes": [
+      "ตรวจแผนตัดสินใจสำคัญด้วยเกณฑ์ความโปร่งใส การสลับบทบาท และผลระยะยาวได้",
+      "ออกแบบกลไกตรวจทานร่วมกับผู้อื่นเพื่อไม่ให้เช็กลิสต์กลายเป็นเพียงการติ๊กผ่านตามพิธี"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,681 อักขระ) ยังไม่มี frontmatter link ไปยัง leadership.ethical-leadership.integrity-and-ethical-leadership",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/ethical-checks-before-important-decisions.md §1–§2: กรณีปรับเงื่อนไขบริการเร่งด่วนเพื่อให้ยอดไตรมาสผ่าน",
+      "content/disciplines/wisdom/lessons/ethical-checks-before-important-decisions.md §5, §11: เตือนว่าเช็กลิสต์ที่ใช้เองคนเดียวอาจกลายเป็นการให้เหตุผลเข้าข้างตน"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.decision-ethics.ethics-under-uncertainty-and-conflicting-duties",
+    "disciplineId": "wisdom",
+    "title": "จริยธรรมภายใต้ความไม่แน่นอนและหน้าที่ที่ขัดกัน (Ethics Under Uncertainty and Conflicting Duties)",
+    "sourceRef": "content/disciplines/wisdom/lessons/ethics-under-uncertainty-and-conflicting-duties.md",
+    "learningObjectives": [
+      "ตัดสินใจอย่างรับผิดชอบเมื่อข้อมูลไม่ครบและหน้าที่ขัดกัน",
+      "ออกแบบแผนตัดสินใจที่มีจุดทบทวนและมาตรการลดความเสียหายรุนแรง"
+    ],
+    "coreConcepts": [
+      "Moral Uncertainty & Incomplete Information (การตัดสินใจเชิงจริยธรรมเมื่อยังไม่ทราบผลลัพธ์แน่ชัด)",
+      "Reversibility & Worst-Case Harm Protection (การชั่งความรุนแรงและโอกาสย้อนกลับของความเสียหาย)",
+      "Adaptive Accountability (การบันทึกสมมติฐาน ตั้งจุดทบทวน และเตรียมแผนแก้ไขเมื่อข้อมูลใหม่มา)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจการคลี่คลายทางสองแพร่ง (resolving-moral-dilemmas) และการตรวจสอบเชิงจริยธรรม (ethical-checks-before-important-decisions)"
+    ],
+    "requiredSkills": [
+      "การออกแบบแผนตัดสินใจภายใต้ความไม่แน่นอนที่มีมาตรการกันความเสียหายรุนแรงและจุดทบทวนชัดเจน"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "evaluate_create",
+    "estimatedStudyMinutes": 38,
+    "practicalApplications": [
+      "วางแผนรับมือเหตุฉุกเฉินหรือวิกฤตข้อมูลรั่วไหลที่ข้อมูลยังไม่ครบแต่ต้องตัดสินใจทันที",
+      "บันทึกเงื่อนไขเปลี่ยนแผนและผู้รับผิดชอบติดตามเพื่อป้องกันการดื้อรั้นต่อการตัดสินใจเดิม"
+    ],
+    "relatedDisciplineIds": [
+      "strategy",
+      "adaptation",
+      "leadership"
+    ],
+    "learningOutcomes": [
+      "ชั่งน้ำหนักความเสียหายรุนแรง ความสามารถย้อนกลับ และหน้าที่ที่ขัดกันภายใต้ข้อมูลไม่ครบได้",
+      "ออกแบบแผนตัดสินใจที่มีจุดทบทวนและกลไกเยียวยาเมื่อหลักฐานเพิ่มเติมปรากฏได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 ทั้งที่เป็นบทวิเคราะห์ระดับ L4 ที่เชื่อม ethics + uncertainty",
+      "frontmatter ไม่มี relatedLessons ไปยัง strategy.decision-theory.decisions-under-deep-uncertainty และ resolving-moral-dilemmas"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/ethics-under-uncertainty-and-conflicting-duties.md §1–§2: กรณีสงสัยข้อบกพร่องความปลอดภัยแต่ยังยืนยันไม่ได้ 100% ระหว่างเตือนก่อนกับรอผลตรวจ",
+      "content/disciplines/wisdom/lessons/ethics-under-uncertainty-and-conflicting-duties.md §5, §11: เตือนว่าความไม่แน่นอนไม่ใช่ข้ออ้างให้เลื่อนความรับผิดชอบหรือละเลยความเสียหายที่ย้อนกลับไม่ได้"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.values-and-principles.discovering-your-core-values",
+    "disciplineId": "wisdom",
+    "title": "ค้นหาคุณค่าหลักของตนเอง (Discovering Your Core Values)",
+    "sourceRef": "content/disciplines/wisdom/lessons/discovering-your-core-values.md",
+    "learningObjectives": [
+      "แยกคุณค่าปลายทางออกจากวิธีที่เปลี่ยนตามสถานการณ์",
+      "เทียบคำประกาศคุณค่ากับหลักฐานการใช้เวลาและการตัดสินใจจริงในรอบเดือน"
+    ],
+    "coreConcepts": [
+      "Intrinsic vs. Instrumental Values (คุณค่าปลายทางในตัวเองเทียบกับเครื่องมือที่เปลี่ยนตามบริบท)",
+      "Revealed vs. Stated Values (คุณค่าที่ปรากฏผ่านการแลกเปลี่ยนจริงเทียบกับคำประกาศ)",
+      "Constraint-Aware Value Audit (การตรวจงบเวลาและข้อจำกัดชีวิตโดยไม่ด่วนสรุป)"
+    ],
+    "knowledgeRequirements": [
+      "ไม่ต้องมีบทเรียนบังคับก่อน (Entry-level Values & Principles)"
+    ],
+    "requiredSkills": [
+      "การตรวจสอบความสอดคล้องระหว่างคุณค่าที่ประกาศกับหลักฐานการเลือกจริงภายใต้ข้อจำกัด"
+    ],
+    "difficulty": "beginner",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 28,
+    "practicalApplications": [
+      "ทำงบเวลาหนึ่งสัปดาห์แยกสิ่งสำคัญออกจากภาระที่ต่อรองไม่ได้เพื่อเห็นลำดับคุณค่าจริง",
+      "ใช้การตัดสินใจที่ต้องยอมเสียประโยชน์บางอย่างเป็นกระจกสะท้อนคุณค่าหลัก"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "strategy",
+      "execution"
+    ],
+    "learningOutcomes": [
+      "แยกคุณค่าปลายทางออกจากวิธีการที่ปรับเปลี่ยนได้ตามบริบทได้",
+      "ประเมินลำดับคุณค่าของตนเองจากหลักฐานการเลือกจริงร่วมกับการพิจารณาข้อจำกัดภายนอกได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,725 อักขระ) ยังไม่มี frontmatter link ไปยัง turning-values-into-operating-principles และ writing-your-personal-philosophy",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/discovering-your-core-values.md §1–§2: กรณีลดงานพิเศษรับลูกเทียบทำงานเพิ่มเก็บค่าเล่าเรียนลูก",
+      "content/disciplines/wisdom/lessons/discovering-your-core-values.md §5, §11: แยก intrinsic/instrumental values และเตือนว่าตารางเวลาอย่างเดียวอาจถูกจำกัดด้วยเงื่อนไขที่เลือกไม่ได้"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.values-and-principles.turning-values-into-operating-principles",
+    "disciplineId": "wisdom",
+    "title": "แปลงคุณค่าเป็นหลักการในการดำเนินชีวิต (Turning Values into Operating Principles)",
+    "sourceRef": "content/disciplines/wisdom/lessons/turning-values-into-operating-principles.md",
+    "learningObjectives": [
+      "เขียนกฎใช้จริงพร้อมขอบเขตการยกเว้น",
+      "แปลงคุณค่าหนึ่งข้อเป็นกฎเมื่อเกิดเหตุแล้วจะทำอะไร พร้อมตัวอย่างข้อยกเว้นที่สมควร"
+    ],
+    "coreConcepts": [
+      "Operating Principles (หลักปฏิบัติที่มีสัญญาณเริ่ม การกระทำ และวิธีตรวจความสม่ำเสมอ)",
+      "Scoped Exceptions & Materiality Thresholds (ขอบเขตข้อยกเว้นและเกณฑ์ความสำคัญของกฎ)",
+      "External Accountability Check (การให้ผู้รับผลช่วยตรวจถ้อยคำเพื่อกันการออกข้อยกเว้นเข้าข้างตน)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจและระบุคุณค่าหลักของตนเองได้แล้ว (แนะนำ discovering-your-core-values)"
+    ],
+    "requiredSkills": [
+      "การเขียนหลักปฏิบัติแบบเงื่อนไข–การกระทำพร้อมเกณฑ์ยกเว้นที่ตรวจสอบได้"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "แปลงคุณค่านามธรรม (เช่น ความตรงไปตรงมา ความรับผิดชอบ) เป็นรายการตรวจและจุดตัดสินใจในงานประจำวัน",
+      "กำหนดเกณฑ์ materiality และผู้รับแจ้งในกระบวนการทำงานร่วมกันของทีม"
+    ],
+    "relatedDisciplineIds": [
+      "execution",
+      "self-mastery",
+      "leadership"
+    ],
+    "learningOutcomes": [
+      "แปลงคุณค่านามธรรมเป็นหลักปฏิบัติที่ระบุสัญญาณเริ่ม การกระทำ และข้อยกเว้นที่สมเหตุผลได้",
+      "ป้องกันกับดักกฎตายตัวเกินจริงและการออกข้อยกเว้นเข้าข้างตนเองด้วยผู้ตรวจสอบภายนอกได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,584 อักขระ) ยังไม่มี frontmatter link ไปยัง discovering-your-core-values และ if-then-planning",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/turning-values-into-operating-principles.md §1–§2: กรณีตกลงแจ้งยอดผิดก่อนส่งรายงานเทียบข้อยกเว้นเรื่องการปัดเศษ",
+      "content/disciplines/wisdom/lessons/turning-values-into-operating-principles.md §5, §11–§12: โครงสร้างสัญญาณเริ่ม–การกระทำ–ผู้ตรวจ และข้อควรระวังเรื่องกฎเด็ดขาดจนกลบความผิดสำคัญ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.practical-wisdom.phronesis-aristotles-practical-wisdom",
+    "disciplineId": "wisdom",
+    "title": "โฟรเนซิส: ปัญญาเชิงปฏิบัติของอริสโตเติล (Phronesis: Aristotle's Practical Wisdom)",
+    "sourceRef": "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md",
+    "learningObjectives": [
+      "เลือกวิธีปฏิบัติที่สอดคล้องกับทั้งจุดมุ่งหมายและผู้รับ",
+      "กำหนดจุดหมายที่ดีแล้วเปรียบเทียบวิธีบรรลุจุดหมายนั้นในผู้เรียนสองคนที่ต่างกัน"
+    ],
+    "coreConcepts": [
+      "Phronesis (โฟรเนซิส — การไตร่ตรองอย่างดีเพื่อการกระทำที่เกื้อหนุนชีวิตที่ดีในกรณีเฉพาะ)",
+      "Phronesis vs. Techne / Cleverness (ปัญญาเชิงปฏิบัติที่ยึดจุดหมายที่ดีเทียบกับความเก่งเทคนิคที่อาจใช้ในทางผิด)",
+      "Particularity & Timing (การอ่านจังหวะ สถานที่ และความต่างของผู้รับ)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจความต่างระหว่างปัญญาเชิงทฤษฎีกับปัญญาเชิงปฏิบัติ (แนะนำ theoretical-wisdom-and-practical-wisdom)"
+    ],
+    "requiredSkills": [
+      "การปรับวิธีสื่อสารและวิธีปฏิบัติให้สอดคล้องทั้งจุดหมายที่ดีและลักษณะเฉพาะของผู้เกี่ยวข้อง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "เลือกจังหวะ สถานที่ และถ้อยคำให้คำวิจารณ์เพื่อพัฒนาผู้เรียนหรือลูกทีมโดยรักษาศักดิ์ศรี",
+      "ตรวจสอบว่าการเลือกวิธีที่มีประสิทธิภาพยังคงรับใช้จุดหมายที่ถูกต้องทางจริยธรรมหรือไม่"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "understanding-people",
+      "expression"
+    ],
+    "learningOutcomes": [
+      "แยกโฟรเนซิสออกจากความชำนาญเชิงเทคนิค (techne) และไหวพริบที่ไร้จุดหมายทางคุณธรรมได้",
+      "เปรียบเทียบวิธีปฏิบัติที่ต่างกันสำหรับผู้รับสองคนภายใต้จุดหมายที่ดีเดียวกันได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,797 อักขระ) ยังไม่มี frontmatter link ไปยัง theoretical-wisdom-and-practical-wisdom, rules-context-and-good-judgment และ expression.kairos.timing-and-the-rhetorical-moment",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md §1–§2: กรณีผู้ฝึกสอนเลือกจังหวะและสถานที่ให้คำวิจารณ์เพื่อพัฒนาผู้เรียนโดยรักษาศักดิ์ศรี",
+      "content/disciplines/wisdom/lessons/phronesis-aristotles-practical-wisdom.md §5, §11: อ้างอิง aristotle-nicomachean-ethics และชี้ว่าความเก่งเทคนิคไม่เท่ากับโฟรเนซิสหากขาดจุดหมายที่ดี"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.practical-wisdom.rules-context-and-good-judgment",
+    "disciplineId": "wisdom",
+    "title": "กฎ บริบท และการตัดสินที่ดี (Rules, Context, and Good Judgment)",
+    "sourceRef": "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md",
+    "learningObjectives": [
+      "ระบุเหตุผลของกฎก่อนตัดสินใจขอยกเว้น",
+      "วิเคราะห์กฎหนึ่งข้อในองค์กรว่าเมื่อใดควรปฏิบัติตามเคร่งครัดและเมื่อใดควรขอยกเว้นอย่างโปร่งใส"
+    ],
+    "coreConcepts": [
+      "Purpose Behind Rules (เจตนารมณ์ของกฎในฐานะตัวคุ้มครองความสม่ำเสมอและความปลอดภัย)",
+      "Principled Exception Criteria (เกณฑ์ขอยกเว้นกฎอย่างโปร่งใสเมื่อบริบทเฉพาะทำให้กฎขัดเจตนารมณ์เดิม)",
+      "Systemic Precedent Risk (การชั่งผลต่อบรรทัดฐานและความไว้วางใจหากมีการยกเว้น)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเรื่องโฟรเนซิส (phronesis-aristotles-practical-wisdom) และหลักปฏิบัติพร้อมขอบเขตข้อยกเว้น (turning-values-into-operating-principles)"
+    ],
+    "requiredSkills": [
+      "การชั่งน้ำหนักระหว่างการยึดกฎเพื่อความยุติธรรมกับการขอยกเว้นเฉพาะกรณีอย่างมีบันทึกและโปร่งใส"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "กำหนดระเบียบการขอยกเว้นกฎหน้างาน (เช่น นโยบายคืนสินค้าหรือกำหนดส่งงาน) ที่บันทึกเหตุผลและผู้ร่วมรับรู้ได้",
+      "ตรวจสอบว่าข้อยกเว้นที่เกิดขึ้นบ่อยแปลว่าควรแก้ตัวกฎหรือยังคงกฎไว้"
+    ],
+    "relatedDisciplineIds": [
+      "leadership",
+      "strategy",
+      "execution"
+    ],
+    "learningOutcomes": [
+      "สืบค้นเจตนารมณ์ของกฎก่อนตัดสินใจว่าจะยึดตามเคร่งครัดหรือขอยกเว้นได้",
+      "ออกแบบเงื่อนไขการยกเว้นที่โปร่งใส ตรวจสอบได้ และไม่ทำลายความเป็นธรรมโดยรวมได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,675 อักขระ) ยังไม่มี frontmatter link ไปยัง phronesis-aristotles-practical-wisdom และ turning-values-into-operating-principles",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md §1–§2: กรณีขอยกเว้นเงื่อนไขเวลาส่งเอกสารในสถานการณ์ฉุกเฉิน",
+      "content/disciplines/wisdom/lessons/rules-context-and-good-judgment.md §5, §11: เตือนว่าความยืดหยุ่นที่ไร้เกณฑ์และไม่โปร่งใสอาจกลายเป็นการเลือกปฏิบัติ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.judgment.anatomy-of-a-good-judgment",
+    "disciplineId": "wisdom",
+    "title": "องค์ประกอบของการตัดสินที่ดี (Anatomy of a Good Judgment)",
+    "sourceRef": "content/disciplines/wisdom/lessons/anatomy-of-a-good-judgment.md",
+    "learningObjectives": [
+      "ประเมินคุณภาพการตัดสินแยกจากโชคของผลลัพธ์",
+      "ถอดองค์ประกอบของการตัดสินใจครั้งสำคัญหนึ่งครั้งออกเป็นข้อมูล เกณฑ์ และสมมติฐาน"
+    ],
+    "coreConcepts": [
+      "Resulting / Outcome Bias Avoidance (การแยกคุณภาพกระบวนการตัดสินใจออกจากโชคของผลลัพธ์)",
+      "Components of Good Judgment (ข้อเท็จจริง เกณฑ์คุณค่า สมมติฐาน ทางเลือก และขอบเขตความไม่แน่นอน)",
+      "Decision Journaling (การบันทึกเหตุผลก่อนรู้ผลเพื่อเรียนรู้ได้จริง)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจพื้นฐานเรื่องหลักฐาน–ความเชื่อ (แนะนำ justification-evidence-and-belief หรือ data-information-knowledge-wisdom)"
+    ],
+    "requiredSkills": [
+      "การแยกองค์ประกอบการตัดสินใจออกเป็นข้อมูล เกณฑ์ สมมติฐาน และความเสี่ยงก่อนรู้ผลลัพธ์"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "apply_analyze",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "เขียน Decision Log สั้นก่อนตัดสินใจสำคัญ (ข้อมูลที่มี / เกณฑ์หลัก / สมมติฐาน / ผลที่คาด) เพื่อกลับมาทบทวนหลังรู้ผล",
+      "ประเมินการทำงานของทีมโดยไม่ลงโทษกระบวนการที่ดีเพียงเพราะเจอเหตุสุดวิสัย และไม่ชมการเสี่ยงมั่วที่บังเอิญโชคดี"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "strategy",
+      "leadership"
+    ],
+    "learningOutcomes": [
+      "แยกคุณภาพของการตัดสินใจออกจากผลลัพธ์ที่ได้รับอิทธิพลจากโชคได้",
+      "ถอดองค์ประกอบของการตัดสินใจหนึ่งครั้งเป็นข้อมูล เกณฑ์ สมมติฐาน และความไม่แน่นอนได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,586 อักขระ) ยังไม่มี frontmatter link ไปยัง judgment-under-noise-and-bias และ thinking.probabilistic-thinking",
+      "§16 เป็นคำถามเทมเพลตทั่วไป"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/anatomy-of-a-good-judgment.md §1–§2: กรณีการตัดสินใจที่รอบคอบแต่เจอเหตุภายนอกเทียบกับการเดาสุ่มที่บังเอิญได้ผลดี",
+      "content/disciplines/wisdom/lessons/anatomy-of-a-good-judgment.md §5, §11: เตือนไม่ให้ตัดสินคุณภาพการเลือกจากผลลัพธ์ปลายทางเพียงอย่างเดียว"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.judgment.judgment-under-noise-and-bias",
+    "disciplineId": "wisdom",
+    "title": "การตัดสินท่ามกลางความแปรปรวนและอคติ (Judgment Under Noise and Bias)",
+    "sourceRef": "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md",
+    "learningObjectives": [
+      "แยกความแปรปรวนที่ไร้ทิศทางออกจากอคติที่มีทิศทาง",
+      "ออกแบบขั้นตอนลดความแปรปรวนในการให้คะแนนหรือคัดเลือกหนึ่งกระบวนการ"
+    ],
+    "coreConcepts": [
+      "Bias vs. Noise (อคติคือความคลาดเคลื่อนที่มีทิศทางซ้ำเดิม ส่วนความแปรปรวนคือการกระจายไร้ทิศทางในกรณีเดียวกัน)",
+      "Decision Hygiene (สุขอนามัยการตัดสินใจ: แยกเกณฑ์ย่อย ประเมินอิสระก่อนถก ชะลอข้อสรุปรวม)",
+      "Inter-Rater & Intra-Rater Consistency (ความสม่ำเสมอระหว่างผู้ประเมินและในผู้ประเมินคนเดียวกันต่างเวลา)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจองค์ประกอบการตัดสินที่ดี (anatomy-of-a-good-judgment) และระบบคิดเร็ว–ช้า (thinking.cognitive-biases.system-1-and-system-2)"
+    ],
+    "requiredSkills": [
+      "การวินิจฉัยความคลาดเคลื่อนแบบอคติเทียบกับความแปรปรวน และการออกแบบ rubric/ขั้นตอนประเมินอิสระ"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "evaluate_create",
+    "estimatedStudyMinutes": 38,
+    "practicalApplications": [
+      "ปรับกระบวนการสัมภาษณ์งาน ให้คะแนนผลงาน หรืออนุมัติงบประมาณด้วยเกณฑ์แยกมิติและการให้คะแนนอิสระก่อนประชุมรวม",
+      "ลดความแปรปรวนที่เกิดจากความเหนื่อยล้า อารมณ์ หรือลำดับการตรวจงาน"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "leadership",
+      "understanding-people"
+    ],
+    "learningOutcomes": [
+      "แยกความต่างระหว่างอคติ (bias) กับความแปรปรวน (noise) ในข้อมูลการตัดสินใจได้แม่นยำ",
+      "ออกแบบกระบวนการ Decision Hygiene (เกณฑ์แยกมิติ + ประเมินอิสระ + เทียบมาตรฐานอ้างอิง) เพื่อลดความแปรปรวนได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 ทั้งที่เป็นบทออกแบบระบบการตัดสินใจระดับ L4",
+      "frontmatter ไม่มี relatedLessons ไปยัง thinking.cognitive-biases.system-1-and-system-2 แม้ wisdom/discipline.yaml มี module ref wisdom.practical-wisdom -> thinking.cognitive-biases"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md §1–§2: กรณีกรรมการสองชุดให้คะแนนใบสมัครชุดเดียวกันต่างกันมาก",
+      "content/disciplines/wisdom/lessons/judgment-under-noise-and-bias.md §5, §11: อ้างอิงความต่างของ bias กับ noise และหลัก Decision Hygiene",
+      "content/disciplines/wisdom/discipline.yaml: module wisdom.practical-wisdom references thinking.cognitive-biases"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.meaning-of-life.philosophical-approaches-to-meaning",
+    "disciplineId": "wisdom",
+    "title": "แนวทางทางปรัชญาต่อความหมายของชีวิต (Philosophical Approaches to Meaning)",
+    "sourceRef": "content/disciplines/wisdom/lessons/philosophical-approaches-to-meaning.md",
+    "learningObjectives": [
+      "เทียบมุมมองความหมายที่ค้นพบกับความหมายที่สร้างขึ้นผ่านการลงมือทำ",
+      "วิเคราะห์กิจกรรมที่ตนเห็นว่ามีความหมายผ่านมิติคุณค่า ความสัมพันธ์ และการมีส่วนร่วม"
+    ],
+    "coreConcepts": [
+      "Discovered vs. Constructed Meaning (ความหมายที่ค้นพบจากโครงสร้างภายนอกเทียบกับความหมายที่สร้างขึ้นผ่านการเลือกและลงมือทำ)",
+      "Three Dimensions of Meaning (คุณค่าที่ยึดถือ ความสัมพันธ์ที่มีความรับผิดชอบ และการมีส่วนร่วมที่ยั่งยืน)",
+      "Meaning Through Engagement (ความหมายที่เกิดจากการปฏิบัติจริงมากกว่าการนั่งคิดหาคำตอบเดียว)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจเรื่องคุณค่าหลักของตนเอง (แนะนำ discovering-your-core-values)"
+    ],
+    "requiredSkills": [
+      "การเทียบกรอบปรัชญาว่าด้วยความหมายและวิเคราะห์องค์ประกอบของกิจกรรมที่มีความหมายในชีวิตจริง"
+    ],
+    "difficulty": "intermediate",
+    "cognitiveComplexity": "understand_apply",
+    "estimatedStudyMinutes": 30,
+    "practicalApplications": [
+      "ทบทวนงานหรือโครงการที่ทำอยู่ผ่าน 3 มิติ (คุณค่า / ความสัมพันธ์ / การมีส่วนร่วม) เพื่อระบุว่าส่วนใดขาดความหมาย",
+      "ทดลองสร้างความหมายผ่านการมีส่วนร่วมเล็ก ๆ แทนการรอคอย 'จุดมุ่งหมายที่สมบูรณ์แบบ' ก่อนเริ่ม"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "leadership",
+      "expression"
+    ],
+    "learningOutcomes": [
+      "เปรียบเทียบแนวคิดเรื่องความหมายที่ค้นพบกับความหมายที่สร้างขึ้นผ่านการลงมือทำได้",
+      "วิเคราะห์กิจกรรมในชีวิตของตนผ่านมิติคุณค่า ความสัมพันธ์ และการมีส่วนร่วมได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "เนื้อหาระดับ Tier B กระชับ (4,810 อักขระ) ยังไม่มีตัวอย่างเทียบสำนักปรัชญาเฉพาะ (เช่น Aristotle Eudaimonia, Existentialism, Frankl) ในตัวบท",
+      "frontmatter ไม่มี relatedLessons ไปยัง discovering-your-core-values และ writing-your-personal-philosophy"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/philosophical-approaches-to-meaning.md §1–§2: กรณีบรรลุเป้าหมายรายได้แล้วแต่ยังรู้สึกว่างเปล่า",
+      "content/disciplines/wisdom/lessons/philosophical-approaches-to-meaning.md §5, §11: เตือนความเชื่อว่าความหมายเป็นสิ่งสำเร็จรูปที่ต้องค้นเจอครั้งเดียวแล้วจบ"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.meaning-of-life.meaning-purpose-and-well-being-what-research-suggests",
+    "disciplineId": "wisdom",
+    "title": "ความหมาย เป้าหมาย และสุขภาวะ: งานวิจัยบอกอะไร (Meaning, Purpose, and Well-Being: What Research Suggests)",
+    "sourceRef": "content/disciplines/wisdom/lessons/meaning-purpose-and-well-being-what-research-suggests.md",
+    "learningObjectives": [
+      "แยกความสัมพันธ์ทางสถิติออกจากคำอธิบายเชิงสาเหตุในงานวิจัยสุขภาวะ",
+      "แยกความสุขชั่วคราว ความหมายในชีวิต และจุดมุ่งหมายระยะยาวจากตัวอย่างชีวิตประจำวัน"
+    ],
+    "coreConcepts": [
+      "Hedonic vs. Eudaimonic Well-Being (ความสบาย/ความสุขชั่วคราวเทียบกับความหมายและจุดมุ่งหมายระยะยาว)",
+      "Three Facets of Meaning in Research (Coherence ความเข้าใจเชื่อมโยง / Purpose ทิศทาง / Significance คุณค่าต่อผู้อื่น)",
+      "Correlation vs. Causation in Well-Being Studies (ข้อจำกัดของการตีความเชิงสาเหตุจากงานวิจัยเชิงสหสัมพันธ์)"
+    ],
+    "knowledgeRequirements": [
+      "ความเข้าใจแนวทางปรัชญาต่อความหมาย (philosophical-approaches-to-meaning) และหลักสหสัมพันธ์ไม่ใช่เหตุผล (thinking.causal-reasoning.correlation-is-not-causation)"
+    ],
+    "requiredSkills": [
+      "การอ่านข้อค้นพบด้านสุขภาวะอย่างมีวิจารณญาณโดยไม่เหมารวมความสัมพันธ์เป็นสาเหตุเดี่ยว"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "analyze_evaluate",
+    "estimatedStudyMinutes": 35,
+    "practicalApplications": [
+      "ประเมินความสมดุลระหว่างความพึงพอใจระยะสั้นกับกิจกรรมที่มีความหมายในตารางชีวิตประจำสัปดาห์",
+      "วิพากษ์บทความหรือข่าวอ้างงานวิจัยเรื่องความสุขและเป้าหมายชีวิตได้อย่างรอบคอบ"
+    ],
+    "relatedDisciplineIds": [
+      "thinking",
+      "self-mastery",
+      "execution"
+    ],
+    "learningOutcomes": [
+      "แยกความสุขชั่วคราว ความหมายในชีวิต และจุดมุ่งหมายระยะยาวในชีวิตจริงได้",
+      "ชี้ข้อจำกัดเชิงระเบียบวิธีและแยกสหสัมพันธ์ออกจากความเป็นเหตุเป็นผลในงานวิจัยสุขภาวะได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 ทั้งที่เป็นบทวิเคราะห์งานวิจัยระดับ L4",
+      "frontmatter ไม่มี relatedLessons ไปยัง correlation-is-not-causation และ reading-a-research-study-critically"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/meaning-purpose-and-well-being-what-research-suggests.md §1–§2: กรณีงานดูแลผู้อื่นที่เหนื่อยและเครียดแต่ให้ความหมายสูง",
+      "content/disciplines/wisdom/lessons/meaning-purpose-and-well-being-what-research-suggests.md §5, §11: เตือนว่าชีวิตที่มีความหมายไม่ได้สบายตลอดเวลา และสหสัมพันธ์ในงานวิจัยไม่ได้พิสูจน์สาเหตุเดี่ยว"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "lessonId": "wisdom.meaning-of-life.writing-your-personal-philosophy",
+    "disciplineId": "wisdom",
+    "title": "เขียนปรัชญาชีวิตของตนเอง (Writing Your Personal Philosophy)",
+    "sourceRef": "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md",
+    "learningObjectives": [
+      "ร่างปรัชญาชีวิตฉบับใช้งานที่ทบทวนและแก้ไขได้ตามประสบการณ์",
+      "เขียนเอกสารปรัชญาชีวิตหนึ่งหน้าที่มีคุณค่า หลักปฏิบัติ ขอบเขต และรอบการทบทวน"
+    ],
+    "coreConcepts": [
+      "Living Personal Philosophy (ปรัชญาชีวิตฉบับใช้งานจริงที่ตรวจสอบและปรับปรุงได้ตามประสบการณ์)",
+      "Four-Part Synthesis Architecture (คุณค่าหลัก + หลักปฏิบัติ + ขอบเขต/เส้นแดง + รอบการทบทวน)",
+      "Anti-Dogmatic Revision Discipline (การตรวจเทียบคำประกาศกับหลักฐานพฤติกรรมจริงในรอบปี)"
+    ],
+    "knowledgeRequirements": [
+      "การค้นหาคุณค่าหลัก (discovering-your-core-values)",
+      "การแปลงคุณค่าเป็นหลักปฏิบัติ (turning-values-into-operating-principles)",
+      "แนวทางปรัชญาต่อความหมายของชีวิต (philosophical-approaches-to-meaning)",
+      "พื้นฐานโยนิโสมนสิการและความถ่อมตนทางปัญญา (yoniso-manasikara-wise-attention, knowing-the-limits-of-your-knowledge)"
+    ],
+    "requiredSkills": [
+      "การสังเคราะห์ปรัชญา คุณค่า จริยธรรม และปัญญาเชิงปฏิบัติเป็นเอกสารนำทางหนึ่งหน้าที่ใช้จริงและทบทวนได้"
+    ],
+    "difficulty": "advanced",
+    "cognitiveComplexity": "evaluate_create",
+    "estimatedStudyMinutes": 45,
+    "practicalApplications": [
+      "สร้างเอกสาร Personal Philosophy v1 (1 หน้า) เก็บใน Portfolio ของแอปพร้อมกำหนดวันทบทวนรายไตรมาส/รายปี",
+      "ใช้เอกสารนี้เป็นเกณฑ์คัดกรองโอกาส งาน และความสัมพันธ์สำคัญในชีวิตจริง"
+    ],
+    "relatedDisciplineIds": [
+      "self-mastery",
+      "execution",
+      "leadership",
+      "expression"
+    ],
+    "learningOutcomes": [
+      "สังเคราะห์คุณค่า หลักปฏิบัติ เส้นแดง และกลไกทบทวนเป็นเอกสารปรัชญาชีวิต 1 หน้าที่ตรวจสอบได้กับพฤติกรรมจริง",
+      "กำหนดรอบและหลักฐานสำหรับปรับปรุงปรัชญาชีวิตเมื่อบริบทและประสบการณ์เปลี่ยนไปได้"
+    ],
+    "assessmentMethods": [
+      "reflection",
+      "analysis",
+      "recall",
+      "self_assessment",
+      "portfolio"
+    ],
+    "gaps": [
+      "frontmatter ระบุ estimatedMinutes: 28 ทั้งที่เป็นบท Capstone บูรณาการระดับ L6 (ควรปรับเป็น ~45 นาที + งานเขียน Portfolio)",
+      "เนื้อหาระดับ Tier B กระชับ (4,941 อักขระ) ยังไม่มีตัวอย่างโครงร่างปรัชญาชีวิต 1 หน้าและยังไม่มี frontmatter prerequisites ไปยัง values/principles/meaning"
+    ],
+    "evidence": [
+      "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md §1–§2: กรณีเขียนคำคมสวยหรูแต่ไม่เคยหยิบมาใช้เทียบกับการสร้างเอกสารใช้งาน 1 หน้า",
+      "content/disciplines/wisdom/lessons/writing-your-personal-philosophy.md §5, §11, §15: ระบุ 4 องค์ประกอบ (คุณค่า หลักปฏิบัติ ขอบเขต รอบทบทวน) และเตือนว่าเอกสารนี้ต้องแก้ไขได้ไม่ใช่คำสาบานตายตัว"
+    ],
+    "reviewStatus": "reviewed"
+  }
+]
