@@ -2,8 +2,10 @@
 
 import { useEffect, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
+import { CheckCircle2, Eye, RotateCcw } from "lucide-react";
 import { rateCard } from "@/lib/actions/review";
 import { previewIntervals } from "@/lib/domain/srs";
+import { cn } from "@/lib/utils/cn";
 import { Button } from "@/components/ui/button";
 import { ProgressBar } from "@/components/ui/misc";
 
@@ -19,10 +21,10 @@ interface Card {
 }
 
 const RATINGS = [
-  { key: "again", label: "ลืม", en: "Again", hotkey: "1" },
-  { key: "hard", label: "ยาก", en: "Hard", hotkey: "2" },
-  { key: "good", label: "จำได้", en: "Good", hotkey: "3" },
-  { key: "easy", label: "ง่าย", en: "Easy", hotkey: "4" },
+  { key: "again", label: "ลืม", en: "Again", hotkey: "1", tone: "border-danger/35 hover:border-danger/70 hover:bg-danger/10 text-danger" },
+  { key: "hard", label: "ยาก", en: "Hard", hotkey: "2", tone: "border-warning/35 hover:border-warning/70 hover:bg-warning/10 text-warning" },
+  { key: "good", label: "จำได้", en: "Good", hotkey: "3", tone: "" },
+  { key: "easy", label: "ง่าย", en: "Easy", hotkey: "4", tone: "border-success/35 hover:border-success/70 hover:bg-success/10 text-success" },
 ] as const;
 
 function days(n: number) {
@@ -65,15 +67,20 @@ export function ReviewSession({ cards, intervals }: { cards: Card[]; intervals: 
   if (!card) {
     const total = Object.values(counts).reduce((s, n) => s + n, 0);
     return (
-      <div className="flex flex-col items-center gap-3 py-10 text-center">
-        <p className="font-serif text-xl text-text">ทบทวนครบแล้ว</p>
-        {total > 0 ? (
-          <p className="text-xs text-muted">
-            {total} การ์ด · ลืม {counts.again ?? 0} · ยาก {counts.hard ?? 0} · จำได้ {counts.good ?? 0} · ง่าย {counts.easy ?? 0}
-          </p>
-        ) : null}
+      <div className="surface-card flex flex-col items-center gap-4 rounded-2xl border border-border/90 bg-surface/95 px-6 py-12 text-center">
+        <span className="flex size-12 items-center justify-center rounded-2xl border border-success/35 bg-success/10 text-success">
+          <CheckCircle2 className="size-6" />
+        </span>
+        <div>
+          <p className="font-serif text-2xl font-semibold text-text">ทบทวนครบแล้ว</p>
+          {total > 0 ? (
+            <p className="mt-1.5 text-xs text-muted">
+              {total} การ์ด · ลืม {counts.again ?? 0} · ยาก {counts.hard ?? 0} · จำได้ {counts.good ?? 0} · ง่าย {counts.easy ?? 0}
+            </p>
+          ) : null}
+        </div>
         <Button variant="secondary" onClick={() => router.refresh()}>
-          รีเฟรช
+          <RotateCcw className="size-4" /> รีเฟรช
         </Button>
       </div>
     );
@@ -85,31 +92,45 @@ export function ReviewSession({ cards, intervals }: { cards: Card[]; intervals: 
     <div className="flex flex-col gap-5">
       <div className="flex items-center gap-3 text-xs text-muted">
         <ProgressBar value={(index / cards.length) * 100} className="flex-1" />
-        <span className="font-mono">
+        <span className="rounded-md bg-elevated/80 px-2 py-0.5 font-mono tabular-nums text-text">
           {index + 1}/{cards.length}
         </span>
       </div>
-      <div className="min-h-64 rounded-xl border border-border bg-surface p-6 sm:p-8">
-        {card.source ? <p className="mb-3 text-[11px] text-accent">{card.source}</p> : null}
-        <p className="whitespace-pre-wrap font-serif text-xl leading-relaxed text-text">{card.prompt}</p>
+      <div className="surface-elevated min-h-72 rounded-2xl border border-border/90 bg-surface p-6 sm:p-9">
+        {card.source ? (
+          <p className="mb-4 inline-flex rounded-full border border-accent/30 bg-accent/10 px-3 py-0.5 text-[11px] font-medium text-accent">
+            {card.source}
+          </p>
+        ) : null}
+        <p className="whitespace-pre-wrap font-serif text-xl leading-relaxed text-text sm:text-2xl">{card.prompt}</p>
         {revealed ? (
-          <div className="mt-6 border-t border-border pt-6">
-            <p className="whitespace-pre-wrap text-sm leading-relaxed text-muted">{card.answer || "— ไม่มีคำตอบที่บันทึกไว้ —"}</p>
+          <div className="mt-7 rounded-xl border border-accent/25 bg-accent/5 p-5">
+            <p className="mb-2 text-[10.5px] font-semibold uppercase tracking-[0.16em] text-accent">คำตอบ · Answer</p>
+            <p className="whitespace-pre-wrap text-[15px] leading-relaxed text-text/90">
+              {card.answer || "— ไม่มีคำตอบที่บันทึกไว้ —"}
+            </p>
           </div>
         ) : null}
       </div>
       {!revealed ? (
-        <Button variant="primary" size="lg" onClick={() => setRevealed(true)}>
-          เปิดดูคำตอบ <kbd className="ml-2 font-mono text-[10px] opacity-70">Space</kbd>
+        <Button variant="primary" size="lg" onClick={() => setRevealed(true)} className="h-12">
+          <Eye className="size-4" /> เปิดดูคำตอบ <kbd className="ml-2 rounded bg-black/15 px-1.5 py-0.5 font-mono text-[10px]">Space</kbd>
         </Button>
       ) : (
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
           {RATINGS.map((r) => (
-            <Button key={r.key} variant={r.key === "good" ? "primary" : "secondary"} size="lg" disabled={pending} onClick={() => rate(r.key)} className="h-auto flex-col gap-0.5 py-2.5">
-              <span>
-                {r.label} <span className="text-xs opacity-70">· {r.en}</span>
+            <Button
+              key={r.key}
+              variant={r.key === "good" ? "primary" : "secondary"}
+              size="lg"
+              disabled={pending}
+              onClick={() => rate(r.key)}
+              className={cn("h-auto flex-col gap-1 rounded-xl py-3", r.tone)}
+            >
+              <span className="text-sm font-semibold">
+                {r.label} <span className="text-xs font-normal opacity-75">· {r.en}</span>
               </span>
-              <span className="text-[11px] opacity-70">
+              <span className="font-mono text-[11px] opacity-80">
                 {days(preview[r.key])} · [{r.hotkey}]
               </span>
             </Button>

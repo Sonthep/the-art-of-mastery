@@ -106,26 +106,26 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center px-4 pt-[12vh]" role="dialog" aria-modal="true" aria-label="Search">
-      <button type="button" aria-label="Close search" className="absolute inset-0 bg-black/60" onClick={onClose} />
-      <div className="relative w-full max-w-xl overflow-hidden rounded-xl border border-border bg-surface shadow-2xl">
-        <div className="flex items-center gap-3 border-b border-border px-4">
-          <Search className="size-4 text-muted" />
+    <div className="fixed inset-0 z-50 flex items-start justify-center px-4 pt-[11vh]" role="dialog" aria-modal="true" aria-label="Search">
+      <button type="button" aria-label="Close search" className="absolute inset-0 bg-black/65 backdrop-blur-xs" onClick={onClose} />
+      <div className="surface-elevated relative w-full max-w-xl overflow-hidden rounded-2xl border border-border bg-surface">
+        <div className="flex items-center gap-3 border-b border-border/80 px-4">
+          <Search className="size-4 text-accent" />
           <input
             ref={inputRef}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={onKeyDown}
             placeholder="ค้นหาบทเรียน แนวคิด หัวข้อ หรือหน้า…"
-            className="h-12 flex-1 bg-transparent text-sm text-text placeholder:text-muted focus:outline-none"
+            className="h-13 flex-1 bg-transparent text-sm text-text placeholder:text-muted/75 focus:outline-none"
             aria-label="Search query"
           />
-          {loading ? <span className="text-[11px] text-muted">…</span> : null}
-          <kbd className="rounded border border-border px-1.5 font-mono text-[10px] text-muted">Esc</kbd>
+          {loading ? <span className="text-[11px] text-accent">กำลังค้นหา…</span> : null}
+          <kbd className="rounded-md border border-border bg-elevated px-1.5 py-0.5 font-mono text-[10px] text-muted">Esc</kbd>
         </div>
         <ul className="max-h-[55vh] overflow-y-auto p-2" role="listbox">
           {results.length === 0 && query.trim() && !loading ? (
-            <li className="px-3 py-6 text-center text-xs text-muted">ไม่พบผลลัพธ์ — กด Enter เพื่อค้นหาแบบเต็ม</li>
+            <li className="px-3 py-8 text-center text-xs text-muted">ไม่พบผลลัพธ์ — กด Enter เพื่อค้นหาแบบเต็ม</li>
           ) : null}
           {results.map((hit, i) => (
             <li key={hit.ref} role="option" aria-selected={i === active}>
@@ -134,30 +134,30 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
                 onMouseEnter={() => setActive(i)}
                 onClick={() => go(hit)}
                 className={cn(
-                  "flex w-full items-start gap-3 rounded-md px-3 py-2 text-left",
-                  i === active ? "bg-elevated" : "hover:bg-elevated/60",
+                  "flex w-full items-start gap-3 rounded-xl px-3 py-2.5 text-left transition-colors",
+                  i === active ? "bg-accent/12" : "hover:bg-elevated/60",
                 )}
               >
-                <span className="mt-0.5 w-16 shrink-0 text-[10px] uppercase tracking-wider text-accent">
+                <span className="mt-0.5 inline-flex w-18 shrink-0 justify-center rounded-md border border-accent/25 bg-accent/10 px-1.5 py-0.5 text-[10px] font-medium text-accent">
                   {KIND_LABEL[hit.kind] ?? hit.kind}
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate text-sm text-text">
+                  <span className="block truncate text-sm font-medium text-text">
                     {hit.titleTh}
-                    {hit.title !== hit.titleTh ? <span className="ml-2 text-xs text-muted">{hit.title}</span> : null}
+                    {hit.title !== hit.titleTh ? <span className="ml-2 text-xs font-normal text-muted">{hit.title}</span> : null}
                   </span>
                   {hit.snippet ? <span className="mt-0.5 line-clamp-1 block text-xs text-muted">{hit.snippet}</span> : null}
                 </span>
                 {hit.kind === "lesson" && hit.status !== "published" ? (
                   <span className="shrink-0 text-[10px] text-muted">วางแผน</span>
                 ) : (
-                  <ArrowRight className="mt-0.5 size-3.5 shrink-0 text-muted" />
+                  <ArrowRight className={cn("mt-1 size-3.5 shrink-0 transition-colors", i === active ? "text-accent" : "text-muted")} />
                 )}
               </button>
             </li>
           ))}
         </ul>
-        <div className="flex items-center justify-between border-t border-border px-4 py-2 text-[10px] text-muted">
+        <div className="flex items-center justify-between border-t border-border/70 bg-elevated/35 px-4 py-2 text-[10.5px] text-muted">
           <span>↑↓ เลือก · Enter เปิด</span>
           <span>Ctrl+B ย่อแถบข้าง</span>
         </div>

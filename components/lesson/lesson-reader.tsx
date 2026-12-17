@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Bookmark, Highlighter, ListTree, Maximize2, Minimize2, Minus, Plus, Trash2, UnfoldHorizontal } from "lucide-react";
+import { ArrowUp, Bookmark, Highlighter, ListTree, Maximize2, Minimize2, Minus, Plus, Trash2, UnfoldHorizontal } from "lucide-react";
 import { addHighlight, deleteHighlight, recordLessonProgress, toggleBookmark } from "@/lib/actions/lessons";
 import { setReadingPreferences } from "@/lib/actions/preferences";
 import { cn } from "@/lib/utils/cn";
@@ -14,6 +14,7 @@ interface Highlight {
 }
 
 const WIDTHS = { narrow: "max-w-[38rem]", medium: "max-w-[46rem]", wide: "max-w-[58rem]" } as const;
+const WIDTH_LABELS: Record<Width, string> = { narrow: "แคบ", medium: "กลาง", wide: "กว้าง" };
 type Width = keyof typeof WIDTHS;
 
 function unwrapHighlights(root: HTMLElement) {
@@ -126,7 +127,7 @@ export function LessonReader({
       const headings = el.querySelectorAll<HTMLElement>("h2[id], h3[id]");
       let current: string | null = null;
       headings.forEach((h) => {
-        if (h.getBoundingClientRect().top < 120) current = h.id;
+        if (h.getBoundingClientRect().top < 140) current = h.id;
       });
       setActiveId(current);
     };
@@ -192,80 +193,148 @@ export function LessonReader({
     setBookmarked(now);
   }
 
+  const sections = toc.filter((t) => t.depth === 2);
+  const canHighlight = selection.length >= 2;
+
   const tocList = (
-    <ul className="flex flex-col gap-0.5 text-xs">
-      {toc
-        .filter((t) => t.depth === 2)
-        .map((t) => (
+    <ul className="relative flex flex-col gap-0.5 border-l border-border/75 pl-2.5 text-xs">
+      {sections.map((t) => {
+        const isCurrent = activeId === t.id;
+        return (
           <li key={t.id}>
             <a
               href={`#${t.id}`}
               onClick={() => setTocOpen(false)}
               className={cn(
-                "block rounded px-2 py-1 leading-snug transition-colors",
-                activeId === t.id ? "bg-elevated text-accent" : "text-muted hover:text-text",
+                "relative block rounded-md px-2 py-1.5 leading-snug transition-colors",
+                isCurrent ? "bg-accent/12 font-medium text-accent" : "text-muted hover:bg-elevated/60 hover:text-text",
               )}
             >
+              {isCurrent ? (
+                <span className="absolute top-2 -left-[13px] size-1.5 rounded-full bg-accent ring-3 ring-bg" aria-hidden />
+              ) : null}
               {t.text}
             </a>
           </li>
-        ))}
+        );
+      })}
     </ul>
   );
 
   return (
     <div className="relative">
       <div className="fixed inset-x-0 top-0 z-40 h-0.5 bg-transparent" aria-hidden>
-        <div className="h-full bg-accent transition-[width]" style={{ width: `${percent}%` }} />
+        <div
+          className="h-full bg-gradient-to-r from-accent to-accent-strong transition-[width] duration-150"
+          style={{ width: `${percent}%` }}
+        />
       </div>
 
-      <div className="no-print sticky top-14 z-20 -mx-4 mb-6 flex items-center gap-1 border-b border-border bg-bg/90 px-4 py-2 backdrop-blur sm:mx-0 sm:rounded-lg sm:border sm:px-2" style={focusMode ? { top: 0 } : undefined}>
-        <button type="button" onClick={() => setTocOpen((o) => !o)} className="rounded p-2 text-muted hover:bg-elevated hover:text-text xl:hidden" aria-label="สารบัญ">
+      <div
+        className="no-print surface-card sticky top-15 z-20 -mx-4 mb-8 flex flex-wrap items-center gap-1 border-y border-border/85 bg-surface/90 px-3 py-2 backdrop-blur-md sm:mx-auto sm:max-w-4xl sm:rounded-2xl sm:border sm:px-3"
+        style={focusMode ? { top: 12 } : undefined}
+      >
+        <button
+          type="button"
+          onClick={() => setTocOpen((o) => !o)}
+          className={cn(
+            "inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors xl:hidden",
+            tocOpen ? "bg-accent/15 text-accent" : "text-muted hover:bg-elevated hover:text-text",
+          )}
+          aria-label="สารบัญ"
+        >
           <ListTree className="size-4" />
+          <span className="hidden sm:inline">สารบัญ</span>
         </button>
-        <button type="button" onClick={() => changeFont(-1)} className="rounded p-2 text-muted hover:bg-elevated hover:text-text" aria-label="ลดขนาดตัวอักษร">
-          <Minus className="size-4" />
-        </button>
-        <span className="w-8 text-center font-mono text-[11px] text-muted">{fontSize}</span>
-        <button type="button" onClick={() => changeFont(1)} className="rounded p-2 text-muted hover:bg-elevated hover:text-text" aria-label="เพิ่มขนาดตัวอักษร">
-          <Plus className="size-4" />
-        </button>
-        <button type="button" onClick={cycleWidth} className="rounded p-2 text-muted hover:bg-elevated hover:text-text" aria-label="ความกว้างการอ่าน" title={`ความกว้าง: ${width}`}>
+
+        <div className="flex items-center rounded-lg border border-border/75 bg-bg/60 p-0.5">
+          <button
+            type="button"
+            onClick={() => changeFont(-1)}
+            className="rounded-md p-1.5 text-muted transition-colors hover:bg-elevated hover:text-text"
+            aria-label="ลดขนาดตัวอักษร"
+            title="ลดขนาดตัวอักษร"
+          >
+            <Minus className="size-3.5" />
+          </button>
+          <span className="w-8 text-center font-mono text-[11px] tabular-nums text-text">{fontSize}</span>
+          <button
+            type="button"
+            onClick={() => changeFont(1)}
+            className="rounded-md p-1.5 text-muted transition-colors hover:bg-elevated hover:text-text"
+            aria-label="เพิ่มขนาดตัวอักษร"
+            title="เพิ่มขนาดตัวอักษร"
+          >
+            <Plus className="size-3.5" />
+          </button>
+        </div>
+
+        <button
+          type="button"
+          onClick={cycleWidth}
+          className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs text-muted transition-colors hover:bg-elevated hover:text-text"
+          aria-label="ความกว้างการอ่าน"
+          title={`ความกว้าง: ${WIDTH_LABELS[width]}`}
+        >
           <UnfoldHorizontal className="size-4" />
+          <span className="hidden sm:inline">{WIDTH_LABELS[width]}</span>
         </button>
+
         <button
           type="button"
           onClick={() => setFocusMode(!focusMode)}
-          className="rounded p-2 text-muted hover:bg-elevated hover:text-text"
+          className={cn(
+            "inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs transition-colors",
+            focusMode ? "bg-accent/15 text-accent" : "text-muted hover:bg-elevated hover:text-text",
+          )}
           aria-label="โหมดโฟกัส"
           title="โหมดโฟกัส"
         >
           {focusMode ? <Minimize2 className="size-4" /> : <Maximize2 className="size-4" />}
+          <span className="hidden md:inline">{focusMode ? "ออกโฟกัส" : "โฟกัส"}</span>
         </button>
+
         <span className="flex-1" />
+
         <button
           type="button"
           onClick={saveHighlight}
-          disabled={selection.length < 2}
-          className="flex items-center gap-1.5 rounded px-2 py-1.5 text-xs text-muted hover:bg-elevated hover:text-text disabled:opacity-40"
+          disabled={!canHighlight}
+          className={cn(
+            "inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium transition-all disabled:opacity-40",
+            canHighlight
+              ? "bg-accent text-accent-ink shadow-xs hover:bg-accent-strong"
+              : "text-muted hover:bg-elevated hover:text-text",
+          )}
           title="เลือกข้อความในบทเรียนแล้วกดเพื่อไฮไลต์"
         >
-          <Highlighter className="size-4" /> ไฮไลต์
+          <Highlighter className="size-3.5" /> ไฮไลต์
         </button>
+
         <button
           type="button"
           onClick={onBookmark}
-          className={cn("rounded p-2 hover:bg-elevated", bookmarked ? "text-accent" : "text-muted hover:text-text")}
+          className={cn(
+            "rounded-lg p-2 transition-colors hover:bg-elevated",
+            bookmarked ? "bg-accent/10 text-accent" : "text-muted hover:text-text",
+          )}
           aria-pressed={bookmarked}
           aria-label="บุ๊กมาร์ก"
+          title={bookmarked ? "เอาออกจากบุ๊กมาร์ก" : "บุ๊กมาร์กบทเรียนนี้"}
         >
           <Bookmark className={cn("size-4", bookmarked && "fill-accent")} />
         </button>
-        <span className="ml-1 w-10 text-right font-mono text-[11px] text-muted">{Math.round(percent)}%</span>
+
+        <span className="ml-0.5 rounded-lg bg-elevated/80 px-2 py-1 font-mono text-[11px] tabular-nums text-accent">
+          {Math.round(percent)}%
+        </span>
       </div>
 
       {tocOpen ? (
-        <div className="no-print mb-6 rounded-lg border border-border bg-surface p-3 xl:hidden">{tocList}</div>
+        <div className="no-print surface-card mb-6 max-h-80 overflow-y-auto rounded-2xl border border-border bg-surface p-4 xl:hidden">
+          <p className="mb-2.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-accent">สารบัญ ({sections.length} หัวข้อ)</p>
+          {tocList}
+        </div>
       ) : null}
 
       <div className="flex gap-10">
@@ -278,17 +347,35 @@ export function LessonReader({
           />
         </div>
         {!focusMode ? (
-          <aside className="no-print sticky top-32 hidden max-h-[calc(100dvh-10rem)] w-60 shrink-0 self-start overflow-y-auto xl:block">
-            <p className="mb-2 px-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">สารบัญ</p>
+          <aside className="no-print sticky top-32 hidden max-h-[calc(100dvh-9.5rem)] w-64 shrink-0 self-start overflow-y-auto pr-1 xl:block">
+            <div className="mb-2.5 flex items-center justify-between px-1">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted">สารบัญ</p>
+              <button
+                type="button"
+                onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10.5px] text-muted transition-colors hover:bg-elevated hover:text-text"
+                title="กลับขึ้นบนสุด"
+              >
+                <ArrowUp className="size-3" /> บนสุด
+              </button>
+            </div>
             {tocList}
             {highlights.length > 0 ? (
-              <div className="mt-6">
-                <p className="mb-2 px-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">ไฮไลต์ ({highlights.length})</p>
-                <ul className="flex flex-col gap-1">
+              <div className="mt-6 border-t border-border/70 pt-4">
+                <p className="mb-2 px-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted">ไฮไลต์ ({highlights.length})</p>
+                <ul className="flex flex-col gap-1.5">
                   {highlights.map((h) => (
-                    <li key={h.id} className="group flex items-start gap-1 rounded px-2 py-1 text-[11px] text-muted hover:bg-elevated">
-                      <span className="line-clamp-2 flex-1 border-l border-accent pl-2">{h.text}</span>
-                      <button type="button" onClick={() => removeHighlight(h.id)} aria-label="ลบไฮไลต์" className="opacity-0 group-hover:opacity-100">
+                    <li
+                      key={h.id}
+                      className="group flex items-start gap-1.5 rounded-lg border border-border/60 bg-surface/70 px-2.5 py-2 text-[11px] text-muted hover:border-accent/35"
+                    >
+                      <span className="line-clamp-2 flex-1 border-l-2 border-accent pl-2 text-text/90">{h.text}</span>
+                      <button
+                        type="button"
+                        onClick={() => removeHighlight(h.id)}
+                        aria-label="ลบไฮไลต์"
+                        className="rounded p-0.5 text-muted opacity-0 transition-opacity hover:text-danger group-hover:opacity-100"
+                      >
                         <Trash2 className="size-3" />
                       </button>
                     </li>

@@ -8,38 +8,46 @@
  * Dark is the default; `.light` on <html> switches the palette.
  */
 :root {
-  --bg: #0b0d10;
-  --surface: #13161b;
-  --elevated: #1b1f26;
-  --border: #292e37;
-  --accent: #c5a572;
-  --accent-strong: #d6bb8c;
-  --accent-ink: #0b0d10;
-  --text: #eaeaea;
-  --muted: #939aa5;
-  --success: #7fa88a;
-  --warning: #c9a35b;
-  --danger: #c27a72;
-  --info: #7f9bb8;
-  --ring: rgb(197 165 114 / 0.45);
+  --bg: #0c0d0a;
+  --surface: #131510;
+  --elevated: #1b1d17;
+  --border: #2a2c24;
+  --border-subtle: rgb(223 208 168 / 0.08);
+  --accent: #c8b07a;
+  --accent-strong: #dfd0a8;
+  --accent-ink: #0d0e0a;
+  --text: #ede9df;
+  --muted: #9e998b;
+  --success: #7fa887;
+  --warning: #cfa85c;
+  --danger: #c97a72;
+  --info: #839eb6;
+  --ring: rgb(200 176 122 / 0.45);
+  --shadow-card: 0 1px 0 0 rgb(223 208 168 / 0.045) inset, 0 10px 28px -16px rgb(0 0 0 / 0.72);
+  --shadow-elevated: 0 1px 0 0 rgb(223 208 168 / 0.06) inset, 0 20px 46px -18px rgb(0 0 0 / 0.85);
+  --ambient-top: radial-gradient(ellipse 85% 38% at 50% -10%, rgb(200 176 122 / 0.09), transparent 72%);
   color-scheme: dark;
 }
 
 :root.light {
-  --bg: #f6f3ee;
-  --surface: #fffdf9;
-  --elevated: #efebe4;
-  --border: #ddd6ca;
-  --accent: #8a6a36;
-  --accent-strong: #6f5329;
-  --accent-ink: #fffdf9;
-  --text: #1c1d20;
-  --muted: #62666d;
-  --success: #3f7650;
-  --warning: #8a6420;
-  --danger: #9b4a40;
-  --info: #3f6488;
-  --ring: rgb(138 106 54 / 0.4);
+  --bg: #f6f2e9;
+  --surface: #fdfbf6;
+  --elevated: #efe9dc;
+  --border: #ddd5c5;
+  --border-subtle: rgb(28 28 24 / 0.06);
+  --accent: #8a6c37;
+  --accent-strong: #6d5224;
+  --accent-ink: #fdfbf6;
+  --text: #1c1c18;
+  --muted: #625f55;
+  --success: #3c7550;
+  --warning: #8f671e;
+  --danger: #9f4940;
+  --info: #3c6288;
+  --ring: rgb(138 108 55 / 0.35);
+  --shadow-card: 0 1px 2px rgb(28 28 24 / 0.04), 0 8px 20px -14px rgb(28 28 24 / 0.12);
+  --shadow-elevated: 0 2px 6px rgb(28 28 24 / 0.06), 0 18px 36px -18px rgb(28 28 24 / 0.16);
+  --ambient-top: radial-gradient(ellipse 80% 35% at 50% -12%, rgb(186 156 96 / 0.14), transparent 70%);
   color-scheme: light;
 }
 
@@ -62,9 +70,13 @@
   --font-mono: "JetBrains Mono Variable", ui-monospace, "SFMono-Regular", monospace;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 html,
 body {
-  background: var(--bg);
+  background-color: var(--bg);
   color: var(--text);
 }
 
@@ -73,10 +85,13 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  background-image: var(--ambient-top);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
 }
 
 ::selection {
-  background: rgb(197 165 114 / 0.35);
+  background: rgb(202 169 114 / 0.32);
 }
 
 :focus-visible {
@@ -89,36 +104,47 @@ body {
   scrollbar-color: var(--border) transparent;
 }
 
+.surface-card {
+  box-shadow: var(--shadow-card);
+}
+
+.surface-elevated {
+  box-shadow: var(--shadow-elevated);
+}
+
 /* ---------- Lesson prose ---------- */
 
 .lesson-prose {
   --reader-size: 18px;
   font-size: var(--reader-size);
-  line-height: 1.85;
+  line-height: 1.9;
   color: var(--text);
+  letter-spacing: 0.005em;
 }
 
 .lesson-prose > * + * {
-  margin-top: 1em;
+  margin-top: 1.1em;
 }
 
 .lesson-prose h2 {
   font-family: var(--font-serif);
-  font-size: 1.5em;
-  line-height: 1.35;
+  font-size: 1.48em;
+  line-height: 1.38;
   font-weight: 600;
-  margin-top: 2.4em;
-  padding-top: 0.6em;
+  margin-top: 2.6em;
+  padding-top: 1.1em;
   border-top: 1px solid var(--border);
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 7.5rem;
+  letter-spacing: -0.005em;
 }
 
 .lesson-prose h3 {
   font-family: var(--font-serif);
-  font-size: 1.2em;
+  font-size: 1.18em;
   font-weight: 600;
   margin-top: 1.8em;
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 7.5rem;
+  color: var(--text);
 }
 
 .lesson-prose h2:first-child {
@@ -130,7 +156,14 @@ body {
 .lesson-prose a {
   color: var(--accent);
   text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration-color: rgb(202 169 114 / 0.45);
+  text-underline-offset: 4px;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.lesson-prose a:hover {
+  color: var(--accent-strong);
+  text-decoration-color: var(--accent-strong);
 }
 
 .lesson-prose strong {
@@ -140,7 +173,7 @@ body {
 
 .lesson-prose ul,
 .lesson-prose ol {
-  padding-left: 1.4em;
+  padding-left: 1.45em;
 }
 
 .lesson-prose ul {
@@ -152,35 +185,36 @@ body {
 }
 
 .lesson-prose li + li {
-  margin-top: 0.35em;
+  margin-top: 0.42em;
 }
 
 .lesson-prose li::marker {
-  color: var(--muted);
+  color: var(--accent);
 }
 
 .lesson-prose blockquote {
-  border-left: 2px solid var(--accent);
-  padding: 0.2em 0 0.2em 1.1em;
+  border-left: 2.5px solid var(--accent);
+  padding: 0.35em 0 0.35em 1.2em;
   color: var(--muted);
   font-style: italic;
 }
 
 .lesson-prose code {
   font-family: var(--font-mono);
-  font-size: 0.85em;
+  font-size: 0.84em;
   background: var(--elevated);
   border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 0.1em 0.35em;
+  border-radius: 5px;
+  padding: 0.12em 0.4em;
 }
 
 .lesson-prose pre {
   background: var(--elevated);
   border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1em;
+  border-radius: 10px;
+  padding: 1.05em 1.15em;
   overflow-x: auto;
+  box-shadow: var(--shadow-card);
 }
 
 .lesson-prose pre code {
@@ -192,7 +226,7 @@ body {
 .lesson-prose hr {
   border: 0;
   border-top: 1px solid var(--border);
-  margin: 2em 0;
+  margin: 2.2em 0;
 }
 
 .lesson-prose .md-table,
@@ -200,36 +234,55 @@ body {
   display: block;
   overflow-x: auto;
   width: 100%;
-  border-collapse: collapse;
-  font-size: 0.88em;
-  line-height: 1.6;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.86em;
+  line-height: 1.65;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
 }
 
 .lesson-prose th,
 .lesson-prose td {
-  border: 1px solid var(--border);
-  padding: 0.55em 0.8em;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  padding: 0.65em 0.9em;
   text-align: left;
   vertical-align: top;
+}
+
+.lesson-prose th:last-child,
+.lesson-prose td:last-child {
+  border-right: 0;
+}
+
+.lesson-prose tr:last-child td {
+  border-bottom: 0;
 }
 
 .lesson-prose th {
   background: var(--elevated);
   font-weight: 600;
+  color: var(--text);
+}
+
+.lesson-prose tbody tr:hover td {
+  background: rgb(202 169 114 / 0.035);
 }
 
 .lesson-prose mark,
 mark.user-highlight {
-  background: rgb(197 165 114 / 0.28);
+  background: rgb(202 169 114 / 0.28);
   color: inherit;
-  border-radius: 2px;
-  padding: 0 1px;
+  border-radius: 3px;
+  padding: 0.05em 2px;
 }
 
 .lesson-prose .katex-display {
   overflow-x: auto;
   overflow-y: hidden;
-  padding: 0.5em 0;
+  padding: 0.6em 0;
 }
 
 /* ---------- Callouts (incl. epistemic callouts) ---------- */
@@ -237,58 +290,112 @@ mark.user-highlight {
 .callout {
   border: 1px solid var(--border);
   border-left-width: 3px;
-  border-radius: 8px;
+  border-radius: 12px;
   background: var(--surface);
-  padding: 0.9em 1.1em;
-  font-size: 0.94em;
+  padding: 1em 1.25em;
+  font-size: 0.93em;
+  box-shadow: var(--shadow-card);
+  font-style: normal;
 }
 
 .callout > * + * {
-  margin-top: 0.6em;
+  margin-top: 0.65em;
 }
 
 .callout .callout-title {
   font-size: 0.72em;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-weight: 650;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   font-family: var(--font-sans);
 }
 
-.callout-note { border-left-color: var(--info); }
-.callout-solution { border-left-color: var(--accent); }
-.callout-solution > summary.callout-title {
-  display: list-item;
-  color: var(--accent);
-  cursor: pointer;
-  font-size: 0.95em;
-  letter-spacing: normal;
-  padding-block: 0.3rem;
-}
-.callout-solution > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.callout-note { border-left-color: var(--info); background: color-mix(in srgb, var(--info) 4%, var(--surface)); }
 .callout-note .callout-title { color: var(--info); }
-.callout-tip { border-left-color: var(--success); }
+.callout-tip { border-left-color: var(--success); background: color-mix(in srgb, var(--success) 4%, var(--surface)); }
 .callout-tip .callout-title { color: var(--success); }
-.callout-important { border-left-color: var(--accent); }
+.callout-important { border-left-color: var(--accent); background: color-mix(in srgb, var(--accent) 5%, var(--surface)); }
 .callout-important .callout-title { color: var(--accent); }
 .callout-warning,
-.callout-caution { border-left-color: var(--danger); }
+.callout-caution { border-left-color: var(--danger); background: color-mix(in srgb, var(--danger) 5%, var(--surface)); }
 .callout-warning .callout-title,
 .callout-caution .callout-title { color: var(--danger); }
 
-.callout-evidence { border-left-color: var(--success); }
+.callout-solution {
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-left-width: 3px;
+  border-left-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 5%, var(--surface));
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.callout-solution:hover {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--border));
+}
+
+.callout-solution > summary.callout-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  list-style: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.9em;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  padding-block: 0.2rem;
+  user-select: none;
+}
+
+.callout-solution > summary.callout-title::-webkit-details-marker {
+  display: none;
+}
+
+.callout-solution > summary.callout-title::after {
+  content: "เปิดดู ▾";
+  font-size: 0.78em;
+  font-weight: 500;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  background: var(--elevated);
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  flex-shrink: 0;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.callout-solution[open] > summary.callout-title::after {
+  content: "ซ่อน ▴";
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.callout-solution[open] > summary.callout-title {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.callout-solution > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.callout-evidence { border-left-color: var(--success); background: color-mix(in srgb, var(--success) 4%, var(--surface)); }
 .callout-evidence .callout-title { color: var(--success); }
-.callout-theory { border-left-color: var(--info); }
+.callout-theory { border-left-color: var(--info); background: color-mix(in srgb, var(--info) 4%, var(--surface)); }
 .callout-theory .callout-title { color: var(--info); }
-.callout-philosophy { border-left-color: #9d8cc0; }
-.callout-philosophy .callout-title { color: #9d8cc0; }
-.callout-teaching { border-left-color: #c49a6c; }
-.callout-teaching .callout-title { color: #c49a6c; }
-.callout-history { border-left-color: #a0927c; }
-.callout-history .callout-title { color: #a0927c; }
-.callout-framework { border-left-color: var(--accent); }
+.callout-philosophy { border-left-color: #9d8cc0; background: color-mix(in srgb, #9d8cc0 4%, var(--surface)); }
+.callout-philosophy .callout-title { color: #a796ca; }
+.callout-teaching { border-left-color: #c49a6c; background: color-mix(in srgb, #c49a6c 4%, var(--surface)); }
+.callout-teaching .callout-title { color: #cca477; }
+.callout-history { border-left-color: #a0927c; background: color-mix(in srgb, #a0927c 4%, var(--surface)); }
+.callout-history .callout-title { color: #b1a38d; }
+.callout-framework { border-left-color: var(--accent); background: color-mix(in srgb, var(--accent) 4.5%, var(--surface)); }
 .callout-framework .callout-title { color: var(--accent); }
-.callout-synthesis { border-left-color: var(--muted); }
+.callout-synthesis { border-left-color: var(--muted); background: color-mix(in srgb, var(--muted) 4%, var(--surface)); }
 .callout-synthesis .callout-title { color: var(--muted); }
 
 /* ---------- User-authored markdown (journal, notes, portfolio) ---------- */
@@ -313,12 +420,12 @@ mark.user-highlight {
 .user-prose h3 { font-size: 1.1em; }
 .user-prose ul { list-style: disc; padding-left: 1.3em; }
 .user-prose ol { list-style: decimal; padding-left: 1.3em; }
-.user-prose a { color: var(--accent); text-decoration: underline; }
+.user-prose a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .user-prose blockquote { border-left: 2px solid var(--accent); padding-left: 1em; color: var(--muted); }
-.user-prose code { font-family: var(--font-mono); font-size: 0.85em; background: var(--elevated); padding: 0.1em 0.3em; border-radius: 4px; }
-.user-prose pre { background: var(--elevated); padding: 0.8em; border-radius: 6px; overflow-x: auto; }
+.user-prose code { font-family: var(--font-mono); font-size: 0.85em; background: var(--elevated); padding: 0.1em 0.35em; border-radius: 4px; }
+.user-prose pre { background: var(--elevated); padding: 0.85em 1em; border-radius: 8px; overflow-x: auto; border: 1px solid var(--border); }
 .user-prose table { border-collapse: collapse; }
-.user-prose th, .user-prose td { border: 1px solid var(--border); padding: 0.4em 0.6em; }
+.user-prose th, .user-prose td { border: 1px solid var(--border); padding: 0.45em 0.65em; }
 
 /* ---------- React Flow theming ---------- */
 

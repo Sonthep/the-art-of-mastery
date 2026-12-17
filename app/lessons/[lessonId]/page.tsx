@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { and, desc, eq, like } from "drizzle-orm";
-import { ArrowLeft, ArrowRight, Dumbbell } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, ChevronRight, Clock, Dumbbell } from "lucide-react";
 import {
   adjacentLessons,
   crossDisciplinaryLinks,
@@ -81,31 +81,41 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:py-10">
-      <nav className="mb-6 flex flex-wrap items-center gap-1 text-xs text-muted">
-        <Link href="/curriculum" className="hover:text-text">หลักสูตร</Link>/
-        <Link href={`/curriculum/${discipline.id}`} className="hover:text-text">{discipline.titleTh}</Link>/
-        <Link href={`/curriculum/${discipline.id}#${lesson.moduleId}`} className="hover:text-text">{mod?.titleTh}</Link>/
-        <Link href={`/curriculum/${discipline.id}#${lesson.topicId}`} className="hover:text-text">{topic?.titleTh}</Link>
+      <nav className="mb-6 flex flex-wrap items-center gap-1.5 text-xs text-muted">
+        <Link href="/curriculum" className="hover:text-text">หลักสูตร</Link>
+        <ChevronRight className="size-3.5 text-muted/60" />
+        <Link href={`/curriculum/${discipline.id}`} className="hover:text-text">{discipline.titleTh}</Link>
+        <ChevronRight className="size-3.5 text-muted/60" />
+        <Link href={`/curriculum/${discipline.id}#${lesson.moduleId}`} className="hover:text-text">{mod?.titleTh}</Link>
+        <ChevronRight className="size-3.5 text-muted/60" />
+        <Link href={`/curriculum/${discipline.id}#${lesson.topicId}`} className="text-text/90 hover:text-accent">{topic?.titleTh}</Link>
       </nav>
 
-      <header className="mx-auto mb-8 max-w-[46rem]">
-        <div className="mb-3 flex flex-wrap items-center gap-2">
+      <header className="surface-card mx-auto mb-8 max-w-[48rem] rounded-2xl border border-border/85 bg-surface/90 p-6 sm:p-8">
+        <div className="mb-4 flex flex-wrap items-center gap-2">
           <Badge tone="accent">{level ? `${level.labelTh} · ${level.label}` : `Level ${lesson.level}`}</Badge>
           <StatusBadge status={lesson.publicationStatus} />
-          <span className="text-xs text-muted">
-            {body ? `อ่าน ~${body.readingMinutes} นาที · ` : ""}ฝึก ~{lesson.estimatedMinutes} นาที
-          </span>
           {completed ? <Badge tone="success">เรียนจบแล้ว</Badge> : null}
+          <span className="ml-auto inline-flex items-center gap-3 text-xs text-muted">
+            {body ? (
+              <span className="inline-flex items-center gap-1">
+                <BookOpen className="size-3.5 text-accent/80" /> อ่าน ~{body.readingMinutes} นาที
+              </span>
+            ) : null}
+            <span className="inline-flex items-center gap-1">
+              <Clock className="size-3.5 text-accent/80" /> ฝึก ~{lesson.estimatedMinutes} นาที
+            </span>
+          </span>
         </div>
-        <h1 className="font-serif text-3xl font-semibold leading-tight text-text sm:text-4xl">{lesson.titleTh}</h1>
-        <p className="mt-1 text-sm text-muted">{lesson.title}</p>
-        <p className="mt-4 text-sm leading-relaxed text-muted">
+        <h1 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-text sm:text-4xl">{lesson.titleTh}</h1>
+        <p className="mt-1.5 text-sm font-medium text-muted">{lesson.title}</p>
+        <p className="mt-4 text-[15px] leading-relaxed text-text/85">
           {lesson.publicationStatus === "draft"
             ? "ฉบับร่างสำหรับฝึกปฏิบัติ เนื้อหาและแหล่งอ้างอิงยังอยู่ระหว่างตรวจสอบ"
             : lesson.description}
         </p>
         {lesson.epistemicTypes.length > 0 ? (
-          <div className="mt-4 flex flex-wrap gap-1.5">
+          <div className="mt-5 flex flex-wrap gap-1.5 border-t border-border/60 pt-4">
             {lesson.epistemicTypes.map((k) => (
               <Badge key={k} tone="neutral">
                 {EPISTEMIC_TYPES.find((e) => e.key === k)?.labelTh ?? k}
@@ -118,12 +128,14 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
           {lesson.lastUpdated ? ` · ปรับปรุง ${formatDate(lesson.lastUpdated)}` : ""}
         </p>
         {prerequisites.length > 0 ? (
-          <div className="mt-4 rounded-lg border border-border px-4 py-3 text-xs">
-            <span className="text-muted">ควรเรียนก่อน: </span>
+          <div className="mt-4 rounded-xl border border-accent/25 bg-accent/5 px-4 py-3 text-xs">
+            <span className="font-medium text-accent">ควรเรียนก่อน: </span>
             {prerequisites.map((p, i) => (
               <span key={p!.id}>
                 {i > 0 ? " · " : ""}
-                <Link href={`/lessons/${p!.id}`} className="text-accent hover:underline">{p!.titleTh}</Link>
+                <Link href={`/lessons/${p!.id}`} className="text-text underline decoration-accent/50 underline-offset-4 hover:text-accent">
+                  {p!.titleTh}
+                </Link>
               </span>
             ))}
           </div>
@@ -149,23 +161,26 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
         </div>
       )}
 
-      <div className="mx-auto mt-14 flex max-w-[46rem] flex-col gap-6">
+      <div className="mx-auto mt-14 flex max-w-[48rem] flex-col gap-6">
         {lesson.exercises.length > 0 ? (
           <Card>
             <CardHeader title="แบบฝึก · Exercises" description="ฝึกใน Training Ground — ร่าง แก้ไข และประเมินตนเองตามเกณฑ์" />
             <CardBody className="flex flex-col gap-3">
               {lesson.exercises.map((ex) => (
-                <div key={ex.id} className="rounded-lg border border-border p-4">
+                <div
+                  key={ex.id}
+                  className="rounded-xl border border-border/85 bg-bg/45 p-4 transition-colors hover:border-accent/40"
+                >
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <p className="text-sm font-medium text-text">{ex.title}</p>
-                    <span className="text-[11px] text-muted">
+                    <p className="text-sm font-semibold text-text">{ex.title}</p>
+                    <Badge tone="neutral">
                       {trainingTypeLabel(ex.type)} · {ex.estimatedMinutes} นาที
-                    </span>
+                    </Badge>
                   </div>
                   <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-muted">{ex.prompt}</p>
                   <Link
                     href={`/training/exercise/${encodeURIComponent(ex.id)}`}
-                    className={buttonVariants({ variant: "secondary", size: "sm", className: "mt-3" })}
+                    className={buttonVariants({ variant: "secondary", size: "sm", className: "mt-3.5" })}
                   >
                     <Dumbbell /> ฝึกแบบฝึกนี้
                   </Link>
@@ -178,11 +193,14 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
         {lesson.recall.length > 0 ? (
           <Card>
             <CardHeader title="คำถามทบทวน · Active Recall" description="ตอบในใจก่อนเปิดดูคำตอบ แล้วเพิ่มเข้าระบบทบทวนแบบเว้นระยะ" />
-            <CardBody className="flex flex-col gap-2">
+            <CardBody className="flex flex-col gap-2.5">
               {lesson.recall.map((r, i) => (
-                <details key={i} className="group rounded-lg border border-border px-4 py-3">
-                  <summary className="cursor-pointer text-sm text-text marker:text-accent">{r.q}</summary>
-                  <p className="mt-2 border-t border-border pt-2 text-xs leading-relaxed text-muted">{r.a}</p>
+                <details
+                  key={i}
+                  className="group rounded-xl border border-border/85 bg-bg/40 px-4 py-3 transition-colors open:border-accent/40 open:bg-accent/5"
+                >
+                  <summary className="cursor-pointer text-sm font-medium text-text marker:text-accent">{r.q}</summary>
+                  <p className="mt-2.5 border-t border-border/70 pt-2.5 text-xs leading-relaxed text-text/85">{r.a}</p>
                 </details>
               ))}
               <div className="mt-2">
@@ -195,12 +213,12 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
         {references.length > 0 ? (
           <Card>
             <CardHeader title="แหล่งอ้างอิงของบทเรียน" description="สถานะการตรวจสอบแสดงตามความจริง — รายการที่ยังไม่ตรวจสอบต้องตรวจก่อนอ้างต่อ" />
-            <CardBody className="flex flex-col gap-2">
+            <CardBody className="flex flex-col divide-y divide-border/60">
               {references.map((r) => (
-                <div key={r!.id} className="flex items-start justify-between gap-3 text-xs">
+                <div key={r!.id} className="flex items-start justify-between gap-3 py-2.5 text-xs first:pt-0 last:pb-0">
                   <div>
-                    <p className="text-text">{r!.title}</p>
-                    <p className="text-muted">
+                    <p className="font-medium text-text">{r!.title}</p>
+                    <p className="mt-0.5 text-muted">
                       {[r!.author, r!.year].filter(Boolean).join(" · ")}
                       {r!.doi ? ` · doi:${r!.doi}` : ""}
                     </p>
@@ -222,8 +240,12 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
                   {related.map((l) => {
                     const d = getDiscipline(l.disciplineId);
                     return (
-                      <Link key={l.id} href={isReadable(l) ? `/lessons/${l.id}` : `/curriculum/${l.disciplineId}#${l.topicId}`} className="flex items-center justify-between gap-2 rounded px-2 py-1.5 text-sm hover:bg-elevated">
-                        <span className="text-text">{l.titleTh}</span>
+                      <Link
+                        key={l.id}
+                        href={isReadable(l) ? `/lessons/${l.id}` : `/curriculum/${l.disciplineId}#${l.topicId}`}
+                        className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm transition-colors hover:bg-elevated/80"
+                      >
+                        <span className="font-medium text-text">{l.titleTh}</span>
                         <span className="flex items-center gap-2 text-[11px] text-muted">
                           {d?.id !== lesson.disciplineId ? <Badge tone="info">{d?.titleTh}</Badge> : null}
                           {!isReadable(l) ? "วางแผน" : null}
@@ -236,7 +258,11 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
               {concepts.length > 0 ? (
                 <div className="flex flex-wrap gap-2">
                   {concepts.map((c) => (
-                    <Link key={c!.id} href={`/library/${c!.id}`} className="rounded-full border border-border px-3 py-1 text-xs text-muted hover:border-accent/50 hover:text-text">
+                    <Link
+                      key={c!.id}
+                      href={`/library/${c!.id}`}
+                      className="rounded-full border border-border bg-elevated/40 px-3 py-1 text-xs text-muted transition-colors hover:border-accent/50 hover:text-text"
+                    >
                       {c!.titleTh}
                     </Link>
                   ))}
@@ -250,7 +276,7 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
           <CardHeader title={`โน้ตของฉัน (${notes.length})`} description="รองรับ Markdown — เนื้อหาถูกกรองเพื่อความปลอดภัย" />
           <CardBody className="flex flex-col gap-4">
             {notes.map((n) => (
-              <div key={n.id} className="rounded-lg border border-border p-4">
+              <div key={n.id} className="rounded-lg border border-border/85 bg-bg/45 p-4">
                 <div className="flex items-start justify-between gap-2">
                   <p className="text-sm font-medium text-text">{n.title}</p>
                   <form action={deleteNote}>
@@ -281,7 +307,7 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
         </Card>
 
         {body ? (
-          <div className="flex flex-col items-center gap-3 rounded-xl border border-border bg-surface px-5 py-6 text-center">
+          <div className="surface-card flex flex-col items-center gap-3.5 rounded-2xl border border-accent/30 bg-gradient-to-b from-accent/8 to-surface px-6 py-7 text-center">
             <CompleteButton lessonId={lesson.id} completed={completed} />
             <Notice>
               การเรียนจบเป็นความคืบหน้า (progress) ไม่ใช่ความเชี่ยวชาญ (mastery) — ระดับความเชี่ยวชาญเปลี่ยนได้เฉพาะจากการประเมินพร้อมหลักฐานใน{" "}
@@ -292,19 +318,35 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
           </div>
         ) : null}
 
-        <nav className="flex items-stretch justify-between gap-3">
+        <nav className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {prev ? (
-            <Link href={`/lessons/${prev.id}`} className="flex max-w-[48%] items-center gap-2 rounded-lg border border-border px-4 py-3 text-sm hover:border-accent/40">
-              <ArrowLeft className="size-4 shrink-0 text-muted" />
-              <span className="truncate">{prev.titleTh}</span>
+            <Link
+              href={`/lessons/${prev.id}`}
+              className="surface-card group flex items-center gap-3 rounded-2xl border border-border/85 bg-surface/90 px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-accent/45"
+            >
+              <ArrowLeft className="size-4 shrink-0 text-muted transition-transform group-hover:-translate-x-0.5 group-hover:text-accent" />
+              <div className="min-w-0">
+                <p className="text-[10.5px] uppercase tracking-wider text-muted">บทก่อนหน้า</p>
+                <p className="truncate text-sm font-medium text-text">{prev.titleTh}</p>
+              </div>
             </Link>
-          ) : <span />}
+          ) : (
+            <span />
+          )}
           {next ? (
-            <Link href={`/lessons/${next.id}`} className="flex max-w-[48%] items-center gap-2 rounded-lg border border-border px-4 py-3 text-right text-sm hover:border-accent/40">
-              <span className="truncate">{next.titleTh}</span>
-              <ArrowRight className="size-4 shrink-0 text-muted" />
+            <Link
+              href={`/lessons/${next.id}`}
+              className="surface-card group flex items-center justify-end gap-3 rounded-2xl border border-border/85 bg-surface/90 px-4 py-3.5 text-right transition-all hover:-translate-y-0.5 hover:border-accent/45"
+            >
+              <div className="min-w-0">
+                <p className="text-[10.5px] uppercase tracking-wider text-muted">บทถัดไป</p>
+                <p className="truncate text-sm font-medium text-text">{next.titleTh}</p>
+              </div>
+              <ArrowRight className="size-4 shrink-0 text-muted transition-transform group-hover:translate-x-0.5 group-hover:text-accent" />
             </Link>
-          ) : <span />}
+          ) : (
+            <span />
+          )}
         </nav>
       </div>
     </div>

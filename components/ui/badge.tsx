@@ -3,11 +3,11 @@ import type { HTMLAttributes } from "react";
 import { cn } from "@/lib/utils/cn";
 
 const badgeVariants = cva(
-  "inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium leading-4 whitespace-nowrap",
+  "inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-medium leading-4 whitespace-nowrap",
   {
     variants: {
       tone: {
-        neutral: "border-border text-muted",
+        neutral: "border-border bg-elevated/50 text-muted",
         accent: "border-accent/40 text-accent bg-accent/10",
         success: "border-success/40 text-success bg-success/10",
         warning: "border-warning/40 text-warning bg-warning/10",

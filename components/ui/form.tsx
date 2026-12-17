@@ -2,19 +2,19 @@ import type { InputHTMLAttributes, LabelHTMLAttributes, ReactNode, SelectHTMLAtt
 import { cn } from "@/lib/utils/cn";
 
 const control =
-  "w-full rounded-md border border-border bg-bg px-3 text-sm text-text placeholder:text-muted/70 transition-colors focus:border-accent/60 focus:outline-none disabled:opacity-60";
+  "w-full rounded-lg border border-border bg-bg/85 px-3 text-sm text-text placeholder:text-muted/65 transition-all hover:border-border/80 focus:border-accent/65 focus:bg-bg focus:outline-none focus:ring-2 focus:ring-accent/15 disabled:opacity-60";
 
 export function Input({ className, ...props }: InputHTMLAttributes<HTMLInputElement>) {
-  return <input className={cn(control, "h-9", className)} {...props} />;
+  return <input className={cn(control, "h-10", className)} {...props} />;
 }
 
 export function Textarea({ className, ...props }: TextareaHTMLAttributes<HTMLTextAreaElement>) {
-  return <textarea className={cn(control, "min-h-24 py-2 leading-relaxed", className)} {...props} />;
+  return <textarea className={cn(control, "min-h-24 py-2.5 leading-relaxed", className)} {...props} />;
 }
 
 export function Select({ className, children, ...props }: SelectHTMLAttributes<HTMLSelectElement>) {
   return (
-    <select className={cn(control, "h-9 pr-8", className)} {...props}>
+    <select className={cn(control, "h-10 pr-8", className)} {...props}>
       {children}
     </select>
   );
