@@ -1,6 +1,8 @@
-# Final Report: Intelligent Learning Architecture (engineering), checkpoint 1
+# Final Report: Intelligent Learning Architecture (engineering)
 
-Branch `feat/learning-engine` · base `0bcd307` · **not pushed, merged or deployed**. Migration 0002 is **not** applied to production.
+> **Current state (checkpoint 3): Foundation Release Candidate.** See **FOUNDATION-RC.md** for the scope, the readiness checklist, verified results and open decisions. The sections below record checkpoint 1 (infrastructure before the pilot). Where they say "not delivered" or "blocked", FOUNDATION-RC.md and INTEGRATION.md supersede them.
+
+Branch `feat/learning-engine` · base `0bcd307` · pushed to `origin/feat/learning-engine` only, **not merged or deployed**. Migration 0002 is **not** applied to production.
 
 ## Summary
 
@@ -55,7 +57,7 @@ See IMPLEMENTATION-PLAN.md §Migration and rollback and INTEGRATION.md §Command
 | Lint | — | **not available** (no linter in the project) |
 | Remote migration / deploy | — | **not run** (needs approval) |
 
-Not verified: mobile-width screenshots, a screen-reader pass, and Worker bundle size with a real full handoff.
+Checkpoint 3 (Foundation RC, real pilot data): 128/128 unit tests, 24/24 E2E (twice), 0 axe violations in 32 checks at 375px and 1280px, Worker 1772.67 KiB gzip. Details are in FOUNDATION-RC.md §2. Still not verified: a manual screen-reader pass.
 
 ## Data coverage and remaining gaps
 

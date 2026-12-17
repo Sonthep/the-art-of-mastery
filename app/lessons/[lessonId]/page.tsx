@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { and, desc, eq, like } from "drizzle-orm";
+import { and, desc, eq, gte, lt } from "drizzle-orm";
 import { ArrowLeft, ArrowRight, BookOpen, ChevronRight, Clock, Dumbbell } from "lucide-react";
 import {
   adjacentLessons,
@@ -69,7 +69,15 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
     db
       .select({ id: schema.reviewCards.id })
       .from(schema.reviewCards)
-      .where(and(eq(schema.reviewCards.userId, user.id), like(schema.reviewCards.sourceKey, `${lesson.id}#%`))),
+      // Prefix match on "<lessonId>#" as a range, not LIKE: D1 rejects LIKE patterns over 50 bytes
+      // ("LIKE or GLOB pattern too complex"), which most lesson ids exceed. "$" sorts right after "#".
+      .where(
+        and(
+          eq(schema.reviewCards.userId, user.id),
+          gte(schema.reviewCards.sourceKey, `${lesson.id}#`),
+          lt(schema.reviewCards.sourceKey, `${lesson.id}$`),
+        ),
+      ),
   ]);
 
   const { prev, next } = adjacentLessons(lesson.id);

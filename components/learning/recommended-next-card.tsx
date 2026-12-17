@@ -2,7 +2,8 @@ import Link from "next/link";
 import { ArrowRight, Compass } from "lucide-react";
 import { getDiscipline, registry } from "@/lib/content/registry";
 import { getLearningPlan } from "@/lib/server/learning";
-import { learning, LEARNING_STATUS_LABEL } from "@/lib/learning/runtime";
+import { availablePaths, learning, LEARNING_STATUS_LABEL } from "@/lib/learning/runtime";
+import { foundationPaths } from "@/lib/learning/foundation";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Card, CardBody, CardHeader } from "@/components/ui/card";
@@ -15,6 +16,7 @@ import { RECOMMENDATION_LABEL } from "./readiness-badge";
  */
 export async function RecommendedNextCard({ userId, today, availableMinutes }: { userId: string; today: string; availableMinutes: number | null }) {
   const plan = await getLearningPlan(userId, today, availableMinutes, 5);
+  const foundationPath = plan.path ? foundationPaths(availablePaths()).some((p) => p.key === plan.path!.key) : false;
   return (
     <Card>
       <CardHeader
@@ -23,8 +25,8 @@ export async function RecommendedNextCard({ userId, today, availableMinutes }: {
           plan.path ? `ทุกข้อมีเหตุผลกำกับ · เส้นทางปัจจุบัน: ${plan.path.title}` : "ทุกข้อมีเหตุผลกำกับ — เลือกเรียนบทอื่นได้เสมอ"
         }
         action={
-          <Link href="/paths/roadmap" className={buttonVariants({ variant: "ghost", size: "sm" })}>
-            แผนที่การเรียน <ArrowRight />
+          <Link href={foundationPath ? "/paths/foundation" : "/paths/roadmap"} className={buttonVariants({ variant: "ghost", size: "sm" })}>
+            {foundationPath ? "เส้นทางรากฐาน" : "แผนที่การเรียน"} <ArrowRight />
           </Link>
         }
       />

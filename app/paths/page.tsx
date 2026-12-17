@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { registry } from "@/lib/content/registry";
+import { foundationPaths } from "@/lib/learning/foundation";
+import { availablePaths } from "@/lib/learning/runtime";
 import { levelLabel } from "@/lib/domain/constants";
 import { getProgressMap } from "@/lib/server/data";
 import { getContext } from "@/lib/server/user-settings";
@@ -11,6 +13,9 @@ export const metadata = { title: "Learning Paths" };
 export default async function PathsPage() {
   const { user } = await getContext();
   const progress = await getProgressMap(user.id);
+  const foundation = foundationPaths(availablePaths());
+  const foundationIds = [...new Set(foundation.flatMap((f) => f.steps.map((s) => s.lessonId)))];
+  const foundationDone = foundationIds.filter((id) => progress.get(id)?.status === "completed").length;
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:py-10">
       <PageHeader
@@ -18,6 +23,24 @@ export default async function PathsPage() {
         title="เส้นทางการเรียน"
         description="ลำดับบทเรียนที่คัดเรียงข้ามศาสตร์ — ทุกขั้นชี้ไปยังบทเรียนต้นฉบับ (canonical) ไม่มีเนื้อหาซ้ำ"
       />
+      {foundation.length > 0 ? (
+        <Link
+          href="/paths/foundation"
+          className="mb-4 flex flex-col gap-3 rounded-xl border border-accent/50 bg-accent/10 px-5 py-4 transition-colors hover:border-accent"
+        >
+          <span className="flex items-center justify-between gap-3">
+            <span>
+              <span className="block text-[11px] uppercase tracking-wider text-accent">เริ่มที่นี่ · Phase 1</span>
+              <span className="block font-serif text-lg font-semibold text-text">รากฐานแห่งความเชี่ยวชาญ · Foundations of Mastery</span>
+              <span className="text-xs text-muted">
+                {foundation.map((f) => `${f.kind === "foundation_core" ? "แกนหลัก" : "ต่อยอด"} ${f.steps.length} บท`).join(" · ")} · ลำดับพร้อมเหตุผล การประเมินความพร้อม และแบบฝึกท้ายบท
+              </span>
+            </span>
+            <span className="text-accent" aria-hidden="true">→</span>
+          </span>
+          <ProgressBar value={(foundationDone / foundationIds.length) * 100} label="ความคืบหน้าเส้นทางรากฐาน" />
+        </Link>
+      ) : null}
       <Link
         href="/paths/roadmap"
         className="mb-6 flex items-center justify-between gap-3 rounded-xl border border-accent/30 bg-accent/5 px-5 py-4 transition-colors hover:border-accent/60"

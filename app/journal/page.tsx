@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { and, desc, eq, like, or, type SQL } from "drizzle-orm";
+import { and, desc, eq, or, sql, type SQL } from "drizzle-orm";
 import { Plus } from "lucide-react";
 import { JOURNAL_TYPES } from "@/lib/domain/constants";
 import { getDb, schema } from "@/lib/server/db";
@@ -23,7 +23,15 @@ export default async function JournalPage({ searchParams }: { searchParams: SP }
   const { user } = await getContext();
   const conds: SQL[] = [eq(schema.journalEntries.userId, user.id)];
   if (type) conds.push(eq(schema.journalEntries.entryType, type));
-  if (q) conds.push(or(like(schema.journalEntries.title, `%${q}%`), like(schema.journalEntries.body, `%${q}%`))!);
+  // instr() instead of LIKE: D1 rejects LIKE patterns over 50 bytes (≈16 Thai characters),
+  // and the search text is matched literally (no % / _ wildcards). lower() keeps ASCII case-insensitivity.
+  if (q)
+    conds.push(
+      or(
+        sql`instr(lower(${schema.journalEntries.title}), lower(${q})) > 0`,
+        sql`instr(lower(${schema.journalEntries.body}), lower(${q})) > 0`,
+      )!,
+    );
   const entries = await getDb()
     .select()
     .from(schema.journalEntries)

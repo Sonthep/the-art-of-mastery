@@ -99,8 +99,9 @@ function rehypeCollectToc(toc: { id: string; text: string; depth: number }[]) {
         if (id) toc.push({ id, text: hastText(node).trim(), depth: node.tagName === "h2" ? 2 : 3 });
       }
       if (node.type === "element" && node.tagName === "table") {
-        // Wrap-free responsive tables are handled in CSS; mark for styling.
-        node.properties = { ...(node.properties ?? {}), className: ["md-table"] };
+        // Wrap-free responsive tables are handled in CSS; mark for styling. Tables scroll
+        // horizontally on small screens, so they must be keyboard-focusable (WCAG 2.1.1).
+        node.properties = { ...(node.properties ?? {}), className: ["md-table"], tabIndex: 0 };
       }
       for (const c of node.children ?? []) walk(c);
     };

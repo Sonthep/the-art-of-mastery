@@ -273,7 +273,7 @@ export function LessonReader({
           type="button"
           onClick={cycleWidth}
           className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs text-muted transition-colors hover:bg-elevated hover:text-text"
-          aria-label="ความกว้างการอ่าน"
+          aria-label={`ความกว้างการอ่าน: ${WIDTH_LABELS[width]}`}
           title={`ความกว้าง: ${WIDTH_LABELS[width]}`}
         >
           <UnfoldHorizontal className="size-4" />

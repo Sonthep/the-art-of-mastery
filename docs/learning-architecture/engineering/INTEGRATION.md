@@ -6,9 +6,9 @@ This file is the engineering side's record of contract mapping, import status, d
 
 | Item | State |
 |---|---|
-| Curriculum handoff (`docs/learning-architecture/curriculum/`) | **Not delivered.** The folder does not exist at `0bcd307` or in this branch |
-| Production curriculum integration | **Blocked on the Gemini pilot.** Infrastructure is complete and tested with test-only fixtures (`tests/fixtures/learning-fixture.ts`, synthetic `fx.*` ids that cannot match real lessons) |
-| What users see now | Honest "unavailable" state. Readiness is `not_assessed` everywhere. Existing frontmatter prerequisites are shown as *recommended* (never locking). The roadmap uses the brief's discipline→phase mapping, labeled provisional. The knowledge graph page shows an empty state |
+| Curriculum handoff (`docs/learning-architecture/curriculum/`) | **Pilot integrated (Foundation RC).** Gemini's `partial` handoff (73/435 audited) was copied unmodified from the main tree (hash `ae49e89dd0833495`). Dry run: **0 errors, 3 warnings** (below) |
+| Production curriculum integration | **Foundation scope only** (Core 14 + Extended 16): see FOUNDATION-RC.md. Full-curriculum integration is paused by the user's "Foundation First" decision |
+| What users see now | `/paths/foundation` with real readiness, assessments and evidence for the 30 Foundation lessons. Other audited lessons show their reviewed data. Unaudited lessons show `Not Assessed` and no assessments (nothing synthesized) |
 
 ## How the contract maps to the real system
 
@@ -66,6 +66,17 @@ npm run db:migrate:remote                         # PRODUCTION; run only after r
 4. **Existing 0–5 discipline mastery is untouched.** The lesson-level 0–6 framework is separate (`learning_evidence`). Merging the two scales needs a product decision (→ user).
 5. **Phases:** the discipline→phase mapping is a direct name match from the brief (§4), labeled provisional in the UI. `paths.json` `steps[].phase` overrides it per lesson when delivered.
 6. **No new dependencies.** The dependency and skill-tree views are server-rendered lists with bounded neighbourhoods (depth 1) and `<details>` progressive disclosure. They are keyboard-accessible and work without JS, which keeps them legible at 435 lessons.
+
+## Pilot validation log (2026-12-18)
+
+| # | Finding | Side | Resolution |
+|---|---|---|---|
+| 1 | `difficulty`/`cognitiveComplexity` sent as strings (`"intermediate"`, `"understand_apply"`); the importer required integers 1–6 | Engine (the contract leaves the type open; Gemini documented the vocabulary in LESSON-ENRICHMENT.md §3) | The importer accepts exactly `beginner/intermediate/advanced` and Bloom level or level pairs; anything else is rejected. Tests added |
+| 2 | `manifest.batches` lists `paths.json`, `knowledge-*.json`, `integration-exercises.json`, `gaps.json`; the importer rejected them | Engine (the contract: "batches ระบุทุก file ที่จะส่งเข้า importer") | Known top-level files are accepted; unknown files are still rejected |
+| 3 | `stale-revision`: the manifest says `0bcd307` while 7 Core lessons were edited afterwards (v1.2) | **→ Gemini** | Bump `sourceCommit` after those edits are committed. Staleness is now based on whether `content/` changed, not on commit ids |
+| 4 | `assess.verifying-ai.transfer` accepts `diagnostic_pass:assess.verifying-ai.transfer` (not a diagnostic) | **→ Gemini** | New importer warning `unresolved-evidence-ref` |
+| 5 | `assess.ten-methods-wise-reflection.practice` accepts `diagnostic_pass:assess.yoniso-manasikara.diagnostic`; the real key is `assess.yoniso.diagnostic` | **→ Gemini** | Same warning |
+| 6 | `acceptableEvidence` uses structured tokens (`completed:`, `in_progress:`, `diagnostic_pass:`) that the contract does not define | **→ Gemini / contract v2** | Validated as references (warning only). Readiness still uses the engine's rules, not these tokens |
 
 ## Proposals → Gemini (relay via the user)
 
