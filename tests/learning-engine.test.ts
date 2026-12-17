@@ -231,3 +231,24 @@ describe("knowledge graph queries", () => {
     expect(nodeDetail(learning, "missing")).toBeNull();
   });
 });
+
+describe("policy: mastery scales and prior experience", () => {
+  it("prior experience and diagnostic passes affect readiness only, never mastery", () => {
+    const s = state({}, {
+      overrides: [
+        { lessonId: "fx.logic", kind: "prior_experience", createdAt: "t" },
+        { lessonId: "fx.critical", kind: "diagnostic_pass", createdAt: "t" },
+      ],
+    });
+    expect(readinessOf(graph, s, "fx.critical").prerequisites[0]!.satisfiedBy).toBe("prior_experience");
+    expect(masteryOf(s, "fx.logic")).toEqual({ level: null, selfReportedLevel: null, basis: null, evidenceCount: 0 });
+    expect(masteryOf(s, "fx.critical").level).toBeNull();
+  });
+
+  it("a passed diagnostic records no mastery level", () => {
+    const diagnostic = learning.assessments.find((a) => a.kind === "diagnostic")!;
+    const d = decideEvidence(diagnostic, scoreObjective(diagnostic, { q1: "4" }), 6, true, ["r1"]);
+    expect(d.grantsDiagnosticPass).toBe(true);
+    expect(d.level).toBeNull();
+  });
+});
