@@ -4,10 +4,11 @@
  */
 import learningData from "@/generated/learning.js";
 import { isReadable, registry } from "@/lib/content/registry";
-import type { CompiledLearning } from "./contract";
+import type { LearningCore } from "./split";
 import { buildLessonGraph, type GraphLesson, type LessonGraph } from "./graph";
 
-export const learning: CompiledLearning = learningData;
+/** Small runtime core; assessments, full lesson metadata and the knowledge graph are static assets (lib/server/learning.ts). */
+export const learning: LearningCore = learningData;
 
 let graph: LessonGraph | null = null;
 
@@ -21,7 +22,7 @@ export function getLessonGraph(): LessonGraph {
         prerequisites: l.prerequisites,
         relatedLessons: l.relatedLessons,
         level: l.level,
-        estimatedMinutes: learning.lessons[l.id]?.estimatedStudyMinutes ?? l.estimatedMinutes,
+        estimatedMinutes: learning.lessonIndex[l.id]?.estimatedStudyMinutes ?? l.estimatedMinutes,
         order: l.order,
         readable: isReadable(l),
       };
@@ -30,12 +31,11 @@ export function getLessonGraph(): LessonGraph {
   return graph;
 }
 
-export function lessonAssessments(lessonId: string) {
-  return learning.assessments.filter((a) => a.lessonId === lessonId);
-}
-
-export function getAssessment(key: string) {
-  return learning.assessments.find((a) => a.assessmentKey === key);
+/** Assessment keys and kinds for a lesson, from the bundled index (no asset fetch). */
+export function lessonAssessmentIndex(lessonId: string): { key: string; kind: string }[] {
+  return Object.entries(learning.assessmentIndex)
+    .filter(([, v]) => v.lessonId === lessonId)
+    .map(([key, v]) => ({ key, kind: v.kind }));
 }
 
 /** Active learning paths: curriculum-handoff paths when delivered, else the existing content paths. */
@@ -60,7 +60,7 @@ export function availablePaths(): { key: string; title: string; description: str
   return [...fromHandoff, ...fromContent.filter((p) => !keys.has(p.key))];
 }
 
-export const LEARNING_STATUS_LABEL: Record<CompiledLearning["status"], string> = {
+export const LEARNING_STATUS_LABEL: Record<LearningCore["status"], string> = {
   unavailable: "ยังไม่ได้รับข้อมูลหลักสูตรเชิงโครงสร้าง (รอ curriculum handoff)",
   pilot: "ข้อมูลหลักสูตรชุดนำร่อง (pilot) — ครอบคลุมบางบทเท่านั้น",
   partial: "ข้อมูลหลักสูตรบางส่วน — ยังตรวจไม่ครบทุกบท",

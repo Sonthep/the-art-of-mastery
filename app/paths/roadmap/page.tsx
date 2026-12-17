@@ -37,7 +37,7 @@ function lessonHref(id: string) {
   return isReadable(l) ? `/lessons/${id}` : `/curriculum/${l.disciplineId}#${l.topicId}`;
 }
 
-export default async function RoadmapPage({ searchParams }: { searchParams: Promise<{ view?: string; focus?: string }> }) {
+export default async function RoadmapPage({ searchParams }: { searchParams: Promise<{ view?: string; focus?: string; d?: string }> }) {
   const sp = await searchParams;
   const view: View = VIEWS.some((v) => v.key === sp.view) ? (sp.view as View) : "roadmap";
   const { user } = await getContext();
@@ -68,8 +68,17 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
       {learning.status !== "complete" ? (
         <div className="mb-6">
           <Notice tone="warning">
-            {LEARNING_STATUS_LABEL[learning.status]} · การจัดศาสตร์เข้าระยะใช้ตาม brief ชั่วคราว และความสัมพันธ์ที่แสดงมาจากบทเรียนต้นฉบับ
-            (ควรเรียนก่อน/บทที่เกี่ยวข้อง) จนกว่าข้อมูลหลักสูตรที่ตรวจทานแล้วจะถูกนำเข้า
+            {learning.status === "unavailable" ? (
+              <>
+                {LEARNING_STATUS_LABEL.unavailable} · การจัดศาสตร์เข้าระยะใช้ตาม brief ชั่วคราว และความสัมพันธ์ที่แสดงมาจากบทเรียนต้นฉบับ
+                (ควรเรียนก่อน/บทที่เกี่ยวข้อง) จนกว่าข้อมูลหลักสูตรที่ตรวจทานแล้วจะถูกนำเข้า
+              </>
+            ) : (
+              <>
+                {LEARNING_STATUS_LABEL[learning.status]} · ตรวจแล้ว {learning.counts.audited} จาก {learning.counts.discovered} บท — บทที่ยังไม่ได้ตรวจแสดงความสัมพันธ์จากบทเรียนต้นฉบับ
+                (ควรเรียนก่อน/บทที่เกี่ยวข้อง) และใช้การจัดระยะตาม brief ชั่วคราวเมื่อเส้นทางไม่ได้ระบุระยะ
+              </>
+            )}
           </Notice>
         </div>
       ) : null}
@@ -96,7 +105,7 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
                 <p className="mb-1 text-xs text-muted">
                   ความคืบหน้าเส้นทาง “{path.title}” {pathDone}/{path.lessonIds.length}
                 </p>
-                <ProgressBar value={(pathDone / Math.max(1, path.lessonIds.length)) * 100} />
+                <ProgressBar value={(pathDone / Math.max(1, path.lessonIds.length)) * 100} label={`ความคืบหน้าเส้นทาง ${path.title}`} />
               </div>
             ) : null}
           </CardBody>
@@ -116,19 +125,18 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
         </form>
       </div>
 
-      <div role="tablist" aria-label="มุมมอง" className="mb-6 flex flex-wrap gap-1.5">
+      <nav aria-label="มุมมองแผนที่การเรียน" className="mb-6 flex flex-wrap gap-1.5">
         {VIEWS.map((v) => (
           <Link
             key={v.key}
-            role="tab"
-            aria-selected={v.key === view}
+            aria-current={v.key === view ? "page" : undefined}
             href={`/paths/roadmap?view=${v.key}${sp.focus ? `&focus=${encodeURIComponent(sp.focus)}` : ""}`}
             className={`rounded-full border px-3.5 py-1.5 text-xs transition-colors ${v.key === view ? "border-accent/60 bg-accent/10 text-accent" : "border-border text-muted hover:text-text"}`}
           >
             {v.label}
           </Link>
         ))}
-      </div>
+      </nav>
 
       {view === "roadmap" ? (
         <ol className="flex flex-col gap-4">
@@ -153,7 +161,7 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
                           <p className="mt-0.5 text-[11px] text-muted">
                             จบแล้ว {done}/{ls.length} บท · พื้นฐาน (ระดับ 1) {level1Done}/{level1.length}
                           </p>
-                          <ProgressBar value={(done / Math.max(1, ls.length)) * 100} className="mt-2" />
+                          <ProgressBar value={(done / Math.max(1, ls.length)) * 100} className="mt-2" label={`ความคืบหน้า ${disc?.titleTh ?? d}`} />
                         </Link>
                       );
                     })}
@@ -167,21 +175,39 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
 
       {view === "tree" ? (
         <div className="flex flex-col gap-3">
-          <p className="text-xs text-muted">โครงสร้างทักษะจริงของหลักสูตร: ศาสตร์ → โมดูล → หัวข้อ → บทเรียน (กดเพื่อขยายทีละกิ่ง)</p>
-          {registry.disciplines.map((d) => (
-            <details key={d.id} className="rounded-xl border border-border/80 bg-surface/80 px-4 py-3">
-              <summary className="cursor-pointer text-sm font-medium text-text">
-                {d.titleTh}{" "}
-                <span className="text-xs text-muted">
-                  ({lessons.filter((l) => l.disciplineId === d.id && completedIds.has(l.id)).length}/{lessons.filter((l) => l.disciplineId === d.id).length})
+          <p className="text-xs text-muted">โครงสร้างทักษะจริงของหลักสูตร: ศาสตร์ → โมดูล → หัวข้อ → บทเรียน (เลือกศาสตร์เพื่อเปิดทีละกิ่ง)</p>
+          {registry.disciplines.map((d) =>
+            sp.d !== d.id ? (
+              <Link
+                key={d.id}
+                href={`/paths/roadmap?view=tree&d=${encodeURIComponent(d.id)}`}
+                className="flex items-center justify-between rounded-xl border border-border/80 bg-surface/80 px-4 py-3 text-sm font-medium text-text hover:border-accent/40"
+              >
+                <span>
+                  {d.titleTh}{" "}
+                  <span className="text-xs text-muted">
+                    ({lessons.filter((l) => l.disciplineId === d.id && completedIds.has(l.id)).length}/{lessons.filter((l) => l.disciplineId === d.id).length})
+                  </span>
                 </span>
-              </summary>
+                <span aria-hidden="true" className="text-muted">▸</span>
+              </Link>
+            ) : (
+            <section key={d.id} aria-label={d.titleTh} className="rounded-xl border border-accent/40 bg-surface/80 px-4 py-3">
+              <Link href="/paths/roadmap?view=tree" className="flex items-center justify-between text-sm font-medium text-text hover:text-accent">
+                <span>
+                  {d.titleTh}{" "}
+                  <span className="text-xs text-muted">
+                    ({lessons.filter((l) => l.disciplineId === d.id && completedIds.has(l.id)).length}/{lessons.filter((l) => l.disciplineId === d.id).length})
+                  </span>
+                </span>
+                <span aria-hidden="true" className="text-muted">▾</span>
+              </Link>
               <ul className="mt-2 flex flex-col gap-2 border-l border-border pl-4">
                 {d.moduleIds.map((mid) => {
                   const m = registry.modules[mid]!;
                   return (
                     <li key={mid}>
-                      <details>
+                      <details open>
                         <summary className="cursor-pointer text-sm text-text/90">{m.titleTh}</summary>
                         <ul className="mt-1.5 flex flex-col gap-1.5 border-l border-border/70 pl-4">
                           {m.items.map((it) => {
@@ -216,8 +242,9 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
                   );
                 })}
               </ul>
-            </details>
-          ))}
+            </section>
+            ),
+          )}
         </div>
       ) : null}
 

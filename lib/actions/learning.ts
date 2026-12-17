@@ -5,7 +5,8 @@ import { and, eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { getDiscipline, getLesson } from "@/lib/content/registry";
 import { decideEvidence, scoreObjective } from "@/lib/learning/assessment";
-import { availablePaths, getAssessment, learning } from "@/lib/learning/runtime";
+import { availablePaths, learning } from "@/lib/learning/runtime";
+import { getAssessment } from "@/lib/server/learning";
 import { getDb, schema } from "@/lib/server/db";
 import { formToObject, optionalText, parseForm } from "@/lib/server/forms";
 import { requireUser } from "@/lib/server/session";
@@ -108,7 +109,7 @@ const attemptSchema = z.object({
 export async function submitAssessment(form: FormData) {
   const user = await requireUser();
   const v = parseForm(attemptSchema, form);
-  const assessment = getAssessment(v.assessmentKey);
+  const assessment = await getAssessment(v.assessmentKey);
   if (!assessment) throw new Error("Unknown assessment");
   const lesson = getLesson(assessment.lessonId);
   if (!lesson) throw new Error("Unknown lesson");

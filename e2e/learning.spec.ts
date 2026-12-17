@@ -43,11 +43,13 @@ test("roadmap offers Roadmap, Skill Tree, List and Dependency views", async ({ p
   await expect(page.getByText(/Phase 1 — Foundation/)).toBeVisible();
   await expect(page.getByText(/Phase 6 — Integration & Augmentation/)).toBeVisible();
 
-  await page.getByRole("tab", { name: "Skill Tree" }).click();
+  await page.getByRole("navigation", { name: "มุมมองแผนที่การเรียน" }).getByRole("link", { name: "Skill Tree" }).click();
   await expect(page).toHaveURL(/view=tree/);
-  await page.getByText("ศาสตร์แห่งการประพันธ์และการถ่ายทอด", { exact: false }).first().click();
+  await page.getByRole("link", { name: /ศาสตร์แห่งการประพันธ์และการถ่ายทอด/ }).click();
+  await expect(page).toHaveURL(/d=expression/);
+  await expect(page.getByRole("link", { name: "อุปลักษณ์ทำงานอย่างไร" })).toBeVisible();
 
-  await page.getByRole("tab", { name: "List" }).click();
+  await page.getByRole("navigation", { name: "มุมมองแผนที่การเรียน" }).getByRole("link", { name: "List" }).click();
   await expect(page.getByText(/ลำดับที่แนะนำ/)).toBeVisible();
 
   await page.goto("/paths/roadmap?view=dependency&focus=expression.metaphor.how-metaphor-works");

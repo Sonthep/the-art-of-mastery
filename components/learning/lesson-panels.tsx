@@ -4,15 +4,35 @@ import { getDiscipline, isReadable, registry } from "@/lib/content/registry";
 import type { RegistryLesson } from "@/lib/content/schema";
 import { LEVELS } from "@/lib/domain/constants";
 import { relatedEdges, recommendedPrerequisites } from "@/lib/learning/graph";
-import { getLessonGraph, learning, lessonAssessments } from "@/lib/learning/runtime";
+import { getLessonGraph } from "@/lib/learning/runtime";
 import { lessonMasteryLabel, masteryOf, readinessOf } from "@/lib/learning/state";
-import { loadLearner } from "@/lib/server/learning";
+import { getLessonAssessments, getLessonMeta, loadLearner } from "@/lib/server/learning";
 import { addGoal, clearReadinessOverride, declarePriorExperience, removeGoal } from "@/lib/actions/learning";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Card, CardBody, CardHeader } from "@/components/ui/card";
 import { SubmitButton } from "@/components/ui/submit";
 import { ReadinessBadge, RELATION_LABEL } from "./readiness-badge";
+
+const DIFFICULTY_LABEL: Record<string, string> = {
+  beginner: "พื้นฐาน",
+  intermediate: "ปานกลาง",
+  advanced: "ขั้นสูง",
+};
+
+const BLOOM_LABEL: Record<string, string> = {
+  remember: "จำ",
+  understand: "เข้าใจ",
+  apply: "ประยุกต์",
+  analyze: "วิเคราะห์",
+  evaluate: "ประเมิน",
+  create: "สร้างสรรค์",
+};
+
+/** "understand_apply" → "เข้าใจ → ประยุกต์" */
+function complexityLabel(value: string): string {
+  return value.split("_").map((x) => BLOOM_LABEL[x] ?? x).join(" → ");
+}
 
 const ASSESSMENT_KIND_LABEL: Record<string, string> = {
   diagnostic: "ประเมินความพร้อม",
@@ -48,9 +68,9 @@ export async function LessonBeforePanel({ lesson, userId }: { lesson: RegistryLe
   const { state, goalRows } = await loadLearner(userId);
   const readiness = readinessOf(graph, state, lesson.id);
   const recommended = recommendedPrerequisites(graph, lesson.id);
-  const meta = learning.lessons[lesson.id];
+  const [meta, allAssessments] = await Promise.all([getLessonMeta(lesson.id), getLessonAssessments(lesson.id)]);
   const objectives = meta?.learningObjectives.length ? meta.learningObjectives : lesson.learningObjectives;
-  const diagnostics = lessonAssessments(lesson.id).filter((a) => a.kind === "diagnostic");
+  const diagnostics = allAssessments.filter((a) => a.kind === "diagnostic");
   const goal = goalRows.find((g) => g.goalType === "lesson" && g.targetId === lesson.id);
   const override = state.overrides.find((o) => o.lessonId === lesson.id);
   const difficulty = meta?.difficulty ?? null;
@@ -60,10 +80,12 @@ export async function LessonBeforePanel({ lesson, userId }: { lesson: RegistryLe
       <CardHeader
         title={<span id="before-learning">ก่อนเริ่มเรียน · Before Learning</span>}
         description="ความพร้อมเป็นคำแนะนำ ไม่ใช่การล็อก — เริ่มเรียนบทนี้ได้ทันทีเมื่อเข้าใจข้อจำกัด"
-        action={<ReadinessBadge readiness={readiness.readiness} />}
       />
       <CardBody className="flex flex-col gap-4 text-sm">
-        <p className="text-xs text-muted">{readiness.explanation}</p>
+        <div className="flex flex-wrap items-center gap-2">
+          <ReadinessBadge readiness={readiness.readiness} />
+          <p className="text-xs text-muted">{readiness.explanation}</p>
+        </div>
 
         <dl className="grid grid-cols-2 gap-3 text-xs sm:grid-cols-4">
           <div>
@@ -72,7 +94,11 @@ export async function LessonBeforePanel({ lesson, userId }: { lesson: RegistryLe
           </div>
           <div>
             <dt className="text-muted">ความยาก</dt>
-            <dd className="text-text">{difficulty !== null ? `${difficulty} / 6` : <span className="text-muted/80">ยังไม่ได้ประเมิน</span>}</dd>
+            <dd className="text-text">{difficulty !== null ? DIFFICULTY_LABEL[difficulty] ?? difficulty : <span className="text-muted/80">ยังไม่ได้ประเมิน</span>}
+              {meta?.cognitiveComplexity ? (
+                <span className="block text-muted">ระดับการคิด: {complexityLabel(meta.cognitiveComplexity)}</span>
+              ) : null}
+            </dd>
           </div>
           <div>
             <dt className="text-muted">เวลาศึกษาโดยประมาณ</dt>
@@ -187,9 +213,9 @@ export async function LessonAfterPanel({ lesson, userId }: { lesson: RegistryLes
   const graph = getLessonGraph();
   const { state } = await loadLearner(userId);
   const mastery = masteryOf(state, lesson.id);
-  const assessments = lessonAssessments(lesson.id).filter((a) => a.kind !== "diagnostic");
+  const [meta, allAssessments] = await Promise.all([getLessonMeta(lesson.id), getLessonAssessments(lesson.id)]);
+  const assessments = allAssessments.filter((a) => a.kind !== "diagnostic");
   const related = relatedEdges(graph, lesson.id, ["advanced_continuation", "practical_application", "complementary_lesson", "cross_disciplinary_connection"]);
-  const meta = learning.lessons[lesson.id];
   const next = related.filter((e) => e.type === "advanced_continuation" && e.source === lesson.id);
 
   return (

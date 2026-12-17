@@ -17,7 +17,8 @@ import { validateRegistry, type ValidationIssue } from "../lib/content/validate"
 import type { LessonBody, Registry, SearchDoc } from "../lib/content/schema";
 import { emptyLearning } from "../lib/learning/contract";
 import { importHandoff } from "../lib/learning/import";
-import { currentCommit, DEFAULT_HANDOFF_DIR, loadHandoff } from "../lib/learning/load";
+import { splitForRuntime } from "../lib/learning/split";
+import { contentChangesSince, currentCommit, DEFAULT_HANDOFF_DIR, loadHandoff } from "../lib/learning/load";
 
 /** Read a text file with line endings normalised to LF (Windows editors may write CRLF, which breaks callout parsing). */
 const readText = async (f: string) => (await fs.readFile(f, "utf8")).replace(/\r\n?/g, "\n");
@@ -26,6 +27,7 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const CONTENT = path.join(ROOT, "content");
 const OUT = path.join(ROOT, "generated");
 const PUBLIC_LESSONS = path.join(ROOT, "public", "_content", "lessons");
+const PUBLIC_LEARNING = path.join(ROOT, "public", "_content", "learning");
 const checkOnly = process.argv.includes("--check");
 
 async function walk(dir: string, exts: string[]): Promise<string[]> {
@@ -137,6 +139,7 @@ async function main() {
       lessons: registry.lessons,
       disciplineIds: registry.disciplines.map((d) => d.id),
       currentCommit: currentCommit(ROOT),
+    contentChangesSince: (commit) => contentChangesSince(ROOT, commit),
     });
     for (const i of result.issues)
       all.push({ level: i.level, code: "invalid-metadata", message: `learning handoff: ${i.message}`, file: i.file });
@@ -177,8 +180,16 @@ async function main() {
   const schemaImport = 'import("../lib/content/schema")';
   await fs.writeFile(path.join(OUT, "registry.js"), asModule(registry));
   await fs.writeFile(path.join(OUT, "registry.d.ts"), `declare const registry: ${schemaImport}.Registry;\nexport default registry;\n`);
-  await fs.writeFile(path.join(OUT, "learning.js"), asModule(learning));
-  await fs.writeFile(path.join(OUT, "learning.d.ts"), `declare const learning: import("../lib/learning/contract").CompiledLearning;\nexport default learning;\n`);
+  // Learning data: small core bundled into the Worker, bulky parts served as static assets.
+  const { core, assets: learningAssets } = splitForRuntime(learning);
+  await fs.writeFile(path.join(OUT, "learning.js"), asModule(core));
+  await fs.writeFile(path.join(OUT, "learning.d.ts"), `declare const learning: import("../lib/learning/split").LearningCore;\nexport default learning;\n`);
+  await fs.rm(PUBLIC_LEARNING, { recursive: true, force: true });
+  for (const [rel, data] of Object.entries(learningAssets)) {
+    const target = path.join(ROOT, "public", "_content", rel);
+    await fs.mkdir(path.dirname(target), { recursive: true });
+    await fs.writeFile(target, JSON.stringify(data));
+  }
   await fs.writeFile(path.join(OUT, "search-index.js"), asModule(buildSearchIndex(registry, bodies)));
   await fs.writeFile(path.join(OUT, "search-index.d.ts"), `declare const index: ${schemaImport}.SearchDoc[];\nexport default index;\n`);
   for (const body of rendered.values()) {

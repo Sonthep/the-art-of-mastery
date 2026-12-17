@@ -102,6 +102,14 @@ describe("learning handoff import", () => {
     expect(r.issues.some((i) => i.code === "stale-revision")).toBe(true);
   });
 
+  it("treats a newer commit as stale only when lesson content changed since the audit", () => {
+    const stale = (changes: string[] | null) =>
+      importHandoff(fresh(), fxTarget({ currentCommit: "def5678", contentChangesSince: () => changes })).issues.some((i) => i.code === "stale-revision");
+    expect(stale([])).toBe(false); // code-only commits since the audit
+    expect(stale(["content/disciplines/x/lessons/y.md"])).toBe(true);
+    expect(stale(null)).toBe(true); // unknown (e.g. shallow clone) → stay cautious
+  });
+
   it("rejects batches listed in the manifest but missing, and ignores unlisted ones with a warning", () => {
     const raw = fresh();
     (raw.files["manifest.json"] as { batches: string[] }).batches.push("lessons/batch-02.json");

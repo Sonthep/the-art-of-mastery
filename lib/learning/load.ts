@@ -51,3 +51,17 @@ export function currentCommit(cwd: string): string | null {
     return null;
   }
 }
+
+/**
+ * Lesson content files changed between `commit` and the working tree (what the build compiles).
+ * Returns null when it cannot be determined (no git, a shallow clone without that commit, …).
+ */
+export function contentChangesSince(cwd: string, commit: string): string[] | null {
+  if (!/^[0-9a-f]{7,40}$/i.test(commit)) return null;
+  try {
+    const out = execSync(`git diff --name-only ${commit} -- content/`, { cwd, stdio: ["ignore", "pipe", "ignore"] }).toString();
+    return out.split("\n").map((l) => l.trim()).filter(Boolean);
+  } catch {
+    return null;
+  }
+}

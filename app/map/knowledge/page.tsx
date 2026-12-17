@@ -4,7 +4,7 @@ import { EDGE_TYPES, NODE_TYPES, type EdgeType, type NodeType } from "@/lib/lear
 import { filterNodes, nodeDetail } from "@/lib/learning/knowledge";
 import { learning, LEARNING_STATUS_LABEL } from "@/lib/learning/runtime";
 import { lessonMasteryLabel, masteryOf, progressOf } from "@/lib/learning/state";
-import { loadLearner } from "@/lib/server/learning";
+import { getKnowledgeGraph, loadLearner } from "@/lib/server/learning";
 import { getContext } from "@/lib/server/user-settings";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardBody, CardHeader } from "@/components/ui/card";
@@ -36,12 +36,12 @@ type SP = { q?: string; type?: string; edge?: string; discipline?: string; node?
 export default async function KnowledgeGraphPage({ searchParams }: { searchParams: Promise<SP> }) {
   const sp = await searchParams;
   const { user } = await getContext();
-  const { state } = await loadLearner(user.id);
+  const [{ state }, graph] = await Promise.all([loadLearner(user.id), getKnowledgeGraph()]);
   const lessonDiscipline = Object.fromEntries(Object.values(registry.lessons).map((l) => [l.id, l.disciplineId]));
   const nodeType = (NODE_TYPES as readonly string[]).includes(sp.type ?? "") ? (sp.type as NodeType) : "";
   const edgeType = (EDGE_TYPES as readonly string[]).includes(sp.edge ?? "") ? (sp.edge as EdgeType) : "";
-  const nodes = filterNodes(learning, { q: sp.q, nodeType, edgeType, disciplineId: sp.discipline, lessonDiscipline });
-  const detail = sp.node ? nodeDetail(learning, sp.node) : null;
+  const nodes = filterNodes(graph, { q: sp.q, nodeType, edgeType, disciplineId: sp.discipline, lessonDiscipline });
+  const detail = sp.node ? nodeDetail(graph, sp.node) : null;
   const highlight = sp.highlight === "completed" || sp.highlight === "gaps" ? sp.highlight : "";
   const nodeState = (lessonIds: string[]) => {
     if (lessonIds.length === 0) return null;
@@ -65,7 +65,7 @@ export default async function KnowledgeGraphPage({ searchParams }: { searchParam
         description="ความสัมพันธ์ขององค์ความรู้จริงจากข้อมูลหลักสูตรที่ตรวจทานแล้ว (แนวคิด ทักษะ หลักการ การฝึก) — แยกจากภาพรวมเชิงปรัชญาในหน้า Sanctuary และจากลำดับพื้นฐานในแผนที่การเรียน"
       />
 
-      {learning.nodes.length === 0 ? (
+      {graph.nodes.length === 0 ? (
         <EmptyState
           title="ยังไม่มีข้อมูลกราฟองค์ความรู้"
           description={`${LEARNING_STATUS_LABEL[learning.status]} — หน้านี้จะแสดงข้อมูลเมื่อไฟล์ knowledge-nodes.json / knowledge-edges.json ผ่านการตรวจและนำเข้าแล้ว ระหว่างนี้ใช้ Knowledge Map เดิมเพื่อดูโครงสร้างหลักสูตร`}

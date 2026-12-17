@@ -60,6 +60,15 @@ export const inventoryEntrySchema = z.object({
   reason: z.string().nullable(),
 });
 
+/** Difficulty vocabulary as used by the curriculum handoff (LESSON-ENRICHMENT.md §3). */
+export const DIFFICULTY_LEVELS = ["beginner", "intermediate", "advanced"] as const;
+export type Difficulty = (typeof DIFFICULTY_LEVELS)[number];
+
+/** Bloom's taxonomy levels, lowest to highest. */
+export const BLOOM_LEVELS = ["remember", "understand", "apply", "analyze", "evaluate", "create"] as const;
+/** One Bloom level or a range of two joined by "_" (e.g. "understand_apply"). */
+export const COGNITIVE_COMPLEXITY_PATTERN = new RegExp(`^(${BLOOM_LEVELS.join("|")})(_(${BLOOM_LEVELS.join("|")}))?$`);
+
 export const lessonMetaSchema = z.object({
   lessonId: id,
   disciplineId: id,
@@ -69,8 +78,8 @@ export const lessonMetaSchema = z.object({
   coreConcepts: strings,
   knowledgeRequirements: strings,
   requiredSkills: strings,
-  difficulty: z.number().int().min(1).max(6).nullable(),
-  cognitiveComplexity: z.number().int().min(1).max(6).nullable(),
+  difficulty: z.enum(DIFFICULTY_LEVELS).nullable(),
+  cognitiveComplexity: z.string().regex(COGNITIVE_COMPLEXITY_PATTERN, "expected Bloom level(s) such as \"apply\" or \"understand_apply\"").nullable(),
   estimatedStudyMinutes: z.number().int().positive().nullable(),
   practicalApplications: strings,
   relatedDisciplineIds: strings,

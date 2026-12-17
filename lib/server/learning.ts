@@ -2,7 +2,11 @@ import "server-only";
 import { cache } from "react";
 import { and, eq, lte } from "drizzle-orm";
 import { registry } from "@/lib/content/registry";
-import { availablePaths, getLessonGraph } from "@/lib/learning/runtime";
+import { availablePaths, getLessonGraph, learning } from "@/lib/learning/runtime";
+import type { AssessmentSpec, LessonMeta, WithProvenance } from "@/lib/learning/contract";
+import type { KnowledgeData } from "@/lib/learning/knowledge";
+import { learningAssetPath } from "@/lib/learning/split";
+import { loadContentJson } from "./content-assets";
 import { recommend, foundationGaps, readyToLearn, type Recommendation } from "@/lib/learning/recommend";
 import type { EvidenceClass, LearnerState, OverrideKind, Progress } from "@/lib/learning/state";
 import { getDb, schema } from "./db";
@@ -100,3 +104,26 @@ export async function getLearningPlan(userId: string, today: string, availableMi
     state,
   };
 }
+
+/* ---------- Static-asset parts of the learning data (fetched on demand, cached per request) ---------- */
+
+export const getLessonMeta = cache(async (lessonId: string): Promise<WithProvenance<LessonMeta> | null> => {
+  if (!learning.lessonIndex[lessonId]) return null;
+  return loadContentJson(learningAssetPath.lessonMeta(lessonId));
+});
+
+export const getLessonAssessments = cache(async (lessonId: string): Promise<WithProvenance<AssessmentSpec>[]> => {
+  if (!Object.values(learning.assessmentIndex).some((a) => a.lessonId === lessonId)) return [];
+  return (await loadContentJson<WithProvenance<AssessmentSpec>[]>(learningAssetPath.assessments(lessonId))) ?? [];
+});
+
+export async function getAssessment(key: string): Promise<WithProvenance<AssessmentSpec> | undefined> {
+  const entry = Object.hasOwn(learning.assessmentIndex, key) ? learning.assessmentIndex[key] : undefined;
+  if (!entry) return undefined;
+  return (await getLessonAssessments(entry.lessonId)).find((a) => a.assessmentKey === key);
+}
+
+export const getKnowledgeGraph = cache(async (): Promise<KnowledgeData> => {
+  if (learning.knowledgeCounts.nodes === 0) return { nodes: [], edges: [] };
+  return (await loadContentJson<KnowledgeData>(learningAssetPath.knowledge)) ?? { nodes: [], edges: [] };
+});

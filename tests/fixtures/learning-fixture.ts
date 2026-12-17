@@ -39,7 +39,7 @@ const meta = (lessonId: string, disciplineId: string) => ({
   coreConcepts: [],
   knowledgeRequirements: [],
   requiredSkills: [],
-  difficulty: 2,
+  difficulty: "beginner",
   cognitiveComplexity: null,
   estimatedStudyMinutes: 30,
   practicalApplications: [],

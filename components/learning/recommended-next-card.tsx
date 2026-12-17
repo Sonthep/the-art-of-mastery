@@ -48,7 +48,7 @@ export async function RecommendedNextCard({ userId, today, availableMinutes }: {
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <Badge tone={r.kind === "review" ? "info" : r.kind === "prerequisite" ? "warning" : "accent"}>{RECOMMENDATION_LABEL[r.kind]}</Badge>
-                    <span className="truncate text-sm font-medium text-text group-hover:text-accent-strong">{l?.titleTh ?? r.lessonId}</span>
+                    <span className="min-w-0 break-words text-sm font-medium text-text group-hover:text-accent-strong">{l?.titleTh ?? r.lessonId}</span>
                   </div>
                   <p className="mt-1 text-xs leading-relaxed text-muted">{r.reason}</p>
                   {d ? <p className="mt-0.5 text-[11px] text-muted/80">{d.titleTh}</p> : null}

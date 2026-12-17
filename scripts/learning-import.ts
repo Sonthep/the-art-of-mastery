@@ -11,7 +11,7 @@
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { importHandoff } from "../lib/learning/import";
-import { currentCommit, DEFAULT_HANDOFF_DIR, loadHandoff } from "../lib/learning/load";
+import { contentChangesSince, currentCommit, DEFAULT_HANDOFF_DIR, loadHandoff } from "../lib/learning/load";
 import type { Registry } from "../lib/content/schema";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -29,6 +29,7 @@ async function main() {
     lessons: registry.lessons,
     disciplineIds: registry.disciplines.map((d) => d.id),
     currentCommit: currentCommit(ROOT),
+    contentChangesSince: (commit) => contentChangesSince(ROOT, commit),
   });
   const l = result.learning;
   for (const i of result.issues) console[i.level === "error" ? "error" : "warn"](`  ${i.level === "error" ? "ERROR  " : "warning"} [${i.code}] ${i.message}`);

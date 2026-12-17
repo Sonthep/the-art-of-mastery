@@ -2,10 +2,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { and, desc, eq } from "drizzle-orm";
 import { getLesson } from "@/lib/content/registry";
-import { getAssessment } from "@/lib/learning/runtime";
 import { lessonMasteryLabel } from "@/lib/learning/state";
 import { submitAssessment, deleteLearningEvidence } from "@/lib/actions/learning";
 import { getDb, schema } from "@/lib/server/db";
+import { getAssessment } from "@/lib/server/learning";
 import { getContext } from "@/lib/server/user-settings";
 import { formatDateTime } from "@/lib/utils/dates";
 import { Badge } from "@/components/ui/badge";
@@ -34,7 +34,7 @@ const CLASS_LABEL: Record<string, string> = {
 export default async function AssessmentPage({ params }: { params: Promise<{ lessonId: string; assessmentKey: string }> }) {
   const { lessonId, assessmentKey } = await params;
   const lesson = getLesson(lessonId);
-  const assessment = getAssessment(decodeURIComponent(assessmentKey));
+  const assessment = await getAssessment(decodeURIComponent(assessmentKey));
   if (!lesson || !assessment || assessment.lessonId !== lesson.id) notFound();
   const { user, settings } = await getContext();
   const attempts = await getDb()

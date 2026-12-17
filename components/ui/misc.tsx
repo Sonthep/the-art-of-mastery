@@ -40,12 +40,13 @@ export function EmptyState({ title, description, action }: { title: ReactNode; d
   );
 }
 
-export function ProgressBar({ value, className }: { value: number; className?: string }) {
+export function ProgressBar({ value, className, label = "ความคืบหน้า" }: { value: number; className?: string; label?: string }) {
   const v = Math.max(0, Math.min(100, value));
   return (
     <div
       className={cn("h-1.5 w-full overflow-hidden rounded-full bg-elevated", className)}
       role="progressbar"
+      aria-label={label}
       aria-valuenow={Math.round(v)}
       aria-valuemin={0}
       aria-valuemax={100}

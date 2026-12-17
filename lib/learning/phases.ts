@@ -35,7 +35,7 @@ export const BRIEF_DISCIPLINE_PHASE: Record<string, number> = {
 };
 
 /** Phase for a lesson: from the handoff roadmap when present, else the provisional discipline mapping. */
-export function lessonPhase(learning: CompiledLearning, lessonId: string, disciplineId: string): { phase: number | null; source: "handoff" | "brief" | null } {
+export function lessonPhase(learning: Pick<CompiledLearning, "paths">, lessonId: string, disciplineId: string): { phase: number | null; source: "handoff" | "brief" | null } {
   for (const p of learning.paths)
     for (const s of p.steps) if (s.lessonId === lessonId && s.phase !== null) return { phase: s.phase, source: "handoff" };
   const b = BRIEF_DISCIPLINE_PHASE[disciplineId];

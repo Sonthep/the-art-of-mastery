@@ -44,6 +44,7 @@ export interface ImportIssue {
     | "stale-revision"
     | "coverage"
     | "orphan"
+    | "unresolved-evidence-ref"
     | "unlisted-batch";
   file?: string;
   message: string;
@@ -55,6 +56,11 @@ export interface ImportTarget {
   disciplineIds: string[];
   /** Commit the content was compiled from, if known; used to flag stale handoffs. */
   currentCommit?: string | null;
+  /**
+   * Content files changed since a commit (null = unknown). When given, a handoff audited at an
+   * older commit is only stale if lesson content actually changed since then.
+   */
+  contentChangesSince?: (commit: string) => string[] | null;
 }
 
 export interface ImportResult {
@@ -141,8 +147,14 @@ export function importHandoff(raw: RawHandoff, target: ImportTarget): ImportResu
   learning.status = manifest.status;
   learning.sourceCommit = manifest.sourceCommit;
   if (target.currentCommit && !target.currentCommit.startsWith(manifest.sourceCommit) && !manifest.sourceCommit.startsWith(target.currentCommit)) {
-    learning.stale = true;
-    warn("stale-revision", `Handoff was audited at ${manifest.sourceCommit}; content is now at ${target.currentCommit}. Re-check changed lessons.`, "manifest.json");
+    const changed = target.contentChangesSince?.(manifest.sourceCommit) ?? null;
+    if (changed === null || changed.length > 0) {
+      learning.stale = true;
+      const detail = changed
+        ? `${changed.length} content file(s) changed since then (e.g. ${changed.slice(0, 3).join(", ")})`
+        : `content is now at ${target.currentCommit}`;
+      warn("stale-revision", `Handoff was audited at ${manifest.sourceCommit}; ${detail}. Re-check changed lessons.`, "manifest.json");
+    }
   }
   if (manifest.totalAudited + manifest.totalPending + manifest.totalUnavailable !== manifest.totalDiscovered)
     err("count-mismatch", "manifest: audited + pending + unavailable must equal discovered", "manifest.json");
@@ -151,7 +163,7 @@ export function importHandoff(raw: RawHandoff, target: ImportTarget): ImportResu
   if (!("inventory.json" in raw.files)) err("missing-file", "inventory.json is missing", "inventory.json");
   const inventory = parseArray(inventoryEntrySchema, raw.files["inventory.json"] ?? [], "inventory.json", issues);
   for (const e of inventory) {
-    if (learning.inventory[e.lessonId]) err("duplicate", `inventory: lesson ${e.lessonId} listed twice`, "inventory.json");
+    if (Object.hasOwn(learning.inventory, e.lessonId)) err("duplicate", `inventory: lesson ${e.lessonId} listed twice`, "inventory.json");
     learning.inventory[e.lessonId] = e;
     if (!lessonExists(e.lessonId)) err("unknown-lesson", `inventory: ${e.lessonId} does not exist in content (stale or invented id)`, "inventory.json");
     else if (target.lessons[e.lessonId]!.disciplineId !== e.disciplineId)
@@ -196,7 +208,7 @@ export function importHandoff(raw: RawHandoff, target: ImportTarget): ImportResu
         if (!lessonExists(l.lessonId)) err("unknown-lesson", `${file}: ${l.lessonId} does not exist`, file);
         else if (target.lessons[l.lessonId]!.disciplineId !== l.disciplineId)
           err("unknown-discipline", `${file}: ${l.lessonId} discipline mismatch (${l.disciplineId})`, file);
-        if (learning.lessons[l.lessonId]) err("duplicate", `${file}: lesson metadata for ${l.lessonId} appears in more than one record`, file);
+        if (Object.hasOwn(learning.lessons, l.lessonId)) err("duplicate", `${file}: lesson metadata for ${l.lessonId} appears in more than one record`, file);
         for (const d of l.relatedDisciplineIds) if (!disciplineIds.has(d)) err("unknown-discipline", `${file}: ${l.lessonId} related discipline ${d} does not exist`, file);
         learning.lessons[l.lessonId] = { ...l, provenance: prov(file) };
       }
@@ -230,6 +242,8 @@ export function importHandoff(raw: RawHandoff, target: ImportTarget): ImportResu
         const itemKeys = new Set<string>();
         for (const it of a.items) {
           if (itemKeys.has(it.itemKey)) err("duplicate", `${file}: ${a.assessmentKey} has duplicate itemKey ${it.itemKey}`, file);
+          if (it.answerKey !== null && it.answerKey.trim() === "")
+            err("schema", `${file}: ${a.assessmentKey}/${it.itemKey} has an empty answerKey (use null for open-ended items)`, file);
           itemKeys.add(it.itemKey);
         }
         const critKeys = new Set<string>();
@@ -244,10 +258,31 @@ export function importHandoff(raw: RawHandoff, target: ImportTarget): ImportResu
           err("missing-assessment-criteria", `${file}: diagnostic ${a.assessmentKey} must define readinessCriteria`, file);
         learning.assessments.push({ ...a, provenance: prov(file) });
       }
+    } else if (Object.hasOwn(OPTIONAL_TOP_LEVEL, file) || file === "inventory.json") {
+      // Single top-level files: the contract asks manifest.batches to name every imported file. Parsed below.
     } else {
-      err("schema", `${file}: batch must live under lessons/, relationships/ or assessments/`, file);
+      err("schema", `${file}: unknown batch — expected lessons/, relationships/ or assessments/ batches, or one of inventory.json, ${Object.keys(OPTIONAL_TOP_LEVEL).join(", ")}`, file);
     }
   }
+
+  // acceptableEvidence is free text in the contract, but the handoff also uses structured tokens
+  // ("completed:<lessonId>", "in_progress:<lessonId>", "diagnostic_pass:<assessmentKey>").
+  // Unresolvable tokens are flagged (warning, since the contract does not define them).
+  const diagnosticKeys = new Set(learning.assessments.filter((a) => a.kind === "diagnostic").map((a) => a.assessmentKey));
+  for (const a of learning.assessments)
+    for (const c of a.readinessCriteria)
+      for (const token of c.acceptableEvidence) {
+        const m = /^(completed|in_progress|diagnostic_pass):(.+)$/.exec(token);
+        if (!m) continue;
+        const [, kind, ref] = m as unknown as [string, string, string];
+        const ok = kind === "diagnostic_pass" ? diagnosticKeys.has(ref) : lessonExists(ref);
+        if (!ok)
+          warn(
+            "unresolved-evidence-ref",
+            `${a.provenance.file}: ${a.assessmentKey}/${c.criterionKey} accepts "${token}" but no such ${kind === "diagnostic_pass" ? "diagnostic assessment" : "lesson"} exists`,
+            a.provenance.file,
+          );
+      }
 
   // Required DAG: only reviewed required edges constrain readiness; they must be acyclic.
   const required = activeRequiredEdges(learning.relationships);

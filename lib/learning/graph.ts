@@ -42,7 +42,10 @@ export interface LessonGraph {
   audited: Set<string>;
 }
 
-export function buildLessonGraph(lessons: Record<string, GraphLesson>, learning: CompiledLearning): LessonGraph {
+/** Either the full compiled data (tests, build) or the runtime core (relationships + audited ids). */
+export type GraphSource = Pick<CompiledLearning, "relationships"> & ({ inventory: CompiledLearning["inventory"] } | { audited: string[] });
+
+export function buildLessonGraph(lessons: Record<string, GraphLesson>, learning: GraphSource): LessonGraph {
   const edges: Edge[] = [];
   const seen = new Set<string>();
   for (const r of learning.relationships) {
@@ -80,7 +83,13 @@ export function buildLessonGraph(lessons: Record<string, GraphLesson>, learning:
     incoming.set(e.target, [...(incoming.get(e.target) ?? []), e]);
     outgoing.set(e.source, [...(outgoing.get(e.source) ?? []), e]);
   }
-  const audited = new Set(Object.values(learning.inventory).filter((e) => e.status === "audited").map((e) => e.lessonId));
+  const audited = new Set(
+    "audited" in learning
+      ? learning.audited
+      : Object.values(learning.inventory)
+          .filter((e) => e.status === "audited")
+          .map((e) => e.lessonId),
+  );
   return { lessons, edges, incoming, outgoing, audited };
 }
 

@@ -5,6 +5,9 @@
  */
 import type { CompiledLearning, EdgeType, NodeType } from "./contract";
 
+/** The knowledge-graph part of the compiled data (served as a static asset at runtime). */
+export type KnowledgeData = Pick<CompiledLearning, "nodes" | "edges">;
+
 export interface KnowledgeFilter {
   q?: string;
   nodeType?: NodeType | "";
@@ -14,7 +17,7 @@ export interface KnowledgeFilter {
   lessonDiscipline: Record<string, string>;
 }
 
-export function filterNodes(learning: CompiledLearning, f: KnowledgeFilter) {
+export function filterNodes(learning: KnowledgeData, f: KnowledgeFilter) {
   const q = f.q?.trim().toLowerCase() ?? "";
   const withEdgeType = f.edgeType
     ? new Set(learning.edges.filter((e) => e.type === f.edgeType).flatMap((e) => [e.sourceNodeKey, e.targetNodeKey]))
@@ -28,7 +31,7 @@ export function filterNodes(learning: CompiledLearning, f: KnowledgeFilter) {
   });
 }
 
-export function nodeDetail(learning: CompiledLearning, nodeKey: string) {
+export function nodeDetail(learning: KnowledgeData, nodeKey: string) {
   const node = learning.nodes.find((n) => n.nodeKey === nodeKey);
   if (!node) return null;
   const out = learning.edges.filter((e) => e.sourceNodeKey === nodeKey);
