@@ -63,14 +63,14 @@ Legend: ✅ verified by a command or test that was actually run · ⚠️ verifi
 ### Release gates for the owner
 - ⬜ Review and approve this RC (diff: `git diff 0bcd307..feat/learning-engine`)
 - ⬜ Commit or merge Gemini's curriculum folder and the 7 v1.2 lessons in the main tree, so the RC and main tree agree (see §4)
-- ⬜ Decide on the two paths titled "รากฐานแห่งความเชี่ยวชาญ" (see §3)
+- ✅ Duplicate path name resolved: the YAML path was renamed to "ทัวร์ทุกศาสตร์ · A Tour of the Disciplines" (see §3)
 - ⬜ Approve the production migration: `npm run db:migrate:remote` (additive; take a backup first)
 - ⬜ Approve the merge to `main` → Workers Builds deploys automatically
 - ⬜ Production smoke test after deploy: `/paths/foundation`, one diagnostic, mark complete, `/review`
 
 ## 3. Known limitations and open decisions
 
-1. **Two paths with the same name.** The existing YAML path `content/paths` "รากฐานแห่งความเชี่ยวชาญ / Foundations of Mastery" (13 steps) is shown on `/paths` beside the new Phase 1 card (Gemini's Core 14 and Extended 16). Content was preserved and nothing was renamed. Owner decision: retire, rename, or keep the YAML path.
+1. **Duplicate path name: resolved.** The existing YAML path `content/learning-paths/foundations-of-mastery.yaml` (13 steps) was renamed at the owner's request to "ทัวร์ทุกศาสตร์ / A Tour of the Disciplines", and its description now begins "เส้นทางสำรวจ" instead of "เส้นทางเริ่มต้นที่แนะนำ", so only Phase 1 is presented as the recommended start. The `id` (`foundations-of-mastery`) and steps are unchanged, so learners who already chose it as their active path are unaffected.
 2. **Stale-revision warning (expected).** Gemini's manifest says `sourceCommit 0bcd307`, but the 7 Core lessons are v1.2 edits made after that. → Gemini should bump `sourceCommit` once those edits are committed.
 3. **Two data warnings for Gemini** (they don't block import): `assess.verifying-ai.transfer` accepts `diagnostic_pass:assess.verifying-ai.transfer`, which is not a diagnostic; `assess.ten-methods-wise-reflection.practice` references `assess.yoniso-manasikara.diagnostic` (the actual key is `assess.yoniso.diagnostic`). Neither is in the Foundation scope.
 4. **Retaking a diagnostic does not revoke an earlier pass.** A later wrong attempt leaves a previous `diagnostic_pass` in place, and the learner can remove it. This is intentional for now; confirm the policy.

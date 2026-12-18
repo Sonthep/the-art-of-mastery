@@ -1,9 +1,9 @@
 id: foundations-of-mastery
-title: Foundations of Mastery
-titleTh: รากฐานแห่งความเชี่ยวชาญ
+title: A Tour of the Disciplines
+titleTh: ทัวร์ทุกศาสตร์
 level: 1
 description: >-
-  เส้นทางเริ่มต้นที่แนะนำ — บทเรียนพื้นฐานหนึ่งบทจากแต่ละศาสตร์ เรียงให้ทักษะแต่ละขั้นเป็นฐานให้ขั้นถัดไป:
+  เส้นทางสำรวจ — บทเรียนพื้นฐานหนึ่งบทจากแต่ละศาสตร์ เรียงให้ทักษะแต่ละขั้นเป็นฐานให้ขั้นถัดไป:
   เรียนรู้วิธีเรียน → คิดให้ชัด → มองปัญหาให้ถูก → ลงมือทำ → เข้าใจตนเองและผู้อื่น → ถ่ายทอด
 steps:
   - lessonId: learning.active-recall.active-recall-and-the-testing-effect
