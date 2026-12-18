@@ -13,6 +13,7 @@ import {
   Dumbbell,
   Flag,
   Flame,
+  GitMerge,
   Landmark,
   Layers,
   NotebookPen,
@@ -50,6 +51,7 @@ import { EmptyState, ProgressBar } from "@/components/ui/misc";
 import { DisciplineIcon } from "@/components/discipline-icon";
 import { RecommendedNextCard } from "@/components/learning/recommended-next-card";
 import { SkillsToPracticeCard } from "@/components/learning/skills-to-practice-card";
+import { CrossDisciplinaryCard } from "@/components/learning/cross-disciplinary-card";
 import { LaurelCorner } from "@/components/brand/sacred-geometry";
 
 function greetingNameFor(displayName: string | null, email: string): string {
@@ -652,6 +654,19 @@ export async function DashboardView() {
               <span className="flex items-center gap-2 font-serif text-lg font-medium text-text">
                 <Sparkles className="size-4 text-accent" />
                 เรียนต่อไป · Recommended Next
+              </span>
+            }
+          />
+
+          {/* ==================== SECTION 5b — CROSS-DISCIPLINARY APPLICATION ==================== */}
+          {/* Integration exercises the learner is close to, and reviewed links from studied lessons into other disciplines. */}
+          <CrossDisciplinaryCard
+            userId={user.id}
+            limit={3}
+            title={
+              <span className="flex items-center gap-2 font-serif text-lg font-medium text-text">
+                <GitMerge className="size-4 text-accent" />
+                ประยุกต์ข้ามศาสตร์ · Cross-disciplinary
               </span>
             }
           />

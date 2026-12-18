@@ -53,3 +53,15 @@ A new dashboard section, placed between Today's Plan and Mastery Progress, sugge
 Within each rule, items are ordered by goal lessons first, then lessons in goal disciplines, then the most recent activity, then curriculum order. Every item shows its activity and the reason for it. Nothing is locked. The per-discipline 0–5 scale is not touched.
 
 **Verified:** 150 unit tests (10 new); full E2E 30/30, including a real-data journey: complete a lesson, it asks for practice; fail an auto-checked attempt, it asks for a retry; clean-up restores the state. axe WCAG A/AA shows 0 violations and there is no overflow at 375px or 1280px on `/dashboard` with three items shown; build at 1791.93 KiB gzip.
+
+## Checkpoint 6: 2026-12-19 · dashboard "Cross-disciplinary Application"
+
+The last paused dashboard section. It sits after Recommended Next and shows up to 3 ways to combine what the learner has studied across disciplines. No migration is needed.
+
+**Rules** (`lib/learning/cross.ts`, pure, deterministic and unit-tested). Both sources are reviewed curriculum data; nothing is invented.
+1. **Integration exercises** (at most 2): exercises where at least one lesson is prepared (completed, or verified evidence of level 2 or more) and no attached-artifact evidence exists yet. A self-reported submission is listed first, with a request for an artifact. Then fully prepared exercises, then those with the fewest lessons left (named in the reason), then goal relevance, then handoff order.
+2. **Cross-discipline links**: reviewed `cross_disciplinary_connection` relationships (symmetric) and `practical_application` relationships (directed), from a studied lesson to a not-yet-completed lesson in another discipline. The reason shown is the curriculum's own reason for the link. Order: goal relevance, the most recent activity on the studied lesson, then curriculum order. One item per target lesson.
+
+Self-reported levels do not count as studied. Nothing is locked.
+
+**Verified:** 157 unit tests (7 new); full E2E 31/31, including a real-data journey: complete one lesson of an exercise, the exercise appears at 1/N with the missing lessons named, a reviewed cross-discipline link from that lesson appears, and clean-up removes both. axe WCAG A/AA shows 0 violations and there is no overflow at 375px or 1280px on `/dashboard`; build at 1792.84 KiB gzip.

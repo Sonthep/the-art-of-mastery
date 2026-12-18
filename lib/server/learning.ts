@@ -9,6 +9,7 @@ import { learningAssetPath } from "@/lib/learning/split";
 import { loadContentJson } from "./content-assets";
 import { recommend, foundationGaps, readyToLearn, type Recommendation } from "@/lib/learning/recommend";
 import type { EvidenceClass, LearnerState, OverrideKind, Progress } from "@/lib/learning/state";
+import { crossDisciplinary, type CrossSuggestion } from "@/lib/learning/cross";
 import { skillsToPractice, type PracticeLesson, type PracticeSuggestion } from "@/lib/learning/practice";
 import { getDb, schema } from "./db";
 
@@ -123,6 +124,14 @@ export async function getPracticePlan(userId: string, limit = 4): Promise<Practi
   }
   const lastActivity = Object.fromEntries(progressRows.map((p) => [p.lessonId, p.completedAt ?? p.lastReadAt]));
   return skillsToPractice({ lessons, state, assessmentIndex: learning.assessmentIndex, goals, lastActivity, limit });
+}
+
+/** Dashboard "Cross-disciplinary Application": exercises and cross-discipline links (see lib/learning/cross.ts). */
+export async function getCrossPlan(userId: string, limit = 3): Promise<CrossSuggestion[]> {
+  const [{ state, goals, progressRows }, exercises] = await Promise.all([loadLearner(userId), getIntegrationExercises()]);
+  const titles = Object.fromEntries(Object.values(registry.lessons).map((l) => [l.id, l.titleTh]));
+  const lastActivity = Object.fromEntries(progressRows.map((p) => [p.lessonId, p.completedAt ?? p.lastReadAt]));
+  return crossDisciplinary({ graph: getLessonGraph(), state, exercises, titles, goals, lastActivity, limit });
 }
 
 /* ---------- Static-asset parts of the learning data (fetched on demand, cached per request) ---------- */
