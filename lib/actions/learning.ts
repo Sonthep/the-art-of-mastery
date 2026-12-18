@@ -6,7 +6,8 @@ import { revalidatePath } from "next/cache";
 import { getDiscipline, getLesson } from "@/lib/content/registry";
 import { decideEvidence, scoreObjective } from "@/lib/learning/assessment";
 import { availablePaths, learning } from "@/lib/learning/runtime";
-import { getAssessment } from "@/lib/server/learning";
+import { INTEGRATION_KIND, decideIntegrationEvidence } from "@/lib/learning/integration";
+import { getAssessment, getIntegrationExercise, type ArtifactType } from "@/lib/server/learning";
 import { getDb, schema } from "@/lib/server/db";
 import { formToObject, optionalText, parseForm } from "@/lib/server/forms";
 import { requireUser } from "@/lib/server/session";
@@ -157,6 +158,90 @@ export async function submitAssessment(form: FormData) {
     await db.insert(t).values({ id: newId(), userId: user.id, lessonId: lesson.id, kind: "diagnostic_pass", note: assessment.assessmentKey });
   }
   revalidateLearning(lesson.id);
+}
+
+const integrationSchema = z.object({
+  exerciseKey: z.string().min(1).max(300),
+  level: z
+    .union([z.literal(""), z.coerce.number().int().min(0).max(6)])
+    .optional()
+    .transform((v) => (v === "" || v === undefined ? null : v)),
+  artifact: z
+    .string()
+    .max(80)
+    .optional()
+    .transform((v) => v?.trim() || null),
+  reflection: optionalText(5000),
+});
+
+function revalidateIntegration(exerciseKey: string, lessonIds: string[]) {
+  revalidateLearning();
+  revalidatePath("/integration");
+  revalidatePath(`/integration/${encodeURIComponent(exerciseKey)}`);
+  for (const id of lessonIds) revalidatePath(`/lessons/${id}`);
+}
+
+/**
+ * Records an integration-exercise submission as evidence on every lesson the exercise
+ * draws on. Rows of one submission share created_at, which identifies the submission.
+ */
+export async function submitIntegration(form: FormData) {
+  const user = await requireUser();
+  const v = parseForm(integrationSchema, form);
+  const exercise = await getIntegrationExercise(v.exerciseKey);
+  if (!exercise) throw new Error("Unknown integration exercise");
+  const lessons = exercise.lessonIds.map((id) => getLesson(id)).filter((l) => l !== undefined);
+  if (lessons.length === 0) throw new Error("Exercise has no lessons in this app");
+
+  let linkedType: ArtifactType | null = null;
+  let linkedId: string | null = null;
+  if (v.artifact) {
+    const [type, id] = v.artifact.split(":", 2);
+    const parsedType = z.enum(["portfolio", "journal", "session"]).parse(type);
+    if (!id || !(await ownsArtifact(user.id, parsedType, id))) throw new Error("Linked evidence not found");
+    linkedType = parsedType;
+    linkedId = id;
+  }
+
+  const raw = formToObject(form);
+  const confirmed = exercise.assessmentCriteria.map((_, i) => i).filter((i) => raw[`criterion:${i}`] === "on");
+  const decision = decideIntegrationEvidence(exercise.assessmentCriteria.length, confirmed.length, v.level, linkedType !== null);
+  const createdAt = new Date().toISOString();
+  const responses = JSON.stringify({ confirmedCriteria: confirmed, reflection: v.reflection ?? "" });
+  await getDb()
+    .insert(schema.learningEvidence)
+    .values(
+      lessons.map((lesson) => ({
+        id: newId(),
+        userId: user.id,
+        lessonId: lesson.id,
+        disciplineId: lesson.disciplineId,
+        assessmentKey: exercise.exerciseKey,
+        kind: INTEGRATION_KIND,
+        evidenceClass: decision.evidenceClass,
+        level: decision.level,
+        passed: decision.passed,
+        responses,
+        explanation: decision.explanation,
+        linkedType,
+        linkedId,
+        contentRevision: exercise.provenance.sourceCommit,
+        createdAt,
+      })),
+    );
+  revalidateIntegration(exercise.exerciseKey, lessons.map((l) => l.id));
+}
+
+/** Deletes one integration submission (all of its per-lesson rows). */
+export async function deleteIntegrationSubmission(form: FormData) {
+  const user = await requireUser();
+  const v = parseForm(z.object({ exerciseKey: z.string().min(1).max(300), createdAt: z.string().min(1).max(40) }), form);
+  const t = schema.learningEvidence;
+  const removed = await getDb()
+    .delete(t)
+    .where(and(eq(t.userId, user.id), eq(t.kind, INTEGRATION_KIND), eq(t.assessmentKey, v.exerciseKey), eq(t.createdAt, v.createdAt)))
+    .returning({ lessonId: t.lessonId });
+  revalidateIntegration(v.exerciseKey, removed.map((r) => r.lessonId));
 }
 
 export async function deleteLearningEvidence(form: FormData) {

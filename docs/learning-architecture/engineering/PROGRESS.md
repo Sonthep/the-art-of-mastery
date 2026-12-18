@@ -28,3 +28,16 @@ Done while waiting for the pilot: mobile at 375px plus axe WCAG A/AA; keyboard f
 **Verified:** 128 unit tests, 24/24 E2E (twice), 0 axe violations in 32 checks, build at 1772.67 KiB gzip. See FOUNDATION-RC.md.
 
 **Resume from here:** the owner reviews the RC checklist (FOUNDATION-RC.md §2, "Release gates"). Don't expand beyond Foundation until the RC is approved.
+
+## Checkpoint 4: 2026-12-18 · cross-disciplinary integration exercises
+
+The Foundation RC and the redesigned dashboard are live on `main`. This step builds the integration-exercise UI on the 7 reviewed exercises in `integration-exercises.json`. No migration is needed.
+
+**Built:**
+- `/integration` lists the exercises with their disciplines, how many of their lessons the learner has prepared (completed, or evidence of level 2 or more), and the evidence status.
+- `/integration/[exerciseKey]` shows the scenario, the numbered steps (split from `instructions` without rewording), the expected evidence, links to the existing modules (Portfolio, Journal, Training, Review, Planner), the lessons with progress and mastery, and a form to record evidence. An unknown key returns 404.
+- The lesson "After Learning" panel lists the exercises that use the lesson. The nav gains "แบบฝึกบูรณาการ" under Learn.
+
+**Evidence policy** (`lib/learning/integration.ts`, pure and unit-tested): a level from 3 to 6 is recorded only when every assessment criterion is confirmed. With an attached artifact (portfolio item, journal entry or completed training session, ownership checked on the server) the evidence class is `linked`. Without one it is `self_reported` and shown apart. A submission writes one `learning_evidence` row per exercise lesson that exists in the app (kind `integration`, assessment key = exercise key). The rows share `created_at`, which identifies the submission, so it can be deleted as a unit. The per-discipline 0–5 mastery scale is not touched.
+
+**Verified:** 140 unit tests; full E2E 29/29, including a real-data journey (journal entry, then partial criteria giving no level, then all criteria plus the artifact giving level 5 on every lesson, then delete restoring the previous state); axe WCAG A/AA shows 0 violations and there is no overflow at 375px or 1280px on the list, detail and lesson pages; build at 1790.05 KiB gzip.

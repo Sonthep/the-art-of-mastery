@@ -1,12 +1,13 @@
 import Link from "next/link";
-import { ClipboardCheck, Flag, Route } from "lucide-react";
+import { ClipboardCheck, Flag, Puzzle, Route } from "lucide-react";
 import { getDiscipline, isReadable, registry } from "@/lib/content/registry";
 import type { RegistryLesson } from "@/lib/content/schema";
 import { LEVELS } from "@/lib/domain/constants";
 import { relatedEdges, recommendedPrerequisites } from "@/lib/learning/graph";
 import { getLessonGraph } from "@/lib/learning/runtime";
 import { lessonMasteryLabel, masteryOf, readinessOf } from "@/lib/learning/state";
-import { getLessonAssessments, getLessonMeta, loadLearner } from "@/lib/server/learning";
+import { exercisesForLesson } from "@/lib/learning/integration";
+import { getIntegrationExercises, getLessonAssessments, getLessonMeta, loadLearner } from "@/lib/server/learning";
 import { addGoal, clearReadinessOverride, declarePriorExperience, removeGoal } from "@/lib/actions/learning";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
@@ -213,8 +214,9 @@ export async function LessonAfterPanel({ lesson, userId }: { lesson: RegistryLes
   const graph = getLessonGraph();
   const { state } = await loadLearner(userId);
   const mastery = masteryOf(state, lesson.id);
-  const [meta, allAssessments] = await Promise.all([getLessonMeta(lesson.id), getLessonAssessments(lesson.id)]);
+  const [meta, allAssessments, exercises] = await Promise.all([getLessonMeta(lesson.id), getLessonAssessments(lesson.id), getIntegrationExercises()]);
   const assessments = allAssessments.filter((a) => a.kind !== "diagnostic");
+  const integrations = exercisesForLesson(exercises, lesson.id);
   const related = relatedEdges(graph, lesson.id, ["advanced_continuation", "practical_application", "complementary_lesson", "cross_disciplinary_connection"]);
   const next = related.filter((e) => e.type === "advanced_continuation" && e.source === lesson.id);
 
@@ -302,6 +304,28 @@ export async function LessonAfterPanel({ lesson, userId }: { lesson: RegistryLes
                     />
                   );
                 })}
+            </ul>
+          </div>
+        ) : null}
+
+        {integrations.length > 0 ? (
+          <div>
+            <p className="mb-1.5 text-xs font-medium text-accent">ใช้ในแบบฝึกบูรณาการ · Integration Exercises</p>
+            <ul className="flex flex-col gap-2">
+              {integrations.map((ex) => (
+                <li key={ex.exerciseKey}>
+                  <Link
+                    href={`/integration/${encodeURIComponent(ex.exerciseKey)}`}
+                    className="flex items-start gap-2.5 rounded-lg border border-border/70 bg-bg/40 px-3 py-2 text-xs transition-colors hover:border-accent/45"
+                  >
+                    <Puzzle className="mt-0.5 size-3.5 shrink-0 text-accent" aria-hidden="true" />
+                    <span className="min-w-0">
+                      <span className="block break-words text-text">{ex.title}</span>
+                      <span className="block text-muted">{ex.disciplineIds.map((d) => getDiscipline(d)?.titleTh ?? d).join(" + ")}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         ) : null}

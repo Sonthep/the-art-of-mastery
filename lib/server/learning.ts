@@ -1,9 +1,9 @@
 import "server-only";
 import { cache } from "react";
-import { and, eq, lte } from "drizzle-orm";
+import { and, desc, eq, lte } from "drizzle-orm";
 import { registry } from "@/lib/content/registry";
 import { availablePaths, getLessonGraph, learning } from "@/lib/learning/runtime";
-import type { AssessmentSpec, LessonMeta, WithProvenance } from "@/lib/learning/contract";
+import type { AssessmentSpec, IntegrationExercise, LessonMeta, WithProvenance } from "@/lib/learning/contract";
 import type { KnowledgeData } from "@/lib/learning/knowledge";
 import { learningAssetPath } from "@/lib/learning/split";
 import { loadContentJson } from "./content-assets";
@@ -121,6 +121,55 @@ export async function getAssessment(key: string): Promise<WithProvenance<Assessm
   const entry = Object.hasOwn(learning.assessmentIndex, key) ? learning.assessmentIndex[key] : undefined;
   if (!entry) return undefined;
   return (await getLessonAssessments(entry.lessonId)).find((a) => a.assessmentKey === key);
+}
+
+interface LearningExtras {
+  integrationExercises: WithProvenance<IntegrationExercise>[];
+  gaps: unknown[];
+}
+
+const getLearningExtras = cache(async (): Promise<LearningExtras> => {
+  const empty: LearningExtras = { integrationExercises: [], gaps: [] };
+  if (learning.extrasCounts.integrationExercises === 0 && learning.extrasCounts.gaps === 0) return empty;
+  return (await loadContentJson<LearningExtras>(learningAssetPath.extras)) ?? empty;
+});
+
+/** Reviewed integration exercises from the curriculum handoff, in handoff order. Empty without a handoff. */
+export const getIntegrationExercises = cache(async (): Promise<WithProvenance<IntegrationExercise>[]> => {
+  return (await getLearningExtras()).integrationExercises.filter((e) => e.reviewStatus === "reviewed");
+});
+
+export async function getIntegrationExercise(key: string): Promise<WithProvenance<IntegrationExercise> | undefined> {
+  return (await getIntegrationExercises()).find((e) => e.exerciseKey === key);
+}
+
+export type ArtifactType = "portfolio" | "journal" | "session";
+export interface ArtifactOption {
+  type: ArtifactType;
+  id: string;
+  title: string;
+  /** ISO date or timestamp, for display. */
+  date: string;
+}
+
+/** The learner's most recent artifacts that can back evidence, newest first per type. */
+export async function recentArtifacts(userId: string, perType = 20): Promise<Record<ArtifactType, ArtifactOption[]>> {
+  const db = getDb();
+  const p = schema.portfolioItems;
+  const j = schema.journalEntries;
+  const s = schema.trainingSessions;
+  const [portfolio, journal, session] = await Promise.all([
+    db.select({ id: p.id, title: p.title, date: p.updatedAt }).from(p).where(eq(p.userId, userId)).orderBy(desc(p.updatedAt)).limit(perType),
+    db.select({ id: j.id, title: j.title, date: j.entryDate }).from(j).where(eq(j.userId, userId)).orderBy(desc(j.entryDate), desc(j.createdAt)).limit(perType),
+    db
+      .select({ id: s.id, title: s.title, date: s.startedAt })
+      .from(s)
+      .where(and(eq(s.userId, userId), eq(s.status, "completed")))
+      .orderBy(desc(s.startedAt))
+      .limit(perType),
+  ]);
+  const tag = (type: ArtifactType) => (r: { id: string; title: string; date: string }) => ({ type, ...r });
+  return { portfolio: portfolio.map(tag("portfolio")), journal: journal.map(tag("journal")), session: session.map(tag("session")) };
 }
 
 export const getKnowledgeGraph = cache(async (): Promise<KnowledgeData> => {

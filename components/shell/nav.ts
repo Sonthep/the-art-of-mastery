@@ -10,6 +10,7 @@ import {
   Library,
   Network,
   NotebookPen,
+  Puzzle,
   Repeat,
   Route,
   Settings,
@@ -36,6 +37,7 @@ export const NAV_SECTIONS: { title: string; items: NavItem[] }[] = [
     items: [
       { href: "/curriculum", label: "Curriculum", labelTh: "หลักสูตร", icon: BookOpen },
       { href: "/paths", label: "Learning Paths", labelTh: "เส้นทางการเรียน", icon: Route },
+      { href: "/integration", label: "Integration", labelTh: "แบบฝึกบูรณาการ", icon: Puzzle },
     ],
   },
   {
