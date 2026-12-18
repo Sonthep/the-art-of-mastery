@@ -42,6 +42,7 @@ export async function createAssessment(form: FormData) {
   await getDb().insert(schema.masteryAssessments).values({ id: newId(), userId: user.id, ...v });
   revalidatePath("/progress/mastery");
   revalidatePath("/");
+  revalidatePath("/dashboard");
 }
 
 export async function deleteAssessment(form: FormData) {
@@ -51,6 +52,8 @@ export async function deleteAssessment(form: FormData) {
     .delete(schema.masteryAssessments)
     .where(and(eq(schema.masteryAssessments.id, id), eq(schema.masteryAssessments.userId, user.id)));
   revalidatePath("/progress/mastery");
+  revalidatePath("/");
+  revalidatePath("/dashboard");
 }
 
 const evidenceSchema = z.object({

@@ -5,6 +5,7 @@ import {
   CalendarCheck,
   Dumbbell,
   Gem,
+  Landmark,
   LayoutDashboard,
   Library,
   Network,
@@ -24,9 +25,15 @@ export interface NavItem {
 
 export const NAV_SECTIONS: { title: string; items: NavItem[] }[] = [
   {
+    title: "Home",
+    items: [
+      { href: "/sanctuary", label: "Sanctuary", labelTh: "วิหารแห่งปัญญา", icon: Landmark },
+      { href: "/dashboard", label: "Dashboard", labelTh: "แดชบอร์ด", icon: LayoutDashboard },
+    ],
+  },
+  {
     title: "Learn",
     items: [
-      { href: "/", label: "Dashboard", labelTh: "แดชบอร์ด", icon: LayoutDashboard },
       { href: "/curriculum", label: "Curriculum", labelTh: "หลักสูตร", icon: BookOpen },
       { href: "/paths", label: "Learning Paths", labelTh: "เส้นทางการเรียน", icon: Route },
     ],
@@ -60,8 +67,11 @@ export const NAV_SECTIONS: { title: string; items: NavItem[] }[] = [
 
 export const NAV_ITEMS: NavItem[] = NAV_SECTIONS.flatMap((s) => s.items);
 
+export const MOBILE_QUICK_HREFS = ["/dashboard", "/sanctuary", "/curriculum", "/training", "/journal"] as const;
+
 export function isActive(pathname: string, href: string): boolean {
-  if (href === "/") return pathname === "/";
+  if (href === "/dashboard") return pathname === "/" || pathname === "/dashboard" || pathname.startsWith("/dashboard/");
+  if (href === "/") return pathname === "/" || pathname === "/dashboard";
   if (href === "/curriculum") return pathname.startsWith("/curriculum") || pathname.startsWith("/lessons");
   return pathname === href || pathname.startsWith(`${href}/`);
 }

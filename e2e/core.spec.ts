@@ -5,7 +5,33 @@ const LESSON = "/lessons/expression.metaphor.how-metaphor-works";
 test("dashboard renders with navigation", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "แดชบอร์ด" })).toBeVisible();
-  await expect(page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: /Curriculum/ })).toBeVisible();
+  const nav = page.getByRole("navigation", { name: "Main" });
+  await expect(nav.getByRole("link", { name: /Sanctuary/ })).toBeVisible();
+  await expect(nav.getByRole("link", { name: /Dashboard/ })).toBeVisible();
+  await expect(nav.getByRole("link", { name: /Curriculum/ })).toBeVisible();
+});
+
+test("dashboard route /dashboard renders personal workspace", async ({ page }) => {
+  await page.goto("/dashboard");
+  await expect(page.getByRole("heading", { name: "แดชบอร์ด" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /Today's Plan/ })).toBeVisible();
+});
+
+test("sanctuary renders hero, three pillars, all 13 disciplines, and immersive toggle", async ({ page }) => {
+  await page.goto("/sanctuary");
+  await page.waitForLoadState("networkidle");
+  await expect(page.getByRole("heading", { level: 1, name: "The Art of Mastery" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /The Three Pillars/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "A Timeless Curriculum for a Higher Life" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "A Connected Map of Wisdom and Practice" })).toBeVisible();
+  await expect(page.getByText(/The unexamined life is not worth living/)).toBeVisible();
+
+  await expect(async () => {
+    const toggle = page.getByRole("button", { name: /โหมดเต็มหน้าจอ/ });
+    if (await toggle.isVisible()) await toggle.click();
+    await expect(page.getByRole("button", { name: /แสดงแถบนำทาง/ })).toBeVisible({ timeout: 2000 });
+  }).toPass();
+  await expect(page.getByRole("link", { name: /กลับสู่แดชบอร์ด/ })).toHaveAttribute("href", "/dashboard");
 });
 
 test("lesson reader renders content, TOC and epistemic callouts", async ({ page }) => {

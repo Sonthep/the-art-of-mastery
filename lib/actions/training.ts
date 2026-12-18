@@ -93,6 +93,7 @@ export async function completeSession(form: FormData) {
       .where(and(eq(schema.trainingPlanItems.id, session.planItemId), eq(schema.trainingPlanItems.userId, user.id)));
   }
   revalidatePath("/");
+  revalidatePath("/dashboard");
   revalidatePath("/training");
   revalidatePath("/planner");
   redirect("/training");
@@ -117,6 +118,7 @@ export async function deleteSession(form: FormData) {
     .where(and(eq(schema.trainingSessions.id, id), eq(schema.trainingSessions.userId, user.id)));
   revalidatePath("/training");
   revalidatePath("/");
+  revalidatePath("/dashboard");
 }
 
 const submissionSchema = z.object({

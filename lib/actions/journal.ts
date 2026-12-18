@@ -43,6 +43,7 @@ export async function createJournalEntry(form: FormData) {
   await getDb().insert(schema.journalEntries).values({ id, userId: user.id, ...v });
   revalidatePath("/journal");
   revalidatePath("/");
+  revalidatePath("/dashboard");
   redirect(`/journal/${id}`);
 }
 

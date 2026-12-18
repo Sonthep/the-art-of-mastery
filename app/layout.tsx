@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import "@fontsource-variable/cormorant-garamond";
+import "@fontsource-variable/cormorant-garamond/wght-italic.css";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/noto-sans-thai";
 import "@fontsource-variable/noto-serif-thai";

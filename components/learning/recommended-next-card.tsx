@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, Compass } from "lucide-react";
 import { getDiscipline, registry } from "@/lib/content/registry";
@@ -14,13 +15,31 @@ import { RECOMMENDATION_LABEL } from "./readiness-badge";
  * Dashboard "Recommended Next": deterministic recommendations with a reason for each,
  * plus foundation gaps for the learner's goals. Loads its own data.
  */
-export async function RecommendedNextCard({ userId, today, availableMinutes }: { userId: string; today: string; availableMinutes: number | null }) {
-  const plan = await getLearningPlan(userId, today, availableMinutes, 5);
+export async function RecommendedNextCard({
+  userId,
+  today,
+  availableMinutes,
+  title = "เรียนอะไรต่อ · Recommended Next",
+  limit = 5,
+  excludeLessonIds = [],
+}: {
+  userId: string;
+  today: string;
+  availableMinutes: number | null;
+  /** Lets a host page render the heading in its own style; the text stays the same by default. */
+  title?: ReactNode;
+  limit?: number;
+  /** Lessons the host page already shows (e.g. its own "continue" list), so they are not repeated here. */
+  excludeLessonIds?: readonly string[];
+}) {
+  const plan = await getLearningPlan(userId, today, availableMinutes, limit + excludeLessonIds.length);
+  const excluded = new Set(excludeLessonIds);
+  const recommendations = plan.recommendations.filter((r) => !excluded.has(r.lessonId)).slice(0, limit);
   const foundationPath = plan.path ? foundationPaths(availablePaths()).some((p) => p.key === plan.path!.key) : false;
   return (
     <Card>
       <CardHeader
-        title="เรียนอะไรต่อ · Recommended Next"
+        title={title}
         description={
           plan.path ? `ทุกข้อมีเหตุผลกำกับ · เส้นทางปัจจุบัน: ${plan.path.title}` : "ทุกข้อมีเหตุผลกำกับ — เลือกเรียนบทอื่นได้เสมอ"
         }
@@ -31,13 +50,13 @@ export async function RecommendedNextCard({ userId, today, availableMinutes }: {
         }
       />
       <CardBody className="flex flex-col gap-3">
-        {plan.recommendations.length === 0 ? (
+        {recommendations.length === 0 ? (
           <EmptyState
             title="ยังไม่มีคำแนะนำที่เหมาะสม"
             description="ตั้งเป้าหมายหรือเลือกเส้นทางในแผนที่การเรียน หรือเลือกบทเรียนจากหลักสูตรได้ตามสนใจ"
           />
         ) : (
-          plan.recommendations.map((r) => {
+          recommendations.map((r) => {
             const l = registry.lessons[r.lessonId];
             const d = l ? getDiscipline(l.disciplineId) : undefined;
             return (

@@ -3,12 +3,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
-import { Dumbbell, LogOut, Menu, Moon, PanelLeftClose, PanelLeftOpen, Repeat, Search, Sun, X } from "lucide-react";
+import { Dumbbell, Landmark, LogOut, Menu, Moon, PanelLeftClose, PanelLeftOpen, Repeat, Search, Sun, X } from "lucide-react";
 import { setTheme } from "@/lib/actions/preferences";
 import { cn } from "@/lib/utils/cn";
-import { MasteryEmblem } from "@/components/brand/sacred-geometry";
+import { MasteryEmblem, SidebarZenLandscape } from "@/components/brand/sacred-geometry";
 import { CommandPalette } from "./command-palette";
-import { NAV_SECTIONS, isActive } from "./nav";
+import { MOBILE_QUICK_HREFS, NAV_ITEMS, NAV_SECTIONS, isActive } from "./nav";
 
 interface ShellContextValue {
   focusMode: boolean;
@@ -94,13 +94,20 @@ export function AppShell({
 
   const openSearch = useCallback(() => setPaletteOpen(true), []);
 
+  const mobileQuickItems = MOBILE_QUICK_HREFS.map((href) => NAV_ITEMS.find((i) => i.href === href)!).filter(Boolean);
+
   const nav = (compact: boolean) => (
-    <nav className="flex flex-1 flex-col gap-5 overflow-y-auto px-3 py-4" aria-label="Main">
+    <nav className="relative z-10 flex flex-1 flex-col gap-4 overflow-y-auto px-3 py-4" aria-label="Main">
       {NAV_SECTIONS.map((section) => (
         <div key={section.title}>
           {!compact ? (
-            <p className="mb-1.5 px-2.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted/65">{section.title}</p>
-          ) : null}
+            <p className="mb-1.5 flex items-center gap-2 px-2.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-accent/70">
+              <span>{section.title}</span>
+              <span className="h-px flex-1 bg-border/60" aria-hidden />
+            </p>
+          ) : (
+            <div className="mx-2 mb-1.5 h-px bg-border/50" aria-hidden />
+          )}
           <ul className="flex flex-col gap-0.5">
             {section.items.map((item) => {
               const active = isActive(pathname, item.href);
@@ -112,10 +119,10 @@ export function AppShell({
                     title={compact ? `${item.labelTh} · ${item.label}` : undefined}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "group relative flex items-center gap-3 rounded-lg px-2.5 py-2 text-sm transition-all",
+                      "group relative flex items-center gap-3 rounded-lg px-2.5 py-2 text-[13.5px] transition-all duration-150",
                       active
-                        ? "bg-accent/12 font-medium text-text"
-                        : "text-muted hover:bg-elevated/70 hover:text-text",
+                        ? "border border-accent/25 bg-accent/14 font-medium text-text shadow-[0_1px_12px_-6px_rgb(184_161_122_/_0.35)]"
+                        : "border border-transparent text-muted hover:bg-elevated/75 hover:text-text",
                       compact && "justify-center px-0",
                     )}
                   >
@@ -125,13 +132,13 @@ export function AppShell({
                     <Icon
                       className={cn(
                         "size-4 shrink-0 transition-colors",
-                        active ? "text-accent" : "text-muted/85 group-hover:text-text",
+                        active ? "text-accent-strong" : "text-muted/85 group-hover:text-accent",
                       )}
                     />
                     {!compact ? (
                       <span className="flex min-w-0 flex-1 items-baseline justify-between gap-2">
                         <span className="truncate">{item.labelTh}</span>
-                        <span className="truncate text-[10.5px] font-normal text-muted/60">{item.label}</span>
+                        <span className="truncate text-[10.5px] font-normal text-muted/65">{item.label}</span>
                       </span>
                     ) : null}
                   </Link>
@@ -145,12 +152,16 @@ export function AppShell({
   );
 
   const brand = (compact: boolean) => (
-    <Link href="/" className={cn("group flex items-center gap-2.5", compact && "justify-center")}>
-      <MasteryEmblem className="size-8 shrink-0 transition-transform duration-300 group-hover:rotate-30" />
+    <Link href="/dashboard" className={cn("group flex items-center gap-3", compact && "justify-center")}>
+      <MasteryEmblem className="size-9 shrink-0 transition-transform duration-500 group-hover:rotate-30" />
       {!compact ? (
         <span className="leading-tight">
-          <span className="block font-serif text-[14.5px] font-semibold tracking-wide text-text">The Art of Mastery</span>
-          <span className="block text-[10px] tracking-[0.14em] text-muted">ศาสตร์แห่งความเชี่ยวชาญ</span>
+          <span className="block font-serif text-[16px] font-semibold tracking-wide text-text group-hover:text-accent-strong transition-colors">
+            The Art of Mastery
+          </span>
+          <span className="mt-0.5 block text-[9px] font-medium uppercase tracking-[0.2em] text-accent/80">
+            The Pursuit of Human Potential
+          </span>
         </span>
       ) : null}
     </Link>
@@ -158,22 +169,27 @@ export function AppShell({
 
   return (
     <ShellContext.Provider value={{ focusMode, setFocusMode, openSearch }}>
-      <div className="flex min-h-dvh">
+      <div className="flex min-h-dvh overflow-x-clip">
         {/* Desktop sidebar */}
         <aside
           className={cn(
-            "no-print sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-border/80 bg-surface/90 backdrop-blur-md transition-[width] duration-200 lg:flex",
+            "no-print sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-border/80 bg-surface/95 backdrop-blur-md transition-[width] duration-200 lg:flex",
             collapsed ? "w-16" : "w-68",
             focusMode && "lg:hidden",
           )}
         >
-          <div className={cn("flex h-15 items-center border-b border-border/70 px-4", collapsed && "justify-center px-0")}>
+          <div className={cn("flex h-16 items-center border-b border-border/70 px-4", collapsed && "justify-center px-0")}>
             {brand(collapsed)}
           </div>
           {nav(collapsed)}
-          <div className={cn("flex items-center gap-1 border-t border-border/70 p-3", collapsed ? "flex-col" : "justify-between")}>
+          {!collapsed ? (
+            <div className="relative h-20 w-full shrink-0 overflow-hidden opacity-75">
+              <SidebarZenLandscape className="absolute inset-0 size-full" />
+            </div>
+          ) : null}
+          <div className={cn("relative z-10 flex items-center gap-1 border-t border-border/70 bg-surface/95 p-3", collapsed ? "flex-col" : "justify-between")}>
             {!collapsed ? (
-              <span className="truncate rounded-md bg-elevated/60 px-2 py-1 text-[11px] text-muted" title={userEmail}>
+              <span className="truncate rounded-md border border-border/60 bg-elevated/60 px-2 py-1 text-[11px] text-muted" title={userEmail}>
                 {userEmail}
               </span>
             ) : null}
@@ -203,7 +219,7 @@ export function AppShell({
 
         {/* Mobile drawer */}
         {mobileOpen ? (
-          <div className="fixed inset-0 z-40 lg:hidden" role="dialog" aria-modal="true">
+          <div className="fixed inset-0 z-40 lg:hidden" role="dialog" aria-modal="true" aria-label="Navigation menu">
             <button
               type="button"
               aria-label="Close menu"
@@ -211,7 +227,7 @@ export function AppShell({
               onClick={() => setMobileOpen(false)}
             />
             <aside className="surface-elevated absolute inset-y-0 left-0 flex w-72 flex-col border-r border-border bg-surface">
-              <div className="flex h-15 items-center justify-between border-b border-border/70 px-4">
+              <div className="flex h-16 items-center justify-between border-b border-border/70 px-4">
                 {brand(false)}
                 <button
                   type="button"
@@ -244,7 +260,7 @@ export function AppShell({
         <div className="flex min-w-0 flex-1 flex-col">
           <header
             className={cn(
-              "no-print sticky top-0 z-30 flex h-15 items-center justify-between gap-3 border-b border-border/75 bg-bg/80 px-4 backdrop-blur-md sm:px-6",
+              "no-print sticky top-0 z-30 flex h-15 items-center justify-between gap-3 border-b border-border/75 bg-bg/85 px-4 backdrop-blur-md sm:px-6",
               focusMode && "hidden",
             )}
           >
@@ -262,7 +278,7 @@ export function AppShell({
                 onClick={openSearch}
                 className="flex h-9.5 w-full max-w-md items-center gap-2.5 rounded-xl border border-border/90 bg-surface/90 px-3.5 text-left text-sm text-muted shadow-xs transition-all hover:border-accent/45 hover:text-text"
               >
-                <Search className="size-4 shrink-0 text-accent/80" />
+                <Search className="size-4 shrink-0 text-accent/85" />
                 <span className="flex-1 truncate">ค้นหาบทเรียน แนวคิด หัวข้อ…</span>
                 <kbd className="hidden rounded-md border border-border bg-elevated/80 px-1.5 py-0.5 font-mono text-[10px] text-muted sm:inline">
                   Ctrl K
@@ -271,6 +287,13 @@ export function AppShell({
             </div>
 
             <div className="hidden items-center gap-1.5 sm:flex">
+              <Link
+                href={pathname.startsWith("/sanctuary") ? "/dashboard" : "/sanctuary"}
+                className="inline-flex h-8.5 items-center gap-1.5 rounded-lg border border-accent/30 bg-accent/8 px-3 text-xs font-medium text-accent-strong transition-colors hover:border-accent/60 hover:bg-accent/14"
+              >
+                <Landmark className="size-3.5 text-accent" />
+                {pathname.startsWith("/sanctuary") ? "แดชบอร์ด" : "วิหารแห่งปัญญา"}
+              </Link>
               <Link
                 href="/training"
                 className="inline-flex h-8.5 items-center gap-1.5 rounded-lg border border-border/80 bg-surface/80 px-3 text-xs font-medium text-muted transition-colors hover:border-accent/40 hover:text-text"
@@ -296,25 +319,19 @@ export function AppShell({
               </button>
             </div>
           </header>
-          <main className="flex-1">{children}</main>
+          <main className="min-w-0 flex-1">{children}</main>
         </div>
       </div>
 
       {/* Mobile bottom navigation */}
       <nav
         className={cn(
-          "no-print fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-border/80 bg-surface/92 pb-[env(safe-area-inset-bottom)] backdrop-blur-md lg:hidden",
+          "no-print fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-border/80 bg-surface/94 pb-[env(safe-area-inset-bottom)] backdrop-blur-md lg:hidden",
           focusMode && "hidden",
         )}
         aria-label="Quick"
       >
-        {[
-          NAV_SECTIONS[0]!.items[0]!,
-          NAV_SECTIONS[0]!.items[1]!,
-          NAV_SECTIONS[1]!.items[0]!,
-          NAV_SECTIONS[1]!.items[2]!,
-          NAV_SECTIONS[2]!.items[2]!,
-        ].map((item) => {
+        {mobileQuickItems.map((item) => {
           const Icon = item.icon;
           const active = isActive(pathname, item.href);
           return (
@@ -323,12 +340,12 @@ export function AppShell({
               href={item.href}
               className={cn(
                 "relative flex flex-col items-center gap-1 py-2.5 text-[10px] font-medium transition-colors",
-                active ? "text-accent" : "text-muted",
+                active ? "text-accent-strong" : "text-muted",
               )}
             >
               {active ? <span className="absolute top-0 h-0.5 w-8 rounded-b-full bg-accent" aria-hidden /> : null}
               <Icon className="size-4.5" />
-              {item.labelTh}
+              <span className="truncate">{item.labelTh}</span>
             </Link>
           );
         })}

@@ -17,10 +17,17 @@ import { newId } from "@/lib/utils/id";
 const ymd = z.string().refine(isYmd, "Invalid date");
 const id = z.string().max(64);
 
-function done(date?: string | null) {
+function safeReturnTo(v: string | null | undefined): string | null {
+  if (!v || !v.startsWith("/") || v.startsWith("//")) return null;
+  return v;
+}
+
+function done(date?: string | null, returnTo?: string | null) {
   revalidatePath("/planner");
   revalidatePath("/");
-  redirect(date ? `/planner?date=${date}` : "/planner");
+  revalidatePath("/dashboard");
+  const target = safeReturnTo(returnTo);
+  redirect(target ?? (date ? `/planner?date=${date}` : "/planner"));
 }
 
 async function ownedPlan(userId: string, planId: string) {
@@ -41,9 +48,12 @@ async function ownedItem(userId: string, itemId: string) {
 
 export async function createPlan(form: FormData) {
   const { user, settings } = await getContext();
-  const v = parseForm(z.object({ date: ymd, templateId: z.string().max(64).optional(), restDay: checkbox }), form);
+  const v = parseForm(
+    z.object({ date: ymd, templateId: z.string().max(64).optional(), restDay: checkbox, returnTo: z.string().max(200).optional() }),
+    form,
+  );
   await materializePlan(user.id, v.date, settings, v.templateId || null, { restDay: v.restDay });
-  done(v.date);
+  done(v.date, v.returnTo);
 }
 
 const itemSchema = z.object({
@@ -103,7 +113,10 @@ export async function updatePlanItem(form: FormData) {
 
 export async function togglePlanItem(form: FormData) {
   const user = await requireUser();
-  const v = parseForm(z.object({ id, actualMinutes: optionalInt(0, 600) }), form);
+  const v = parseForm(
+    z.object({ id, actualMinutes: optionalInt(0, 600), returnTo: z.string().max(200).optional() }),
+    form,
+  );
   const item = await ownedItem(user.id, v.id);
   await getDb()
     .update(schema.trainingPlanItems)
@@ -114,7 +127,7 @@ export async function togglePlanItem(form: FormData) {
     )
     .where(eq(schema.trainingPlanItems.id, item.id));
   const plan = await ownedPlan(user.id, item.planId);
-  done(plan.planDate);
+  done(plan.planDate, v.returnTo);
 }
 
 export async function movePlanItem(form: FormData) {

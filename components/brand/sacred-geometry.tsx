@@ -122,11 +122,11 @@ export function PathwayIcon({ index, className }: { index: number; className?: s
 
 const MAP_NODES = [
   { label: "ความคิด", sub: "Mind", href: "/curriculum/thinking", pos: "top-0 left-1/2 -translate-x-1/2" },
-  { label: "ปัญญา", sub: "Philosophy", href: "/curriculum/wisdom", pos: "top-[24%] left-0" },
+  { label: "ปรัชญา", sub: "Philosophy", href: "/curriculum/wisdom", pos: "top-[24%] left-0" },
   { label: "การฝึกฝน", sub: "Practice", href: "/training", pos: "top-[24%] right-0" },
   { label: "อุปนิสัย", sub: "Character", href: "/curriculum/self-mastery", pos: "bottom-[24%] left-0" },
   { label: "ทักษะ", sub: "Skills", href: "/curriculum/expression", pos: "bottom-[24%] right-0" },
-  { label: "กลยุทธ์", sub: "Purpose", href: "/curriculum/strategy", pos: "bottom-0 left-1/2 -translate-x-1/2" },
+  { label: "เป้าหมาย", sub: "Purpose", href: "/curriculum/strategy", pos: "bottom-0 left-1/2 -translate-x-1/2" },
 ] as const;
 
 /** Interactive sacred-geometry Knowledge Map centerpiece linking directly into disciplines. */
@@ -190,5 +190,153 @@ export function KnowledgeMapDiagram() {
         </Link>
       ))}
     </div>
+  );
+}
+
+/** Subtle moonlit Zen pine & misty mountain silhouette for the bottom of the expanded sidebar. */
+export function SidebarZenLandscape({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 260 112"
+      fill="none"
+      preserveAspectRatio="xMidYMax slice"
+      className={cn("pointer-events-none select-none", className)}
+      aria-hidden="true"
+    >
+      <defs>
+        <radialGradient id="zen-moon-glow" cx="76%" cy="32%" r="36%">
+          <stop offset="0%" stopColor="#d6c39e" stopOpacity="0.34" />
+          <stop offset="55%" stopColor="#b8a17a" stopOpacity="0.09" />
+          <stop offset="100%" stopColor="#11120f" stopOpacity="0" />
+        </radialGradient>
+        <linearGradient id="zen-fade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="var(--surface)" stopOpacity="1" />
+          <stop offset="35%" stopColor="var(--surface)" stopOpacity="0.15" />
+          <stop offset="100%" stopColor="#0c0d0a" stopOpacity="0.6" />
+        </linearGradient>
+      </defs>
+      <rect width="260" height="112" fill="url(#zen-moon-glow)" />
+      {/* Full moon */}
+      <circle cx="198" cy="36" r="11" fill="#d6c39e" fillOpacity="0.42" />
+      <circle cx="198" cy="36" r="15" stroke="#b8a17a" strokeOpacity="0.14" strokeWidth="0.8" />
+      {/* Distant misty ridges */}
+      <path d="M0 84 Q55 58 118 74 T260 66 L260 112 L0 112 Z" fill="#687363" fillOpacity="0.16" />
+      <path d="M0 94 Q75 72 152 86 T260 78 L260 112 L0 112 Z" fill="#181a15" fillOpacity="0.72" />
+      {/* Moon reflection ripples */}
+      <line x1="184" y1="96" x2="212" y2="96" stroke="#d6c39e" strokeOpacity="0.22" strokeWidth="0.9" strokeLinecap="round" />
+      <line x1="189" y1="101" x2="207" y2="101" stroke="#d6c39e" strokeOpacity="0.15" strokeWidth="0.8" strokeLinecap="round" />
+      {/* Left gnarled Zen pine silhouette */}
+      <path
+        d="M-6 112 L-6 82 Q16 80 34 70 Q56 58 84 62 Q64 70 46 80 Q32 88 26 112 Z"
+        fill="#0d0e0b"
+        fillOpacity="0.86"
+      />
+      <path
+        d="M36 72 C48 56 70 48 96 52 M50 64 C66 56 84 56 102 62 M22 76 C36 62 52 54 68 54"
+        stroke="#0d0e0b"
+        strokeWidth="3.2"
+        strokeLinecap="round"
+        strokeOpacity="0.85"
+      />
+      <ellipse cx="66" cy="52" rx="22" ry="6.5" fill="#141611" fillOpacity="0.9" />
+      <ellipse cx="92" cy="57" rx="18" ry="5.5" fill="#141611" fillOpacity="0.85" />
+      <ellipse cx="44" cy="59" rx="19" ry="6" fill="#141611" fillOpacity="0.88" />
+      {/* Top fade so it blends seamlessly with sidebar */}
+      <rect width="260" height="44" fill="url(#zen-fade)" />
+    </svg>
+  );
+}
+
+/** Classical dark-academia atmospheric SVG backdrop for disciplines without a dedicated photo. */
+export function DisciplineMotif({ disciplineId, className }: { disciplineId: string; className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 320 180"
+      fill="none"
+      aria-hidden="true"
+      className={cn("pointer-events-none size-full object-cover", className)}
+    >
+      <rect width="320" height="180" fill="#161813" />
+      {disciplineId === "self-mastery" ? (
+        /* Concentric Zen sand garden ripples */
+        <g>
+          {[26, 42, 58, 74, 92, 112, 134, 158].map((r) => (
+            <ellipse
+              key={r}
+              cx="230"
+              cy="78"
+              rx={r * 1.4}
+              ry={r * 0.6}
+              stroke="#b8a17a"
+              strokeOpacity="0.16"
+              strokeWidth="1.15"
+            />
+          ))}
+          <ellipse cx="230" cy="78" rx="26" ry="16" fill="#11120f" stroke="#b8a17a" strokeOpacity="0.34" />
+        </g>
+      ) : disciplineId === "problem-solving" ? (
+        /* Classical geometric compass & architectural grid */
+        <g stroke="#b8a17a" strokeOpacity="0.2">
+          <circle cx="220" cy="82" r="62" strokeWidth="1" />
+          <circle cx="220" cy="82" r="42" strokeDasharray="3 4" strokeWidth="0.9" />
+          <polygon points="220,24 270,111 170,111" strokeWidth="1" />
+          <line x1="140" y1="82" x2="300" y2="82" strokeOpacity="0.14" />
+          <line x1="220" y1="10" x2="220" y2="154" strokeOpacity="0.14" />
+        </g>
+      ) : disciplineId === "creativity" ? (
+        /* Golden spiral & radiant arcs */
+        <g stroke="#b8a17a" strokeOpacity="0.22" strokeWidth="1.1">
+          <path d="M225 90 a12 12 0 1 1 12 -12 a24 24 0 1 1 -24 -24 a42 42 0 1 1 42 42 a66 66 0 1 1 -66 -66" />
+          <circle cx="225" cy="78" r="3" fill="#b8a17a" fillOpacity="0.45" />
+        </g>
+      ) : disciplineId === "adaptation" ? (
+        /* Flowing Zen wave contours */
+        <g stroke="#687363" strokeWidth="1.2">
+          {[32, 52, 72, 92, 112, 132].map((y, idx) => (
+            <path
+              key={y}
+              d={`M0 ${y} Q80 ${y - 16} 160 ${y} T320 ${y}`}
+              stroke={idx % 2 === 0 ? "#b8a17a" : "#687363"}
+              strokeOpacity={idx % 2 === 0 ? "0.2" : "0.28"}
+            />
+          ))}
+        </g>
+      ) : disciplineId === "execution" ? (
+        /* Concentric target & precision meridian */
+        <g stroke="#b8a17a">
+          {[22, 42, 62, 82].map((r) => (
+            <circle key={r} cx="235" cy="78" r={r} strokeOpacity="0.18" strokeWidth="1" />
+          ))}
+          <line x1="150" y1="78" x2="310" y2="78" strokeOpacity="0.22" strokeWidth="0.9" />
+          <line x1="235" y1="8" x2="235" y2="148" strokeOpacity="0.22" strokeWidth="0.9" />
+          <circle cx="235" cy="78" r="4" fill="#b8a17a" fillOpacity="0.5" />
+        </g>
+      ) : disciplineId === "understanding-people" ? (
+        /* Overlapping Vesica Piscis / empathy rings */
+        <g stroke="#b8a17a" strokeOpacity="0.22" strokeWidth="1.1">
+          <circle cx="204" cy="80" r="48" />
+          <circle cx="244" cy="80" r="48" />
+          <circle cx="224" cy="54" r="36" stroke="#687363" strokeOpacity="0.28" />
+        </g>
+      ) : disciplineId === "leadership" ? (
+        /* Classical temple colonnade & north star */
+        <g stroke="#b8a17a" strokeOpacity="0.22" strokeWidth="1.1">
+          <path d="M160 135 L160 68 M192 135 L192 68 M224 135 L224 68 M256 135 L256 68 M288 135 L288 68" />
+          <path d="M148 68 L224 34 L300 68 Z" />
+          <line x1="146" y1="135" x2="302" y2="135" />
+          <circle cx="224" cy="22" r="3.5" fill="#b8a17a" fillOpacity="0.5" />
+        </g>
+      ) : (
+        /* Intelligence Augmentation — Sacred constellation lattice */
+        <g stroke="#b8a17a" strokeOpacity="0.2" strokeWidth="1">
+          <circle cx="228" cy="76" r="54" strokeDasharray="2 4" />
+          <polygon points="228,28 272,52 272,100 228,124 184,100 184,52" />
+          <line x1="228" y1="28" x2="228" y2="124" />
+          <line x1="184" y1="52" x2="272" y2="100" />
+          <line x1="272" y1="52" x2="184" y2="100" />
+          <circle cx="228" cy="76" r="10" fill="#161813" stroke="#b8a17a" strokeOpacity="0.45" />
+        </g>
+      )}
+    </svg>
   );
 }

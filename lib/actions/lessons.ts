@@ -81,6 +81,8 @@ export async function setLessonCompleted(lessonId: string, completed: boolean) {
     });
   revalidatePath(`/lessons/${lesson.id}`);
   revalidatePath("/");
+  revalidatePath("/dashboard");
+  revalidatePath("/sanctuary");
   revalidatePath("/curriculum");
 }
 
@@ -109,6 +111,7 @@ export async function toggleBookmark(targetType: string, targetId: string): Prom
   }
   revalidatePath("/curriculum");
   revalidatePath("/");
+  revalidatePath("/dashboard");
   return !existing;
 }
 
