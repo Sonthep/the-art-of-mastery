@@ -10,6 +10,7 @@ import {
   Circle,
   Clock,
   Compass,
+  Dumbbell,
   Flag,
   Flame,
   Landmark,
@@ -48,6 +49,7 @@ import { Badge } from "@/components/ui/badge";
 import { EmptyState, ProgressBar } from "@/components/ui/misc";
 import { DisciplineIcon } from "@/components/discipline-icon";
 import { RecommendedNextCard } from "@/components/learning/recommended-next-card";
+import { SkillsToPracticeCard } from "@/components/learning/skills-to-practice-card";
 import { LaurelCorner } from "@/components/brand/sacred-geometry";
 
 function greetingNameFor(displayName: string | null, email: string): string {
@@ -474,6 +476,19 @@ export async function DashboardView() {
               </div>
             </CardBody>
           </Card>
+
+          {/* ==================== SECTION 3b — SKILLS TO PRACTICE ==================== */}
+          {/* From assessment results and goals: failed checks to retry, studied lessons still missing practical evidence. */}
+          <SkillsToPracticeCard
+            userId={user.id}
+            limit={3}
+            title={
+              <span className="flex items-center gap-2 font-serif text-lg font-medium text-text">
+                <Dumbbell className="size-4 text-accent" />
+                ทักษะที่ควรฝึก · Skills to Practice
+              </span>
+            }
+          />
 
           {/* ==================== SECTION 6 — MASTERY PROGRESS (ALL 13 DISCIPLINES) ==================== */}
           <Card>

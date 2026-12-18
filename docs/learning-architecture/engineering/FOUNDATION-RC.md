@@ -76,7 +76,7 @@ Legend: ✅ verified by a command or test that was actually run · ⚠️ verifi
 4. **Retaking a diagnostic does not revoke an earlier pass.** A later wrong attempt leaves a previous `diagnostic_pass` in place, and the learner can remove it. This is intentional for now; confirm the policy.
 5. **Agent-reviewed, not expert-reviewed.** Shown in the UI. There is no expert-verified evidence class.
 6. **Open-ended answers are not scored.** Only exact-match items are auto-checked. Levels 3 and above need a linked artifact.
-7. **Paused per scope:** knowledge-graph expansion and the dashboard's "Skills to Practice" and "Cross-disciplinary" sections. The integration-exercise UI was added after the RC was released (see PROGRESS.md checkpoint 4).
+7. **Paused per scope:** knowledge-graph expansion and the dashboard's "Cross-disciplinary" section. Added after the RC was released: the integration-exercise UI (PROGRESS.md checkpoint 4) and the dashboard's "Skills to Practice" section (checkpoint 5).
 8. Wisdom batch-02 assessments (outside Foundation) are real, reviewed data and remain available on those lessons. Nothing was hidden.
 9. A manual screen-reader pass has not been done. Workers Builds preview behaviour for non-main branches has not been checked.
 10. In dev only, `vite dev` must be restarted after `npm run build` / `content:build` while it is running (a miniflare module-fallback error). This is not a production issue.

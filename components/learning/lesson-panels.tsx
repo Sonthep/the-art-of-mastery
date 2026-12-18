@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ClipboardCheck, Flag, Puzzle, Route } from "lucide-react";
 import { getDiscipline, isReadable, registry } from "@/lib/content/registry";
 import type { RegistryLesson } from "@/lib/content/schema";
+import { ASSESSMENT_KIND_LABEL } from "@/lib/learning/practice";
 import { LEVELS } from "@/lib/domain/constants";
 import { relatedEdges, recommendedPrerequisites } from "@/lib/learning/graph";
 import { getLessonGraph } from "@/lib/learning/runtime";
@@ -34,15 +35,6 @@ const BLOOM_LABEL: Record<string, string> = {
 function complexityLabel(value: string): string {
   return value.split("_").map((x) => BLOOM_LABEL[x] ?? x).join(" → ");
 }
-
-const ASSESSMENT_KIND_LABEL: Record<string, string> = {
-  diagnostic: "ประเมินความพร้อม",
-  recall: "ทบทวนความจำ",
-  understanding: "ความเข้าใจ",
-  practice: "ฝึกปฏิบัติ",
-  transfer: "ถ่ายโอนความรู้",
-  reflection: "สะท้อนคิด",
-};
 
 function LessonLink({ id, reason, tag }: { id: string; reason?: string; tag?: React.ReactNode }) {
   const l = registry.lessons[id];

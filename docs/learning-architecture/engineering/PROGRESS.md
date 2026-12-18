@@ -41,3 +41,15 @@ The Foundation RC and the redesigned dashboard are live on `main`. This step bui
 **Evidence policy** (`lib/learning/integration.ts`, pure and unit-tested): a level from 3 to 6 is recorded only when every assessment criterion is confirmed. With an attached artifact (portfolio item, journal entry or completed training session, ownership checked on the server) the evidence class is `linked`. Without one it is `self_reported` and shown apart. A submission writes one `learning_evidence` row per exercise lesson that exists in the app (kind `integration`, assessment key = exercise key). The rows share `created_at`, which identifies the submission, so it can be deleted as a unit. The per-discipline 0–5 mastery scale is not touched.
 
 **Verified:** 140 unit tests; full E2E 29/29, including a real-data journey (journal entry, then partial criteria giving no level, then all criteria plus the artifact giving level 5 on every lesson, then delete restoring the previous state); axe WCAG A/AA shows 0 violations and there is no overflow at 375px or 1280px on the list, detail and lesson pages; build at 1790.05 KiB gzip.
+
+## Checkpoint 5: 2026-12-19 · dashboard "Skills to Practice"
+
+A new dashboard section, placed between Today's Plan and Mastery Progress, suggests what to practise next from assessment results and learning goals. No migration is needed.
+
+**Rules** (`lib/learning/practice.ts`, pure, deterministic and unit-tested; one suggestion per lesson):
+1. **Retry.** The latest attempt at a non-diagnostic assessment did not pass, and no later attempt at it passed. The item links back to that assessment. A failed diagnostic is a readiness signal, which Recommended Next already covers, so it is not repeated here.
+2. **Apply.** The learner has studied a lesson (completed it, or passed a recall or understanding check) but its verified lesson mastery is still below 3. The item links to the lesson's practice assessment, or else its transfer, then its reflection assessment, or else its Training Ground exercise. A lesson with none of these is skipped rather than given an invented activity. If the learner self-reported level 3 or more, the reason asks for an artifact to back it up.
+
+Within each rule, items are ordered by goal lessons first, then lessons in goal disciplines, then the most recent activity, then curriculum order. Every item shows its activity and the reason for it. Nothing is locked. The per-discipline 0–5 scale is not touched.
+
+**Verified:** 150 unit tests (10 new); full E2E 30/30, including a real-data journey: complete a lesson, it asks for practice; fail an auto-checked attempt, it asks for a retry; clean-up restores the state. axe WCAG A/AA shows 0 violations and there is no overflow at 375px or 1280px on `/dashboard` with three items shown; build at 1791.93 KiB gzip.

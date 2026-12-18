@@ -9,6 +9,7 @@ import { learningAssetPath } from "@/lib/learning/split";
 import { loadContentJson } from "./content-assets";
 import { recommend, foundationGaps, readyToLearn, type Recommendation } from "@/lib/learning/recommend";
 import type { EvidenceClass, LearnerState, OverrideKind, Progress } from "@/lib/learning/state";
+import { skillsToPractice, type PracticeLesson, type PracticeSuggestion } from "@/lib/learning/practice";
 import { getDb, schema } from "./db";
 
 export interface LearnerGoals {
@@ -52,7 +53,7 @@ export const loadLearner = cache(async (userId: string) => {
     .filter((p) => p.status !== "completed")
     .sort((a, b) => b.lastReadAt.localeCompare(a.lastReadAt))
     .map((p) => p.lessonId);
-  return { state, goals, inProgressOrder, goalRows, overrideRows, evidenceRows };
+  return { state, goals, inProgressOrder, progressRows, goalRows, overrideRows, evidenceRows };
 });
 
 export async function dueReviewLessons(userId: string, today: string): Promise<string[]> {
@@ -103,6 +104,25 @@ export async function getLearningPlan(userId: string, today: string, availableMi
     path,
     state,
   };
+}
+
+/** Dashboard "Skills to Practice": suggestions from assessment results and goals (see lib/learning/practice.ts). */
+export async function getPracticePlan(userId: string, limit = 4): Promise<PracticeSuggestion[]> {
+  const { state, goals, progressRows } = await loadLearner(userId);
+  const graph = getLessonGraph();
+  const lessons: Record<string, PracticeLesson> = {};
+  for (const l of Object.values(graph.lessons)) {
+    const exercises = registry.lessons[l.id]?.exercises ?? [];
+    lessons[l.id] = {
+      id: l.id,
+      disciplineId: l.disciplineId,
+      order: l.order,
+      readable: l.readable,
+      exercises: exercises.map((e) => ({ id: e.id, title: e.title, estimatedMinutes: e.estimatedMinutes })),
+    };
+  }
+  const lastActivity = Object.fromEntries(progressRows.map((p) => [p.lessonId, p.completedAt ?? p.lastReadAt]));
+  return skillsToPractice({ lessons, state, assessmentIndex: learning.assessmentIndex, goals, lastActivity, limit });
 }
 
 /* ---------- Static-asset parts of the learning data (fetched on demand, cached per request) ---------- */
