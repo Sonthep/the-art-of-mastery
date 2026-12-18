@@ -1,7 +1,7 @@
 /**
  * Six-phase Mastery Roadmap.
  *
- * Phase titles come from the project brief (OPUS_SOFTWARE_ARCHITECT.md §4). The
+ * Phase titles come from the project brief (docs/learning-architecture/briefs/OPUS_SOFTWARE_ARCHITECT.md §4). The
  * discipline → phase assignment below is a *provisional* direct name match from
  * that brief, used only until the curriculum handoff supplies phases per lesson
  * (paths.json steps[].phase). It is guidance, never a lock.
